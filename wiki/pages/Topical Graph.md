@@ -6,9 +6,17 @@ Verified 2026-08-22.
 
 The public repository is modeled as an SEO site: root folders are primary navigation/topic hubs, second-level folders are subtopic landing pages, and each folder has a `README.md` so GitHub renders content directly on the directory URL.
 
-The current scaffold contains 10 root hubs and 141 second-level topic hubs. Selection favors durable SEO entities over keyword variants; search volume is a prioritization signal, not the ontology itself.
+The current scaffold contains 12 root hubs and 141 previously scaffolded second-level topic hubs. Selection favors durable SEO entities over keyword variants; search volume is a prioritization signal, not the ontology itself.
 
 ## Root graph
+
+### How Search Works
+
+Foundational mechanism layer. Children are intentionally not scaffolded yet; research should determine the correct entities and boundaries before folders are created.
+
+### SEO Fundamentals
+
+Foundational conceptual layer. Children are intentionally not scaffolded yet; research should determine which concepts deserve independent pages.
 
 ### Keyword Research
 
@@ -49,6 +57,14 @@ The current scaffold contains 10 root hubs and 141 second-level topic hubs. Sele
 ### AI SEO
 
 `google-ai-overviews`, `google-ai-mode`, `generative-engine-optimization`, `answer-engine-optimization`, `llm-optimization`, `chatgpt-seo`, `perplexity-seo`, `llms-txt`, `ai-crawlers`, `ai-citations`, `ai-visibility`, `entity-seo`, `brand-mentions`, `ai-content`
+
+## Architecture is provisional
+
+The current folder structure is a working hypothesis and research queue, not a permanent information architecture. A folder existing today does not justify keeping it. As topics are researched and written, the graph should freely change to reflect the strongest evidence, clearest entities, and real search intent.
+
+Allowed changes include deleting weak nodes, merging overlapping concepts, renaming entities, moving topics to better parents, splitting distinct intents, and adding entirely new branches. The target is the best possible SEO knowledge graph, not preservation of the original scaffold or a fixed page count.
+
+**Principle:** content and evidence determine the graph; the scaffold does not determine the content.
 
 ## Boundary rules
 

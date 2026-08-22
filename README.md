@@ -24,6 +24,14 @@ The 2024 Google Content Warehouse documentation adds another layer of visibility
 
 SEO works across several connected disciplines. This repository organizes them as topic hubs rather than treating them as independent checklists.
 
+### [How Search Works](./how-search-works/)
+
+Understand the underlying search system before optimizing for it. This foundational section covers how search engines discover, interpret, score, rank, and re-rank documents, grounded in the strongest evidence available.
+
+### [SEO Fundamentals](./seo-fundamentals/)
+
+Learn the durable concepts that make the rest of SEO easier to reason about, including relevance, authority, search intent, site structure, measurement, and the relationship between pages, queries, links, and users.
+
 ### [Keyword Research](./keyword-research/)
 
 Understand what people search for, how queries relate to one another, and which opportunities deserve a page. Covers search intent, search volume, keyword difficulty, long-tail keywords, competitor research, clustering, mapping, and cannibalization.

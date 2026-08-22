@@ -21,3 +21,14 @@
 - Added confidence labels to distinguish direct evidence, supported interpretation, practitioner findings, and hypotheses.
 - Clarified that GitHub supplies structural navigation; README cross-links should arise from useful content relationships.
 - Excluded public Google SEO documentation from future ranking-mechanism content research.
+
+## [2026-08-22] clarify | Marked topical graph as provisional
+
+- Documented that the current folder scaffold is a research hypothesis, not a permanent architecture.
+- Future research may delete, merge, rename, move, split, or add nodes; evidence and content determine the graph.
+
+## [2026-08-22] expand | Added foundational root layers
+
+- Added `how-search-works/` and `seo-fundamentals/` as root hubs ahead of practice-oriented SEO disciplines.
+- Kept both roots intentionally shallow so research, not the existing scaffold, determines their child graph.
+- Updated the root README and wiki planning pages to reflect the 12-root architecture.

@@ -2,13 +2,15 @@
 
 ## Public architecture
 
-The repository currently has 10 first-level topic hubs and 141 second-level hubs. Every hub has a `README.md`, and each root README links to its children.
+The repository currently has 12 first-level topic hubs. Ten practice-oriented roots retain the earlier 141 second-level scaffold; the new `how-search-works/` and `seo-fundamentals/` roots intentionally have no child scaffold yet. Every hub has a `README.md`, and each root README links to its children.
+
+This scaffold is provisional. Existing folders are candidates to research, not commitments to keep. Research and finished content may delete, merge, rename, move, split, or add nodes whenever that produces a more accurate and useful topical graph.
 
 See [Topical Graph](./Topical%20Graph.md) for the current ontology.
 
 ## Next steps
 
-1. Review the second-level graph for missing or misplaced entities before adding depth.
+1. Research and write `how-search-works/` first, then let that work determine its child entities before adding folders.
 2. Prioritize the highest-value hubs for substantive README content rather than filling all 141 equally. Research each substantive page using the [Editorial Source Methodology](./Editorial%20Source%20Methodology.md).
 3. Research and add third-level entities only where a second-level topic naturally supports them.
 4. Add contextual cross-links between related branches while keeping one primary home for each concept.
