@@ -1,38 +1,34 @@
 # Current Plan
 
-## Root topical graph
+## Public architecture
 
-The current scaffold uses ten first-level public topic hubs:
+The repository currently has 10 first-level topic hubs and 141 second-level hubs. Every hub has a `README.md`, and each root README links to its children.
 
-1. `keyword-research/`
-2. `technical-seo/`
-3. `on-page-seo/`
-4. `link-building/`
-5. `seo-content/`
-6. `local-seo/`
-7. `seo-strategy/`
-8. `seo-tools/`
-9. `ecommerce-seo/`
-10. `ai-seo/`
-
-Each currently contains a minimal `README.md`; the root `README.md` links directly to all ten.
+See [Topical Graph](./Topical%20Graph.md) for the current ontology.
 
 ## Next steps
 
-1. Research each root entity independently.
-2. Build the second-level ontology before writing substantial content.
-3. Prioritize roughly 8–20 meaningful child entities per root rather than manufacturing folder count.
-4. Add substantial hub READMEs and supporting pages after the topical model is stable.
-5. Add contextual links across related branches where they improve navigation and semantic relationships.
-6. Publish only after the initial graph is coherent enough to make indexation/ranking observations useful.
+1. Review the second-level graph for missing or misplaced entities before adding depth.
+2. Prioritize the highest-value hubs for substantive README content rather than filling all 141 equally. Research each substantive page using the [Editorial Source Methodology](./Editorial%20Source%20Methodology.md).
+3. Research and add third-level entities only where a second-level topic naturally supports them.
+4. Add contextual cross-links between related branches while keeping one primary home for each concept.
+5. Define the indexing/ranking baseline before publishing.
+6. Publish once the first meaningful content cluster is coherent enough to observe.
+
+## Initial content priority
+
+Start with hubs that combine strategic importance, real demand, and strong child potential: keyword research, technical SEO, SEO tools, AI SEO, local SEO, and SEO strategy.
 
 ## Open questions
 
-- Whether all ten current roots should remain top-level after deeper entity research.
-- How deep the graph should go before the first public indexing test.
+- Whether `seo-tools/` remains a root navigation item long term or becomes a cross-cutting utility layer.
+- Whether an explicit `seo-basics/` or `how-search-engines-work/` root should be added later; for now fundamentals can be handled by the root README and contextual links.
+- How deep the graph should be before the first public indexing test.
 - Which indexing and ranking measurements will be recorded as the baseline.
 
 ## Related
 
+- [Topical Graph](./Topical%20Graph.md)
 - [Project Overview](./Project%20Overview.md)
 - [Research Findings](./Research%20Findings.md)
+- [Editorial Source Methodology](./Editorial%20Source%20Methodology.md)

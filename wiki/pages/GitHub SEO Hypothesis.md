@@ -11,7 +11,7 @@ Can a GitHub repository behave like a topical website in organic search?
 - A folder containing `README.md` becomes a substantive directory landing page when viewed on GitHub.
 - Folder names contribute semantic URL/path context and appear as navigational link text.
 - Files and nested folders act like supporting pages beneath a hub.
-- README links provide deliberate contextual internal links in addition to GitHub's generated navigation.
+- GitHub already provides the structural tree through breadcrumbs and directory listings; README links should primarily add meaningful contextual relationships rather than duplicate that navigation.
 - Cross-links between related topic hubs can create a broader topical graph instead of a strict tree.
 
 The strongest version of the theory is not "keywords in folder names rank." It is that GitHub provides enough crawlable information architecture to model a content publication: semantic paths, hub pages, breadcrumbs/navigation, supporting documents, and contextual links.
