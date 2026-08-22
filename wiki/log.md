@@ -38,3 +38,8 @@
 - Deep-researched `how-search-works/` and `seo-fundamentals/` using DOJ exhibits, Content Warehouse, and selected r/SEO practitioner evidence.
 - Replaced placeholder READMEs with compact technical reference pages.
 - Did not scaffold child topics; future child structure should follow the completed foundation research.
+
+## [2026-08-22] document | Added content authoring conventions
+
+- Added concise GitHub Markdown, image, asset, and internal-linking rules.
+- Created `z_public/images/` as the shared image asset location.
