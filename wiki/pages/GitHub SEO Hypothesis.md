@@ -1,0 +1,26 @@
+# GitHub SEO Hypothesis
+
+## Question
+
+Can a GitHub repository behave like a topical website in organic search?
+
+## Hypothesis
+
+- The root repository page acts like a homepage.
+- First-level folders act like primary navigation and topic hubs.
+- A folder containing `README.md` becomes a substantive directory landing page when viewed on GitHub.
+- Folder names contribute semantic URL/path context and appear as navigational link text.
+- Files and nested folders act like supporting pages beneath a hub.
+- README links provide deliberate contextual internal links in addition to GitHub's generated navigation.
+- Cross-links between related topic hubs can create a broader topical graph instead of a strict tree.
+
+The strongest version of the theory is not "keywords in folder names rank." It is that GitHub provides enough crawlable information architecture to model a content publication: semantic paths, hub pages, breadcrumbs/navigation, supporting documents, and contextual links.
+
+## What would count as success?
+
+Evidence that directory and file URLs independently index and capture meaningful SEO queries, especially outside conventional developer-documentation searches.
+
+## Related
+
+- [Research Findings](./Research%20Findings.md)
+- [Current Plan](./Current%20Plan.md)
