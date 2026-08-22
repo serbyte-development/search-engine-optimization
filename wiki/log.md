@@ -32,3 +32,9 @@
 - Added `how-search-works/` and `seo-fundamentals/` as root hubs ahead of practice-oriented SEO disciplines.
 - Kept both roots intentionally shallow so research, not the existing scaffold, determines their child graph.
 - Updated the root README and wiki planning pages to reflect the 12-root architecture.
+
+## [2026-08-22] research | Wrote foundational search documentation
+
+- Deep-researched `how-search-works/` and `seo-fundamentals/` using DOJ exhibits, Content Warehouse, and selected r/SEO practitioner evidence.
+- Replaced placeholder READMEs with compact technical reference pages.
+- Did not scaffold child topics; future child structure should follow the completed foundation research.

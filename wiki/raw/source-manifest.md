@@ -20,3 +20,15 @@ Approved evidence sources for substantive public SEO content:
 - Project synthesis, clearly distinguished from direct evidence.
 
 Public Google SEO documentation is not an approved source for ranking-mechanism guidance.
+
+## 2026-08-22 foundational search research
+
+- **DOJ UPX0004** — internal Google "3 Pillars of Ranking" presentation: Body, Anchors, User-interactions.
+- **DOJ PXR0356** — 2025 Hyung-Jin Kim interview: ABC signals, T* topicality, Q* quality, PageRank, index structure, query-time signals.
+- **DOJ PXR0357** — 2025 Pandu Nayak interview: 100+ raw signals, query expansion/decomposition, Q*, Navboost, PageRank, Final IR, RankEmbed, Twiddlers.
+- **Content Warehouse `AnchorsAnchor`** — anchor text, context, source quality, locality, PageRank weight, history metadata.
+- **Content Warehouse `CompressedQualitySignals`** — Q*-related per-document/site signals including `siteAuthority`, authority/quality fields, and topic embeddings.
+- **r/SEO: WebLinkr** — practitioner model of relevance, PageRank, topical authority, and deliberate link architecture.
+- **r/SEO: 0_2_Hero** — practical page-targeting/internal-link questions and observations used as practitioner context.
+
+Interpretation rule: court evidence supports system-level claims; Content Warehouse establishes fields and relationships but not current weights; Reddit remains practitioner evidence.
