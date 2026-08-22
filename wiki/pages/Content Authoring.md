@@ -13,6 +13,7 @@ Use GitHub-flavored Markdown when it improves clarity:
 - headings for structure
 - tables for comparisons and evidence matrices
 - fenced code blocks for implementation examples
+- `diff` fenced blocks as a visual highlighting device: prefix a line with `+` for green or `-` for red when that emphasis improves scanning; the content does not need to be a literal code diff
 - GitHub alerts for important caveats
 - `<details>` for secondary depth
 - Mermaid for useful process/system diagrams
