@@ -15,26 +15,9 @@ A useful way to reason about SEO is as a system connecting **search demand, docu
 
 ## The SEO System
 
-```mermaid
-flowchart LR
-    D[Search demand] --> K[Keyword research]
-    K --> C[Useful content]
-    C --> O[On-page relevance]
-    T[Technical SEO] --> A[Accessible & interpretable documents]
-    O --> R[Query-document relevance]
-    A --> R
-    L[Links & external signals] --> Q[Authority & quality context]
-    R --> V[Search visibility]
-    Q --> V
-    V --> M[Analytics & measurement]
-    M --> S[SEO strategy]
-    S --> K
-    S --> T
-    S --> C
-    S --> L
-```
+![SEO operating loop connecting research, content optimization, technical access, authority, measurement, and strategy](./z-assets/images/seo-operating-loop.svg)
 
-This is a practical model, not Google's ranking formula. It separates the major jobs of SEO while showing why they cannot be optimized independently.
+The diagram models the major jobs of SEO and their dependencies. Google's ranking formula is undisclosed.
 
 ## What the Evidence Shows About Ranking
 
@@ -42,17 +25,7 @@ Court-released Google material provides a useful high-level model of search rank
 
 Google has described **Body, Anchors, and User Interactions** as three major ranking pillars. Later engineer interviews describe **Anchors, Body, and Clicks (ABC)** as fundamental inputs to topicality, alongside a separate quality layer, PageRank, query interpretation, interaction systems such as Navboost, learned signals, final scoring, and re-ranking systems.
 
-```mermaid
-flowchart LR
-    Q[Query] --> U[Query understanding]
-    U --> R[Candidate retrieval]
-    R --> T[Topicality / relevance]
-    T --> QL[Quality signals]
-    QL --> I[Interaction signals]
-    I --> S[Combined scoring]
-    S --> RR[Re-ranking]
-    RR --> SERP[Search results]
-```
+![Google Search ranking pipeline from query understanding and candidate retrieval through scoring, re-ranking, and search results](./z-assets/images/google-search-ranking-pipeline.svg)
 
 The exact formulas, weights, thresholds, and production status of individual signals are not public. See **[How Google Search Works](./how-google-search-works/)** for the underlying evidence and a deeper explanation of the ranking pipeline.
 
