@@ -34,7 +34,7 @@ Use images only when they materially improve understanding.
 Example:
 
 ```md
-![Google ranking flow from query understanding through reranking](/z-assets/images/how-search-works/google-ranking-flow.png)
+![Google ranking flow from query understanding through reranking](/z-assets/images/how-search-engines-work/google-ranking-flow.png)
 ```
 
 ## Internal Links

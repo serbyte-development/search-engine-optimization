@@ -1,4 +1,4 @@
-# How Search Works
+# How Search Engines Work
 
 Google Search is a query-to-document ranking system. It interprets a query, retrieves candidate documents, scores them with many signals, then re-ranks and presents the result set.
 

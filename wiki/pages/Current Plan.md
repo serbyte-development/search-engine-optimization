@@ -6,7 +6,7 @@ Verified 2026-08-22.
 
 The public repository has 13 first-level authority hubs:
 
-1. `how-search-works/`
+1. `how-search-engines-work/`
 2. `seo-fundamentals/`
 3. `keyword-research/`
 4. `technical-seo/`
@@ -41,7 +41,7 @@ See [Topical Graph](./Topical%20Graph.md).
 
 ## Root boundary notes
 
-- **How Search Works** explains the retrieval/ranking systems being optimized for.
+- **How Search Engines Work** explains the retrieval/ranking systems being optimized for.
 - **SEO Fundamentals** establishes the core conceptual model used across disciplines.
 - **SEO Strategy** covers planning, prioritization, testing, roadmaps, and strategic decisions.
 - **SEO Analytics & Measurement** covers observing, attributing, evaluating, and reporting organic-search performance.

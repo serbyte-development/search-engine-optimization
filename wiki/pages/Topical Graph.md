@@ -10,7 +10,7 @@ The locked initial ontology contains 13 root authority hubs and no scaffolded se
 
 ## Root graph
 
-### How Search Works
+### How Search Engines Work
 Foundational mechanism layer.
 
 ### SEO Fundamentals
