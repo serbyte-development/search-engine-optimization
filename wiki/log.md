@@ -69,3 +69,28 @@
 - Reframed the root README around teaching SEO rather than documenting the repository experiment.
 - Added a system-level Mermaid model, concise ranking pipeline, 13-root knowledge map, cross-discipline workflow, and compact evidence standard.
 - Removed public-facing ontology/project-management language while preserving research caveats and primary-source traceability.
+
+## [2026-08-22] rule | Defined READMEs as landing-page content
+
+- Made explicit that every public directory `README.md` is the landing page/webpage content for that directory URL, not documentation or merely child navigation.
+- Required each landing page to satisfy its parent topic directly and remain useful as a standalone webpage while linking to deeper child pages where appropriate.
+- Confirmed that the repository root `README.md` is treated as the site's home page.
+
+## [2026-08-22] content | Rebuilt How Search Engines Work landing page
+
+- Rewrote `how-search-engines-work/README.md` as a concise standalone landing page rather than repository documentation.
+- Organized the page around the full search-engine pipeline: discovery, crawling, processing, indexing, query understanding, retrieval, ranking, re-ranking, and presentation.
+- Used Mermaid diagrams, compact tables, GitHub alerts, contextual root links, and collapsed primary evidence to maximize information density.
+- Kept general search-engine concepts distinct from Google-specific systems supported by DOJ and Content Warehouse evidence.
+
+## [2026-08-22] style | Tightened direct technical phrasing
+
+- Added an authoring rule to avoid formulaic contrast constructions such as `X, not Y`.
+- Revised the How Search Engines Work landing page with separate document and query pipelines, more precise RankEmbed wording, and direct declarative phrasing.
+
+## [2026-08-22] scope | Focused mechanism root on Google Search
+
+- Renamed `how-search-engines-work/` to `how-google-search-works/` and retitled the landing page **How Google Search Works**.
+- Changed the branch contract from a generalized search-engine model to Google-specific discovery, indexing, query understanding, retrieval, ranking, re-ranking, and result systems.
+- Kept direct Google evidence as the basis for named systems such as Q*, Navboost, RankEmbed, PageRank, and Twiddlers.
+- Updated the public home page and maintained wiki references to the Google-specific root.

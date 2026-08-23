@@ -1,8 +1,19 @@
 # Content Authoring
 
+## README files are landing pages
+
+Treat every public `README.md` as the **landing page and webpage content for its directory URL**. Its job is to satisfy that directory topic directly as a standalone webpage.
+
+- Write the README as a standalone webpage that directly satisfies the topic represented by its URL.
+- Cover the parent topic comprehensively enough that the landing page is useful even if the reader never opens a child page.
+- Explain the parent topic directly on the landing page; use child pages for substantially deeper treatment.
+- Link to child and related pages where deeper coverage helps the reader, while keeping the landing page coherent on its own.
+- Apply the same principle to the root `README.md`: it is the site's home page.
+
 ## Style
 
 - Write compact, information-dense technical documentation.
+- Prefer direct declarative phrasing. Avoid formulaic contrast constructions such as `X, not Y` and `not X, but Y`; state the intended point directly.
 - Prefer short sections, lists, tables, and examples over narrative prose.
 - Separate direct evidence, supported interpretation, practitioner findings, and hypotheses.
 
@@ -13,7 +24,7 @@ Use GitHub-flavored Markdown when it improves clarity:
 - headings for structure
 - tables for comparisons and evidence matrices
 - fenced code blocks for implementation examples
-- `diff` fenced blocks as a visual highlighting device: prefix a line with `+` for green or `-` for red when that emphasis improves scanning; the content does not need to be a literal code diff
+- `diff` fenced blocks as a visual highlighting device: prefix a line with `+` for green or `-` for red when that emphasis improves scanning; ordinary prose and examples can use this treatment
 - GitHub alerts for important caveats
 - `<details>` for secondary depth
 - Mermaid for useful process/system diagrams
@@ -34,12 +45,12 @@ Use images only when they materially improve understanding.
 Example:
 
 ```md
-![Google ranking flow from query understanding through reranking](/z-assets/images/how-search-engines-work/google-ranking-flow.png)
+![Google ranking flow from query understanding through reranking](/z-assets/images/how-google-search-works/google-ranking-flow.png)
 ```
 
 ## Internal Links
 
-GitHub already provides breadcrumbs and directory listings. README links should primarily add useful contextual relationships rather than duplicate structural navigation.
+GitHub already provides breadcrumbs and directory listings. Use README links primarily for useful contextual relationships.
 
 ## Pre-publish Check
 

@@ -10,8 +10,8 @@ The locked initial ontology contains 13 root authority hubs and no scaffolded se
 
 ## Root graph
 
-### How Search Engines Work
-Foundational mechanism layer.
+### How Google Search Works
+Google-specific discovery, indexing, query understanding, retrieval, relevance, quality, ranking, interaction, and re-ranking systems. Prefer named Google systems as child entities when direct evidence supports a distinct topic.
 
 ### SEO Fundamentals
 Foundational conceptual layer.

@@ -9,7 +9,7 @@ A useful way to reason about SEO is as a system connecting **search demand, docu
 
 ## Start Here
 
-- **[How Search Engines Work](./how-search-engines-work/)** — understand crawling, indexing, retrieval, relevance, quality, interactions, scoring, and re-ranking.
+- **[How Google Search Works](./how-google-search-works/)** — understand crawling, indexing, retrieval, relevance, quality, interactions, scoring, and re-ranking.
 - **[SEO Fundamentals](./seo-fundamentals/)** — build the core mental model for relevance, authority, links, technical enablement, and search response.
 - **[SEO Strategy](./seo-strategy/)** — connect research, execution, measurement, prioritization, and iteration into an operating system.
 
@@ -54,7 +54,7 @@ flowchart LR
     RR --> SERP[Search results]
 ```
 
-The exact formulas, weights, thresholds, and production status of individual signals are not public. See **[How Search Engines Work](./how-search-engines-work/)** for the underlying evidence and a deeper explanation of the ranking pipeline.
+The exact formulas, weights, thresholds, and production status of individual signals are not public. See **[How Google Search Works](./how-google-search-works/)** for the underlying evidence and a deeper explanation of the ranking pipeline.
 
 ## SEO Knowledge Map
 
@@ -62,7 +62,7 @@ SEO spans foundational concepts, core optimization disciplines, measurement and 
 
 | Area | What it covers |
 | --- | --- |
-| **[How Search Engines Work](./how-search-engines-work/)** | Crawling, indexing, retrieval, query understanding, relevance, ranking, quality, interactions, and re-ranking |
+| **[How Google Search Works](./how-google-search-works/)** | Crawling, indexing, retrieval, query understanding, relevance, ranking, quality, interactions, and re-ranking |
 | **[SEO Fundamentals](./seo-fundamentals/)** | The core concepts and mental models needed to reason about SEO |
 | **[Keyword Research](./keyword-research/)** | Search demand, intent, query discovery, prioritization, mapping, and opportunity analysis |
 | **[Technical SEO](./technical-seo/)** | Crawlability, indexability, rendering, canonicalization, architecture, structured data, and performance |

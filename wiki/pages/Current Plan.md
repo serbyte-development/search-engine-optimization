@@ -6,7 +6,7 @@ Verified 2026-08-22.
 
 The public repository has 13 first-level authority hubs:
 
-1. `how-search-engines-work/`
+1. `how-google-search-works/`
 2. `seo-fundamentals/`
 3. `keyword-research/`
 4. `technical-seo/`
@@ -32,8 +32,8 @@ See [Topical Graph](./Topical%20Graph.md).
 
 ## Next steps
 
-1. Research and derive the Level 2 graph for each root from a blank slate.
-2. Create child folders only after their entities and boundaries are supported well enough to avoid premature scaffolding.
+1. Research the Level 2 graph for `how-google-search-works/` first, deriving entities from direct Google evidence and preferring named systems where they form distinct topics.
+2. Research the remaining root graphs from a blank slate and create child folders only after their entities and boundaries are supported well enough to avoid premature scaffolding.
 3. Research each substantive page using the [Editorial Source Methodology](./Editorial%20Source%20Methodology.md).
 4. Add contextual cross-links only where related concepts genuinely help the reader.
 5. Define the indexing/ranking baseline before publishing.
@@ -41,7 +41,7 @@ See [Topical Graph](./Topical%20Graph.md).
 
 ## Root boundary notes
 
-- **How Search Engines Work** explains the retrieval/ranking systems being optimized for.
+- **How Google Search Works** explains Google's discovery, indexing, retrieval, ranking, and result systems.
 - **SEO Fundamentals** establishes the core conceptual model used across disciplines.
 - **SEO Strategy** covers planning, prioritization, testing, roadmaps, and strategic decisions.
 - **SEO Analytics & Measurement** covers observing, attributing, evaluating, and reporting organic-search performance.
