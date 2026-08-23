@@ -33,9 +33,9 @@ Keyword Planner can be noisy and seasonal, so exact numbers should not determine
 
 ## Ontology decision
 
-The second-level graph favors concepts over query variants. High-volume products and tools are intentionally nested beneath `seo-tools/`; cross-cutting concepts get one primary home and later receive contextual links from related branches.
+The graph favors concepts over query variants. High-volume products and tools do not receive root status merely because of demand; tool entities should live with the discipline they support or be surfaced through a cross-cutting index. Cross-cutting concepts get one primary home and contextual links from related branches.
 
-The current public scaffold contains 10 root hubs and 141 second-level hubs. See [Topical Graph](./Topical%20Graph.md).
+The locked initial root ontology contains 13 authority hubs. There are currently no second-level folders; the previous scaffold was removed before fresh Level 2 ontology research. See [Topical Graph](./Topical%20Graph.md).
 
 ## Current interpretation
 
@@ -46,3 +46,14 @@ The experiment should target long-tail and subtopic visibility first rather than
 - [Topical Graph](./Topical%20Graph.md)
 - [GitHub SEO Hypothesis](./GitHub%20SEO%20Hypothesis.md)
 - [Current Plan](./Current%20Plan.md)
+
+
+## Root ontology decision
+
+The initial root authority graph is locked at 13 hubs. Root selection favors durable, independently coherent SEO knowledge domains over raw query volume.
+
+- `seo-analytics/` is separate from `seo-strategy/`: analytics measures and explains performance; strategy chooses priorities and actions.
+- `international-seo/` is a root despite modest direct US query volume because it has distinct multilingual, multiregional, localization, targeting, and architecture problems.
+- `ai-seo/` is the parent for GEO, AEO, AI search visibility, AI crawlers, citations, and related emerging entities.
+- `link-building/` remains the authority root rather than broader `off-page-seo`; off-page concepts can be modeled beneath or across relevant branches.
+- `seo-tools/` is not an authority root. Tools are a cross-cutting entity/resource class and should be placed where they naturally support a discipline or exposed later through a cross-cutting index.

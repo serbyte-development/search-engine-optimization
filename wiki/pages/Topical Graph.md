@@ -6,70 +6,63 @@ Verified 2026-08-22.
 
 The public repository is modeled as an SEO site: root folders are primary navigation/topic hubs, second-level folders are subtopic landing pages, and each folder has a `README.md` so GitHub renders content directly on the directory URL.
 
-The current scaffold contains 12 root hubs and 141 previously scaffolded second-level topic hubs. Selection favors durable SEO entities over keyword variants; search volume is a prioritization signal, not the ontology itself.
+The locked initial ontology contains 13 root authority hubs and no scaffolded second-level folders. Level 2 was intentionally reset so prior scaffolding does not bias the next ontology research pass.
 
 ## Root graph
 
 ### How Search Works
-
-Foundational mechanism layer. Children are intentionally not scaffolded yet; research should determine the correct entities and boundaries before folders are created.
+Foundational mechanism layer.
 
 ### SEO Fundamentals
-
-Foundational conceptual layer. Children are intentionally not scaffolded yet; research should determine which concepts deserve independent pages.
+Foundational conceptual layer.
 
 ### Keyword Research
-
-`search-intent`, `search-volume`, `keyword-difficulty`, `long-tail-keywords`, `seed-keywords`, `keyword-types`, `competitor-keyword-research`, `keyword-gap-analysis`, `keyword-clustering`, `keyword-mapping`, `keyword-prioritization`, `keyword-cannibalization`
+Query discovery, demand, intent, prioritization, and topic selection.
 
 ### Technical SEO
-
-`crawling`, `indexing`, `robots-txt`, `xml-sitemaps`, `canonicalization`, `redirects`, `http-status-codes`, `structured-data`, `core-web-vitals`, `page-speed`, `javascript-seo`, `rendering`, `mobile-seo`, `crawl-budget`, `site-architecture`, `faceted-navigation`, `pagination`, `hreflang`, `log-file-analysis`, `duplicate-content`
+Technical systems that affect discovery, interpretation, indexing, and delivery.
 
 ### On-Page SEO
-
-`title-tags`, `meta-descriptions`, `heading-tags`, `url-optimization`, `image-seo`, `internal-linking`, `keyword-placement`, `semantic-seo`, `featured-snippets`, `on-page-seo-checklist`
+Document-level relevance and presentation.
 
 ### Link Building
-
-`backlinks`, `backlink-analysis`, `anchor-text`, `link-quality`, `link-prospecting`, `outreach`, `guest-posting`, `broken-link-building`, `digital-pr`, `link-reclamation`, `competitor-backlinks`, `unlinked-mentions`, `resource-page-link-building`, `linkable-assets`
+External linking, anchors, authority acquisition, and link relationships.
 
 ### SEO Content
-
-`content-strategy`, `seo-copywriting`, `content-briefs`, `content-optimization`, `topical-authority`, `topic-clusters`, `pillar-pages`, `content-audits`, `content-refresh`, `content-decay`, `content-pruning`, `eeat`, `helpful-content`, `content-types`
+Content planning, creation, maintenance, and topical coverage.
 
 ### Local SEO
-
-`google-business-profile`, `google-maps-seo`, `local-keyword-research`, `local-citations`, `nap-consistency`, `local-reviews`, `local-link-building`, `local-pack`, `location-pages`, `service-area-pages`, `local-schema`, `multi-location-seo`, `local-rank-tracking`, `local-seo-audit`
+Local-search visibility and location-specific search ecosystems.
 
 ### SEO Strategy
+Planning, prioritization, testing, roadmaps, and strategic decisions.
 
-`seo-audit`, `competitor-analysis`, `seo-roadmap`, `seo-kpis`, `seo-reporting`, `seo-forecasting`, `seo-testing`, `seo-prioritization`, `programmatic-seo`, `enterprise-seo`, `international-seo`, `saas-seo`, `site-migrations`, `seo-budgeting`
-
-### SEO Tools
-
-`google-search-console`, `google-analytics`, `bing-webmaster-tools`, `keyword-research-tools`, `rank-tracking-tools`, `backlink-tools`, `technical-seo-tools`, `seo-audit-tools`, `content-optimization-tools`, `local-seo-tools`, `ai-seo-tools`, `browser-extensions`, `seo-apis`, `seo-automation`, `free-seo-tools`
+### SEO Analytics & Measurement
+Observing, attributing, evaluating, and reporting organic-search performance.
 
 ### Ecommerce SEO
+Search optimization for ecommerce catalogs, products, categories, feeds, and marketplaces.
 
-`ecommerce-keyword-research`, `ecommerce-site-architecture`, `category-page-seo`, `product-page-seo`, `ecommerce-internal-linking`, `ecommerce-content`, `product-schema`, `product-feeds`, `google-merchant-center`, `out-of-stock-products`, `shopify-seo`, `woocommerce-seo`, `amazon-seo`, `etsy-seo`
+### International SEO
+Multilingual, multiregional, localization, targeting, and international architecture.
 
 ### AI SEO
+Visibility and optimization across AI-mediated search and answer systems, including GEO/AEO.
 
-`google-ai-overviews`, `google-ai-mode`, `generative-engine-optimization`, `answer-engine-optimization`, `llm-optimization`, `chatgpt-seo`, `perplexity-seo`, `llms-txt`, `ai-crawlers`, `ai-citations`, `ai-visibility`, `entity-seo`, `brand-mentions`, `ai-content`
+## Root architecture is locked; child architecture is provisional
 
-## Architecture is provisional
+The 13 roots are the locked initial authority ontology and should remain stable during normal child research. A root may still change if substantial evidence shows the top-level model is wrong.
 
-The current folder structure is a working hypothesis and research queue, not a permanent information architecture. A folder existing today does not justify keeping it. As topics are researched and written, the graph should freely change to reflect the strongest evidence, clearest entities, and real search intent.
+Below the root layer, no folder scaffold currently exists. Level 2 will be created only after fresh research identifies the strongest entities, boundaries, and search intents for each root.
 
-Allowed changes include deleting weak nodes, merging overlapping concepts, renaming entities, moving topics to better parents, splitting distinct intents, and adding entirely new branches. The target is the best possible SEO knowledge graph, not preservation of the original scaffold or a fixed page count.
+Future child research may add, merge, split, move, or reject candidate topics freely. The target is the best possible SEO knowledge graph, not recovery of the previous scaffold or a fixed page count.
 
 **Principle:** content and evidence determine the graph; the scaffold does not determine the content.
 
 ## Boundary rules
 
 - Give each concept one primary home and use contextual links for cross-cutting relationships instead of duplicating identical topic folders.
-- Tool/product entities live under `seo-tools/` even when their demand exceeds parent-category terms.
+- Tool/product entities are cross-cutting. Give them a primary home under the discipline they support when appropriate, or surface them through a later cross-cutting index; query volume alone does not make `seo-tools/` an authority root.
 - Specialized variants can exist under a specialization when their intent is materially different, such as ecommerce internal linking versus general internal linking.
 - Folder depth should represent a useful semantic hierarchy, not be manufactured merely to create URLs.
 

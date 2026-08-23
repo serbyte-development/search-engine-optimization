@@ -26,7 +26,7 @@ Avoid decorative formatting that adds no information.
 Use images only when they materially improve understanding.
 
 - Prefer Mermaid when a diagram can be expressed cleanly in Markdown.
-- Store shared images under `z_public/images/`.
+- Store shared images under `z-assets/images/`.
 - Use descriptive kebab-case filenames.
 - Always write descriptive alt text.
 - Keep the surrounding text understandable without the image.
@@ -34,7 +34,7 @@ Use images only when they materially improve understanding.
 Example:
 
 ```md
-![Google ranking flow from query understanding through reranking](/z_public/images/how-search-works/google-ranking-flow.png)
+![Google ranking flow from query understanding through reranking](/z-assets/images/how-search-works/google-ranking-flow.png)
 ```
 
 ## Internal Links

@@ -32,3 +32,16 @@ Public Google SEO documentation is not an approved source for ranking-mechanism 
 - **r/SEO: 0_2_Hero** — practical page-targeting/internal-link questions and observations used as practitioner context.
 
 Interpretation rule: court evidence supports system-level claims; Content Warehouse establishes fields and relationships but not current weights; Reddit remains practitioner evidence.
+
+
+## 2026-08-22 root ontology lock review
+
+Planning-only inputs used to challenge and name the root graph:
+
+- **Google Ads Keyword Planner via Search Console MCP** — light US demand checks for root/category terminology including AI SEO/GEO, analytics/measurement, international SEO, link building/off-page SEO, and specialization terms. Volume was used as a naming/prioritization signal, not as an ontology rule.
+- **Ahrefs SEO Guide** — current public learning taxonomy used as an external structural prior, including How Search Engines Work, SEO Basics, Keyword Research, SEO Content, On-Page SEO, Link Building, Technical SEO, Local SEO, and AI-search chapters.
+- **Semrush current SEO/marketing taxonomy** — supporting structural prior across keyword research, on-page, link building, local, technical, ecommerce, analytics, and AI.
+- **Search Engine Land SEO library** — supporting current structural prior for International SEO, Ecommerce SEO, AI SEO, GEO/AEO, and adjacent measurement topics.
+- **General-model taxonomy prior** — unreasoned model output supplied by the user, used only as a candidate-generator for potentially missing domains such as International SEO and SEO Analytics & Measurement.
+
+Decision: lock 13 initial authority roots; remove `seo-tools/` as a root; add `seo-analytics/` and `international-seo/`. External taxonomy sources above are planning aids and do not change the editorial evidence hierarchy for substantive ranking-mechanism claims.

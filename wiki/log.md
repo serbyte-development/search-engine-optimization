@@ -43,3 +43,29 @@
 
 - Added concise GitHub Markdown, image, asset, and internal-linking rules.
 - Created `z_public/images/` as the shared image asset location.
+
+
+## [2026-08-22] architecture | Locked initial root authority graph
+
+- Locked 13 initial SEO authority roots after a final ontology review using project research, light Keyword Planner demand, current external taxonomy priors, and the user-supplied general-model cluster.
+- Added `seo-analytics/` and `international-seo/` as intentionally shallow roots.
+- Removed the provisional `seo-tools/` root and its placeholder children; tools are now treated as a cross-cutting resource/entity class.
+- Kept `link-building/` rather than promoting `off-page-seo/`; kept `ai-seo/` as the parent for GEO/AEO and related AI-search concepts.
+- Corrected stale wiki counts and planning notes.
+
+## [2026-08-22] rename | Renamed shared asset directory
+
+- Renamed `z_public/` to `z-assets/` so the non-topical asset directory remains visually last while describing its purpose clearly.
+- Updated content-authoring guidance and image path examples.
+
+## [2026-08-22] reset | Removed provisional Level 2 scaffold
+
+- Removed all 126 child folders beneath the 13 topical roots so prior scaffolding cannot bias Level 2 ontology research.
+- Kept all 13 root READMEs, `z-assets/`, and wiki materials intact.
+- Removed obsolete child-navigation lists from scaffolded root READMEs and updated current-state wiki notes.
+
+## [2026-08-22] rewrite | Rebuilt root README as public SEO homepage
+
+- Reframed the root README around teaching SEO rather than documenting the repository experiment.
+- Added a system-level Mermaid model, concise ranking pipeline, 13-root knowledge map, cross-discipline workflow, and compact evidence standard.
+- Removed public-facing ontology/project-management language while preserving research caveats and primary-source traceability.

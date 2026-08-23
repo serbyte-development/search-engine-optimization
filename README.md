@@ -1,100 +1,115 @@
 # SEO: Search Engine Optimization
 
-SEO (search engine optimization) is the practice of increasing organic search visibility by improving how search engines understand, evaluate, and rank pages.
+SEO (search engine optimization) is the practice of improving how documents are **discovered, understood, selected, and surfaced** in search systems, including traditional organic results and AI-mediated search experiences.
 
-This guide treats SEO as a system of **relevance, authority, and user response**, not a checklist of isolated ranking factors.
+A useful way to reason about SEO is as a system connecting **search demand, document relevance, technical accessibility, authority, and search response**. Strong SEO is rarely one isolated optimization. It is the result of building useful documents, making their purpose clear, connecting them into a meaningful information architecture, earning external validation, and measuring how search systems respond.
 
-## How Google Ranking Works
+> [!IMPORTANT]
+> SEO is not a checklist of universal ranking factors. Search engines interpret queries, retrieve candidate documents, combine many signals, and re-rank results. The practical job of SEO is to improve the document and its surrounding context where evidence suggests it matters.
 
-Court-released Google material gives us a useful high-level model.
+## Start Here
 
-A Google presentation admitted as a DOJ trial exhibit describes three pillars of ranking:
+- **[How Search Works](./how-search-works/)** — understand crawling, indexing, retrieval, relevance, quality, interactions, scoring, and re-ranking.
+- **[SEO Fundamentals](./seo-fundamentals/)** — build the core mental model for relevance, authority, links, technical enablement, and search response.
+- **[SEO Strategy](./seo-strategy/)** — connect research, execution, measurement, prioritization, and iteration into an operating system.
 
-| Signal family | What it represents |
-| --- | --- |
-| **Body** | What the document says about itself |
-| **Anchors** | What links and anchor text say about the document |
-| **User interactions** | How searchers respond to results |
+## The SEO System
 
-Later DOJ-released interviews describe **Anchors, Body, and Clicks (ABC)** as fundamental inputs to topicality. Other evidence describes PageRank contributing to quality signals, Navboost using query-document interactions, and many additional signals and re-ranking systems operating together.
+```mermaid
+flowchart LR
+    D[Search demand] --> K[Keyword research]
+    K --> C[Useful content]
+    C --> O[On-page relevance]
+    T[Technical SEO] --> A[Accessible & interpretable documents]
+    O --> R[Query-document relevance]
+    A --> R
+    L[Links & external signals] --> Q[Authority & quality context]
+    R --> V[Search visibility]
+    Q --> V
+    V --> M[Analytics & measurement]
+    M --> S[SEO strategy]
+    S --> K
+    S --> T
+    S --> C
+    S --> L
+```
+
+This is a practical model, not Google's ranking formula. It separates the major jobs of SEO while showing why they cannot be optimized independently.
+
+## What the Evidence Shows About Ranking
+
+Court-released Google material provides a useful high-level model of search ranking.
+
+Google has described **Body, Anchors, and User Interactions** as three major ranking pillars. Later engineer interviews describe **Anchors, Body, and Clicks (ABC)** as fundamental inputs to topicality, alongside a separate quality layer, PageRank, query interpretation, interaction systems such as Navboost, learned signals, final scoring, and re-ranking systems.
 
 ```mermaid
 flowchart LR
     Q[Query] --> U[Query understanding]
-    U --> R[Candidate documents]
+    U --> R[Candidate retrieval]
     R --> T[Topicality / relevance]
-    T --> QL[Quality]
-    QL --> UI[Interaction signals]
-    UI --> S[Combined scoring]
+    T --> QL[Quality signals]
+    QL --> I[Interaction signals]
+    I --> S[Combined scoring]
     S --> RR[Re-ranking]
     RR --> SERP[Search results]
 ```
 
-> [!IMPORTANT]
-> The Content Warehouse leak exposes internal fields, systems, and data structures. A field's existence does **not** prove that it is an active ranking signal, reveal its weight, or establish causality.
+The exact formulas, weights, thresholds, and production status of individual signals are not public. See **[How Search Works](./how-search-works/)** for the underlying evidence and a deeper explanation of the ranking pipeline.
 
-See [How Search Works](./how-search-works/) for the evidence and mechanisms behind this model.
+## SEO Knowledge Map
 
-## SEO Knowledge Graph
+SEO spans foundational concepts, core optimization disciplines, measurement and strategy, and specialized search environments.
 
-This repository organizes SEO as connected topic hubs. The current structure is provisional and changes as research exposes better boundaries between concepts.
-
-| Topic | Scope |
+| Area | What it covers |
 | --- | --- |
-| [**How Search Works**](./how-search-works/) | Crawling, indexing, retrieval, relevance, ranking, quality, interactions, and re-ranking |
-| [**SEO Fundamentals**](./seo-fundamentals/) | Core concepts needed to reason about SEO |
-| [**Keyword Research**](./keyword-research/) | Intent, demand, difficulty, clustering, mapping, competitors, and cannibalization |
-| [**Technical SEO**](./technical-seo/) | Crawlability, indexability, rendering, architecture, structured data, and performance |
-| [**On-Page SEO**](./on-page-seo/) | Titles, headings, URLs, internal links, images, semantics, and page relevance |
-| [**Link Building**](./link-building/) | Backlinks, anchors, link quality, outreach, digital PR, and link acquisition |
-| [**SEO Content**](./seo-content/) | Content strategy, topical coverage, optimization, audits, refreshes, and pruning |
-| [**Local SEO**](./local-seo/) | Business profiles, Maps, citations, reviews, local links, and location pages |
-| [**SEO Strategy**](./seo-strategy/) | Audits, prioritization, forecasting, testing, migrations, and specialized strategies |
-| [**SEO Tools**](./seo-tools/) | Search Console, analytics, crawlers, APIs, automation, rank tracking, and research tools |
-| [**Ecommerce SEO**](./ecommerce-seo/) | Categories, products, feeds, schema, marketplaces, and ecommerce architecture |
-| [**AI SEO**](./ai-seo/) | AI Overviews, AI Mode, GEO/AEO, LLM visibility, entities, citations, and AI crawlers |
+| **[How Search Works](./how-search-works/)** | Crawling, indexing, retrieval, query understanding, relevance, ranking, quality, interactions, and re-ranking |
+| **[SEO Fundamentals](./seo-fundamentals/)** | The core concepts and mental models needed to reason about SEO |
+| **[Keyword Research](./keyword-research/)** | Search demand, intent, query discovery, prioritization, mapping, and opportunity analysis |
+| **[Technical SEO](./technical-seo/)** | Crawlability, indexability, rendering, canonicalization, architecture, structured data, and performance |
+| **[On-Page SEO](./on-page-seo/)** | Page-level relevance, titles, headings, URLs, internal links, images, semantics, and presentation |
+| **[SEO Content](./seo-content/)** | Content strategy, creation, optimization, topical coverage, maintenance, and lifecycle decisions |
+| **[Link Building](./link-building/)** | Backlinks, anchor context, link quality, authority transfer, acquisition, outreach, and digital PR |
+| **[SEO Strategy](./seo-strategy/)** | Audits, prioritization, planning, testing, forecasting, migrations, and resource allocation |
+| **[SEO Analytics & Measurement](./seo-analytics/)** | Search performance, attribution, KPIs, reporting, rank tracking, visibility, and measurement systems |
+| **[Local SEO](./local-seo/)** | Local intent, business profiles, Maps, reviews, citations, local links, and location-specific visibility |
+| **[Ecommerce SEO](./ecommerce-seo/)** | Categories, products, feeds, merchant systems, marketplaces, ecommerce architecture, and product discovery |
+| **[International SEO](./international-seo/)** | Multilingual and multiregional search, localization, geographic targeting, and international architecture |
+| **[AI SEO](./ai-seo/)** | AI Overviews, AI Mode, GEO, AEO, LLM visibility, citations, entities, AI crawlers, and generative discovery |
 
-## Mental Model
+## How the Disciplines Work Together
 
-A page does not rank in isolation.
+A useful SEO workflow is constraint-driven rather than checklist-driven:
 
-Its content affects what queries it can be relevant for. Internal and external links create relationships and distribute authority. Site structure supplies context. Search behavior can feed interaction systems. Ranking and re-ranking systems combine many signals into the final result.
+1. **Understand the search system.** Know what must happen for a document to be crawled, indexed, retrieved, evaluated, and surfaced.
+2. **Find the opportunity.** Use keyword and market research to identify demand, intent, competitors, and useful document opportunities.
+3. **Choose the right document.** Decide whether an existing page, a new page, or no page at all should target the opportunity.
+4. **Establish relevance.** Create useful content and make the document's subject, purpose, and relationships clear.
+5. **Remove technical constraints.** Ensure search systems can reliably access, interpret, canonicalize, and serve the document.
+6. **Build authority and context.** Use internal architecture, external links, mentions, and other relationships deliberately.
+7. **Measure search response.** Observe queries, visibility, traffic, rankings, conversions, citations, and other evidence of traction.
+8. **Improve the limiting factor.** Change the part of the system that is actually constraining performance.
 
-```mermaid
-flowchart TD
-    C[Useful documents] --> S[Site structure]
-    S --> I[Internal relationships]
-    E[External links] --> A[Authority signals]
-    I --> P[Page context]
-    A --> P
-    P --> V[Search visibility]
-    U[User response] --> V
-```
+Specializations such as **[Local SEO](./local-seo/)**, **[Ecommerce SEO](./ecommerce-seo/)**, **[International SEO](./international-seo/)**, and **[AI SEO](./ai-seo/)** apply these fundamentals in search environments with additional entities, interfaces, technical requirements, or discovery systems.
 
-The practical implication is that strong SEO usually looks less like optimizing isolated pages and more like building a **connected graph of useful documents around a subject**.
+## Evidence Standard
 
-This repository uses the same model: folders act as topic hubs, nested documents cover narrower entities, GitHub supplies structural navigation, and README links add contextual relationships when useful.
+> [!NOTE]
+> Claims about how ranking systems work are separated from practitioner observations and project synthesis. The existence of an internal field or system does **not** by itself prove that it is currently active, important, weighted, or causal.
 
-## Research Standard
+This guide prioritizes:
 
-| Priority | Evidence |
-| --- | --- |
-| 1 | **Google DOJ trial material**: internal exhibits, engineer interviews, testimony, and court-released documents |
-| 2 | **Google Content Warehouse**: internal systems, fields, and data structures exposed in the 2024 leak |
-| 3 | **Practitioner evidence**: relevant analysis and experiments from `0_2_Hero` and `Weblinkr` on Reddit |
-| 4 | **Synthesis**: practical conclusions drawn from the evidence, with uncertainty kept explicit |
-
-Google's public SEO documentation is not used as the primary authority for claims about how Google ranks pages.
+1. **Court-released Google evidence** for directly described systems and mechanisms.
+2. **Google Content Warehouse material** for internal entities, fields, modules, and relationships.
+3. **Practitioner evidence** for experiments, observations, tactics, and competing interpretations.
+4. **Synthesis** where the evidence supports a useful model but does not disclose exact implementation details.
 
 <details>
-<summary><strong>Primary sources</strong></summary>
+<summary><strong>Primary evidence used in the foundational pages</strong></summary>
 
-- [DOJ Trial Exhibit UPX0004 - The 3 Pillars of Ranking](https://www.justice.gov/d9/2023-11/417508.pdf)
-- [DOJ Trial Exhibit PXR0356 - Interview with Google engineer Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl)
-- [DOJ Trial Exhibit PXR0357 - Interview with Google engineer Pandu Nayak](https://www.justice.gov/atr/media/1398866/dl)
-- [Google Content Warehouse - CompressedQualitySignals](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompressedQualitySignals.html)
-- [Google Content Warehouse - Anchors](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.Anchors.html)
-- [r/SEO discussion with 0_2_Hero and WebLinkr on PageRank, topical authority, and internal linking](https://www.reddit.com/r/SEO/comments/1s2s2ce/homepage_vs_service_page_keyword_targeting_best/)
-- [r/SEO discussion with 0_2_Hero and WebLinkr on AI search](https://www.reddit.com/r/SEO/comments/1nz2wp3/i_keep_hearing_that_geo_seo_but_i_dont_buy_it/)
+- [DOJ Trial Exhibit UPX0004 — The 3 Pillars of Ranking](https://www.justice.gov/d9/2023-11/417508.pdf)
+- [DOJ Trial Exhibit PXR0356 — Interview with Google engineer Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl)
+- [DOJ Trial Exhibit PXR0357 — Interview with Google engineer Pandu Nayak](https://www.justice.gov/atr/media/1398866/dl)
+- [Google Content Warehouse — AnchorsAnchor](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.AnchorsAnchor.html)
+- [Google Content Warehouse — CompressedQualitySignals](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompressedQualitySignals.html)
 
 </details>
