@@ -12,9 +12,12 @@ Treat every public `README.md` as the **landing page and webpage content for its
 
 ## Style
 
-- Write compact, information-dense technical documentation.
-- Prefer direct declarative phrasing. Avoid formulaic contrast constructions such as `X, not Y` and `not X, but Y`; state the intended point directly.
-- Prefer short sections, lists, tables, and examples over narrative prose.
+- Write authoritative, concise, information-dense technical prose.
+- Prefer direct declarative statements, short paragraphs, tables, diagrams, and examples.
+- Explain mechanisms before tactics; use concrete terms and named systems where supported.
+- Avoid hype, filler, SEO clichés, repetition, and formulaic contrast phrasing.
+- State uncertainty only where the evidence requires it.
+- Define unfamiliar terms on first use.
 - Separate direct evidence, supported interpretation, practitioner findings, and hypotheses.
 
 ## GitHub Markdown

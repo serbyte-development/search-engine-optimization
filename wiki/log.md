@@ -94,3 +94,12 @@
 - Changed the branch contract from a generalized search-engine model to Google-specific discovery, indexing, query understanding, retrieval, ranking, re-ranking, and result systems.
 - Kept direct Google evidence as the basis for named systems such as Q*, Navboost, RankEmbed, PageRank, and Twiddlers.
 - Updated the public home page and maintained wiki references to the Google-specific root.
+
+## [2026-08-23] rule | Tightened public writing style
+
+- Defined a concise, authoritative technical voice for all public landing pages.
+- Prioritized direct statements, mechanisms, concrete terminology, and information-dense Markdown while excluding filler, hype, repetition, and unnecessary qualification.
+
+## [2026-08-23] rule | Tightened public writing style
+
+- Defined a concise, authoritative technical voice for all public landing pages.
