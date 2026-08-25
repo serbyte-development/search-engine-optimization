@@ -173,3 +173,16 @@
 
 - Re-checked the Knowledge Graph landing page against PXR0356 and cited Google product explanations.
 - Removed inferred internal query/retrieval sequencing, corrected the search-index comparison, and separated public product behavior from undisclosed ranking mechanisms.
+
+## [2026-08-24] content | Completed Whole-Page Ranking landing page
+
+- Created `how-google-search-works/whole-page-ranking/README.md`, completing the seven-page Level 2 cluster.
+- Separated web-document ranking from whole-page composition using Tangram/Tetris and Glue evidence.
+- Documented Search-feature ranking, feature composition, and interaction-derived signals without inferring undisclosed feature thresholds or weights.
+- Linked Whole-Page Ranking from the parent Google Search pipeline.
+
+## [2026-08-24] review | Tightened Whole-Page Ranking evidence
+
+- Re-checked Tangram/Tetris, Glue, feature scoring, sequencing, and SEO implications against PXR0356, Nayak trial testimony, and DOJ remedies proposed findings.
+- Removed universal feature-pipeline assumptions and rigid execution sequencing; limited AI Overview claims to the specifically disclosed Tangram/Glue triggering evidence.
+- Marked SERP-measurement guidance as project synthesis and clarified that Tangram/Glue evidence does not disclose universal optimization rules, feature thresholds, placement rules, or signal weights.

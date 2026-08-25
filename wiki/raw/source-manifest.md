@@ -94,3 +94,11 @@ Initial decision: retain 13 plausible Level 2 candidates while drafting begins; 
 
 - **DOJ PXR0356** — Knowledge Graph is used beyond the visible SERP panel; Kim's relational-query example shows relationship/person information supplied to traditional search to improve results. Does not disclose retrieval/ranking routing or weights.
 - **Google Knowledge Graph launch / product explanations** — public descriptions of entities, facts, attributes, relationships, source inputs, disambiguation, summaries, related entities, and knowledge panels. Used only for observable/product-described behavior, not undisclosed ranking mechanisms.
+
+## 2026-08-24 Google Whole-Page Ranking landing page
+
+- **DOJ PXR0356** — blue links and other Search features have their own ranking; Tangram/Tetris spans Search features; Kim said click/query logs could reveal when features are shown.
+- **Pandu Nayak liability-trial testimony** — Search features receive scores distinct from web IR scores; Tangram, formerly Tetris, handles adding Search features using multiple inputs; Glue is one signal feeding Tangram.
+- **DOJ Plaintiffs' Remedies Proposed Findings of Fact** — summarizes Tangram as determining ranking across SERP items; Glue extends interaction data to non-web SERP elements and affects Tangram output; separately documents AI Overview triggering as a concrete Tangram/Glue use case.
+
+Interpretation boundary: evidence supports Tangram/Tetris as a distinct page-level ranking/organization system and Glue as one input. It does not disclose a complete execution sequence, full production formula, universal feature thresholds or placement rules, or individual signal weights.

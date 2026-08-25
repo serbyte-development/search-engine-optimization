@@ -24,12 +24,12 @@ flowchart LR
 | **[Query understanding](./query-understanding/)** | Expands, rewrites, decomposes, or otherwise represents the query for downstream search systems. |
 | **[Retrieval](./retrieval/)** | Selects candidate documents from the index for the interpreted query. |
 | **[Ranking](./ranking/)** | Scores and orders retrieved web documents, then can re-rank that web-result set. |
-| **Whole-page ranking** | Composes ranked web results with other Search features and orders the final result page. |
+| **[Whole-page ranking](./whole-page-ranking/)** | Ranks and organizes web results and other Search features across the SERP. |
 
 **[Knowledge Graph](./knowledge-graph/) is a cross-stage entity and relationship system.** PXR0356 shows it supplying relationship information to traditional search beyond visible knowledge panels; the disclosed evidence does not reveal its full internal routing.
 
 > [!IMPORTANT]
-> Discovery occurs during Crawling. Indexing begins with post-fetch document processing. Ranking includes web-result re-ranking. Whole-page ranking begins when Google composes across result types and Search features.
+> Discovery occurs during Crawling. Indexing begins with post-fetch document processing. Ranking includes web-result re-ranking. Whole-page ranking covers Tangram's page-level ranking and organization across web results and other Search features.
 
 ## Named Systems by Primary Stage
 
@@ -55,7 +55,7 @@ Named Google systems map to the stage that primarily performs their documented m
 | **Query understanding** | **[Keyword Research](../keyword-research/)** covers search demand, intent, and target selection. |
 | **Retrieval** | **[On-Page SEO](../on-page-seo/)** and **[SEO Content](../seo-content/)** shape query-document relevance. |
 | **Ranking** | On-Page SEO, SEO Content, and **[Link Building](../link-building/)** affect relevance, quality, link relationships, and authority. |
-| **Whole-page ranking** | Specialized search topics and **[SEO Analytics & Measurement](../seo-analytics/)** cover SERP composition and feature visibility. |
+| **Whole-page ranking** | Specialized search topics cover feature-specific systems; **[AI SEO](../ai-seo/)** covers AI-mediated search experiences; **[SEO Analytics & Measurement](../seo-analytics/)** covers SERP and feature measurement. |
 | **Knowledge Graph** | **[Technical SEO](../technical-seo/)**, On-Page SEO, and SEO Content cover structured data and entity expression. |
 
 ## Evidence

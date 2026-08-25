@@ -26,7 +26,7 @@ These are the locked **initial** top-level authority clusters. They should not c
 
 ## Level 2 state
 
-Six substantive Level 2 pages now exist under `how-google-search-works/`: `crawling/`, `indexing/`, `query-understanding/`, `retrieval/`, `ranking/`, and `knowledge-graph/`. No placeholder child scaffold exists; the previous scaffold remains removed so research is not anchored by inherited folders.
+All seven substantive Level 2 pages now exist under `how-google-search-works/`: `crawling/`, `indexing/`, `query-understanding/`, `retrieval/`, `ranking/`, `whole-page-ranking/`, and `knowledge-graph/`. No placeholder child scaffold exists; the previous scaffold remains removed so research is not anchored by inherited folders.
 
 The current Level 2 ontology for `how-google-search-works/` has seven topics:
 
@@ -34,11 +34,11 @@ The current Level 2 ontology for `how-google-search-works/` has seven topics:
 
 The first six are pipeline or serving boundaries. `knowledge-graph` is intentionally different: an independently coherent cross-stage Google system used across query interpretation and Search features.
 
-Six are written. Folders should be created only as substantive landing-page `README.md` content is written. See [Topical Graph](./Topical%20Graph.md).
+All seven are written. Future folders should be created only as substantive landing-page `README.md` content is written. See [Topical Graph](./Topical%20Graph.md).
 
 ## Next steps
 
-1. Write `whole-page-ranking/` as the remaining `how-google-search-works/` Level 2 landing page, creating its folder only when its substantive `README.md` is ready.
+1. Review the completed `how-google-search-works/` Level 2 cluster as a whole and derive Level 3 topics only where evidence supports deeper standalone pages.
 2. Research the remaining root graphs from a blank slate and create child folders only after their entities and boundaries are supported well enough to avoid premature scaffolding.
 3. Research each substantive page using the [Editorial Source Methodology](./Editorial%20Source%20Methodology.md).
 4. Add contextual cross-links only where related concepts genuinely help the reader.
@@ -52,7 +52,7 @@ Six are written. Folders should be created only as substantive landing-page `REA
 - **Query Understanding** owns query-side interpretation, expansion, rewriting, and decomposition. Keyword Research owns demand, intent research, prioritization, and targeting decisions.
 - **Retrieval** owns candidate selection from the index and retrieval models. For this repository, RankEmbed is nested here because trial evidence explicitly describes RankEmbedBERT retrieving additional documents for later scoring; ranking can reference its scoring role.
 - **Ranking** owns relevance/quality scoring, interaction systems, score aggregation, initial web-result ordering, and web-result re-ranking. QBST, Topicality/T*, Quality/Q*, Navboost, RankBrain, DeepRank, and Twiddlers belong beneath this boundary; PageRank belongs beneath ranking quality.
-- **Whole-Page Ranking** begins after web-result ranking and owns composition/ordering across web results and other Search features, including Tangram/Tetris and Glue.
+- **Whole-Page Ranking** owns page-level ranking and organization across web results and other Search features. Tangram/Tetris belongs here; Glue is one interaction-derived input. Remedies evidence specifically ties Tangram/Glue to AI Overview triggering, but does not provide a complete execution sequence or universal feature architecture. Feature-specific systems stay with their relevant branches; Analytics owns observation and measurement.
 - **Knowledge Graph** is modeled outside the serial pipeline in this repository. PXR0356 shows Knowledge Graph information supplied to traditional search beyond visible panel use; public Google explanations support entity/relationship and knowledge-panel behavior. Query-side interpretation stays in Query Understanding; searchable web-document representation stays in Indexing; final result composition stays in Whole-Page Ranking.
 
 Named mechanisms get one primary ontology home once evidence supports the assignment. Secondary stages can explain cross-stage behavior contextually. QBST belongs beneath Ranking because the cited trial record describes it as a traditional ranking/memorization system. SpamBrain remains a lower-level candidate pending a dedicated spam-system boundary review.

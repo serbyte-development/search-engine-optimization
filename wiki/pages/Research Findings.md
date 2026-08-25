@@ -49,6 +49,8 @@ The second-pass Level 2 graph therefore retains seven durable topics: six pipeli
 
 Keyword Planner remains a naming/intent check rather than a hierarchy rule. Named internal systems are promoted only when they define a distinct reader-facing mechanism instead of fragmenting a stronger parent landing page.
 
+The seven-page `how-google-search-works/` Level 2 cluster is now complete. Whole-page ranking is kept separate from web ranking because trial evidence distinguishes web-result scoring from Search-feature scoring and identifies Tangram/Tetris as a page-level system for ranking and organizing SERP items, with Glue as one input.
+
 ## Related
 
 - [Topical Graph](./Topical%20Graph.md)

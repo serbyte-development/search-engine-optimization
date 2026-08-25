@@ -6,7 +6,7 @@ Verified 2026-08-24.
 
 The public repository is modeled as an SEO site: root folders are primary navigation/topic hubs, second-level folders are subtopic landing pages, and each folder has a `README.md` so GitHub renders content directly on the directory URL.
 
-The locked initial ontology contains 13 root authority hubs. The current Level 2 ontology for `how-google-search-works/` has seven durable children. Six are pipeline or serving boundaries: `crawling/`, `indexing/`, `query-understanding/`, `retrieval/`, `ranking/`, and `whole-page-ranking/`. `knowledge-graph/` is the one cross-cutting Level 2 system because it spans query interpretation and Search features while remaining independently coherent. Six pages are substantive; only `whole-page-ranking/` remains to be written. No placeholder child scaffold exists.
+The locked initial ontology contains 13 root authority hubs. The current Level 2 ontology for `how-google-search-works/` has seven durable children. Six are pipeline or serving boundaries: `crawling/`, `indexing/`, `query-understanding/`, `retrieval/`, `ranking/`, and `whole-page-ranking/`. `knowledge-graph/` is the one cross-cutting Level 2 system because it spans query interpretation and Search features while remaining independently coherent. All seven Level 2 pages are substantive. No placeholder child scaffold exists.
 
 ## Root graph
 
@@ -17,7 +17,7 @@ Current Level 2 ontology:
 
 `crawling`, `indexing`, `query-understanding`, `retrieval`, `ranking`, `whole-page-ranking`, `knowledge-graph`
 
-Level 2 uses durable pipeline/serving boundaries or independently coherent cross-stage Google systems. URL discovery stays inside `crawling`; post-fetch processing and canonical/index construction stay inside `indexing`; web-result re-ranking stays inside `ranking`. `whole-page-ranking` begins when Google composes across web results and other Search features. This repository models `knowledge-graph` outside that serial pipeline because disclosed behavior spans traditional search and visible Search features.
+Level 2 uses durable pipeline/serving boundaries or independently coherent cross-stage Google systems. URL discovery stays inside `crawling`; post-fetch processing and canonical/index construction stay inside `indexing`; web-result re-ranking stays inside `ranking`. `whole-page-ranking` owns Tangram's page-level ranking and organization across web results and other Search features, while feature-specific generation/ranking remains with the relevant Search system. Remedies evidence ties Tangram/Glue to AI Overview triggering; broader AI-mediated retrieval, generation, ranking, and optimization remain under `ai-seo/`. This repository models `knowledge-graph` outside the serial pipeline because disclosed behavior spans traditional search and visible Search features.
 
 Named mechanisms stay nested under their primary owner when evidence supports that assignment: `rankembed` under retrieval; `qbst`, `topicality`, `quality`, `navboost`, `rankbrain`, `deeprank`, and `twiddlers` under ranking; `pagerank` beneath ranking quality; Glue and Tangram/Tetris beneath whole-page ranking. RankEmbed is nested under retrieval because trial evidence explicitly describes RankEmbedBERT retrieving additional documents for later scoring, while other disclosed evidence also gives RankEmbed a ranking role. Cross-stage behavior is linked contextually from secondary stages rather than creating duplicate homes.
 

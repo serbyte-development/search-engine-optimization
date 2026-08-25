@@ -40,7 +40,7 @@ The disclosed evidence does not reveal the exact routing, timing, or weighting o
 
 Google publicly describes knowledge panels as a visible use of Knowledge Graph information. Its product explanations also describe summaries, key facts, related entities, and exploratory connections derived from the graph.
 
-Whole-page ranking later composes web results with other Search features; the Knowledge Graph supplies entity and relationship information used across Search.
+**[Whole-page ranking](../whole-page-ranking/)** later composes web results with other Search features; the Knowledge Graph supplies entity and relationship information used across Search.
 
 ## Knowledge Graph vs. the Search Index
 

@@ -58,7 +58,7 @@ The disclosed architecture separates three downstream mechanisms:
 
 1. **Initial ranking** scores and orders retrieved web documents.
 2. **Re-ranking** modifies an already selected web-result set and remains inside `ranking/`.
-3. **Whole-page ranking** composes web results with other Search features and remains a separate Level 2 boundary.
+3. **[Whole-page ranking](../whole-page-ranking/)** composes web results with other Search features and remains a separate Level 2 boundary.
 
 ## What Ranking Means for SEO
 
