@@ -38,7 +38,7 @@ Source count alone does not determine confidence. Evaluate:
 - **Temporal relevance** — whether the evidence may describe an obsolete or historical system.
 - **Contradictory evidence** — actively look for credible evidence that weakens or limits the proposed conclusion.
 
-Use a **preponderance-of-evidence standard** rather than requiring certainty beyond a reasonable doubt. For this project, when the combined evidence makes a claim more than **85% likely to be true**, state the claim directly and confidently. The public document should make strong conclusions from the research rather than defaulting to soft or evasive language.
+Use an **editorial confidence threshold** rather than requiring certainty. When the combined evidence makes a claim **highly likely to be true, approximately 85% confidence or greater**, state the claim directly and confidently. Treat 85% as an editorial judgment threshold, not a mathematically precise probability. The public document should make strong conclusions from the research rather than defaulting to soft or evasive language.
 
 ## Evidence Boundaries
 

@@ -199,3 +199,9 @@
 
 - Removed weak/discovery-source, standalone claim-rule, and citation-rule sections from the editorial methodology.
 - Added an operational preponderance-of-evidence threshold: when combined evidence makes a claim more than 85% likely, state it directly and confidently rather than defaulting to soft language.
+
+## [2026-08-25] methodology | Clarified SEO claim confidence threshold
+
+- Replaced the legal-style preponderance wording with an editorial confidence threshold.
+- Claims at approximately 85% confidence or greater should be stated directly and confidently.
+- Clarified that 85% is an editorial judgment threshold, not a mathematically precise probability.
