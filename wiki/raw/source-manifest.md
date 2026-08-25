@@ -45,3 +45,47 @@ Planning-only inputs used to challenge and name the root graph:
 - **General-model taxonomy prior** — unreasoned model output supplied by the user, used only as a candidate-generator for potentially missing domains such as International SEO and SEO Analytics & Measurement.
 
 Decision: lock 13 initial authority roots; remove `seo-tools/` as a root; add `seo-analytics/` and `international-seo/`. External taxonomy sources above are planning aids and do not change the editorial evidence hierarchy for substantive ranking-mechanism claims.
+
+
+## 2026-08-24 How Google Search Works Level 2 ontology
+
+Primary evidence used to derive the child graph:
+
+- **DOJ UPX0004 — Life of a Click / 3 Pillars of Ranking** — Body, Anchors, and User Interactions as ranking pillars.
+- **DOJ PXR0356 — Hyung-Jin Kim interview** — ABC/T* topicality, Q* quality, PageRank, search-index structure, query-time signals, user-side data, Tangram/Tetris, and Knowledge Graph.
+- **DOJ PXR0357 — Pandu Nayak interview** — 100+ raw signals, query expansion/decomposition, Final IR, Q*, Navboost, RankEmbed, PageRank, and Twiddlers.
+- **DOJ closing deck / trial record** — distinct crawling, indexing, query-refinement, retrieval, ranking, and search-feature uses of user-side data; RankEmbed BERT retrieval evidence.
+- **DOJ proposed findings** — retrieval-stage testimony and RankEmbedBERT candidate retrieval; Navboost/QBST as traditional ranking systems; RankBrain/DeepRank; Glue and Tangram/Tetris whole-page ranking.
+- **Content Warehouse Navboost structures** — query/document counts, impressions, long clicks, locale/device segmentation, and related Navboost/Glue data structures.
+
+Planning-only structural checks:
+
+- **Current Google Search Central documentation** — crawling/indexing/serving stages and current named ranking systems, used to test taxonomy completeness rather than as evidence for undisclosed ranking weights.
+- **Google Ads Keyword Planner** — light US demand checks for naming and prioritization only.
+- **Current industry analyses** — used to challenge system boundaries and identify potentially missing internal entities; not treated as Google ground truth.
+
+Initial decision: retain 13 plausible Level 2 candidates while drafting begins; create no folders until substantive landing-page content is ready. Second-pass drafting review later collapsed the current Level 2 ontology to seven durable boundaries: crawling, indexing, query understanding, retrieval, ranking, whole-page ranking, and Knowledge Graph.
+
+## 2026-08-24 Google Crawling landing page
+
+- **DOJ Closing Deck B-55** — Giannandrea testimony that user data can help a search engine choose crawl frequency.
+- **Google Search Central How Search Works / JavaScript SEO** — documented URL discovery, crawl scheduling, Googlebot fetching, rendering, and link extraction behavior. Used for observable crawling mechanics, not undisclosed ranking claims.
+- **Content Warehouse `RepositoryWebrefDocumentMetadata` / `WWWDocInfo`** — per-document crawl timestamps, robots state, document identifiers, and related metadata.
+
+## 2026-08-24 Google Indexing landing page
+
+- **DOJ PXR0356** — core organic index described as crawled titles/bodies in an inverted index; specialized indexes and query-time signal separation.
+- **DOJ Closing Deck B-55** — plaintiff expert Douglas Oard testified that Google uses user-side behavior to train systems involved in deciding whether to keep future pages in the index.
+- **Google Search Central How Search Works / Canonicalization** — documented processing, indexing, duplicate clustering, and canonical selection behavior. Used for observable indexing mechanics.
+- **Content Warehouse `CompositeDoc` structures** — forwarding/extra duplicate relationships, alternate and localized variants, anchors, robots information, quality signals, and indexing metadata.
+
+## 2026-08-24 Google Query Understanding and Retrieval landing pages
+
+- **DOJ PXR0357** — internal query expansion/decomposition debugger; BM25-style historical ranking; RankBrain/DeepRank/RankEmbed transition; RankEmbed dual-encoder query/document embedding used in retrieval and ranking.
+- **DOJ Plaintiffs' Proposed Findings of Fact** — RankEmbedBERT retrieval testimony; Navboost and QBST as traditional ranking/memorization systems; RankBrain/DeepRank deep-learning ranking context.
+- **DOJ UPXD105** — training-data overview for Navboost, RankBrain, DeepRank, QBST, term weighting, and RankEmbedBERT.
+
+## 2026-08-24 Google Ranking landing page
+
+- **DOJ PXR0356** — ABC/topicality, Navboost, and Quality as high-level buckets composing Final IR; Q* and PageRank relationship; engineered-signal development.
+- **DOJ PXR0357** — 100+ raw signals, top-level signal aggregation, Final IR, RankEmbed, Twiddlers, and the transition from BM25-style ranking toward learned signals.

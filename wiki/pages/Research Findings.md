@@ -1,6 +1,6 @@
 # Research Findings
 
-Verified 2026-08-22.
+Verified 2026-08-24.
 
 ## Search architecture
 
@@ -35,11 +35,19 @@ Keyword Planner can be noisy and seasonal, so exact numbers should not determine
 
 The graph favors concepts over query variants. High-volume products and tools do not receive root status merely because of demand; tool entities should live with the discipline they support or be surfaced through a cross-cutting index. Cross-cutting concepts get one primary home and contextual links from related branches.
 
-The locked initial root ontology contains 13 authority hubs. There are currently no second-level folders; the previous scaffold was removed before fresh Level 2 ontology research. See [Topical Graph](./Topical%20Graph.md).
+The locked initial root ontology contains 13 authority hubs. The previous child scaffold was removed before fresh Level 2 research; `how-google-search-works/` now has substantive Level 2 pages for crawling, indexing, query understanding, retrieval, and ranking. See [Topical Graph](./Topical%20Graph.md).
 
 ## Current interpretation
 
 The experiment should target long-tail and subtopic visibility first rather than expect the root repository to outrank entrenched authorities for `SEO` itself.
+
+## How Google Search Works Level 2 research
+
+Fresh primary-source research initially identified 13 plausible child topics. Drafting the first five landing pages exposed an abstraction problem: topicality, quality, PageRank, Navboost, RankEmbed, and Twiddlers are mechanisms already explained coherently inside retrieval or ranking rather than peer stages.
+
+The second-pass Level 2 graph therefore retains seven durable topics: six pipeline/serving boundaries (`crawling`, `indexing`, `query-understanding`, `retrieval`, `ranking`, `whole-page-ranking`) plus one independently coherent cross-stage system (`knowledge-graph`). This repository nests RankEmbed under retrieval because trial evidence explicitly gives RankEmbedBERT a retrieval role while other disclosed evidence also gives RankEmbed a ranking role. Ranking owns QBST, topicality/T*, Quality/Q*, Navboost, RankBrain, DeepRank, and Twiddlers, with PageRank nested beneath ranking quality. Whole-page ranking owns Glue and Tangram/Tetris. Cross-stage behavior is referenced contextually instead of creating duplicate system homes.
+
+Keyword Planner remains a naming/intent check rather than a hierarchy rule. Named internal systems are promoted only when they define a distinct reader-facing mechanism instead of fragmenting a stronger parent landing page.
 
 ## Related
 

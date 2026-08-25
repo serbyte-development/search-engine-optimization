@@ -1,17 +1,25 @@
 # Topical Graph
 
-Verified 2026-08-22.
+Verified 2026-08-24.
 
 ## Purpose
 
 The public repository is modeled as an SEO site: root folders are primary navigation/topic hubs, second-level folders are subtopic landing pages, and each folder has a `README.md` so GitHub renders content directly on the directory URL.
 
-The locked initial ontology contains 13 root authority hubs and no scaffolded second-level folders. Level 2 was intentionally reset so prior scaffolding does not bias the next ontology research pass.
+The locked initial ontology contains 13 root authority hubs. The current Level 2 ontology for `how-google-search-works/` has seven durable children. Six are pipeline or serving boundaries: `crawling/`, `indexing/`, `query-understanding/`, `retrieval/`, `ranking/`, and `whole-page-ranking/`. `knowledge-graph/` is the one cross-cutting Level 2 system because it spans query interpretation and Search features while remaining independently coherent. The first five pages are substantive; `whole-page-ranking/` and `knowledge-graph/` remain to be written. No placeholder child scaffold exists.
 
 ## Root graph
 
 ### How Google Search Works
-Google-specific discovery, indexing, query understanding, retrieval, relevance, quality, ranking, interaction, and re-ranking systems. Prefer named Google systems as child entities when direct evidence supports a distinct topic.
+Google-specific discovery, indexing, query understanding, retrieval, relevance, quality, ranking, interaction, and result systems.
+
+Current Level 2 ontology:
+
+`crawling`, `indexing`, `query-understanding`, `retrieval`, `ranking`, `whole-page-ranking`, `knowledge-graph`
+
+Level 2 uses durable pipeline/serving boundaries or independently coherent cross-stage Google systems. URL discovery stays inside `crawling`; post-fetch processing and canonical/index construction stay inside `indexing`; web-result re-ranking stays inside `ranking`. `whole-page-ranking` begins when Google composes across web results and other Search features.
+
+Named mechanisms stay nested under their primary owner when evidence supports that assignment: `rankembed` under retrieval; `qbst`, `topicality`, `quality`, `navboost`, `rankbrain`, `deeprank`, and `twiddlers` under ranking; `pagerank` beneath ranking quality; Glue and Tangram/Tetris beneath whole-page ranking. RankEmbed is nested under retrieval because trial evidence explicitly describes RankEmbedBERT retrieving additional documents for later scoring, while other disclosed evidence also gives RankEmbed a ranking role. Cross-stage behavior is linked contextually from secondary stages rather than creating duplicate homes.
 
 ### SEO Fundamentals
 Foundational conceptual layer.
@@ -53,7 +61,7 @@ Visibility and optimization across AI-mediated search and answer systems, includ
 
 The 13 roots are the locked initial authority ontology and should remain stable during normal child research. A root may still change if substantial evidence shows the top-level model is wrong.
 
-Below the root layer, no folder scaffold currently exists. Level 2 will be created only after fresh research identifies the strongest entities, boundaries, and search intents for each root.
+Below the root layer, no placeholder folder scaffold exists. Level 2 folders are created only after research locks their entities and substantive landing-page content is ready.
 
 Future child research may add, merge, split, move, or reject candidate topics freely. The target is the best possible SEO knowledge graph, not recovery of the previous scaffold or a fixed page count.
 

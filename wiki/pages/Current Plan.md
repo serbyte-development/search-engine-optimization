@@ -1,6 +1,6 @@
 # Current Plan
 
-Verified 2026-08-22.
+Verified 2026-08-24.
 
 ## Locked initial root ontology
 
@@ -26,22 +26,40 @@ These are the locked **initial** top-level authority clusters. They should not c
 
 ## Level 2 state
 
-There are currently no second-level folders beneath any topical root. The previous 126-folder scaffold was intentionally removed so Level 2 research starts without inherited ontology bias.
+Five substantive Level 2 pages now exist under `how-google-search-works/`: `crawling/`, `indexing/`, `query-understanding/`, `retrieval/`, and `ranking/`. No placeholder child scaffold exists; the previous scaffold remains removed so research is not anchored by inherited folders.
 
-See [Topical Graph](./Topical%20Graph.md).
+The current Level 2 ontology for `how-google-search-works/` has seven topics:
+
+`crawling`, `indexing`, `query-understanding`, `retrieval`, `ranking`, `whole-page-ranking`, `knowledge-graph`
+
+The first six are pipeline or serving boundaries. `knowledge-graph` is intentionally different: an independently coherent cross-stage Google system used across query interpretation and Search features.
+
+The first five are written. Folders should be created only as substantive landing-page `README.md` content is written. See [Topical Graph](./Topical%20Graph.md).
 
 ## Next steps
 
-1. Research the Level 2 graph for `how-google-search-works/` first, deriving entities from direct Google evidence and preferring named systems where they form distinct topics.
+1. Write `whole-page-ranking/` and `knowledge-graph/` as the remaining `how-google-search-works/` Level 2 landing pages, creating each folder only when its substantive `README.md` is ready.
 2. Research the remaining root graphs from a blank slate and create child folders only after their entities and boundaries are supported well enough to avoid premature scaffolding.
 3. Research each substantive page using the [Editorial Source Methodology](./Editorial%20Source%20Methodology.md).
 4. Add contextual cross-links only where related concepts genuinely help the reader.
 5. Define the indexing/ranking baseline before publishing.
 6. Publish once the first meaningful content cluster is coherent enough to observe.
 
+## How Google Search Works Level 2 boundaries
+
+- **Crawling** owns URL discovery, crawl scheduling, fetching, and recrawling. Its boundary ends at the handoff of fetched responses/resources; Technical SEO owns publisher-side crawlability controls and optimization.
+- **Indexing** owns post-fetch document processing, rendering/extraction as needed for representation, duplicate/canonical selection, searchable representation, and index storage. Technical SEO owns publisher-side indexability, rendering, and canonical implementation.
+- **Query Understanding** owns query-side interpretation, expansion, rewriting, and decomposition. Keyword Research owns demand, intent research, prioritization, and targeting decisions.
+- **Retrieval** owns candidate selection from the index and retrieval models. For this repository, RankEmbed is nested here because trial evidence explicitly describes RankEmbedBERT retrieving additional documents for later scoring; ranking can reference its scoring role.
+- **Ranking** owns relevance/quality scoring, interaction systems, score aggregation, initial web-result ordering, and web-result re-ranking. QBST, Topicality/T*, Quality/Q*, Navboost, RankBrain, DeepRank, and Twiddlers belong beneath this boundary; PageRank belongs beneath ranking quality.
+- **Whole-Page Ranking** begins after web-result ranking and owns composition/ordering across web results and other Search features, including Tangram/Tetris and Glue.
+- **Knowledge Graph** is not a pipeline stage. It covers Google's entity/relationship system and its use across traditional search and Search features. Structured-data implementation belongs to Technical SEO; content/entity expression belongs to the relevant content or specialization root.
+
+Named mechanisms get one primary ontology home once evidence supports the assignment. Secondary stages can explain cross-stage behavior contextually. QBST belongs beneath Ranking because the cited trial record describes it as a traditional ranking/memorization system. SpamBrain remains a lower-level candidate pending a dedicated spam-system boundary review.
+
 ## Root boundary notes
 
-- **How Google Search Works** explains Google's discovery, indexing, retrieval, ranking, and result systems.
+- **How Google Search Works** explains Google's crawl/index pipeline, query processing, retrieval, web ranking, whole-page result systems, and cross-stage entity systems.
 - **SEO Fundamentals** establishes the core conceptual model used across disciplines.
 - **SEO Strategy** covers planning, prioritization, testing, roadmaps, and strategic decisions.
 - **SEO Analytics & Measurement** covers observing, attributing, evaluating, and reporting organic-search performance.

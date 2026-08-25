@@ -103,3 +103,61 @@
 ## [2026-08-23] rule | Tightened public writing style
 
 - Defined a concise, authoritative technical voice for all public landing pages.
+
+## [2026-08-24] research | Locked How Google Search Works Level 2 ontology
+
+- Re-reviewed DOJ UPX0004, PXR0356, PXR0357, trial findings/closing material, Content Warehouse structures, current Google documentation, and light Keyword Planner demand.
+- Locked 13 initial Level 2 topics for `how-google-search-works/`: crawling, indexing, query understanding, retrieval, ranking, topicality, quality, PageRank, Navboost, RankEmbed, Twiddlers, whole-page ranking, and Knowledge Graph.
+- Kept narrower systems such as RankBrain, DeepRank, QBST, Glue, Tangram/Tetris, and SpamBrain as Level 3 candidates.
+- Did not scaffold folders; each child directory will be created only when its substantive landing page is written.
+
+## [2026-08-24] content | Wrote Google Crawling landing page
+
+- Created `how-google-search-works/crawling/README.md` as the first substantive Level 2 landing page.
+- Covered discovery, scheduling, Googlebot fetching, rendering, link extraction, recrawling, and the crawling/indexing boundary.
+- Kept crawl-control implementation tactics under the Technical SEO boundary.
+- Linked the parent Google Search pipeline to the new crawling page.
+
+## [2026-08-24] content | Wrote Google Indexing landing page
+
+- Created `how-google-search-works/indexing/README.md` as the second substantive Level 2 landing page.
+- Covered processing, inverted-index structure, canonical/duplicate clustering, selective indexing, and query-time signal separation.
+- Kept canonical-control implementation tactics under the Technical SEO boundary.
+- Linked the parent Google Search pipeline to the new indexing page.
+
+## [2026-08-24] content | Wrote Query Understanding and Retrieval landing pages
+
+- Created substantive `query-understanding/` and `retrieval/` pages under `how-google-search-works/`.
+- Documented query expansion/decomposition, BERT/neural matching/RankBrain context, candidate generation, QBST, term-based retrieval, semantic retrieval, and RankEmbed's retrieval role.
+- Preserved boundaries with Keyword Research, On-Page SEO, SEO Content, and later ranking-system pages.
+- Linked both stages from the parent Google Search pipeline.
+
+## [2026-08-24] content | Wrote Google Ranking landing page
+
+- Created `how-google-search-works/ranking/README.md`.
+- Centered the page on raw signals, top-level signals, Final IR, the disclosed topicality/Navboost/Quality buckets, learned signals, and downstream re-ranking.
+- Linked Ranking from the parent Google Search pipeline and kept retrieval/re-ranking/whole-page boundaries explicit.
+
+## [2026-08-24] review | Reviewed first Google Search child pages
+
+- Reviewed Crawling, Indexing, Query Understanding, Retrieval, and Ranking for evidence strength, ontology boundaries, style, and internal links.
+- Tightened unsupported retrieval claims, clarified pipeline handoffs, improved Content Warehouse traceability, and removed premature references to unpublished child pages.
+
+## [2026-08-24] review | Refined How Google Search Works hierarchy
+
+- Re-reviewed the Level 2 ontology against the five drafted landing pages.
+- Collapsed the 13-topic candidate graph to seven Level 2 boundaries: crawling, indexing, query understanding, retrieval, ranking, whole-page ranking, and Knowledge Graph.
+- Nested topicality, quality, PageRank, Navboost, RankEmbed, Twiddlers, Glue, and Tangram/Tetris under their primary mechanism boundaries to avoid mixing pipeline stages with signals and implementations.
+- Clarified that `ranking/` owns both initial web-result scoring and web-result re-ranking; whole-page ranking remains separate because it composes across result types.
+
+## [2026-08-24] review | Tightened Google Search evidence claims
+
+- Re-checked the current Google Search parent and five drafted Level 2 pages against PXR0356, PXR0357, DOJ Closing Deck B-55, Content Warehouse structures, and the project evidence rules.
+- Qualified crawl-frequency testimony so it is not presented as disclosure of Google's current scheduler; attributed indexing behavior evidence to plaintiff expert Douglas Oard.
+- Removed public ranking-guide dependence from query-understanding and ranking claims, tightened RankEmbed/retrieval wording, and replaced broader architectural inferences with source-near descriptions.
+- Corrected Q*, Content Warehouse, and Final IR wording; no commits or pushes performed.
+
+## [2026-08-24] review | Reconciled Google Search evidence after hierarchy edits
+
+- Corrected QBST from retrieval ownership to ranking based on trial record describing it as a traditional ranking/memorization system; retained RankEmbed under retrieval as an explicit repository ontology choice supported by RankEmbedBERT retrieval testimony.
+- Removed unsupported strict query-processing sequence claims, tightened Knowledge Graph and crawl/rendering wording, and reconciled the source manifest from the initial 13-topic candidate set to the current seven-topic Level 2 graph.
