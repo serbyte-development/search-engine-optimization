@@ -38,6 +38,8 @@ Source count alone does not determine confidence. Evaluate:
 - **Temporal relevance** — whether the evidence may describe an obsolete or historical system.
 - **Contradictory evidence** — actively look for credible evidence that weakens or limits the proposed conclusion.
 
+Use a **preponderance-of-evidence standard** rather than requiring certainty beyond a reasonable doubt. For this project, when the combined evidence makes a claim more than **85% likely to be true**, state the claim directly and confidently. The public document should make strong conclusions from the research rather than defaulting to soft or evasive language.
+
 ## Evidence Boundaries
 
 Use evidence according to what it can actually establish:
@@ -48,22 +50,6 @@ Use evidence according to what it can actually establish:
 - Google research establishes studied mechanisms and experimental results; production use must be explicit or independently corroborated.
 - Search Quality Rater Guidelines establish evaluation concepts, not direct ranking signals.
 - Practitioner experiments and expert observations can support field conclusions, tactics, and hypotheses, but should not be presented as internal Google facts.
-
-## Weak and Discovery-Only Sources
-
-Ordinary Google Search Central documentation, Search Liaison posts, SEO starter guides, generic Google help pages, and broad industry articles are not preferred evidence for ranking or Search-mechanism claims.
-
-Use ordinary Google documentation when it is the appropriate primary source for explicitly documented observable behavior such as crawling, robots directives, canonicalization, rendering, structured data, protocols, or supported interfaces.
-
-Industry publications, SEO blogs, and secondary summaries may be useful for discovering claims, terminology, experts, studies, patents, or primary evidence. They should not substitute for stronger underlying evidence when that evidence exists.
-
-## Claim Rule
-
-Every substantive SEO claim must have meaningful evidentiary support. If credible evidence for a claim is nonexistent or too weak to support a useful conclusion, drop the claim completely.
-
-Do not fill evidence gaps with conventional SEO wisdom, generic Google guidance, speculation, or softened filler.
-
-When evidence converges, state the conclusion directly. Precision about evidence boundaries should make claims more accurate, not artificially timid.
 
 ## Per-Page Research Workflow
 
@@ -77,10 +63,6 @@ Before writing substantive content for a topic:
 6. Drop unsupported claims.
 7. Write the README around the strongest supported explanation of the topic rather than around a fixed template.
 8. Add contextual links only where another topic genuinely helps the reader.
-
-## Citation Rule
-
-Substantive claims should be traceable to their strongest underlying evidence. Prefer original court material, internal artifacts, patents, papers, transcripts, implementations, studies, and direct practitioner sources over secondary summaries.
 
 ## Related
 

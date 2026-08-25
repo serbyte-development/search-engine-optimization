@@ -194,3 +194,8 @@
 - Added the rule that unsupported substantive claims are omitted rather than filled with generic guidance or speculation.
 - Clarified that ordinary Google documentation and industry articles are not preferred evidence for ranking mechanisms, while remaining valid for directly documented observable behavior or source discovery.
 - Linked Content Authoring to the canonical Editorial Source Methodology.
+
+## [2026-08-25] methodology | Tightened SEO claim standard
+
+- Removed weak/discovery-source, standalone claim-rule, and citation-rule sections from the editorial methodology.
+- Added an operational preponderance-of-evidence threshold: when combined evidence makes a claim more than 85% likely, state it directly and confidently rather than defaulting to soft language.
