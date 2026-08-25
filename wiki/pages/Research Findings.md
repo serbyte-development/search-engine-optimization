@@ -47,6 +47,8 @@ The original Fundamentals page over-compressed SEO into `relevance × authority`
 
 Only three concepts currently justify standalone Level 2 Fundamentals pages: `relevance`, `authority`, and `information-architecture`. They are cross-disciplinary abstractions rather than Google-specific systems or implementation disciplines. Search intent, demand, eligibility, competition, search surfaces, and measurement remain on the parent or in their owning roots to avoid duplicate ontology.
 
+The `relevance/` evidence review supports a hard definition of relevance as a query-resource relationship. The landing page owns query dependence, dimensions of search-resource fit, and the distinction between relevance and neighboring concepts. Google-specific query transformation, retrieval, topicality, learned systems, interaction systems, and ranking mechanisms remain under How Google Search Works; intent research stays under Keyword Research; resource-level implementation stays under On-Page SEO and SEO Content. No separate Relevance children are currently justified.
+
 ## How Google Search Works Level 2 research
 
 Fresh primary-source research initially identified 13 plausible child topics. Drafting the first five landing pages exposed an abstraction problem: topicality, quality, PageRank, Navboost, RankEmbed, and Twiddlers are mechanisms already explained coherently inside retrieval or ranking rather than peer stages.

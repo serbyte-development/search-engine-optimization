@@ -40,11 +40,11 @@ All seven are written. Future folders should be created only as substantive land
 
 `relevance`, `authority`, `information-architecture`
 
-These folders do not exist yet. Create each only when its substantive landing page is ready. `authority/` must distinguish link-derived/source-level authority from Google's broader quality systems. `information-architecture/` owns the conceptual organization and identity of resources, while discipline-specific technical, ecommerce, international, and content implementations stay in their respective roots. Search intent, demand, eligibility, competition, search surfaces, measurement, and operating workflow remain on the parent or in their owning discipline roots rather than becoming duplicate Fundamentals branches.
+`relevance/` is now substantive. `authority/` and `information-architecture/` do not exist yet; create each only when its substantive landing page is ready. `authority/` must distinguish link-derived/source-level authority from Google's broader quality systems. `information-architecture/` owns the conceptual organization and identity of resources, while discipline-specific technical, ecommerce, international, and content implementations stay in their respective roots. Search intent, demand, eligibility, competition, search surfaces, measurement, and operating workflow remain on the parent or in their owning discipline roots rather than becoming duplicate Fundamentals branches.
 
 ## Next steps
 
-1. Write the three `seo-fundamentals/` Level 2 landing pages only after individual evidence review confirms each boundary: `relevance/`, `authority/`, and `information-architecture/`.
+1. Write `authority/` and `information-architecture/` after individual evidence review confirms each boundary. `relevance/` is complete and currently requires no child pages.
 2. Review the completed `how-google-search-works/` Level 2 cluster as a whole and derive Level 3 topics only where evidence supports deeper standalone pages.
 3. Research the remaining root graphs from a blank slate and create child folders only after their entities and boundaries are supported well enough to avoid premature scaffolding.
 4. Research each substantive page using the [Editorial Source Methodology](./Editorial%20Source%20Methodology.md).

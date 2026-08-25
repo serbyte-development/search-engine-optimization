@@ -110,7 +110,7 @@ This guide uses three cross-disciplinary concepts to organize deeper Fundamental
 
 | Concept | Fundamental question |
 | --- | --- |
-| **Relevance** | How strongly does a searchable resource match an interpreted search need? |
+| **[Relevance](./relevance/)** | How strongly does a searchable resource match an interpreted search need? |
 | **Authority** | What link-derived or source-level evidence supports the strength of a resource or source? |
 | **Information architecture** | How should resources and entities be organized and related so their purpose, hierarchy, and connections are clear? |
 

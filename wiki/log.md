@@ -212,3 +212,17 @@
 - Separated shared concepts from Google-specific mechanisms, implementation disciplines, analytics, and strategy workflow.
 - Established the provisional Level 2 Fundamentals ontology as `relevance`, `authority`, and `information-architecture`; no placeholder child folders were created.
 - Research and review agents were explicitly directed to `Content Authoring.md` and `Editorial Source Methodology.md` before working.
+
+## [2026-08-25] content | Wrote SEO Relevance landing page
+
+- Created `seo-fundamentals/relevance/README.md` as the first substantive Level 2 Fundamentals page.
+- Defined relevance as a query-resource relationship and separated it from eligibility, retrieval, quality/authority, and ranking.
+- Grounded the page in UPX0197, UPX0004, PXR0356, PXR0357, retrieval testimony, and Content Warehouse anchor structures.
+- Kept search-intent research, page/content implementation, and Google production mechanisms in their existing roots; no Relevance child pages are currently justified.
+- All research/review agents were explicitly directed to `Content Authoring.md` and `Editorial Source Methodology.md` before working.
+
+## [2026-08-25] review | Tightened SEO Relevance boundaries
+
+- Reworked `seo-fundamentals/relevance/README.md` around the cross-disciplinary search-resource relationship rather than Google production mechanisms.
+- Added explicit relevance dimensions and ownership boundaries for Keyword Research, On-Page SEO, SEO Content, Technical SEO, and How Google Search Works.
+- Collapsed dedicated ABC, interaction, RankEmbed, and retrieval-pipeline treatment into supporting evidence and contextual links to the Google Search pages.

@@ -102,3 +102,14 @@ Initial decision: retain 13 plausible Level 2 candidates while drafting begins; 
 - **DOJ Plaintiffs' Remedies Proposed Findings of Fact** — summarizes Tangram as determining ranking across SERP items; Glue extends interaction data to non-web SERP elements and affects Tangram output; separately documents AI Overview triggering as a concrete Tangram/Glue use case.
 
 Interpretation boundary: evidence supports Tangram/Tetris as a distinct page-level ranking/organization system and Glue as one input. It does not disclose a complete execution sequence, full production formula, universal feature thresholds or placement rules, or individual signal weights.
+
+## 2026-08-25 SEO Relevance landing page
+
+- **DOJ UPX0197** — internal Google email defines relevance as determining whether a document and query are about the same thing; also discusses deep-learning relevance systems.
+- **DOJ UPX0004** — Body, Anchors, and User Interactions as three ranking pillars.
+- **DOJ PXR0356** — topicality/T* is query-dependent; Anchors, Body, and Clicks are described as fundamental signals and key topicality components.
+- **DOJ PXR0357** — query expansion/decomposition, learned query-document representations, RankEmbed, and the transition from BM25-style ranking toward combined learned and traditional signals.
+- **DOJ Plaintiffs' Proposed Findings / Nayak testimony** — retrieval is preliminary candidate selection before later ranking; RankEmbedBERT retrieves documents for subsequent scoring.
+- **Content Warehouse `AnchorsAnchor`** — anchor words, surrounding context, source information, locality, and ranking-related metadata corroborate links as relevance/context evidence.
+
+Interpretation boundary: relevance is treated as a query-resource relationship, not a universal page score. Literal terms remain important; learned representations and query transformation make keyword-only models incomplete. Raw CTR, keyword density, LSI-keyword formulas, topical-completeness claims, and rigid search-intent taxonomies are not presented as Google relevance mechanisms.
