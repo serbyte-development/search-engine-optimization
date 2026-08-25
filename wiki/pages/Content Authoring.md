@@ -1,5 +1,7 @@
 # Content Authoring
 
+Before researching or drafting substantive public content, follow the [Editorial Source Methodology](./Editorial%20Source%20Methodology.md). It defines the preferred research sources, corroboration rules, and evidence boundaries for SEO claims.
+
 ## README files are landing pages
 
 Treat every public `README.md` as the **landing page and webpage content for its directory URL**. Its job is to satisfy that directory topic directly as a standalone webpage.

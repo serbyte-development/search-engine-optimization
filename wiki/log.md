@@ -186,3 +186,11 @@
 - Re-checked Tangram/Tetris, Glue, feature scoring, sequencing, and SEO implications against PXR0356, Nayak trial testimony, and DOJ remedies proposed findings.
 - Removed universal feature-pipeline assumptions and rigid execution sequencing; limited AI Overview claims to the specifically disclosed Tangram/Glue triggering evidence.
 - Marked SERP-measurement guidance as project synthesis and clarified that Tangram/Glue evidence does not disclose universal optimization rules, feature thresholds, placement rules, or signal weights.
+
+## [2026-08-25] methodology | Expanded SEO research source policy
+
+- Replaced the narrow source hierarchy with preferred research sources spanning court evidence, internal Google artifacts, patents, Search engineer material, Google Search/IR research, Quality Rater Guidelines, public technical implementations, independent studies, and named practitioner evidence.
+- Added cross-source corroboration rules based on directness, independence, production relevance, temporal relevance, and contradictory evidence.
+- Added the rule that unsupported substantive claims are omitted rather than filled with generic guidance or speculation.
+- Clarified that ordinary Google documentation and industry articles are not preferred evidence for ranking mechanisms, while remaining valid for directly documented observable behavior or source discovery.
+- Linked Content Authoring to the canonical Editorial Source Methodology.
