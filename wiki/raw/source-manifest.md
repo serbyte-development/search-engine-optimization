@@ -89,3 +89,8 @@ Initial decision: retain 13 plausible Level 2 candidates while drafting begins; 
 
 - **DOJ PXR0356** — ABC/topicality, Navboost, and Quality as high-level buckets composing Final IR; Q* and PageRank relationship; engineered-signal development.
 - **DOJ PXR0357** — 100+ raw signals, top-level signal aggregation, Final IR, RankEmbed, Twiddlers, and the transition from BM25-style ranking toward learned signals.
+
+## 2026-08-24 Google Knowledge Graph landing page
+
+- **DOJ PXR0356** — Knowledge Graph is used beyond the visible SERP panel; Kim's relational-query example shows relationship/person information supplied to traditional search to improve results. Does not disclose retrieval/ranking routing or weights.
+- **Google Knowledge Graph launch / product explanations** — public descriptions of entities, facts, attributes, relationships, source inputs, disambiguation, summaries, related entities, and knowledge panels. Used only for observable/product-described behavior, not undisclosed ranking mechanisms.

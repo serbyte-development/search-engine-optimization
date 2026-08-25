@@ -35,7 +35,7 @@ Keyword Planner can be noisy and seasonal, so exact numbers should not determine
 
 The graph favors concepts over query variants. High-volume products and tools do not receive root status merely because of demand; tool entities should live with the discipline they support or be surfaced through a cross-cutting index. Cross-cutting concepts get one primary home and contextual links from related branches.
 
-The locked initial root ontology contains 13 authority hubs. The previous child scaffold was removed before fresh Level 2 research; `how-google-search-works/` now has substantive Level 2 pages for crawling, indexing, query understanding, retrieval, and ranking. See [Topical Graph](./Topical%20Graph.md).
+The locked initial root ontology contains 13 authority hubs. The previous child scaffold was removed before fresh Level 2 research; `how-google-search-works/` now has substantive Level 2 pages for crawling, indexing, query understanding, retrieval, ranking, and Knowledge Graph. See [Topical Graph](./Topical%20Graph.md).
 
 ## Current interpretation
 

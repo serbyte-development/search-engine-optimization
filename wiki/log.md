@@ -161,3 +161,15 @@
 
 - Corrected QBST from retrieval ownership to ranking based on trial record describing it as a traditional ranking/memorization system; retained RankEmbed under retrieval as an explicit repository ontology choice supported by RankEmbedBERT retrieval testimony.
 - Removed unsupported strict query-processing sequence claims, tightened Knowledge Graph and crawl/rendering wording, and reconciled the source manifest from the initial 13-topic candidate set to the current seven-topic Level 2 graph.
+
+## [2026-08-24] content | Wrote Google Knowledge Graph landing page
+
+- Created `how-google-search-works/knowledge-graph/README.md` as a substantive cross-stage Level 2 landing page.
+- Covered entities, attributes, relationships, entity resolution, traditional-search use, query-understanding integration, Search features, and the boundary with the web index.
+- Explicitly avoided treating the Knowledge Graph as a universal ranking signal.
+- Linked the Knowledge Graph page from the parent and updated the Level 2 status; only whole-page ranking remains unwritten.
+
+## [2026-08-24] review | Tightened Knowledge Graph evidence
+
+- Re-checked the Knowledge Graph landing page against PXR0356 and cited Google product explanations.
+- Removed inferred internal query/retrieval sequencing, corrected the search-index comparison, and separated public product behavior from undisclosed ranking mechanisms.

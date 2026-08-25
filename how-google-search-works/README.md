@@ -26,41 +26,37 @@ flowchart LR
 | **[Ranking](./ranking/)** | Scores and orders retrieved web documents, then can re-rank that web-result set. |
 | **Whole-page ranking** | Composes ranked web results with other Search features and orders the final result page. |
 
-**Knowledge Graph is a cross-cutting system, not a serial pipeline stage.** Court-released material shows it supplying entity and relationship information to traditional search and appearing through Search features, so it remains a separate Level 2 topic rather than being forced beneath Query Understanding or Whole-Page Ranking.
+**[Knowledge Graph](./knowledge-graph/) is a cross-stage entity and relationship system.** PXR0356 shows it supplying relationship information to traditional search beyond visible knowledge panels; the disclosed evidence does not reveal its full internal routing.
 
 > [!IMPORTANT]
-> Discovery belongs to Crawling. Post-fetch document processing belongs to Indexing. Web-result re-ranking belongs to Ranking. Whole-page ranking begins when Google composes across result types and Search features.
+> Discovery occurs during Crawling. Indexing begins with post-fetch document processing. Ranking includes web-result re-ranking. Whole-page ranking begins when Google composes across result types and Search features.
 
-## Named Systems Fit Beneath Those Boundaries
+## Named Systems by Primary Stage
 
-Named Google systems should live under the stage that primarily owns their mechanism instead of competing with stages as Level 2 peers.
+Named Google systems map to the stage that primarily performs their documented mechanism.
 
-| System or signal | Primary home | Architectural role |
+| System or signal | Primary stage | Architectural role |
 | --- | --- | --- |
-| **RankEmbed** | Retrieval | Learned query-document representation used for retrieval, with downstream ranking use referenced contextually. |
+| **RankEmbed** | Retrieval | Learned query-document representation used for retrieval and downstream ranking. |
 | **QBST** | Ranking | Traditional ranking/memorization system described as helping identify relevant documents. |
 | **Topicality / T\*** | Ranking | Query-dependent relevance scoring. |
-| **Quality / Q\*** | Ranking | Quality scoring layer; PageRank belongs beneath this quality branch. |
+| **Quality / Q\*** | Ranking | Quality scoring layer that includes PageRank as an input. |
 | **Navboost** | Ranking | Query-document interaction information used in web ranking. |
-| **RankBrain / DeepRank** | Ranking | Learned ranking systems/signals; query-side behavior can be referenced from Query Understanding. |
+| **RankBrain / DeepRank** | Ranking | Learned ranking systems and signals with query-side behavior relevant to Query Understanding. |
 | **Twiddlers** | Ranking | Re-ranking of an already selected web-result set. |
 | **Glue and Tangram/Tetris** | Whole-page ranking | Composition and ranking across web results and other Search features. |
-
-The **Knowledge Graph** remains Level 2 because it is an independently coherent Google entity/relationship system spanning multiple search contexts rather than an implementation detail of one stage.
 
 ## What This Means for SEO
 
 | Google Search boundary | Primary practitioner concern |
 | --- | --- |
-| **Crawling** | Crawlability and discovery implementation belong to **[Technical SEO](../technical-seo/)**. |
-| **Indexing** | Indexability, rendering, canonical controls, and document interpretation cross **[Technical SEO](../technical-seo/)** and page/content implementation. |
-| **Query understanding** | Search demand, intent, and target selection belong to **[Keyword Research](../keyword-research/)**. |
-| **Retrieval** | Query-document relevance is shaped through **[On-Page SEO](../on-page-seo/)** and **[SEO Content](../seo-content/)**. |
-| **Ranking** | Relevance, quality, link relationships, and authority connect to On-Page SEO, SEO Content, and **[Link Building](../link-building/)**. |
-| **Whole-page ranking** | SERP composition and feature visibility connect to specialized search roots and **[SEO Analytics & Measurement](../seo-analytics/)**. |
-| **Knowledge Graph** | Entity clarity and factual consistency can be influenced by content and technical implementation, while this cluster explains Google's entity system itself. |
-
-This cluster owns **Google's mechanisms**. The other SEO roots own practitioner research, implementation, acquisition, strategy, and measurement. Cross-links connect those views without duplicating their tactics here.
+| **Crawling** | **[Technical SEO](../technical-seo/)** covers crawlability and discovery implementation. |
+| **Indexing** | **[Technical SEO](../technical-seo/)** and page/content implementation cover indexability, rendering, canonical controls, and document interpretation. |
+| **Query understanding** | **[Keyword Research](../keyword-research/)** covers search demand, intent, and target selection. |
+| **Retrieval** | **[On-Page SEO](../on-page-seo/)** and **[SEO Content](../seo-content/)** shape query-document relevance. |
+| **Ranking** | On-Page SEO, SEO Content, and **[Link Building](../link-building/)** affect relevance, quality, link relationships, and authority. |
+| **Whole-page ranking** | Specialized search topics and **[SEO Analytics & Measurement](../seo-analytics/)** cover SERP composition and feature visibility. |
+| **Knowledge Graph** | **[Technical SEO](../technical-seo/)**, On-Page SEO, and SEO Content cover structured data and entity expression. |
 
 ## Evidence
 
