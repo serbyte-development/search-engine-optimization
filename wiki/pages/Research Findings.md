@@ -41,6 +41,12 @@ The locked initial root ontology contains 13 authority hubs. The previous child 
 
 The experiment should target long-tail and subtopic visibility first rather than expect the root repository to outrank entrenched authorities for `SEO` itself.
 
+## SEO Fundamentals ontology
+
+The original Fundamentals page over-compressed SEO into `relevance × authority` and mixed foundational concepts with Google internals, practitioner tactics, and strategy workflow. A blank-slate review replaced that model with a broader system: search demand → participation → query/resource matching → competitive selection → search presentation → measured outcomes.
+
+Only three concepts currently justify standalone Level 2 Fundamentals pages: `relevance`, `authority`, and `information-architecture`. They are cross-disciplinary abstractions rather than Google-specific systems or implementation disciplines. Search intent, demand, eligibility, competition, search surfaces, and measurement remain on the parent or in their owning roots to avoid duplicate ontology.
+
 ## How Google Search Works Level 2 research
 
 Fresh primary-source research initially identified 13 plausible child topics. Drafting the first five landing pages exposed an abstraction problem: topicality, quality, PageRank, Navboost, RankEmbed, and Twiddlers are mechanisms already explained coherently inside retrieval or ranking rather than peer stages.

@@ -1,99 +1,133 @@
 # SEO Fundamentals
 
-SEO is the practice of improving a document's ability to be retrieved and ranked for valuable searches.
+SEO is the practice of increasing valuable visibility in organic search by improving how well searchable resources participate in search systems, match search demand, and compete for presentation to users.
 
-The useful unit of analysis is not "the website" or "a ranking factor." It is the relationship between a **query, a document, its authority context, and historical search behavior**.
+This guide models SEO as a system connecting **search demand, searchable resources, relevance, quality and authority, relationships, competition, search presentation, and measured outcomes**.
 
-## Core Model
+## The SEO System
 
-A practical shorthand is:
+```mermaid
+flowchart LR
+    D[Search demand] --> M[Query-resource matching]
+    P[Searchable resources] --> E[Participation & eligibility]
+    E --> M
+    M --> C[Competitive selection]
+    C --> S[Search presentation]
+    S --> O[Observed outcomes]
 
-`SEO ≈ relevance × authority`
+    R[Relevance] --> C
+    Q[Quality, authority & context] --> C
+    L[Links & relationships] --> M
+    L --> C
+```
 
-This is not a Google formula. It is a practitioner model that maps well to the evidence: Google separates query-dependent **topicality (T\*)** from a largely query-independent **quality layer (Q\*)**, while interaction systems such as Navboost provide additional query-document signals.
+This model separates problems that are often collapsed together. A resource can fail because it is not eligible to participate, because it is poorly matched to the search, because stronger alternatives exist, or because the final search environment gives visibility to a different result type.
 
-## 1. Optimize Documents for Queries
+Google's implementation of these stages is covered in **[How Google Search Works](../how-google-search-works/)**. The fundamentals here are the concepts used to reason across SEO disciplines.
 
-Google ranks documents against interpreted queries.
+## Core Units
 
-A page needs a sufficiently distinct purpose and topic to compete for a query set. Creating several pages with substantially overlapping relevance can cause them to compete with each other instead of strengthening one clear candidate.
+| Unit | Meaning |
+| --- | --- |
+| **Search demand** | The set of needs, questions, tasks, and entities people express through searches. |
+| **Query** | The specific input interpreted by a search system. |
+| **Resource** | A page, product, business, entity, image, video, feed item, or other searchable object. |
+| **Site or entity context** | Information associated with the broader source, organization, business, person, product, or topic around a resource. |
+| **Relationship** | A connection among resources or entities, including links, anchors, hierarchy, references, and other associations. |
+| **Search surface** | The environment in which a result can appear, such as web results, local results, product results, or AI-mediated search. |
+| **Outcome** | Observable visibility, interaction, traffic, conversion, or other business result. |
 
-Start with the query/topic relationship, then decide whether the correct unit is an existing page, a new page, or no page at all.
+These units matter at different scopes. A query can match one resource while quality and authority evidence can exist at page and site level. A product or local business can compete in a different search surface from a traditional web document.
 
-See [Keyword Research](../keyword-research/) and [On-Page SEO](../on-page-seo/).
+## Participation Comes Before Competition
 
-## 2. Relevance Is More Than Keywords
+A resource cannot win a ranking contest it never enters.
 
-Google engineer Hyung-Jin Kim described **Anchors, Body, and Clicks (ABC)** as fundamental inputs to topicality.
+For traditional web search, Google must first process a resource into a searchable representation and retrieve it as a candidate for a query before ranking can determine its relative position. Court-released Google evidence describes retrieval as preliminary candidate selection from the index before ranking.
 
-Relevance can therefore come from multiple directions:
+This creates a fundamental distinction:
 
-- terms and concepts in the document;
-- anchor text and context of links pointing to it;
-- historical query-document interactions;
-- learned representations and query expansion.
+- **participation problems** prevent or limit a resource from entering the relevant search process;
+- **competitive problems** occur after the resource is eligible and must outperform alternatives.
 
-Keyword use matters because words communicate topic. Keyword density is not the model.
+Publisher-side crawlability, indexability, rendering, canonicalization, and related participation controls are covered in **[Technical SEO](../technical-seo/)**.
 
-## 3. Authority Is Not a Third-Party Metric
+## Relevance Is a Relationship
 
-Moz DA, Ahrefs DR, Semrush Authority Score, and similar metrics are external estimates. They are not Google's authority score.
+Relevance describes the relationship between an interpreted search and a candidate resource.
 
-Court evidence describes **Q\*** as Google's quality layer and PageRank as one input to it. The Content Warehouse also contains a `siteAuthority` field documented as applied in Q\*.
+The same resource can be highly relevant to one query and weakly relevant to another. Literal keyword overlap is only part of that relationship. Court evidence shows Google expanding and decomposing queries, interpreting ambiguous names and spellings, and using learned query-document representations.
 
-This means both page/link authority and broader site-level quality signals exist in Google's systems. Their exact relationship and weights are not public.
+This is why SEO must reason about **queries, topics, intent, entities, and resource purpose** rather than treating keyword repetition as the objective.
 
-See [Link Building](../link-building/) and [SEO Strategy](../seo-strategy/).
+Demand discovery and targeting are covered in **[Keyword Research](../keyword-research/)**. Resource-level implementation is covered in **[On-Page SEO](../on-page-seo/)** and **[SEO Content](../seo-content/)**.
 
-## 4. Links Have Two Jobs
+## Quality and Authority Are Different From Relevance
 
-A link can communicate both **meaning** and **authority**.
+A relevant resource can still lose to stronger candidates.
 
-The Content Warehouse anchor structures store anchor text, surrounding-context hashes, source quality, locality, and PageRank-related weight. Internal and external links therefore should not be treated as interchangeable counts.
+Google's disclosed ranking architecture separates query-dependent topical relevance from broader quality signals, and PageRank remains one input within its quality systems. Internal Google structures also contain site-level quality and authority fields. The evidence does not support reducing this broader system to one universal "domain authority" number.
 
-Use links to express real relationships between documents and to concentrate authority where it has strategic value.
+For this guide, **authority** means link-derived and source-level evidence of strength or endorsement. It is distinct from Google's broader quality systems. Moz DA, Ahrefs DR, Semrush Authority Score, and similar scores are external models, not Google's ranking scores.
 
-Practitioner guidance from `WebLinkr` is useful here: link architecture should be deliberate rather than an automatic requirement to link every page to every related page. `0_2_Hero`'s r/SEO discussions provide practical examples of using internal-link distribution and GSC data to diagnose which pages are receiving authority.
+External link acquisition is covered in **[Link Building](../link-building/)**. Google's quality, PageRank, and site-level ranking mechanisms are covered in **[How Google Search Works](../how-google-search-works/ranking/)**.
 
-See [Internal Linking](../on-page-seo/internal-linking/) and [Anchor Text](../link-building/anchor-text/).
+## Links and Relationships Carry Meaning
 
-## 5. Site Structure Changes Page Context
+Links carry several kinds of information.
 
-Pages do not rank in isolation. Their parent topics, internal links, incoming links, and neighboring documents change how authority and relevance are distributed.
+Google's internal anchor structures retain anchor text, surrounding context, source information, locality, and PageRank-related weighting. Court evidence identifies Body, Anchors, and User Interactions as three major ranking pillars and later describes Anchors, Body, and Clicks as fundamental topicality inputs.
 
-This is the useful meaning of a **topical graph**: a set of documents with distinct jobs and meaningful relationships, not simply a large number of articles about similar keywords.
+That makes relationships between resources foundational to SEO. Links provide anchor and context information about what a resource is about, while PageRank uses the link graph as quality evidence.
 
-`WebLinkr` uses "topical authority" as a practitioner model where authority differs by topic rather than existing as one universal domain score. Treat that as a useful model, not a disclosed Google formula.
+**Information architecture** is the conceptual organization of resources and their relationships: resource purpose, hierarchy, parent-child structure, overlap, consolidation, and distinct resource identity. Technical, content, ecommerce, and international SEO apply those concepts in different implementations.
 
-## 6. User Signals Are Feedback, Not a UX Checklist
+## Search Competition Is Relative
 
-Court evidence establishes query-document interaction systems such as Navboost and historical click-related signals. It does not justify simplistic rules such as "increase dwell time to rank."
+SEO performance is always relative to the alternatives available for a search.
 
-The practical target is **search satisfaction**: earn the click for the right query and make the result useful enough that users do not need a better result immediately afterward.
+Google ranks candidates relative to an interpreted query and disclosed systems vary information by context such as locale, device, and result type. A resource therefore does not have one fixed ranking strength independent of the search environment.
 
-## 7. Technical SEO Is Mostly an Enablement Layer
+A single sitewide authority metric cannot explain search performance. Search visibility emerges from the interaction among the query, the candidate resource, quality and authority evidence, relationships, competing candidates, and the result environment.
 
-Technical SEO determines whether search systems can reliably discover, retrieve, interpret, canonicalize, and serve a document.
+## Search Surfaces Change the Competitive System
 
-A technically perfect page can still have weak relevance or authority. Conversely, technical defects can prevent otherwise strong pages from participating correctly in ranking.
+The searchable object, eligibility conditions, ranking system, and presentation environment can change across search surfaces. Traditional web documents, local entities, products, images, videos, and AI-mediated results do not all compete through one identical system.
 
-See [Technical SEO](../technical-seo/).
+Specialized applications are covered in **[Local SEO](../local-seo/)**, **[Ecommerce SEO](../ecommerce-seo/)**, **[International SEO](../international-seo/)**, and **[AI SEO](../ai-seo/)**.
 
-## Operating Sequence
+## Measurement and Causality
 
-1. **Choose the query/topic.** Understand the demand and competing documents.
-2. **Choose the document.** Avoid unnecessary overlap with existing pages.
-3. **Establish relevance.** Make the page unambiguous about the topic and useful for the query.
-4. **Connect the graph.** Add internal links where the relationship is real and strategically useful.
-5. **Build external authority.** Earn relevant links and third-party validation.
-6. **Measure search response.** Use query/page data to identify where Google is already giving the document traction.
-7. **Iterate from evidence.** Improve the weakest constraint instead of applying generic SEO checklists.
+As an analytical principle, rankings, impressions, clicks, traffic, and conversions are observations. They show what happened without automatically identifying why it happened.
 
-## Sources
+Google's own interaction systems illustrate the problem: user behavior contains useful information, but click data is affected by position bias. A ranking change followed by a traffic change is evidence of an outcome, not proof that the last SEO change caused it.
 
-- [DOJ PXR0356 — Interview with Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl)
-- [DOJ PXR0357 — Interview with Pandu Nayak](https://www.justice.gov/atr/media/1398866/dl)
-- [Content Warehouse — AnchorsAnchor](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.AnchorsAnchor.html)
-- [Content Warehouse — CompressedQualitySignals](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompressedQualitySignals.html)
-- [r/SEO — WebLinkr on topical authority and PageRank](https://www.reddit.com/r/SEO/comments/1vbjjxv/is_it_viable_to_build_seo_authority_solely/)
-- [r/SEO — 0_2_Hero and WebLinkr on page targeting and internal authority](https://www.reddit.com/r/SEO/comments/1s2s2ce/homepage_vs_service_page_keyword_targeting_best/)
+Observation and evaluation are covered in **[SEO Analytics & Measurement](../seo-analytics/)**. Prioritization, testing, sequencing, and decision-making are covered in **[SEO Strategy](../seo-strategy/)**.
+
+## Three Cross-Disciplinary Concepts
+
+This guide uses three cross-disciplinary concepts to organize deeper Fundamentals coverage:
+
+| Concept | Fundamental question |
+| --- | --- |
+| **Relevance** | How strongly does a searchable resource match an interpreted search need? |
+| **Authority** | What link-derived or source-level evidence supports the strength of a resource or source? |
+| **Information architecture** | How should resources and entities be organized and related so their purpose, hierarchy, and connections are clear? |
+
+These are project-level abstractions derived from the broader evidence base. The discipline pages apply them to research, implementation, content, links, specialized search environments, measurement, and strategy.
+
+## Evidence
+
+This page summarizes durable conclusions from court-released Google evidence and internal technical artifacts. Detailed Google systems and named ranking mechanisms are documented in **[How Google Search Works](../how-google-search-works/)**.
+
+<details>
+<summary><strong>Primary evidence</strong></summary>
+
+- [DOJ UPX0004 — Life of a Click / The 3 Pillars of Ranking](https://www.justice.gov/atr/media/1322476/dl)
+- [DOJ PXR0356 — Interview with Google engineer Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl)
+- [DOJ PXR0357 — Interview with Google engineer Pandu Nayak](https://www.justice.gov/atr/media/1398866/dl)
+- [DOJ Plaintiffs' Proposed Findings of Fact — retrieval and ranking testimony](https://www.justice.gov/d9/2024-02/420260.pdf)
+- [Google Content Warehouse — AnchorsAnchor](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.AnchorsAnchor.html)
+- [Google Content Warehouse — CompressedQualitySignals](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompressedQualitySignals.html)
+
+</details>

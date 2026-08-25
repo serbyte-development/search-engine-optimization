@@ -205,3 +205,10 @@
 - Replaced the legal-style preponderance wording with an editorial confidence threshold.
 - Claims at approximately 85% confidence or greater should be stated directly and confidently.
 - Clarified that 85% is an editorial judgment threshold, not a mathematically precise probability.
+
+## [2026-08-25] content | Rebuilt SEO Fundamentals
+
+- Rebuilt `seo-fundamentals/README.md` from a blank slate around a cross-disciplinary SEO system rather than the previous `relevance × authority` shorthand.
+- Separated shared concepts from Google-specific mechanisms, implementation disciplines, analytics, and strategy workflow.
+- Established the provisional Level 2 Fundamentals ontology as `relevance`, `authority`, and `information-architecture`; no placeholder child folders were created.
+- Research and review agents were explicitly directed to `Content Authoring.md` and `Editorial Source Methodology.md` before working.

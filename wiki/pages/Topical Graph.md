@@ -22,7 +22,7 @@ Level 2 uses durable pipeline/serving boundaries or independently coherent cross
 Named mechanisms stay nested under their primary owner when evidence supports that assignment: `rankembed` under retrieval; `qbst`, `topicality`, `quality`, `navboost`, `rankbrain`, `deeprank`, and `twiddlers` under ranking; `pagerank` beneath ranking quality; Glue and Tangram/Tetris beneath whole-page ranking. RankEmbed is nested under retrieval because trial evidence explicitly describes RankEmbedBERT retrieving additional documents for later scoring, while other disclosed evidence also gives RankEmbed a ranking role. Cross-stage behavior is linked contextually from secondary stages rather than creating duplicate homes.
 
 ### SEO Fundamentals
-Foundational conceptual layer.
+Shared conceptual layer beneath the SEO disciplines. The current Level 2 ontology is `relevance`, `authority`, and `information-architecture`. `authority` covers link-derived/source-level authority concepts rather than Google's broader quality system. `information-architecture` covers conceptual resource organization, hierarchy, relationships, overlap, consolidation, and identity; implementation stays in the relevant discipline roots. Search intent and demand stay primarily with Keyword Research; Google ranking mechanisms stay under How Google Search Works; operating workflow stays in SEO Strategy. Child folders are created only when substantive landing pages are ready.
 
 ### Keyword Research
 Query discovery, demand, intent, prioritization, and topic selection.
