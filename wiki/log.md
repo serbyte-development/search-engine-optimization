@@ -247,3 +247,10 @@
 - Removed an unsupported non-machine-learning characterization of Glue and clarified its whole-SERP data boundary.
 - Trimmed PageRank implementation detail from SEO Authority so deeper mechanics remain available for a future `ranking/quality/pagerank/` page.
 - Marked the 2026-08-22 source policy in `source-manifest.md` as superseded by the current editorial methodology.
+
+## [2026-08-26] content | Reviewed PageRank and Twiddlers depth
+
+- Created `how-google-search-works/ranking/quality/pagerank/README.md` after evidence review confirmed enough distinct production, historical, and NearestSeeds material for a substantive Level 4 page.
+- Linked the PageRank child from the Quality parent and kept broader authority concepts in `seo-fundamentals/authority/`.
+- Rejected a standalone `ranking/twiddlers/` page after independent review found only one direct Twiddler-specific disclosure; retained its re-ranking boundary on the Ranking parent.
+- Updated the current plan, topical graph, and source manifest to reflect the decision.

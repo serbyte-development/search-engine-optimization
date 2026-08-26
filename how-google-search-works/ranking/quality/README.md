@@ -67,7 +67,7 @@ PageRank has a specific relationship to Quality in the court record. Kim describ
 
 Content Warehouse documentation independently confirms that Google maintains a production PageRank value. `GDocumentBase.PagerankNS` is documented as **PageRank-NearestSeeds**, calculated using a NearestSeeds method, and identified as the production PageRank value teams should use.
 
-PageRank therefore contributes link-graph evidence to Quality while Q* also receives other page-level and site-level quality signals. Link-derived authority concepts are covered separately in **[SEO Authority](../../../seo-fundamentals/authority/)**.
+PageRank therefore contributes link-graph evidence to Quality while Q* also receives other page-level and site-level quality signals. **[Google PageRank](./pagerank/)** covers the production NearestSeeds evidence and the boundary with the original published algorithm. Link-derived authority concepts are covered separately in **[SEO Authority](../../../seo-fundamentals/authority/)**.
 
 ## Quality Is a Composite System
 

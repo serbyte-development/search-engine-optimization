@@ -50,16 +50,15 @@ The first evidence-supported `how-google-search-works/` Level 3 batch is also su
 - `retrieval/rankembed/`
 - `whole-page-ranking/glue/`
 
-These pages deepen already-established mechanism boundaries rather than adding new Level 2 categories. `ranking/quality/pagerank/` is an evidence-supported future Level 4 candidate. `ranking/twiddlers/` remains a Level 3 candidate pending a dedicated evidence review.
+These pages deepen already-established mechanism boundaries rather than adding new Level 2 categories. `ranking/quality/pagerank/` is now substantive. A dedicated `ranking/twiddlers/` page was rejected after review because the public evidence directly establishes only its re-ranking role; Twiddlers remains represented on the Ranking parent.
 
 ## Next steps
 
-1. Review `ranking/quality/pagerank/` and `ranking/twiddlers/` individually before deciding whether each deserves the next deeper page.
-2. Research the remaining root graphs from a blank slate and create child folders only after their entities and boundaries are supported well enough to avoid premature scaffolding.
-3. Research each substantive page using the [Editorial Source Methodology](./editorial-source-methodology.md) and write it using [Content Authoring](./content-authoring.md).
-4. Add contextual cross-links only where related concepts genuinely help the reader.
-5. Define the indexing/ranking baseline before publishing.
-6. Publish once the first meaningful content cluster is coherent enough to observe.
+1. Research the remaining root graphs from a blank slate and create child folders only after their entities and boundaries are supported well enough to avoid premature scaffolding.
+2. Research each substantive page using the [Editorial Source Methodology](./editorial-source-methodology.md) and write it using [Content Authoring](./content-authoring.md).
+3. Add contextual cross-links only where related concepts genuinely help the reader.
+4. Define the indexing/ranking baseline before publishing.
+5. Publish once the first meaningful content cluster is coherent enough to observe.
 
 ## How Google Search Works Level 2 boundaries
 

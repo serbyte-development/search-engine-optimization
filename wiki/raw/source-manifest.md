@@ -146,3 +146,8 @@ Interpretation boundary: resource identity, hierarchy, consolidation, and semant
 - **Glue** — Nayak testimony, DOJ findings/remedies opinion, and PXR0356: broader SERP interaction data related to Navboost, input to Tangram, and disclosed participation in AI Overview triggering.
 
 Interpretation boundary: these pages document named Google mechanisms only where evidence is strong enough for standalone treatment. Exact weights, thresholds, formulas, and undisclosed routing remain omitted.
+
+## 2026-08-26 PageRank and Twiddlers depth review
+
+- **PageRank** — PXR0356 and PXR0357 establish current PageRank use and its role as an input to Quality; Content Warehouse `GDocumentBase.PagerankNS` identifies PageRank-NearestSeeds as the production PageRank value; Brin/Page research provides the historical algorithm; Google patent US9165040B1 documents a compatible seed-distance mechanism without proving exact production equivalence.
+- **Twiddlers** — PXR0357 directly establishes only that Twiddlers re-rank an already selected result set. PXR0356 and DOJ findings support surrounding ranking and whole-page boundaries but do not disclose Twiddler-specific mechanics. Decision: retain Twiddlers on the Ranking parent rather than create a standalone page.
