@@ -27,11 +27,11 @@ flowchart LR
 
 Google's search index contains an enormous corpus. Retrieval reduces that corpus to candidate documents that later scoring systems can evaluate.
 
-Court-released evidence describes indexed document data as separate from query-time processing and shows that learned systems can operate across retrieval and ranking. Pandu Nayak described **RankEmbed** as a dual-encoder model that embeds queries and documents into a shared space and can be used for both tasks.
+Court-released evidence describes indexed document data as separate from query-time processing and shows that learned systems can operate across retrieval and ranking. Pandu Nayak described **[RankEmbed](./rankembed/)** as a dual-encoder model that embeds queries and documents into a shared space and can be used for both tasks.
 
 ## Retrieval Mechanisms
 
-Court evidence supports an inverted organic-search index and **RankEmbed**, a learned model that places queries and documents in a shared embedding space for retrieval and ranking. Pandu Nayak described RankEmbed as extremely fast and high quality on common queries while noting weaker performance on tail queries. For this repository, RankEmbed is nested beneath `retrieval/` because trial evidence describes RankEmbedBERT retrieving additional documents for later scoring; ranking references its scoring role contextually.
+Court evidence supports an inverted organic-search index and **[RankEmbed](./rankembed/)**, a learned model that places queries and documents in a shared embedding space for retrieval and ranking. Pandu Nayak described RankEmbed as extremely fast and high quality on common queries while noting weaker performance on tail queries. For this repository, RankEmbed is nested beneath `retrieval/` because trial evidence describes RankEmbedBERT retrieving additional documents for later scoring; ranking references its scoring role contextually.
 
 ## Retrieval and Ranking
 

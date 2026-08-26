@@ -29,7 +29,7 @@ The disclosed evidence supports a stage boundary without revealing a complete ex
 
 ## Glue
 
-**Glue** is a query-log interaction system related to Navboost that records user activity across non-web SERP elements. Nayak testified that Glue is one signal used by Tangram alongside other inputs; DOJ evidence also describes Glue data as affecting Tangram's output.
+**[Glue](./glue/)** is a query-log interaction system related to Navboost that records user activity across non-web SERP elements. Nayak testified that Glue is one signal used by Tangram alongside other inputs; DOJ evidence also describes Glue data as affecting Tangram's output.
 
 ```mermaid
 flowchart LR

@@ -30,11 +30,11 @@ Google engineer Hyung-Jin Kim identified three high-level buckets that compose t
 
 | Bucket | What it represents |
 | --- | --- |
-| **Topicality / ABC** | Query-dependent relevance built around Anchors, Body, and Clicks. |
-| **Navboost** | Query-document interaction information derived from user activity. |
-| **Quality** | Largely query-independent page/site quality, including Q* and inputs such as PageRank. |
+| **[Topicality / ABC](./topicality/)** | Query-dependent relevance built around Anchors, Body, and Clicks. |
+| **[Navboost](./navboost/)** | Query-document interaction information derived from user activity. |
+| **[Quality](./quality/)** | Largely query-independent page/site quality, including Q* and inputs such as PageRank. |
 
-These buckets summarize the scoring structure described by Kim. Topicality/T*, Quality/Q*, Navboost, and Twiddlers belong beneath `ranking/`; PageRank belongs beneath the quality branch. Learned models can also generate signals that feed the broader ranking system.
+These buckets summarize the scoring structure described by Kim. **[Topicality/T*](./topicality/)**, **[Quality/Q*](./quality/)**, **[Navboost](./navboost/)**, and Twiddlers belong beneath `ranking/`; PageRank belongs beneath the quality branch. Learned models can also generate signals that feed the broader ranking system.
 
 ## Raw Signals and Final IR
 
@@ -48,7 +48,7 @@ The interview notes describe top-level signals as a linear combination of the lo
 
 Google combines engineered ranking signals with machine-learned systems. Nayak described Google's traditional approach as being in the style of Okapi BM25, followed by greater reliance on RankEmbed, RankBrain, and DeepRank to generate signals.
 
-He also reported that combining traditional signals with signals predicted by learned models produced better outcomes. Kim separately described almost every signal aside from RankBrain and DeepRank as hand-crafted and therefore analyzable and adjustable by engineers. In this ontology, RankBrain and DeepRank belong beneath Ranking; RankEmbed is nested beneath **[Retrieval](../retrieval/)** because disclosed evidence gives it both retrieval and ranking roles.
+He also reported that combining traditional signals with signals predicted by learned models produced better outcomes. Kim separately described almost every signal aside from RankBrain and DeepRank as hand-crafted and therefore analyzable and adjustable by engineers. In this ontology, RankBrain and DeepRank belong beneath Ranking; **[RankEmbed](../retrieval/rankembed/)** is nested beneath Retrieval because disclosed evidence gives it both retrieval and ranking roles.
 
 ## Ranking Continues After the Score
 

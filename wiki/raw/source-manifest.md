@@ -10,9 +10,11 @@
 
 Known conflicts: none. Keyword Planner estimates are directional and may contain seasonal spikes.
 
-## 2026-08-22 editorial source policy
+## 2026-08-22 editorial source policy (superseded)
 
-Approved evidence sources for substantive public SEO content:
+Historical source policy retained for project history. It was superseded on 2026-08-25 by `wiki/pages/editorial-source-methodology.md`, which defines the current broader evidence methodology.
+
+At the time, approved evidence sources were:
 
 - Google DOJ trial exhibits, testimony, depositions, engineer interviews, and related court-released materials.
 - Google Content Warehouse leak/source material.
@@ -113,3 +115,34 @@ Interpretation boundary: evidence supports Tangram/Tetris as a distinct page-lev
 - **Content Warehouse `AnchorsAnchor`** — anchor words, surrounding context, source information, locality, and ranking-related metadata corroborate links as relevance/context evidence.
 
 Interpretation boundary: relevance is treated as a query-resource relationship, not a universal page score. Literal terms remain important; learned representations and query transformation make keyword-only models incomplete. Raw CTR, keyword density, LSI-keyword formulas, topical-completeness claims, and rigid search-intent taxonomies are not presented as Google relevance mechanisms.
+
+## 2026-08-26 SEO Authority landing page
+
+- **DOJ PXR0356** — Q* is largely site-related; PageRank is tied to known-good-source distance and feeds Quality.
+- **DOJ PXR0357** — PageRank remains an input to page-quality signals.
+- **Content Warehouse `GDocumentBase.PagerankNS`** — production PageRank-NearestSeeds value.
+- **Content Warehouse `CompressedQualitySignals`** — `siteAuthority`, Qstar-related page/site fields, and broader quality signals.
+- **Content Warehouse `AnchorsAnchor`** — anchor context, source-quality data, and PageRank-related weighting.
+- **Brin & Page PageRank research** — historical corroboration that PageRank is weighted link-graph authority evidence; not treated as the current production formula.
+
+Interpretation boundary: authority is link-derived and source-level evidence of strength, distinct from Google's complete Quality/Q* system and from third-party authority metrics.
+
+## 2026-08-26 SEO Information Architecture landing page
+
+- **Google Search Central link guidance** — internal links support discovery, contextual interpretation, and site understanding.
+- **Google ecommerce site-structure guidance** — link relationships are used to infer site structure and relative importance; URL structure alone does not define Google's site model.
+- **Google canonicalization and breadcrumb documentation** — duplicate clustering/canonical representation and explicit hierarchical paths.
+- **Content Warehouse `AnchorsAnchor` / `CompositeDoc`** — internal anchor, duplicate, variant, and document-relationship structures.
+- **Brin & Page link-graph research** — foundational evidence that resource relationships are computationally meaningful.
+
+Interpretation boundary: resource identity, hierarchy, consolidation, and semantic graph design are project synthesis grounded in documented search behavior. They are not presented as one disclosed Google ranking score.
+
+## 2026-08-26 How Google Search Works Level 3 mechanism batch
+
+- **Topicality/T*** — PXR0356, UPX0004, and `AnchorsAnchor`: query-dependent topicality with Anchors, Body, and Clicks as fundamental inputs.
+- **Navboost** — PXR0356, PXR0357, DOJ findings/opinion, and Content Warehouse Navboost structures: historical query-document interaction aggregation, segmentation, and ranking role.
+- **Quality/Q*** — PXR0356, PXR0357, `CompressedQualitySignals`, `QualityNsrPQData`, and `GDocumentBase`: largely query-independent quality, mixed page/site scope, and PageRank as one input.
+- **RankEmbed** — PXR0357, DOJ proposed findings/remedies findings, and UPXD105: dual-encoder query-document representation used in retrieval and ranking, with RankEmbedBERT explicitly retrieving additional candidates.
+- **Glue** — Nayak testimony, DOJ findings/remedies opinion, and PXR0356: broader SERP interaction data related to Navboost, input to Tangram, and disclosed participation in AI Overview triggering.
+
+Interpretation boundary: these pages document named Google mechanisms only where evidence is strong enough for standalone treatment. Exact weights, thresholds, formulas, and undisclosed routing remain omitted.

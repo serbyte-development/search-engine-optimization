@@ -226,3 +226,24 @@
 - Reworked `seo-fundamentals/relevance/README.md` around the cross-disciplinary search-resource relationship rather than Google production mechanisms.
 - Added explicit relevance dimensions and ownership boundaries for Keyword Research, On-Page SEO, SEO Content, Technical SEO, and How Google Search Works.
 - Collapsed dedicated ABC, interaction, RankEmbed, and retrieval-pipeline treatment into supporting evidence and contextual links to the Google Search pages.
+
+## [2026-08-26] content | Completed SEO Fundamentals Level 2 cluster
+
+- Created `seo-fundamentals/authority/README.md` around link-derived and source-level authority evidence, PageRank, source scope, and the boundary with broader Google quality systems.
+- Created `seo-fundamentals/information-architecture/README.md` around resource identity, hierarchy, overlap, consolidation, internal relationships, and semantic architecture.
+- Linked both pages from the Fundamentals parent; no Fundamentals child pages are currently justified.
+- Research agents were explicitly directed to `content-authoring.md` and `editorial-source-methodology.md` before working.
+
+## [2026-08-26] content | Added first Google Search Level 3 mechanism batch
+
+- Created `ranking/topicality/`, `ranking/navboost/`, `ranking/quality/`, `retrieval/rankembed/`, and `whole-page-ranking/glue/` as substantive mechanism landing pages.
+- Preserved one primary ontology home for cross-stage systems and linked the new pages from their Level 2 parents.
+- Rejected duplicate Tangram/Tetris treatment for now; `ranking/quality/pagerank/` is a future Level 4 candidate and `ranking/twiddlers/` remains pending dedicated review.
+- Updated `current-plan.md`, `topical-graph.md`, and `source-manifest.md` to reflect the new substantive graph.
+
+## [2026-08-26] review | Tightened new mechanism evidence boundaries
+
+- Corrected RankEmbedBERT as a later RankEmbed iteration and separated RankEmbed's tail weakness from RankEmbedBERT's disclosed long-tail improvement.
+- Removed an unsupported non-machine-learning characterization of Glue and clarified its whole-SERP data boundary.
+- Trimmed PageRank implementation detail from SEO Authority so deeper mechanics remain available for a future `ranking/quality/pagerank/` page.
+- Marked the 2026-08-22 source policy in `source-manifest.md` as superseded by the current editorial methodology.

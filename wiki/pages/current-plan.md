@@ -1,6 +1,6 @@
 # Current Plan
 
-Verified 2026-08-24.
+Verified 2026-08-26.
 
 ## Locked initial root ontology
 
@@ -40,17 +40,26 @@ All seven are written. Future folders should be created only as substantive land
 
 `relevance`, `authority`, `information-architecture`
 
-`relevance/` is now substantive. `authority/` and `information-architecture/` do not exist yet; create each only when its substantive landing page is ready. `authority/` must distinguish link-derived/source-level authority from Google's broader quality systems. `information-architecture/` owns the conceptual organization and identity of resources, while discipline-specific technical, ecommerce, international, and content implementations stay in their respective roots. Search intent, demand, eligibility, competition, search surfaces, measurement, and operating workflow remain on the parent or in their owning discipline roots rather than becoming duplicate Fundamentals branches.
+All three Fundamentals Level 2 pages are now substantive: `relevance/`, `authority/`, and `information-architecture/`. `authority/` distinguishes link-derived/source-level authority from Google's broader quality systems. `information-architecture/` owns the conceptual organization and identity of resources, while discipline-specific technical, ecommerce, international, and content implementations stay in their respective roots. No Fundamentals child pages are currently justified.
+
+The first evidence-supported `how-google-search-works/` Level 3 batch is also substantive:
+
+- `ranking/topicality/`
+- `ranking/navboost/`
+- `ranking/quality/`
+- `retrieval/rankembed/`
+- `whole-page-ranking/glue/`
+
+These pages deepen already-established mechanism boundaries rather than adding new Level 2 categories. `ranking/quality/pagerank/` is an evidence-supported future Level 4 candidate. `ranking/twiddlers/` remains a Level 3 candidate pending a dedicated evidence review.
 
 ## Next steps
 
-1. Write `authority/` and `information-architecture/` after individual evidence review confirms each boundary. `relevance/` is complete and currently requires no child pages.
-2. Review the completed `how-google-search-works/` Level 2 cluster as a whole and derive Level 3 topics only where evidence supports deeper standalone pages.
-3. Research the remaining root graphs from a blank slate and create child folders only after their entities and boundaries are supported well enough to avoid premature scaffolding.
-4. Research each substantive page using the [Editorial Source Methodology](./editorial-source-methodology.md) and write it using [Content Authoring](./content-authoring.md).
-5. Add contextual cross-links only where related concepts genuinely help the reader.
-6. Define the indexing/ranking baseline before publishing.
-7. Publish once the first meaningful content cluster is coherent enough to observe.
+1. Review `ranking/quality/pagerank/` and `ranking/twiddlers/` individually before deciding whether each deserves the next deeper page.
+2. Research the remaining root graphs from a blank slate and create child folders only after their entities and boundaries are supported well enough to avoid premature scaffolding.
+3. Research each substantive page using the [Editorial Source Methodology](./editorial-source-methodology.md) and write it using [Content Authoring](./content-authoring.md).
+4. Add contextual cross-links only where related concepts genuinely help the reader.
+5. Define the indexing/ranking baseline before publishing.
+6. Publish once the first meaningful content cluster is coherent enough to observe.
 
 ## How Google Search Works Level 2 boundaries
 

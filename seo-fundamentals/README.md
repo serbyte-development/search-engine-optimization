@@ -111,8 +111,8 @@ This guide uses three cross-disciplinary concepts to organize deeper Fundamental
 | Concept | Fundamental question |
 | --- | --- |
 | **[Relevance](./relevance/)** | How strongly does a searchable resource match an interpreted search need? |
-| **Authority** | What link-derived or source-level evidence supports the strength of a resource or source? |
-| **Information architecture** | How should resources and entities be organized and related so their purpose, hierarchy, and connections are clear? |
+| **[Authority](./authority/)** | What link-derived or source-level evidence supports the strength of a resource or source? |
+| **[Information architecture](./information-architecture/)** | How should resources and entities be organized and related so their purpose, hierarchy, and connections are clear? |
 
 These are project-level abstractions derived from the broader evidence base. The discipline pages apply them to research, implementation, content, links, specialized search environments, measurement, and strategy.
 

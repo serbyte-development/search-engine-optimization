@@ -1,12 +1,12 @@
 # Topical Graph
 
-Verified 2026-08-24.
+Verified 2026-08-26.
 
 ## Purpose
 
 The public repository is modeled as an SEO site: root folders are primary navigation/topic hubs, second-level folders are subtopic landing pages, and each folder has a `README.md` so GitHub renders content directly on the directory URL.
 
-The locked initial ontology contains 13 root authority hubs. The current Level 2 ontology for `how-google-search-works/` has seven durable children. Six are pipeline or serving boundaries: `crawling/`, `indexing/`, `query-understanding/`, `retrieval/`, `ranking/`, and `whole-page-ranking/`. `knowledge-graph/` is the one cross-cutting Level 2 system because it spans query interpretation and Search features while remaining independently coherent. All seven Level 2 pages are substantive. No placeholder child scaffold exists.
+The locked initial ontology contains 13 root authority hubs. The current Level 2 ontology for `how-google-search-works/` has seven durable children. Six are pipeline or serving boundaries: `crawling/`, `indexing/`, `query-understanding/`, `retrieval/`, `ranking/`, and `whole-page-ranking/`. `knowledge-graph/` is the one cross-cutting Level 2 system because it spans query interpretation and Search features while remaining independently coherent. All seven Level 2 pages are substantive. The first deeper mechanism pages now exist for Topicality, Navboost, Quality, RankEmbed, and Glue.
 
 ## Root graph
 
@@ -19,10 +19,10 @@ Current Level 2 ontology:
 
 Level 2 uses durable pipeline/serving boundaries or independently coherent cross-stage Google systems. URL discovery stays inside `crawling`; post-fetch processing and canonical/index construction stay inside `indexing`; web-result re-ranking stays inside `ranking`. `whole-page-ranking` owns Tangram's page-level ranking and organization across web results and other Search features, while feature-specific generation/ranking remains with the relevant Search system. Remedies evidence ties Tangram/Glue to AI Overview triggering; broader AI-mediated retrieval, generation, ranking, and optimization remain under `ai-seo/`. This repository models `knowledge-graph` outside the serial pipeline because disclosed behavior spans traditional search and visible Search features.
 
-Named mechanisms stay nested under their primary owner when evidence supports that assignment: `rankembed` under retrieval; `qbst`, `topicality`, `quality`, `navboost`, `rankbrain`, `deeprank`, and `twiddlers` under ranking; `pagerank` beneath ranking quality; Glue and Tangram/Tetris beneath whole-page ranking. RankEmbed is nested under retrieval because trial evidence explicitly describes RankEmbedBERT retrieving additional documents for later scoring, while other disclosed evidence also gives RankEmbed a ranking role. Cross-stage behavior is linked contextually from secondary stages rather than creating duplicate homes.
+Named mechanisms stay nested under their primary owner when evidence supports that assignment. Current substantive deeper pages are `retrieval/rankembed/`, `ranking/topicality/`, `ranking/navboost/`, `ranking/quality/`, and `whole-page-ranking/glue/`. QBST, RankBrain, DeepRank, and Twiddlers remain beneath Ranking conceptually without standalone pages. PageRank belongs beneath Ranking Quality and is a future Level 4 candidate. Tangram/Tetris remains represented by the Whole-Page Ranking parent because a dedicated child would currently duplicate that landing page. Cross-stage behavior is linked contextually from secondary stages rather than creating duplicate homes.
 
 ### SEO Fundamentals
-Shared conceptual layer beneath the SEO disciplines. The current Level 2 ontology is `relevance`, `authority`, and `information-architecture`. `relevance/` is substantive and currently has no justified children. `authority` covers link-derived/source-level authority concepts rather than Google's broader quality system. `information-architecture` covers conceptual resource organization, hierarchy, relationships, overlap, consolidation, and identity; implementation stays in the relevant discipline roots. Search intent and demand stay primarily with Keyword Research; Google ranking mechanisms stay under How Google Search Works; operating workflow stays in SEO Strategy. Child folders are created only when substantive landing pages are ready.
+Shared conceptual layer beneath the SEO disciplines. The current Level 2 ontology is `relevance`, `authority`, and `information-architecture`; all three pages are substantive and currently have no justified children. `authority` covers link-derived/source-level authority concepts rather than Google's broader quality system. `information-architecture` covers conceptual resource organization, hierarchy, relationships, overlap, consolidation, and identity; implementation stays in the relevant discipline roots. Search intent and demand stay primarily with Keyword Research; Google ranking mechanisms stay under How Google Search Works; operating workflow stays in SEO Strategy.
 
 ### Keyword Research
 Query discovery, demand, intent, prioritization, and topic selection.
