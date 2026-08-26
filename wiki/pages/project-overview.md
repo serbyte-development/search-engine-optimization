@@ -18,5 +18,5 @@ The 13 first-level authority hubs are now the locked initial root ontology. Chil
 
 ## Related
 
-- [GitHub SEO Hypothesis](./GitHub%20SEO%20Hypothesis.md)
-- [Current Plan](./Current%20Plan.md)
+- [GitHub SEO Hypothesis](./github-seo-hypothesis.md)
+- [Current Plan](./current-plan.md)

@@ -76,6 +76,6 @@ Future child research may add, merge, split, move, or reject candidate topics fr
 
 ## Related
 
-- [Research Findings](./Research%20Findings.md)
-- [Current Plan](./Current%20Plan.md)
-- [GitHub SEO Hypothesis](./GitHub%20SEO%20Hypothesis.md)
+- [Research Findings](./research-findings.md)
+- [Current Plan](./current-plan.md)
+- [GitHub SEO Hypothesis](./github-seo-hypothesis.md)

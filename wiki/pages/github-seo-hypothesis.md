@@ -22,5 +22,5 @@ Evidence that directory and file URLs independently index and capture meaningful
 
 ## Related
 
-- [Research Findings](./Research%20Findings.md)
-- [Current Plan](./Current%20Plan.md)
+- [Research Findings](./research-findings.md)
+- [Current Plan](./current-plan.md)

@@ -34,7 +34,7 @@ The current Level 2 ontology for `how-google-search-works/` has seven topics:
 
 The first six are pipeline or serving boundaries. `knowledge-graph` is intentionally different: an independently coherent cross-stage Google system used across query interpretation and Search features.
 
-All seven are written. Future folders should be created only as substantive landing-page `README.md` content is written. See [Topical Graph](./Topical%20Graph.md).
+All seven are written. Future folders should be created only as substantive landing-page `README.md` content is written. See [Topical Graph](./topical-graph.md).
 
 `seo-fundamentals/` has now been rebuilt as the shared conceptual layer beneath the discipline roots. Its current Level 2 ontology has three topics:
 
@@ -47,7 +47,7 @@ All seven are written. Future folders should be created only as substantive land
 1. Write `authority/` and `information-architecture/` after individual evidence review confirms each boundary. `relevance/` is complete and currently requires no child pages.
 2. Review the completed `how-google-search-works/` Level 2 cluster as a whole and derive Level 3 topics only where evidence supports deeper standalone pages.
 3. Research the remaining root graphs from a blank slate and create child folders only after their entities and boundaries are supported well enough to avoid premature scaffolding.
-4. Research each substantive page using the [Editorial Source Methodology](./Editorial%20Source%20Methodology.md).
+4. Research each substantive page using the [Editorial Source Methodology](./editorial-source-methodology.md) and write it using [Content Authoring](./content-authoring.md).
 5. Add contextual cross-links only where related concepts genuinely help the reader.
 6. Define the indexing/ranking baseline before publishing.
 7. Publish once the first meaningful content cluster is coherent enough to observe.
@@ -76,7 +76,8 @@ Named mechanisms get one primary ontology home once evidence supports the assign
 
 ## Related
 
-- [Topical Graph](./Topical%20Graph.md)
-- [Project Overview](./Project%20Overview.md)
-- [Research Findings](./Research%20Findings.md)
-- [Editorial Source Methodology](./Editorial%20Source%20Methodology.md)
+- [Topical Graph](./topical-graph.md)
+- [Project Overview](./project-overview.md)
+- [Research Findings](./research-findings.md)
+- [Editorial Source Methodology](./editorial-source-methodology.md)
+- [Content Authoring](./content-authoring.md)

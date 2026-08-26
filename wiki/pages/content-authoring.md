@@ -1,6 +1,6 @@
 # Content Authoring
 
-Before researching or drafting substantive public content, follow the [Editorial Source Methodology](./Editorial%20Source%20Methodology.md). It defines the preferred research sources, corroboration rules, and evidence boundaries for SEO claims.
+Before researching or drafting substantive public content, follow the [Editorial Source Methodology](./editorial-source-methodology.md). It defines the preferred research sources, corroboration rules, and evidence boundaries for SEO claims.
 
 ## README files are landing pages
 

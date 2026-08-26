@@ -66,7 +66,7 @@ Before writing substantive content for a topic:
 
 ## Related
 
-- [Content Authoring](./Content%20Authoring.md)
-- [GitHub SEO Hypothesis](./GitHub%20SEO%20Hypothesis.md)
-- [Topical Graph](./Topical%20Graph.md)
-- [Current Plan](./Current%20Plan.md)
+- [Content Authoring](./content-authoring.md)
+- [GitHub SEO Hypothesis](./github-seo-hypothesis.md)
+- [Topical Graph](./topical-graph.md)
+- [Current Plan](./current-plan.md)

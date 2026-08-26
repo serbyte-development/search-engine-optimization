@@ -7,7 +7,7 @@ The vault lives at `/Users/austinserb/Desktop/agent-workspace/projects/seo/wiki`
 ## Purpose
 
 - Document the SEO repository experiment: building a complete SEO topical graph using GitHub folders, directory READMEs, files, and contextual links as a website-like information architecture.
-- Start with [Project Overview](./pages/Project%20Overview.md) for a brief orientation to what the project is, who it serves, why it exists, and project-wide principles.
+- Start with [Project Overview](./pages/project-overview.md) for a brief orientation to what the project is, who it serves, why it exists, and project-wide principles.
 - Preserve the SEO architecture hypothesis, research findings, current topical model, and experiment plan across sessions.
 - Keep maintained synthesis in the wiki so future agents do not have to rediscover the project from scratch.
 
@@ -23,7 +23,7 @@ The vault lives at `/Users/austinserb/Desktop/agent-workspace/projects/seo/wiki`
 
 - Keep pages extremely concise. Each page should answer one distinct question or describe one cohesive subject.
 - Minimize overlap between pages. Give facts one natural home and link to that page rather than repeating them.
-- Read [Project Overview](./pages/Project%20Overview.md) first for orientation, then use `index.md` to find only the pages relevant to the current question or task.
+- Read [Project Overview](./pages/project-overview.md) first for orientation, then use `index.md` to find only the pages relevant to the current question or task.
 - Use current repository content for implementation truth and recorded research sources for external findings.
 - Cite repository-relative paths for implementation facts.
 - If evidence conflicts, preserve the current fact in the wiki and record the conflict with the supporting source.
@@ -44,11 +44,13 @@ The vault lives at `/Users/austinserb/Desktop/agent-workspace/projects/seo/wiki`
 
 ## Query Workflow
 
-1. Read [Project Overview](./pages/Project%20Overview.md) for brief project orientation.
-2. Read `index.md` to locate the relevant knowledge modules.
-3. Open only the one to three pages needed for the current question or task.
-4. Answer from the wiki when it is current enough.
-5. Verify drift-prone claims against the repository or relevant service before presenting them as current.
+1. Read [Project Overview](./pages/project-overview.md) for brief project orientation.
+2. Read [GitHub SEO Hypothesis](./pages/github-seo-hypothesis.md) for the experiment being tested.
+3. Read [Current Plan](./pages/current-plan.md) for current implementation state and next work.
+4. Read `index.md` to locate the relevant knowledge modules.
+5. Open only the one to three pages needed for the current question or task.
+6. Answer from the wiki when it is current enough.
+7. Verify drift-prone claims against the repository or relevant service before presenting them as current.
 
 ## Lint Workflow
 
