@@ -1,6 +1,6 @@
 # Current Plan
 
-Verified 2026-08-26.
+Verified 2026-08-29.
 
 ## Locked initial root ontology
 
@@ -50,7 +50,7 @@ The first evidence-supported `how-google-search-works/` Level 3 batch is also su
 - `retrieval/rankembed/`
 - `whole-page-ranking/glue/`
 
-These pages deepen already-established mechanism boundaries rather than adding new Level 2 categories. `ranking/quality/pagerank/` is now substantive. A dedicated `ranking/twiddlers/` page was rejected after review because the public evidence directly establishes only its re-ranking role; Twiddlers remains represented on the Ranking parent.
+These pages deepen already-established mechanism boundaries rather than adding new Level 2 categories. `ranking/quality/pagerank/` and `ranking/twiddlers/` are now substantive. The earlier Twiddlers rejection was reversed after additional evidence surfaced: PXR0357 independently establishes its re-ranking role, while Google's 2018 internal Twiddler guide documents boost mechanics, predoc/lazy execution, a framework supporting hundreds of Twiddlers, and more than 65 active in WebMixer at that time. Current Twiddler counts remain undisclosed.
 
 ## Next steps
 

@@ -151,3 +151,12 @@ Interpretation boundary: these pages document named Google mechanisms only where
 
 - **PageRank** — PXR0356 and PXR0357 establish current PageRank use and its role as an input to Quality; Content Warehouse `GDocumentBase.PagerankNS` identifies PageRank-NearestSeeds as the production PageRank value; Brin/Page research provides the historical algorithm; Google patent US9165040B1 documents a compatible seed-distance mechanism without proving exact production equivalence.
 - **Twiddlers** — PXR0357 directly establishes only that Twiddlers re-rank an already selected result set. PXR0356 and DOJ findings support surrounding ranking and whole-page boundaries but do not disclose Twiddler-specific mechanics. Decision: retain Twiddlers on the Ranking parent rather than create a standalone page.
+
+## 2026-08-29 Twiddlers standalone page review
+
+- **DOJ PXR0357 — 2025 Pandu Nayak interview** — independently establishes Twiddlers as re-ranking a set of already selected results, supporting their current architectural role without relying on leaked documentation.
+- **Google Superroot Twiddler Quick Start Guide, updated 2018-01-26** — leaked internal documentation defines the Twiddler framework, predoc and lazy Twiddlers, `Boost` and `BoostAboveResult`, and the framework's isolation/reconciliation model. It states that the framework supported hundreds of Twiddlers and that more than 65 were active in production in WebMixer alone at that time.
+- **Personalized User Model v. Google 2014 trial record** — Google document PTX-44, titled `Twiddler Catalog`, was admitted into evidence, independently corroborating historical use of multiple named Twiddlers.
+- **Google Content Warehouse API reference** — contains internal references to Twiddler implementations and Twiddler code paths, providing additional structural corroboration. Content Warehouse establishes internal fields/components but does not by itself prove current activation.
+
+Interpretation boundary: the evidence now supports a substantive `ranking/twiddlers/` page. Twiddlers are modeled as smaller specialized ranking components that operate on already selected results and can apply a boost to a document. Historical evidence directly supports many different Twiddlers; the repository does not assert a current active count. This supersedes the 2026-08-26 decision to keep Twiddlers only on the Ranking parent.

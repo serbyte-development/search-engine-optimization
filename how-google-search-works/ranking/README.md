@@ -22,7 +22,7 @@ flowchart LR
 | **Top-level signals** | Aggregates of lower-level signals used by the ranking system. |
 | **Final IR** | Combined score across top-level signals shown in Google's internal debugger. |
 | **Initial order** | Candidate documents are ordered from their combined scores. |
-| **Re-ranking** | Systems such as Twiddlers can adjust already selected results. |
+| **Re-ranking** | **[Twiddlers](./twiddlers/)** can apply boosts to already selected results. |
 
 ## High-Level Ranking Buckets
 
@@ -34,7 +34,7 @@ Google engineer Hyung-Jin Kim identified three high-level buckets that compose t
 | **[Navboost](./navboost/)** | Query-document interaction information derived from user activity. |
 | **[Quality](./quality/)** | Largely query-independent page/site quality, including Q* and inputs such as PageRank. |
 
-These buckets summarize the scoring structure described by Kim. **[Topicality/T*](./topicality/)**, **[Quality/Q*](./quality/)**, **[Navboost](./navboost/)**, and Twiddlers belong beneath `ranking/`; PageRank belongs beneath the quality branch. Learned models can also generate signals that feed the broader ranking system.
+These buckets summarize the scoring structure described by Kim. **[Topicality/T*](./topicality/)**, **[Quality/Q*](./quality/)**, **[Navboost](./navboost/)**, and **[Twiddlers](./twiddlers/)** belong beneath `ranking/`; PageRank belongs beneath the quality branch. Learned models can also generate signals that feed the broader ranking system.
 
 ## Raw Signals and Final IR
 
@@ -52,7 +52,7 @@ He also reported that combining traditional signals with signals predicted by le
 
 ## Ranking Continues After the Score
 
-Final IR can be followed by additional re-ranking before the visible result order. **Twiddlers** can re-rank an already selected result set, and separate whole-page systems decide how web results interact with other search features.
+Final IR can be followed by additional re-ranking before the visible result order. **[Twiddlers](./twiddlers/)** are smaller, specialized ranking components that operate on already selected results and can apply boosts that change document scores and positions. Google's internal documentation describes a framework built for many different Twiddlers rather than one monolithic re-ranking algorithm.
 
 The disclosed architecture separates three downstream mechanisms:
 

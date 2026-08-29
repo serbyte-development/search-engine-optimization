@@ -43,7 +43,7 @@ Named Google systems map to the stage that primarily performs their documented m
 | **Quality / Q\*** | Ranking | Quality scoring layer that includes PageRank as an input. |
 | **Navboost** | Ranking | Query-document interaction information used in web ranking. |
 | **RankBrain / DeepRank** | Ranking | Learned ranking systems and signals with query-side behavior relevant to Query Understanding. |
-| **Twiddlers** | Ranking | Re-ranking of an already selected web-result set. |
+| **[Twiddlers](./ranking/twiddlers/)** | Ranking | Specialized components that re-rank already selected results by applying boosts and other ranking recommendations. |
 | **Glue and Tangram/Tetris** | Whole-page ranking | Composition and ranking across web results and other Search features. |
 
 ## What This Means for SEO

@@ -254,3 +254,11 @@
 - Linked the PageRank child from the Quality parent and kept broader authority concepts in `seo-fundamentals/authority/`.
 - Rejected a standalone `ranking/twiddlers/` page after independent review found only one direct Twiddler-specific disclosure; retained its re-ranking boundary on the Ranking parent.
 - Updated the current plan, topical graph, and source manifest to reflect the decision.
+
+## [2026-08-29] content | Promoted Twiddlers to standalone ranking page
+
+- Reversed the earlier `ranking/twiddlers/` rejection after additional evidence review found enough distinct mechanism detail for substantive treatment.
+- Created `how-google-search-works/ranking/twiddlers/README.md` around Twiddlers as smaller specialized ranking components that operate on already selected results and can apply boosts to documents.
+- Documented the 2018 internal guide's historical evidence that the framework supported hundreds of Twiddlers, with more than 65 active in WebMixer alone at that time, while avoiding a claim about the current active count.
+- Grounded current architectural use independently in the 2025 Pandu Nayak DOJ exhibit and used the 2014 Twiddler Catalog court record plus Content Warehouse references as corroboration.
+- Linked Twiddlers from the Ranking and How Google Search Works landing pages and reconciled `current-plan.md`, `topical-graph.md`, and `source-manifest.md`.
