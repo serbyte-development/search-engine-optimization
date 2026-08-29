@@ -1,3 +1,26 @@
+---
+summary: "Canonical public SEO ontology: root authority hubs, current Google Search and Fundamentals hierarchy, and ownership boundaries."
+paths:
+  - README.md
+  - how-google-search-works/
+  - seo-fundamentals/
+  - keyword-research/
+  - technical-seo/
+  - on-page-seo/
+  - seo-content/
+  - link-building/
+  - local-seo/
+  - seo-strategy/
+  - seo-analytics/
+  - ecommerce-seo/
+  - international-seo/
+  - ai-seo/
+read_more:
+  - pages/current-plan.md
+  - pages/research-findings.md
+  - pages/github-seo-hypothesis.md
+---
+
 # Topical Graph
 
 Verified 2026-08-29.
@@ -6,7 +29,7 @@ Verified 2026-08-29.
 
 The public repository is modeled as an SEO site: root folders are primary navigation/topic hubs, second-level folders are subtopic landing pages, and each folder has a `README.md` so GitHub renders content directly on the directory URL.
 
-The locked initial ontology contains 13 root authority hubs. The current Level 2 ontology for `how-google-search-works/` has seven durable children. Six are pipeline or serving boundaries: `crawling/`, `indexing/`, `query-understanding/`, `retrieval/`, `ranking/`, and `whole-page-ranking/`. `knowledge-graph/` is the one cross-cutting Level 2 system because it spans query interpretation and Search features while remaining independently coherent. All seven Level 2 pages are substantive. The first deeper mechanism pages now exist for Topicality, Navboost, Quality, RankEmbed, and Glue.
+The locked initial ontology contains 13 root authority hubs. The current Level 2 ontology for `how-google-search-works/` has seven durable children. Six are pipeline or serving boundaries: `crawling/`, `indexing/`, `query-understanding/`, `retrieval/`, `ranking/`, and `whole-page-ranking/`. `knowledge-graph/` is the one cross-cutting Level 2 system because it spans query interpretation and Search features while remaining independently coherent. All seven Level 2 pages are substantive. Deeper mechanism pages now exist for Topicality, Navboost, Quality, PageRank, Twiddlers, RankEmbed, and Glue.
 
 ## Root graph
 
@@ -73,9 +96,3 @@ Future child research may add, merge, split, move, or reject candidate topics fr
 - Tool/product entities are cross-cutting. Give them a primary home under the discipline they support when appropriate, or surface them through a later cross-cutting index; query volume alone does not make `seo-tools/` an authority root.
 - Specialized variants can exist under a specialization when their intent is materially different, such as ecommerce internal linking versus general internal linking.
 - Folder depth should represent a useful semantic hierarchy, not be manufactured merely to create URLs.
-
-## Related
-
-- [Research Findings](./research-findings.md)
-- [Current Plan](./current-plan.md)
-- [GitHub SEO Hypothesis](./github-seo-hypothesis.md)

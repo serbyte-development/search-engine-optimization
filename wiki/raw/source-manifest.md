@@ -1,3 +1,7 @@
+---
+summary: "Historical inventory of research sources used for SEO ontology and public-content evidence decisions, with interpretation boundaries."
+---
+
 # Source Manifest
 
 ## 2026-08-22 planning and ontology research

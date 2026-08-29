@@ -1,3 +1,11 @@
+---
+summary: "Evidence hierarchy, corroboration standard, confidence threshold, and research workflow for substantive public SEO claims."
+read_more:
+  - pages/content-authoring.md
+  - raw/source-manifest.md
+  - pages/current-plan.md
+---
+
 # Editorial Source Methodology
 
 Verified 2026-08-25.
@@ -63,10 +71,3 @@ Before writing substantive content for a topic:
 6. Drop unsupported claims.
 7. Write the README around the strongest supported explanation of the topic rather than around a fixed template.
 8. Add contextual links only where another topic genuinely helps the reader.
-
-## Related
-
-- [Content Authoring](./content-authoring.md)
-- [GitHub SEO Hypothesis](./github-seo-hypothesis.md)
-- [Topical Graph](./topical-graph.md)
-- [Current Plan](./current-plan.md)

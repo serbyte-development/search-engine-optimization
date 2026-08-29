@@ -1,22 +1,23 @@
+---
+summary: "Mandatory startup context: the SEO knowledge-base experiment, public GitHub content model, and project-wide ontology constraints."
+read_more:
+  - pages/github-seo-hypothesis.md
+  - pages/current-plan.md
+---
+
 # Project Overview
 
-## What is this?
+This repository is both an open-source SEO knowledge base and a live experiment in whether GitHub repository architecture can behave like a topical website in organic search.
 
-This project is an open-source SEO knowledge base and a live experiment in whether GitHub repository architecture can function like a search-optimized content site.
+## Mental Model
 
-The intended public surface is the repository itself: a root README, semantically named folders, directory-level READMEs, supporting files, and contextual cross-links. Current root architecture: `README.md` plus 13 first-level authority hubs.
+The public repository is the site. The root `README.md` is the homepage, first-level topic directories are authority hubs, every public directory `README.md` is that directory's landing page, and nested directories/files provide deeper coverage. Contextual links connect related resources into a graph.
 
-## Why it exists
+`wiki/` is private maintainer context. Public topical content stays outside it.
 
-The goal is not merely to rank a GitHub README. It is to test whether a complete topical graph on GitHub can earn search visibility through information architecture while becoming a useful SEO reference asset.
+## Global Invariants
 
-## Principle
-
-Treat public folders and files as content architecture. Keep private planning and experiment notes in `wiki/` so the public graph stays purposeful.
-
-The 13 first-level authority hubs are now the locked initial root ontology. Child graphs remain evidence-driven and may change freely; a root should change only when substantial evidence shows the top-level model is wrong.
-
-## Related
-
-- [GitHub SEO Hypothesis](./github-seo-hypothesis.md)
-- [Current Plan](./current-plan.md)
+- The 13 first-level authority hubs are the locked initial root ontology. Change a root only when substantial evidence shows the model is wrong.
+- Child structure is evidence-driven. Do not create placeholder topic directories before substantive landing-page content is ready.
+- Give each concept one primary ontology home; represent cross-cutting relationships with contextual links instead of duplicate branches.
+- Public SEO claims follow the [Editorial Source Methodology](./editorial-source-methodology.md); content structure and style follow [Content Authoring](./content-authoring.md).

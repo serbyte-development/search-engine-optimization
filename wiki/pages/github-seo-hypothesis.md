@@ -1,3 +1,13 @@
+---
+summary: "Hypothesis and success criteria for testing whether GitHub repository architecture can behave like a topical website in organic search."
+paths:
+  - README.md
+read_more:
+  - pages/topical-graph.md
+  - pages/current-plan.md
+  - pages/research-findings.md
+---
+
 # GitHub SEO Hypothesis
 
 ## Question
@@ -19,8 +29,3 @@ The strongest version of the theory is not "keywords in folder names rank." It i
 ## What would count as success?
 
 Evidence that directory and file URLs independently index and capture meaningful SEO queries, especially outside conventional developer-documentation searches.
-
-## Related
-
-- [Research Findings](./research-findings.md)
-- [Current Plan](./current-plan.md)

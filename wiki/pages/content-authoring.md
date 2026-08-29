@@ -1,3 +1,13 @@
+---
+summary: "Rules for writing public README landing pages, including style, GitHub Markdown, images, links, and pre-publish checks."
+paths:
+  - README.md
+  - z-assets/
+read_more:
+  - pages/editorial-source-methodology.md
+  - pages/topical-graph.md
+---
+
 # Content Authoring
 
 Before researching or drafting substantive public content, follow the [Editorial Source Methodology](./editorial-source-methodology.md). It defines the preferred research sources, corroboration rules, and evidence boundaries for SEO claims.
