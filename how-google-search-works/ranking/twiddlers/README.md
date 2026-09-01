@@ -20,17 +20,17 @@ flowchart LR
 
 The internal guide documents a `Boost` operation that multiplies a result's existing IR score by a boost factor. A factor can increase or decrease the score. It calls `Boost` the oldest and most widely used Twiddler API and groups it with `BoostAboveResult` as the core interface used for most ranking work in the framework.
 
-This means Twiddlers do not need to replace Google's broader ranking system. A specialized Twiddler can use its own signal or rule to change the position of documents after the main scoring process has already ranked them.
+A specialized Twiddler can use its own signal or rule to change document scores and positions after the main scoring process has already ranked the result set.
 
 ## Google Has Used Many Different Twiddlers
 
-Twiddlers are a framework, not one ranking algorithm.
+Google built Twiddlers as a framework for many specialized ranking components.
 
-The 2018 internal guide says the framework supported **hundreds of Twiddlers** and that more than 65 were active in production in WebMixer alone at that time. It contrasts this with Ascorer, which it describes as having relatively few, more complex algorithms developed over longer periods.
+The 2018 internal guide says the framework supported **hundreds of Twiddlers** and that more than 65 were active in production in **WebMixer**, the web-result mixing layer named in the guide, at that time. The same guide describes **Ascorer**, Google's larger primary scoring system, as containing relatively few, more complex algorithms developed over longer periods.
 
 Each Twiddler could optimize for a particular signal while remaining isolated from the decisions of other Twiddlers. The framework then reconciled their ranking recommendations.
 
-That historical count should not be treated as Google's current production count. The stronger current conclusion is that Twiddlers remain part of Google's documented ranking architecture: Nayak's 2025 DOJ interview still identifies them as the mechanism for re-ranking already selected results.
+Those counts are historical. Nayak's 2025 DOJ interview independently establishes that Twiddlers still belong to Google's ranking architecture as systems that re-rank already selected results.
 
 ## Predoc and Lazy Twiddlers
 
@@ -45,22 +45,13 @@ Predoc Twiddlers can directly modify IR scores and promote results. Lazy Twiddle
 
 ## Why Twiddlers Exist
 
-The architecture lets Google layer specialized ranking behavior onto a larger ranking system.
+The internal guide emphasizes isolation and ease of experimentation. The framework lets many focused components make ranking recommendations against the provisional result set, then reconciles those recommendations before the web-result order is finalized.
 
-The internal guide explicitly emphasizes isolation and ease of experimentation. Rather than forcing every specialized ranking concern into a small number of large ranking algorithms, the Twiddler framework allows many focused components to make ranking recommendations against the provisional result set.
+This makes Twiddlers an important part of **[Google Ranking](../)**: the initial score and provisional position can still change through specialized re-ranking.
 
-This is important for understanding **[Google Ranking](../)**. A document's initial score and position are not necessarily its final web ranking. Specialized re-ranking components can still apply boosts before the ranked web-result set is finalized.
+## What Remains Undisclosed
 
-## What the Evidence Supports
-
-The evidence supports several strong conclusions:
-
-- Twiddlers operate after results have already been selected and ranked provisionally.
-- Individual Twiddlers can apply boosts that change a document's IR score and ranking position.
-- Google historically operated many different Twiddlers for specialized ranking concerns.
-- The Twiddler framework remained part of Google's described ranking architecture in the 2025 Nayak interview.
-
-The evidence does **not** disclose the current number of active Twiddlers, every signal they use, every active Twiddler implementation, or the magnitude of boosts applied by individual systems.
+Public evidence does not disclose the current number of active Twiddlers, every signal they use, every active implementation, or the magnitude of boosts applied by individual systems.
 
 ## Evidence
 
@@ -70,9 +61,9 @@ The evidence does **not** disclose the current number of active Twiddlers, every
 <details>
 <summary><strong>Sources</strong></summary>
 
-- [DOJ PXR0357 — 2025 interview with Google engineer Pandu Nayak](https://www.justice.gov/atr/media/1398866/dl)
-- [Google Superroot — Twiddler Quick Start Guide, updated January 2018](https://julien-gourdon.fr/static/pdf/Twiddler%20Quick%20Start%20Guide%20-%20Superroot.pdf)
-- [2014 Personalized User Model v. Google trial record — Google Twiddler Catalog admitted as PTX-44](https://cases.justia.com/federal/district-courts/delaware/dedce/1%3A2009cv00525/42619/727/1.pdf)
+- [DOJ PXR0357: 2025 interview with Google engineer Pandu Nayak](https://www.justice.gov/atr/media/1398866/dl)
+- [Google Superroot: Twiddler Quick Start Guide, updated January 2018](https://julien-gourdon.fr/static/pdf/Twiddler%20Quick%20Start%20Guide%20-%20Superroot.pdf)
+- [2014 Personalized User Model v. Google trial record: Google Twiddler Catalog admitted as PTX-44](https://cases.justia.com/federal/district-courts/delaware/dedce/1%3A2009cv00525/42619/727/1.pdf)
 - [Google Content Warehouse API reference](https://google-api-content-warehouse.hexdocs.pm/0.4.0/api-reference.html)
 
 </details>
