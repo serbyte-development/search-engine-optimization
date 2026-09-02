@@ -3,15 +3,16 @@ summary: "Current implementation state, remaining root research, and publication
 paths:
   - how-google-search-works/
   - seo-fundamentals/
+  - keyword-research/
 read_more:
   - pages/topical-graph.md
-  - pages/github-seo-hypothesis.md
+  - pages/keyword-research.md
   - pages/research-findings.md
 ---
 
 # Current Plan
 
-Verified 2026-08-29.
+Verified 2026-09-01.
 
 ## Current State
 
@@ -19,13 +20,13 @@ Verified 2026-08-29.
 - `how-google-search-works/` has seven substantive Level 2 pages: crawling, indexing, query understanding, retrieval, ranking, whole-page ranking, and Knowledge Graph.
 - Deeper Google mechanism pages are substantive for Topicality, Navboost, Quality/Q*, PageRank, Twiddlers, RankEmbed, and Glue.
 - `seo-fundamentals/` is complete at Level 2 with Relevance, Authority, and Information Architecture. No deeper Fundamentals pages are currently justified.
+- `keyword-research/` research is complete at Level 2. The current model is Keyword Discovery, Search Demand, Search Intent, Keyword Clustering, and Keyword Selection. Public child pages have not been created yet.
 - No placeholder child scaffold exists. New public topic directories are created only when substantive `README.md` content is ready.
 
 ## Remaining Work
 
-Research and build the remaining root graphs from a blank slate:
+Draft and build the researched `keyword-research/` graph, then research and build the remaining root graphs from a blank slate:
 
-- `keyword-research/`
 - `technical-seo/`
 - `on-page-seo/`
 - `seo-content/`

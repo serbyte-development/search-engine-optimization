@@ -4,15 +4,16 @@ paths:
   - README.md
   - how-google-search-works/
   - seo-fundamentals/
+  - keyword-research/
 read_more:
   - pages/topical-graph.md
-  - pages/github-seo-hypothesis.md
+  - pages/keyword-research.md
   - raw/source-manifest.md
 ---
 
 # Research Findings
 
-Verified 2026-08-29.
+Verified 2026-09-01.
 
 ## GitHub as Site Architecture
 
@@ -43,3 +44,15 @@ Fresh primary-source research initially produced a flatter list mixing pipeline 
 The durable Level 2 model is six pipeline/serving boundaries plus Knowledge Graph: crawling, indexing, query understanding, retrieval, ranking, whole-page ranking, and Knowledge Graph. Named mechanisms nest under their primary owner: RankEmbed under Retrieval; Topicality, Navboost, Quality/Q*, PageRank, and Twiddlers under Ranking; Glue under Whole-Page Ranking.
 
 Mechanisms receive standalone pages only when evidence supports a distinct reader-facing system. Tangram/Tetris remains represented by the Whole-Page Ranking parent because a separate child would currently duplicate that page.
+
+## Keyword Research Boundary
+
+Blank-slate research produced five durable Level 2 concepts: Keyword Discovery, Search Demand, Search Intent, Keyword Clustering, and Keyword Selection.
+
+The central boundary is the search opportunity. Keyword Research discovers queries, measures demand, infers intent, groups related queries, and selects opportunities. Information Architecture then decides what resources should exist and how they should relate. This keeps query-to-URL mapping, resource overlap, consolidation, and cannibalization decisions out of the Keyword Research ontology.
+
+Google's own data products reinforce the need to separate measurement types. Keyword Planner averages searches for a keyword and close variants and reports paid-advertiser competition. Google Trends reports normalized relative interest from a sampled dataset. Search Console reports queries that intersect a property's observed Search visibility while omitting anonymized and some lower-priority rows. No one source is a complete measure of search demand.
+
+Search intent is contextual. Google research documents query reformulation, intent-based query-refinement clustering, multi-query search tasks, and intent shifts over time. Court-released Pandu Nayak testimony separately shows the same literal query carrying different likely intent by device. Fixed intent labels are useful analytical categories rather than universal Search-system buckets.
+
+Current practitioner research consistently treats opportunity selection as multi-dimensional. Demand, intent fit, SERP composition, ranking feasibility, traffic or click opportunity, and business value all contribute. Third-party keyword-difficulty scores remain proprietary estimates and should be explained through their documented methodology rather than treated as Google metrics.

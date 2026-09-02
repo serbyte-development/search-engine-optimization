@@ -7,5 +7,6 @@
 - [Current Plan](./pages/current-plan.md) — Current implementation state, remaining root research, and publication prerequisites for the SEO repository experiment.
 - [Editorial Source Methodology](./pages/editorial-source-methodology.md) — Evidence hierarchy, corroboration standard, confidence threshold, and research workflow for substantive public SEO claims.
 - [GitHub SEO Hypothesis](./pages/github-seo-hypothesis.md) — Hypothesis and success criteria for testing whether GitHub repository architecture can behave like a topical website in organic search.
+- [Keyword Research](./pages/keyword-research.md) — Research synthesis for Keyword Research: durable child topics, evidence sources, metric limits, and boundaries with neighboring SEO disciplines.
 - [Research Findings](./pages/research-findings.md) — Durable research conclusions behind the repository ontology, GitHub-site hypothesis, and placement of SEO and Google Search concepts.
 - [Topical Graph](./pages/topical-graph.md) — Canonical public SEO ontology: root authority hubs, current Google Search and Fundamentals hierarchy, and ownership boundaries.

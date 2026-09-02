@@ -1,0 +1,187 @@
+---
+summary: "Research synthesis for Keyword Research: durable child topics, evidence sources, metric limits, and boundaries with neighboring SEO disciplines."
+paths:
+  - keyword-research/
+read_more:
+  - pages/topical-graph.md
+  - pages/editorial-source-methodology.md
+  - pages/research-findings.md
+---
+
+# Keyword Research
+
+Verified 2026-09-01.
+
+## Scope
+
+Keyword Research owns the search-opportunity model: discovering how people search, estimating demand, inferring the need behind searches, grouping related queries, evaluating opportunities, and selecting search targets for downstream SEO work.
+
+The working flow is:
+
+`discover queries → measure demand → infer intent → group related queries → evaluate and select search opportunities`
+
+The output is a search opportunity or query set with supporting evidence. Information Architecture decides whether that opportunity should map to an existing resource, a new resource, multiple distinct resources, or no resource. SEO Strategy decides whether and when the resulting initiative receives resources.
+
+## Current Level 2 Ontology
+
+Five concepts justify durable standalone coverage:
+
+1. `keyword-discovery/`
+2. `search-demand/`
+3. `search-intent/`
+4. `keyword-clustering/`
+5. `keyword-selection/`
+
+No public child directories should be created until each landing page is substantive.
+
+## Keyword Discovery
+
+Keyword Discovery owns methods for finding candidate searches and language used by an audience.
+
+Substantive coverage includes:
+
+- seed terms and expansion
+- Search Console query mining
+- Google Autocomplete and related searches
+- Google Trends related and rising searches
+- competitor keyword discovery and keyword-gap methods
+- modifiers, questions, long-tail queries, branded and non-branded queries
+- customer, sales, support, community, and other first-party language as discovery inputs
+- limitations of every discovery source
+
+Google states that Autocomplete predictions are based on real searches but also depend on language, location, freshness, and filtering. Autocomplete therefore provides discovery evidence without serving as a direct popularity ranking. Google Trends related searches provide another distinct signal: terms frequently searched with the entered term in the same session and terms whose demand is rising.
+
+Google also states that a meaningful share of searches are new. Query discovery should therefore seek useful opportunity coverage rather than assume any tool can enumerate a complete, fixed keyword universe.
+
+Competitor research belongs here as a discovery method. A competitor's ranking set can expose candidate demand, but the competitor's targets do not establish relevance or value for another site.
+
+## Search Demand
+
+Search Demand owns evidence about how much, where, and when people search.
+
+Substantive coverage includes:
+
+- estimated search volume
+- trends and temporal demand
+- seasonality and event-driven demand
+- geographic and language variation
+- demand distribution across query variants
+- first-party observed demand from Search Console
+- differences among Keyword Planner, Trends, Search Console, and third-party estimates
+- uncertainty, sampling, aggregation, and privacy limits
+
+Google Keyword Planner defines average monthly searches as the average number of searches for a keyword and its close variants under the selected time, geography, and network settings. The default period is 12 months. Its Competition field measures advertiser competition, so it should not be interpreted as organic ranking difficulty.
+
+Google Trends measures relative search interest. Google normalizes a sample of searches against total search activity for the selected geography and time, then scales the result from 0 to 100. Equal Trends scores across regions do not imply equal absolute search volume. Very low-volume terms can display zero, and Google adds statistical noise.
+
+Search Console exposes queries that produced impressions or clicks for the property. It omits anonymized queries and does not expose every query row, so it is evidence about demand intersecting the site's existing Search visibility rather than a complete market-demand dataset.
+
+Search demand is therefore broader than one volume number.
+
+## Search Intent
+
+Search Intent owns the practitioner inference about the need or task behind a search.
+
+Substantive coverage includes:
+
+- informational, navigational, transactional, commercial, local, and other useful intent labels
+- why fixed intent taxonomies are analytical shortcuts rather than universal Search buckets
+- mixed and ambiguous intent
+- context such as device, location, time, and events
+- SERP composition as observable intent evidence
+- query reformulation and multi-query search tasks
+- confidence when intent is uncertain
+
+Google research has long modeled intent in multiple ways. Broder's historical taxonomy separated informational, navigational, and transactional searches. Later Google research shows that users reformulate queries across sessions, query refinements can be clustered by underlying intent, and the intent associated with the same literal query can shift over time.
+
+Court-released testimony provides a concrete contextual example. Pandu Nayak explained that the same `Bank of America` query can carry stronger local or ATM-seeking intent on mobile and stronger online-banking or research intent on desktop.
+
+Search intent belongs here as a research conclusion about user need. Google's internal query expansion, rewriting, decomposition, and learned query representations remain under How Google Search Works / Query Understanding.
+
+## Keyword Clustering
+
+Keyword Clustering owns analytical grouping of related queries into search-opportunity sets.
+
+Substantive coverage includes:
+
+- lexical and semantic similarity
+- shared or distinct intent
+- SERP overlap as behavioral evidence
+- query-refinement relationships
+- head terms and supporting variants
+- ambiguous or mixed clusters
+- manual, SERP-based, embedding-based, and hybrid clustering methods
+- confidence thresholds and reasons to split or merge research clusters
+
+Google research on clustering query refinements demonstrates that related searches can be grouped by likely underlying intent using session and click evidence. Current SEO tools commonly use SERP overlap, semantic relationships, or proprietary parent-topic methods for the practitioner version of this problem.
+
+A keyword cluster is a research object. It does not automatically imply one page. Deciding how many independent resources should exist belongs to Information Architecture.
+
+## Keyword Selection
+
+Keyword Selection owns evaluation and selection among discovered search opportunities.
+
+Substantive coverage includes:
+
+- relevance to the business, audience, product, service, or information objective
+- search intent fit
+- demand and temporal stability
+- expected click or traffic opportunity
+- SERP composition and competing result strength
+- organic ranking feasibility
+- business or conversion potential
+- uncertainty in third-party metrics
+- tradeoffs among opportunity dimensions
+
+Current practitioner frameworks consistently evaluate multiple dimensions rather than volume alone. Ahrefs combines traffic potential, business potential, ranking difficulty, intent, competitor evidence, and clustering. Semrush combines demand, click potential, conversion potential, trend, difficulty, and real-world business evidence.
+
+Keyword difficulty is a useful concept but third-party scores are proprietary estimates. Ahrefs documents a backlink-based Keyword Difficulty model, while Semrush uses different generic and domain-specific calculations. These scores can support triage but should not be treated as a shared or Google-defined ranking metric.
+
+Keyword Research can rank search opportunities inside a research set. SEO Strategy owns portfolio-level prioritization, sequencing, resource allocation, forecasting, and roadmap decisions.
+
+## Shared Methods That Stay on the Parent
+
+Several important topics span multiple children and do not currently justify independent Level 2 pages:
+
+- **SERP analysis** informs intent, clustering, click opportunity, competitive assessment, and selection.
+- **Keyword difficulty** is one feasibility input inside Keyword Selection.
+- **Search volume** is one demand measurement inside Search Demand.
+- **Long-tail keywords**, **question keywords**, **seed keywords**, modifiers, and branded/non-branded terms are query types or discovery techniques.
+- **Keyword research tools** are implementations and data sources rather than durable ontology concepts.
+- **AI-assisted keyword research** is a method when AI helps brainstorm, classify, cluster, or analyze conventional search demand. Research specific to AI prompts, citations, AI Overviews, AI Mode, and generative-search visibility belongs to AI SEO.
+
+## Boundaries
+
+| Neighbor | Keyword Research owns | Neighbor owns |
+| --- | --- | --- |
+| **SEO Fundamentals / Relevance** | Selecting the intended search opportunity | The query-resource match as a conceptual relationship |
+| **Information Architecture** | Query grouping and search targets | Resource identity, hierarchy, overlap, consolidation, and the decision to create or reuse a resource |
+| **On-Page SEO** | Target evidence | Page-level expression through titles, headings, body, links, semantics, and presentation |
+| **SEO Content** | Search opportunity evidence | Content planning, coverage, creation, maintenance, and editorial execution |
+| **SEO Strategy** | Ranking opportunities within the research set | Initiative prioritization, sequencing, resource allocation, testing, and roadmap decisions |
+| **SEO Analytics** | Using observed query data as a research input | Performance measurement, attribution, rank tracking, reporting, and longitudinal analysis |
+| **How Google Search Works / Query Understanding** | Practitioner inference about user intent and query relationships | Google's query expansion, rewriting, decomposition, and internal representations |
+| **AI SEO** | AI used as a conventional research method | AI-search prompts, answer systems, citations, generative discovery, and AI-surface visibility |
+
+## Concepts Rejected as Level 2
+
+- `keyword-mapping/`: assigning queries or clusters to URLs requires a resource-identity decision and belongs primarily to Information Architecture.
+- `keyword-difficulty/`: important metric category, but one input to selection and heavily tool-dependent.
+- `serp-analysis/`: cross-cutting research method used by several children.
+- `competitor-keyword-research/`: major discovery method that fits inside Keyword Discovery.
+- `long-tail-keywords/`: useful query characteristic, not an independent research domain.
+- `keyword-cannibalization/`: when it means competing resources and consolidation, its primary home is Information Architecture.
+- `keyword-research-tools/`: high search demand but tool/product entities are cross-cutting and volatile.
+- `topic-clusters/`: when it means a content or site architecture pattern, ownership belongs to Information Architecture and SEO Content.
+
+## Research Data Notes
+
+Directional US Keyword Planner checks were used to challenge naming and topic depth. Tool-related terms had substantial demand, while durable analytical concepts such as clustering and intent had lower exact-term demand. The head term `keyword research` also showed unusually large monthly spikes in the sampled 12-month series, making its average unsuitable as a stable ontology signal.
+
+This reinforces the project rule that query demand informs naming and prioritization but does not determine hierarchy.
+
+## Evidence Base
+
+Primary and near-primary evidence used in this research includes Google Keyword Planner documentation, Google Trends documentation, Search Console query-data documentation, Google Autocomplete documentation, Google Search and information-retrieval research on intent and query reformulation, and court-released Pandu Nayak testimony on contextual query intent and Google query processing.
+
+Current Ahrefs and Semrush material was used as planning evidence for practitioner workflows, terminology, clustering methods, difficulty metrics, and opportunity-selection frameworks. These sources do not establish Google ranking mechanisms.

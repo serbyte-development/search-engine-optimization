@@ -23,7 +23,7 @@ read_more:
 
 # Topical Graph
 
-Verified 2026-08-29.
+Verified 2026-09-01.
 
 ## Purpose
 
@@ -48,7 +48,15 @@ Named mechanisms stay nested under their primary owner when evidence supports th
 Shared conceptual layer beneath the SEO disciplines. The current Level 2 ontology is `relevance`, `authority`, and `information-architecture`; all three pages are substantive and currently have no justified children. `authority` covers link-derived/source-level authority concepts rather than Google's broader quality system. `information-architecture` covers conceptual resource organization, hierarchy, relationships, overlap, consolidation, and identity; implementation stays in the relevant discipline roots. Search intent and demand stay primarily with Keyword Research; Google ranking mechanisms stay under How Google Search Works; operating workflow stays in SEO Strategy.
 
 ### Keyword Research
-Query discovery, demand, intent, prioritization, and topic selection.
+Discovery, characterization, grouping, evaluation, and selection of search-demand opportunities.
+
+Current Level 2 ontology:
+
+`keyword-discovery`, `search-demand`, `search-intent`, `keyword-clustering`, `keyword-selection`
+
+Keyword Research ends at the search-opportunity decision. `keyword-discovery` finds candidate searches and audience language; `search-demand` measures how much, where, and when people search; `search-intent` analyzes the need or task behind a search; `keyword-clustering` groups related queries into research objects; `keyword-selection` evaluates and selects search opportunities using demand, intent fit, SERP evidence, feasibility, business value, and uncertainty.
+
+Query-to-URL mapping is not a Keyword Research ontology boundary. Information Architecture owns the decision to create, reuse, split, merge, or consolidate resources. SEO Strategy owns portfolio-level prioritization and resource allocation. SERP analysis, competitor research, long-tail keywords, keyword difficulty, and research tools remain methods or subordinate concepts unless later evidence justifies deeper pages.
 
 ### Technical SEO
 Technical systems that affect discovery, interpretation, indexing, and delivery.

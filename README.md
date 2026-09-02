@@ -37,7 +37,7 @@ SEO spans foundational concepts, core optimization disciplines, measurement and 
 | --- | --- |
 | **[How Google Search Works](./how-google-search-works/)** | Crawling, indexing, retrieval, query understanding, relevance, ranking, quality, interactions, and re-ranking |
 | **[SEO Fundamentals](./seo-fundamentals/)** | The core concepts and mental models needed to reason about SEO |
-| **[Keyword Research](./keyword-research/)** | Search demand, intent, query discovery, prioritization, mapping, and opportunity analysis |
+| **[Keyword Research](./keyword-research/)** | Search demand, intent, keyword discovery, clustering, and search-opportunity selection |
 | **[Technical SEO](./technical-seo/)** | Crawlability, indexability, rendering, canonicalization, architecture, structured data, and performance |
 | **[On-Page SEO](./on-page-seo/)** | Page-level relevance, titles, headings, URLs, internal links, images, semantics, and presentation |
 | **[SEO Content](./seo-content/)** | Content strategy, creation, optimization, topical coverage, maintenance, and lifecycle decisions |
