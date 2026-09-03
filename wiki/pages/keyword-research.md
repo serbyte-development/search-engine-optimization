@@ -10,7 +10,7 @@ read_more:
 
 # Keyword Research
 
-Verified 2026-09-01.
+Verified 2026-09-02.
 
 ## Scope
 
@@ -51,6 +51,8 @@ Substantive coverage includes:
 
 Google states that Autocomplete predictions are based on real searches but also depend on language, location, freshness, and filtering. Autocomplete therefore provides discovery evidence without serving as a direct popularity ranking. Google Trends related searches provide another distinct signal: terms frequently searched with the entered term in the same session and terms whose demand is rising.
 
+Google patents add mechanism-level support for treating query suggestions as behavioral evidence rather than a literal keyword inventory. `US8706750B2` describes query suggestions derived from query-log frequency, co-occurrence, stemming, and search history. `US20220245178A1` describes predictive suggestions using prior query logs, selected results, location, and local query popularity. These patents document mechanisms Google protected, not proof that the exact implementations remain in production.
+
 Google also states that a meaningful share of searches are new. Query discovery should therefore seek useful opportunity coverage rather than assume any tool can enumerate a complete, fixed keyword universe.
 
 Competitor research belongs here as a discovery method. A competitor's ranking set can expose candidate demand, but the competitor's targets do not establish relevance or value for another site.
@@ -76,6 +78,10 @@ Google Trends measures relative search interest. Google normalizes a sample of s
 
 Search Console exposes queries that produced impressions or clicks for the property. It omits anonymized queries and does not expose every query row, so it is evidence about demand intersecting the site's existing Search visibility rather than a complete market-demand dataset.
 
+Court evidence gives the long tail a stronger definition than common SEO shorthand. Google's own witness testimony described tail queries as individually rare queries that collectively make up a significant part of the query stream. The same record says whether a query is head or tail is relative to the volume and composition of a search engine's query stream. It also documents fresh queries and location-specific queries as areas where additional query-scale data is particularly valuable.
+
+Content Warehouse independently exposes query-level measurement structures. `ResearchScienceSearchNavboostQueryInfo` includes a query string, an estimated impression count, a query count, long-click counts, and query-document long-click counts. These fields establish that Google has internal query-level count and interaction representations. They do not make those internal counts available to publishers or establish equivalence with Keyword Planner, Trends, or Search Console metrics.
+
 Search demand is therefore broader than one volume number.
 
 ## Search Intent
@@ -96,6 +102,10 @@ Google research has long modeled intent in multiple ways. Broder's historical ta
 
 Court-released testimony provides a concrete contextual example. Pandu Nayak explained that the same `Bank of America` query can carry stronger local or ATM-seeking intent on mobile and stronger online-banking or research intent on desktop.
 
+The broader trial record reinforces that this is structural rather than anecdotal. Google and other search witnesses described mobile and desktop query mixes as materially different, with user location changing the likely information need for some searches. Search Quality Rater Guidelines independently treat query interpretation, user intent, locale, and user location as separate considerations and explicitly allow multiple possible intents for the same query interpretation.
+
+Google patent `US8868548B2` provides another independent mechanism model. It describes inferring intent from query refinements across sessions, result interactions, language, and location, then using that inferred intent in subsequent search processing. The patent does not establish current deployment, but it strongly supports the conclusion that intent cannot be reduced to a fixed modifier taxonomy.
+
 Search intent belongs here as a research conclusion about user need. Google's internal query expansion, rewriting, decomposition, and learned query representations remain under How Google Search Works / Query Understanding.
 
 ## Keyword Clustering
@@ -114,6 +124,10 @@ Substantive coverage includes:
 - confidence thresholds and reasons to split or merge research clusters
 
 Google research on clustering query refinements demonstrates that related searches can be grouped by likely underlying intent using session and click evidence. Current SEO tools commonly use SERP overlap, semantic relationships, or proprietary parent-topic methods for the practitioner version of this problem.
+
+Google patent `US9582766B2` makes this relationship more explicit. It models query-refinement clustering as a graph containing query-to-query transitions and query-to-clicked-document relationships, then clusters refinements that are likely to represent distinct information needs. That provides strong conceptual support for combining query language, session behavior, and result overlap when evaluating whether searches belong together.
+
+Independent search research reaches a similar conclusion. Microsoft work on query intent has used reformulations, co-clicks, and shared clicked URLs to infer equivalent or related intents, while also showing that tail-query sparsity makes purely behavioral grouping less reliable. This corroborates the need for hybrid clustering rather than one universal SERP-overlap threshold.
 
 A keyword cluster is a research object. It does not automatically imply one page. Deciding how many independent resources should exist belongs to Information Architecture.
 
@@ -139,6 +153,8 @@ Keyword difficulty is a useful concept but third-party scores are proprietary es
 
 Keyword Research can rank search opportunities inside a research set. SEO Strategy owns portfolio-level prioritization, sequencing, resource allocation, forecasting, and roadmap decisions.
 
+The second-pass mechanism research did not surface a Google-internal analogue of an SEO "keyword opportunity score." That absence matters. Google evidence strongly supports query frequency, context, user intent, query relationships, result interactions, and temporal variation as separate dimensions. Combining those with business value and publisher feasibility remains a practitioner decision model.
+
 ## Shared Methods That Stay on the Parent
 
 Several important topics span multiple children and do not currently justify independent Level 2 pages:
@@ -146,7 +162,7 @@ Several important topics span multiple children and do not currently justify ind
 - **SERP analysis** informs intent, clustering, click opportunity, competitive assessment, and selection.
 - **Keyword difficulty** is one feasibility input inside Keyword Selection.
 - **Search volume** is one demand measurement inside Search Demand.
-- **Long-tail keywords**, **question keywords**, **seed keywords**, modifiers, and branded/non-branded terms are query types or discovery techniques.
+- **Long-tail keywords** are a real query-distribution concept, but remain inside Search Demand because tail status is fundamentally about relative query frequency. **Question keywords**, **seed keywords**, modifiers, and branded/non-branded terms are query types or discovery techniques.
 - **Keyword research tools** are implementations and data sources rather than durable ontology concepts.
 - **AI-assisted keyword research** is a method when AI helps brainstorm, classify, cluster, or analyze conventional search demand. Research specific to AI prompts, citations, AI Overviews, AI Mode, and generative-search visibility belongs to AI SEO.
 
@@ -183,5 +199,7 @@ This reinforces the project rule that query demand informs naming and prioritiza
 ## Evidence Base
 
 Primary and near-primary evidence used in this research includes Google Keyword Planner documentation, Google Trends documentation, Search Console query-data documentation, Google Autocomplete documentation, Google Search and information-retrieval research on intent and query reformulation, and court-released Pandu Nayak testimony on contextual query intent and Google query processing.
+
+The second-pass evidence base also includes Google patents on query suggestions, intent inference, and query-refinement clustering; Content Warehouse query-count and query-document interaction structures; broader DOJ trial evidence on tail queries, fresh queries, location, and device differences; Search Quality Rater Guidelines on query interpretation and locale; and independent information-retrieval research on intent inference and tail-query sparsity.
 
 Current Ahrefs and Semrush material was used as planning evidence for practitioner workflows, terminology, clustering methods, difficulty metrics, and opportunity-selection frameworks. These sources do not establish Google ranking mechanisms.

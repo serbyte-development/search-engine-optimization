@@ -13,7 +13,7 @@ read_more:
 
 # Research Findings
 
-Verified 2026-09-01.
+Verified 2026-09-02.
 
 ## GitHub as Site Architecture
 
@@ -56,3 +56,7 @@ Google's own data products reinforce the need to separate measurement types. Key
 Search intent is contextual. Google research documents query reformulation, intent-based query-refinement clustering, multi-query search tasks, and intent shifts over time. Court-released Pandu Nayak testimony separately shows the same literal query carrying different likely intent by device. Fixed intent labels are useful analytical categories rather than universal Search-system buckets.
 
 Current practitioner research consistently treats opportunity selection as multi-dimensional. Demand, intent fit, SERP composition, ranking feasibility, traffic or click opportunity, and business value all contribute. Third-party keyword-difficulty scores remain proprietary estimates and should be explained through their documented methodology rather than treated as Google metrics.
+
+A second pass through patents, Content Warehouse, Search Quality Rater Guidelines, broader court evidence, and independent search research strengthened the five-node model without adding another Level 2 concept. Google patents support query-log frequency and co-occurrence for suggestions, session and click evidence for query grouping, and contextual intent inference. Content Warehouse exposes query counts, impression estimates, long-click counts, and query-document interaction counts. Court evidence directly defines tail queries as individually rare but collectively significant and shows device, location, and freshness changing the value and interpretation of query data.
+
+The additional evidence changes the treatment of several subordinate concepts. Long-tail queries are a genuine search-demand distribution concept rather than merely industry terminology. Search context is cross-cutting evidence across Search Demand and Search Intent. Query clustering is best modeled as a multi-signal inference problem rather than a fixed SERP-overlap formula. None of these findings currently justify another Level 2 child.

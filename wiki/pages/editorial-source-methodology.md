@@ -8,7 +8,7 @@ read_more:
 
 # Editorial Source Methodology
 
-Verified 2026-08-25.
+Verified 2026-09-02.
 
 ## Purpose
 
@@ -31,6 +31,14 @@ Prefer these source families when researching substantive SEO claims:
 9. **Named practitioner sources** — Austin Serb, `WebLinkr`, `0_2_hero`, Joey Hopkins for local search, and other experts when their evidence or field observations are materially useful. Treat practitioner evidence as field evidence, not Google ground truth.
 
 Agents may use additional sources when they materially improve the research. Prefer primary sources, technically rigorous work, and sources close to the underlying mechanism.
+
+## Research Breadth
+
+The preferred-source list is also a discovery requirement. For foundational pages, root ontologies, and mechanism research, run a deliberate pass across every preferred source family before deciding that a family has nothing useful to contribute.
+
+Do not skip patents, internal artifacts, rater guidance, research papers, or practitioner evidence because their relevance is not obvious at the start. Indirect evidence can expose hidden dimensions, relationships, terminology, or constraints that become important only after corroboration with other sources.
+
+A source family may produce no usable evidence. That conclusion should come after searching it, not before. Sources that only support inference must still be labeled according to their evidence boundary.
 
 ## Corroboration
 
@@ -63,8 +71,8 @@ Use evidence according to what it can actually establish:
 
 Before writing substantive content for a topic:
 
-1. Search the preferred source families most relevant to the topic.
-2. Record what each source actually establishes.
+1. Search every preferred source family for direct or indirect evidence.
+2. Record what each useful source actually establishes and what it can only support by inference.
 3. Seek independent corroboration for important claims.
 4. Check production relevance, date, and contradictory evidence.
 5. Separate direct evidence, supported inference, practitioner evidence, and project synthesis.
