@@ -40,6 +40,20 @@ Do not skip patents, internal artifacts, rater guidance, research papers, or pra
 
 A source family may produce no usable evidence. That conclusion should come after searching it, not before. Sources that only support inference must still be labeled according to their evidence boundary.
 
+## Research Completion Gate
+
+Root ontology, foundational, and Google-mechanism research is incomplete until all nine preferred source families have been checked and recorded.
+
+For each research pass, add an evidence-coverage record to `wiki/raw/source-manifest.md` that shows, for every preferred source family:
+
+- that the family was searched;
+- the strongest useful sources found, if any;
+- what those sources establish or support by inference;
+- whether the evidence changed, strengthened, limited, or did not affect the proposed model;
+- `no usable evidence found` when the search produced nothing worth carrying forward.
+
+Do not mark the ontology or page research complete while any preferred source family is unaccounted for. This is a coverage gate, not a requirement to cite weak evidence publicly.
+
 ## Corroboration
 
 For important claims, actively seek corroboration across independent evidence types.
@@ -72,10 +86,11 @@ Use evidence according to what it can actually establish:
 Before writing substantive content for a topic:
 
 1. Search every preferred source family for direct or indirect evidence.
-2. Record what each useful source actually establishes and what it can only support by inference.
-3. Seek independent corroboration for important claims.
-4. Check production relevance, date, and contradictory evidence.
-5. Separate direct evidence, supported inference, practitioner evidence, and project synthesis.
-6. Drop unsupported claims.
-7. Write the README around the strongest supported explanation of the topic rather than around a fixed template.
-8. Add contextual links only where another topic genuinely helps the reader.
+2. Record source-family coverage in `wiki/raw/source-manifest.md`, including families with no usable evidence.
+3. Record what each useful source actually establishes and what it can only support by inference.
+4. Seek independent corroboration for important claims.
+5. Check production relevance, date, and contradictory evidence.
+6. Separate direct evidence, supported inference, practitioner evidence, and project synthesis.
+7. Drop unsupported claims.
+8. Write the README around the strongest supported explanation of the topic rather than around a fixed template.
+9. Add contextual links only where another topic genuinely helps the reader.

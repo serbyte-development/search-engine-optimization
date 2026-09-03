@@ -20,4 +20,5 @@ The public repository is the site. The root `README.md` is the homepage, first-l
 - The 13 first-level authority hubs are the locked initial root ontology. Change a root only when substantial evidence shows the model is wrong.
 - Child structure is evidence-driven. Do not create placeholder topic directories before substantive landing-page content is ready.
 - Give each concept one primary ontology home; represent cross-cutting relationships with contextual links instead of duplicate branches.
+- For root ontology, foundational, and Google-mechanism research, every preferred source family in the Editorial Source Methodology must be deliberately searched before the research can be treated as complete. Apparent irrelevance is not a reason to skip a source family.
 - Public SEO claims follow the [Editorial Source Methodology](./editorial-source-methodology.md); content structure and style follow [Content Authoring](./content-authoring.md).
