@@ -60,6 +60,8 @@ Keyword Research ends at the search-opportunity decision. `keyword-discovery` fi
 
 `keyword-clustering` is substantive. Its current scope covers lexical and semantic similarity, intent evidence, SERP overlap, reformulations, query-document relationships, embedding-based grouping, ambiguity, and confidence. It has no justified Level 3 children yet.
 
+`keyword-selection` is substantive. Its current scope covers relevance and intent gates, demand, organic click and traffic opportunity, site-relative ranking feasibility, business value, evidence confidence, and pursue/reject/defer decisions. Keyword difficulty and other proprietary opportunity metrics remain subordinate inputs rather than standalone children.
+
 Query-to-URL mapping is not a Keyword Research ontology boundary. Information Architecture owns the decision to create, reuse, split, merge, or consolidate resources. SEO Strategy owns portfolio-level prioritization and resource allocation. SERP analysis, competitor research, long-tail keywords, keyword difficulty, and research tools remain methods or subordinate concepts unless later evidence justifies deeper pages.
 
 ### Technical SEO

@@ -167,6 +167,10 @@ Keyword Research can rank search opportunities inside a research set. SEO Strate
 
 The second-pass mechanism research did not surface a Google-internal analogue of an SEO "keyword opportunity score." That absence matters. Google evidence strongly supports query frequency, context, user intent, query relationships, result interactions, and temporal variation as separate dimensions. Combining those with business value and publisher feasibility remains a practitioner decision model.
 
+The substantive landing page is now published at `keyword-research/keyword-selection/`. It models selection as gates plus trade-offs across relevance, intent fit, demand, organic click opportunity, site-relative ranking feasibility, business value, and evidence confidence. The output is a pursue, reject, or defer decision with a traceable rationale rather than a universal opportunity score.
+
+Current research does not justify Level 3 children beneath Keyword Selection. Keyword difficulty, traffic potential, business potential, conversion potential, low-competition keywords, and keyword prioritization remain dimensions or decision methods inside the same selection problem. Portfolio prioritization remains with SEO Strategy.
+
 ## Shared Methods That Stay on the Parent
 
 Several important topics span multiple children and do not currently justify independent Level 2 pages:

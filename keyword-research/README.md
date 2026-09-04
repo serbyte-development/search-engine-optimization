@@ -134,7 +134,7 @@ Common clustering methods include semantic similarity, SERP overlap, query refin
 
 The evidence supports no universal SERP-overlap threshold for deciding that two keywords belong on one page. The appropriate clustering method depends on the query set, available evidence, and the cost of grouping unlike needs together.
 
-## Keyword Selection
+## [Keyword Selection](./keyword-selection/)
 
 Selection chooses which search opportunities are strong enough to hand off for implementation.
 
