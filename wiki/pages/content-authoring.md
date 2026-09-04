@@ -71,3 +71,22 @@ GitHub already provides breadcrumbs and directory listings. Use README links pri
 - Contextual links are natural.
 - Images have descriptive filenames and alt text.
 - No section exists only to increase length.
+
+## Human-Facing Editorial Pass
+
+After the primary agent finishes the research, technical draft, evidence review, and ontology checks for a public page, send that completed page through one persistent writing-only subagent before final validation.
+
+On the subagent's first turn, have it read `wiki/AGENTS.md`, `wiki/pages/project-overview.md`, and this page so it understands the repository and writing standard. Reuse that same subagent conversation for later public pages.
+
+The editorial subagent owns only human readability:
+
+- natural language
+- webpage flow and section order
+- transitions
+- sentence and paragraph clarity
+- scanability
+- repetition and awkward phrasing
+
+It does not fact-check, research, change ontology, reinterpret evidence, add claims, remove necessary caveats, change source conclusions, or alter ownership boundaries. It rewrites only the requested public page and preserves technical meaning, links, evidence, and GitHub Markdown.
+
+The primary agent reviews the rewrite for preserved meaning, runs final repository validation, and owns the final commit.
