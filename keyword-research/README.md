@@ -112,7 +112,7 @@ Search intent should therefore be inferred from several kinds of evidence, inclu
 
 SERP composition is useful evidence because it shows how Google is currently resolving the query. A result set dominated by products, local businesses, videos, comparison pages, or reference material can reveal important characteristics of the interpreted need. It remains observational evidence, and SERPs can change by location, device, time, and Search-system updates.
 
-## Keyword Clustering: Queries Are Related Through More Than Words
+## [Keyword Clustering](./keyword-clustering/): Queries Are Related Through More Than Words
 
 Literal keyword overlap is an incomplete model of query relationships.
 

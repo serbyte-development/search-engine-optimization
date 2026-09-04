@@ -139,6 +139,10 @@ Independent search research reaches a similar conclusion. Microsoft work on quer
 
 A keyword cluster is a research object. It does not automatically imply one page. Deciding how many independent resources should exist belongs to Information Architecture.
 
+The substantive landing page is now published at `keyword-research/keyword-clustering/`. It models clustering as multi-signal inference across query language, intent, SERP overlap, reformulations, clicked-document relationships, embeddings, and manual judgment. It explicitly separates the analytical query cluster from the later resource-identity decision.
+
+Current research does not justify Level 3 children beneath Keyword Clustering. SERP clustering, semantic clustering, intent clustering, keyword grouping, and tool-specific clustering remain methods inside the same relationship problem.
+
 ## Keyword Selection
 
 Keyword Selection owns evaluation and selection among discovered search opportunities.

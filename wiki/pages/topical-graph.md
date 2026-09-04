@@ -58,7 +58,7 @@ Keyword Research ends at the search-opportunity decision. `keyword-discovery` fi
 
 `search-intent` is substantive. Its current scope covers query interpretation versus user task, intent taxonomies, mixed intent, context, reformulations, SERP evidence, and confidence. It has no justified Level 3 children yet.
 
-`search-demand` is substantive. Its current scope covers search-volume estimates, query-frequency distribution, long-tail demand, temporal and seasonal demand, geographic variation, query aggregation, first-party observed demand, source differences, and measurement uncertainty. Search volume, long-tail queries, seasonality, and individual tools remain subordinate concepts rather than Level 3 children.
+`keyword-clustering` is substantive. Its current scope covers lexical and semantic similarity, intent evidence, SERP overlap, reformulations, query-document relationships, embedding-based grouping, ambiguity, and confidence. It has no justified Level 3 children yet.
 
 Query-to-URL mapping is not a Keyword Research ontology boundary. Information Architecture owns the decision to create, reuse, split, merge, or consolidate resources. SEO Strategy owns portfolio-level prioritization and resource allocation. SERP analysis, competitor research, long-tail keywords, keyword difficulty, and research tools remain methods or subordinate concepts unless later evidence justifies deeper pages.
 
