@@ -213,3 +213,19 @@ Independent and practitioner corroboration:
 - **Named-practitioner scan** — WebLinkr material reinforced intent-first targeting and preference for first-party Search Console observations over treating third-party estimates as ground truth. Used only as field context; it did not change the ontology.
 
 Second-pass decision: retain the five Level 2 children. The additional evidence materially strengthens `search-demand`, `search-intent`, `keyword-discovery`, and `keyword-clustering`. Long-tail queries remain under Search Demand because the court record defines tail status through relative query frequency. Device, locale, location, and time remain cross-cutting context rather than a separate child. No Google evidence supports a universal publisher-side keyword opportunity score, so `keyword-selection` remains an explicitly practitioner decision layer.
+
+## 2026-09-03 Keyword Research root landing page
+
+The public `keyword-research/README.md` synthesizes the completed ontology research into a standalone explanation of the practitioner workflow: discovery, demand analysis, intent inference, clustering, and opportunity selection.
+
+Evidence carried into the root page:
+
+- **Google Keyword Planner documentation:** average monthly searches, close-variant aggregation, geographic/time settings, and advertiser Competition boundaries.
+- **Google Trends documentation:** sampled and normalized relative interest, temporal/geographic analysis, and related searches.
+- **Google Search Console documentation:** property-specific query impressions/clicks, anonymized-query omission, and row truncation.
+- **DOJ PXR0357 and Plaintiffs' Proposed Findings of Fact:** contextual query interpretation, query expansion/decomposition, long-tail query distribution, device/location differences, and query-stream evidence.
+- **Content Warehouse `ResearchScienceSearchNavboostQueryInfo`:** query-level count, impression, long-click, and query-document interaction structures.
+- **Google research and patents on query suggestions, intent inference, and query-refinement clustering:** behavioral, session, click, language, location, and temporal relationships used as mechanism-level support without asserting current patent deployment.
+- **Ahrefs and Semrush methodology:** practitioner evidence for multi-dimensional opportunity selection and the proprietary nature of third-party difficulty models.
+
+Interpretation boundary: the root page explains the search-opportunity decision system. Query-to-URL mapping and resource identity remain with Information Architecture; page execution remains with On-Page SEO and SEO Content; portfolio prioritization remains with SEO Strategy; longitudinal performance remains with SEO Analytics. No child directories were created during the root-page pass.
