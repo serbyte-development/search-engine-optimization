@@ -6,7 +6,7 @@ paths:
 
 # Keyword Research
 
-Verified 2026-09-02.
+Verified 2026-09-04.
 
 ## Scope
 
@@ -52,6 +52,10 @@ Google patents add mechanism-level support for treating query suggestions as beh
 Google also states that a meaningful share of searches are new. Query discovery should therefore seek useful opportunity coverage rather than assume any tool can enumerate a complete, fixed keyword universe.
 
 Competitor research belongs here as a discovery method. A competitor's ranking set can expose candidate demand, but the competitor's targets do not establish relevance or value for another site.
+
+The substantive landing page is now published at `keyword-research/keyword-discovery/`. The page models discovery as a candidate-generation and coverage problem. Its key implementation rule is to preserve provenance before deduplication or grouping because Search Console, Autocomplete, Trends, Keyword Planner, competitor datasets, audience research, third-party tools, and AI-assisted expansion expose different evidence with different selection biases.
+
+Current research does not justify Level 3 children beneath Keyword Discovery. `competitor-keyword-research` is the strongest future depth candidate because it has meaningful independent demand and a substantial workflow, but it remains a discovery method within the current ontology. Seed keywords, questions, modifiers, branded/non-branded terms, Autocomplete mining, Search Console mining, and AI-assisted expansion remain techniques or source-specific methods.
 
 ## Search Demand
 

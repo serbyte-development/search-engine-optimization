@@ -58,7 +58,7 @@ Keyword research is strongest when multiple evidence sources are combined becaus
 
 Google Keyword Planner, Google Trends, and Search Console therefore answer different questions. A monthly volume estimate cannot substitute for temporal demand. Search Console reveals the portion of demand that intersects observed site visibility. Trends does not provide the absolute number of searches represented by a value of 70.
 
-## Keyword Discovery
+## [Keyword Discovery](./keyword-discovery/)
 
 Keyword discovery expands the set of search opportunities under consideration.
 

@@ -19,7 +19,7 @@ paths:
 
 # Topical Graph
 
-Verified 2026-09-01.
+Verified 2026-09-04.
 
 ## Purpose
 
@@ -51,6 +51,8 @@ Current Level 2 ontology:
 `keyword-discovery`, `search-demand`, `search-intent`, `keyword-clustering`, `keyword-selection`
 
 Keyword Research ends at the search-opportunity decision. `keyword-discovery` finds candidate searches and audience language; `search-demand` measures how much, where, and when people search; `search-intent` analyzes the need or task behind a search; `keyword-clustering` groups related queries into research objects; `keyword-selection` evaluates and selects search opportunities using demand, intent fit, SERP evidence, feasibility, business value, and uncertainty.
+
+`keyword-discovery` is substantive. Its current scope covers candidate generation from first-party search data, Google query surfaces, competitor search footprints, audience language, third-party databases, and assisted expansion. It has no justified Level 3 children yet.
 
 Query-to-URL mapping is not a Keyword Research ontology boundary. Information Architecture owns the decision to create, reuse, split, merge, or consolidate resources. SEO Strategy owns portfolio-level prioritization and resource allocation. SERP analysis, competitor research, long-tail keywords, keyword difficulty, and research tools remain methods or subordinate concepts unless later evidence justifies deeper pages.
 

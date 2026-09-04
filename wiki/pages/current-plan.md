@@ -8,7 +8,7 @@ paths:
 
 # Current Plan
 
-Verified 2026-09-03.
+Verified 2026-09-04.
 
 ## Current State
 
@@ -16,12 +16,12 @@ Verified 2026-09-03.
 - `how-google-search-works/` has seven substantive Level 2 pages: crawling, indexing, query understanding, retrieval, ranking, whole-page ranking, and Knowledge Graph.
 - Deeper Google mechanism pages are substantive for Topicality, Navboost, Quality/Q*, PageRank, Twiddlers, RankEmbed, and Glue.
 - `seo-fundamentals/` is complete at Level 2 with Relevance, Authority, and Information Architecture. No deeper Fundamentals pages are currently justified.
-- `keyword-research/` research is complete at Level 2 and its root landing page is substantive. The current model is Keyword Discovery, Search Demand, Search Intent, Keyword Clustering, and Keyword Selection. Public child pages have not been created yet.
+- `keyword-research/` research is complete at Level 2 and its root landing page is substantive. Keyword Discovery is now substantive. Search Demand, Search Intent, Keyword Clustering, and Keyword Selection remain to be built.
 - No placeholder child scaffold exists. New public topic directories are created only when substantive `README.md` content is ready.
 
 ## Remaining Work
 
-Research and build the five `keyword-research/` child pages, starting with Keyword Discovery, then research and build the remaining root graphs from a blank slate:
+Research and build the remaining four `keyword-research/` child pages, starting with Search Demand, then research and build the remaining root graphs from a blank slate:
 
 - `technical-seo/`
 - `on-page-seo/`
