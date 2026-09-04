@@ -84,6 +84,10 @@ Content Warehouse independently exposes query-level measurement structures. `Res
 
 Search demand is therefore broader than one volume number.
 
+The substantive landing page is now published at `keyword-research/search-demand/`. It models demand as a profile across magnitude, query-frequency distribution, time, geography, query aggregation, and measurement confidence. Search volume is a major measurement inside that model, while traffic potential remains downstream in Keyword Selection.
+
+Current research does not justify Level 3 children beneath Search Demand. `search-volume` has meaningful standalone query demand but is the central magnitude measurement of the parent rather than an independent domain. Long-tail queries remain a frequency-distribution concept; seasonality and search trends remain temporal dimensions; Google Trends and Keyword Planner remain data sources rather than ontology owners.
+
 ## Search Intent
 
 Search Intent owns the practitioner inference about the need or task behind a search.

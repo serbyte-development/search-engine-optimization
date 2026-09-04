@@ -9,7 +9,7 @@ paths:
 
 # Research Findings
 
-Verified 2026-09-02.
+Verified 2026-09-04.
 
 ## GitHub as Site Architecture
 
@@ -56,3 +56,5 @@ Current practitioner research consistently treats opportunity selection as multi
 A second pass through patents, Content Warehouse, Search Quality Rater Guidelines, broader court evidence, and independent search research strengthened the five-node model without adding another Level 2 concept. Google patents support query-log frequency and co-occurrence for suggestions, session and click evidence for query grouping, and contextual intent inference. Content Warehouse exposes query counts, impression estimates, long-click counts, and query-document interaction counts. Court evidence directly defines tail queries as individually rare but collectively significant and shows device, location, and freshness changing the value and interpretation of query data.
 
 The additional evidence changes the treatment of several subordinate concepts. Long-tail queries are a genuine search-demand distribution concept rather than merely industry terminology. Search context is cross-cutting evidence across Search Demand and Search Intent. Query clustering is best modeled as a multi-signal inference problem rather than a fixed SERP-overlap formula. None of these findings currently justify another Level 2 child.
+
+The Search Demand depth pass further separates demand magnitude from the broader demand profile. Keyword Planner, Trends, and Search Console operate over different populations and aggregation rules; monthly averages can hide seasonality and spikes; Trends regional scores are relative rather than absolute; close-variant grouping can change the unit being measured; and Search Console observes only demand intersecting a property's visibility. The durable model is magnitude plus distribution, time, geography, query scope, and uncertainty. Traffic potential remains a selection problem rather than a demand metric.

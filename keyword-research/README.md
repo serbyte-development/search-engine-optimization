@@ -68,7 +68,7 @@ Discovery should maximize useful coverage while preserving source context. A que
 
 Google's public explanation of Autocomplete says predictions begin from real searches and are also shaped by factors including language, location, freshness, and policy systems. Google patents independently document query-suggestion mechanisms using query-log frequency, co-occurrence, search history, selected results, location, and local query popularity. Patent evidence establishes documented mechanisms; current production equivalence requires separate evidence.
 
-## Search Demand Is a Distribution
+## [Search Demand](./search-demand/)
 
 Search demand is broader than a single monthly-volume number.
 
