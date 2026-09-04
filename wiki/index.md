@@ -9,4 +9,5 @@
 - [GitHub SEO Hypothesis](./pages/github-seo-hypothesis.md) — Hypothesis and success criteria for testing whether GitHub repository architecture can behave like a topical website in organic search.
 - [Keyword Research](./pages/keyword-research.md) — Research synthesis for Keyword Research: durable child topics, evidence sources, metric limits, and boundaries with neighboring SEO disciplines.
 - [Research Findings](./pages/research-findings.md) — Durable research conclusions behind the repository ontology, GitHub-site hypothesis, and placement of SEO and Google Search concepts.
+- [Technical SEO](./pages/technical-seo.md) — Research synthesis for Technical SEO: Level 2 ontology, publisher-side search participation controls, implementation boundaries, and supporting evidence.
 - [Topical Graph](./pages/topical-graph.md) — Canonical public SEO ontology: root authority hubs, current Google Search and Fundamentals hierarchy, and ownership boundaries.

@@ -5,6 +5,7 @@ paths:
   - how-google-search-works/
   - seo-fundamentals/
   - keyword-research/
+  - technical-seo/
 ---
 
 # Research Findings
@@ -64,3 +65,15 @@ The Search Intent depth pass reinforces that intent is an inference about a quer
 The Keyword Selection depth pass confirms that opportunity selection is a publisher decision layer rather than a Google mechanism. Demand, intent fit, click opportunity, ranking feasibility, and business value answer different questions and should remain separate evidence dimensions. Google engineer evidence and internal artifacts show a multi-signal ranking system, while Google click research shows that clicks are affected by position, examination, SERP layout, and direct-on-SERP satisfaction. Third-party keyword difficulty and traffic-potential scores are therefore useful proxies rather than ground truth. The durable output is a pursue, reject, or defer decision with explicit confidence and rationale; portfolio sequencing remains with SEO Strategy.
 
 The Keyword Clustering depth pass strengthens the multi-signal model. Google research and patents combine session transitions and clicked-document relationships to group query refinements by likely information need, while independent search research corroborates reformulation, shared-click, and learned-intent representations. Current practitioner tools often reduce this into SERP overlap or semantic clustering. Those are useful signals, but no evidence supports one universal threshold. A query cluster remains a research object; resource identity belongs to Information Architecture.
+
+## Technical SEO Boundary
+
+Blank-slate Technical SEO research produced seven durable Level 2 concepts: Crawlability, Indexability, Canonicalization, Redirects and Status Codes, JavaScript SEO, Structured Data, and Web Performance.
+
+The central boundary is publisher implementation. How Google Search Works owns Google's crawler, renderer, indexing pipeline, duplicate clustering, and canonical selection mechanisms. Technical SEO owns the controls and delivery behavior publishers use to expose resources to those systems. Information Architecture owns resource identity and conceptual hierarchy before canonical, redirect, parameter, or duplicate-control implementation begins.
+
+The evidence supports separating crawlability from indexability because Google explicitly distinguishes crawler access from index exclusion. Canonicalization is also distinct from indexability because it resolves preferred representatives among duplicate or highly similar resources rather than merely deciding whether a resource is eligible for the searchable corpus. HTTP status behavior and redirects form a coherent URL-lifecycle layer used for successful responses, removals, moves, and migrations.
+
+JavaScript SEO remains independently coherent because rendering can change visible content, links, metadata, canonical signals, structured data, and indexability at once. Structured Data also clears the standalone threshold through dedicated Search feature requirements, machine-readable semantics, validation, and a substantial Google/Schema.org implementation surface. Web Performance remains durable above individual Core Web Vitals metrics because Google can change the metric set while technical delivery performance remains the underlying system.
+
+High-demand terms such as XML sitemaps, technical audits, canonical tags, crawl budget, and Core Web Vitals influenced naming and depth but did not determine hierarchy. XML sitemaps, robots.txt, crawl budget, and log analysis remain under Crawlability; technical audits and site migrations remain cross-cutting workflows; hreflang stays primarily International SEO; site architecture stays with Information Architecture.

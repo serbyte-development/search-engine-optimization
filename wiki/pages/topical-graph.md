@@ -67,6 +67,14 @@ Query-to-URL mapping is not a Keyword Research ontology boundary. Information Ar
 ### Technical SEO
 Technical systems that affect discovery, interpretation, indexing, and delivery.
 
+Current Level 2 ontology:
+
+`crawlability`, `indexability`, `canonicalization`, `redirects-and-status-codes`, `javascript-seo`, `structured-data`, `web-performance`
+
+Technical SEO owns publisher-side search participation and delivery controls. Crawlability handles discovery/access and crawl efficiency; Indexability handles index directives and eligibility; Canonicalization implements preferred representative URL signals; Redirects and Status Codes handles HTTP behavior and URL lifecycle signaling; JavaScript SEO handles rendered search-visible output; Structured Data handles machine-readable Search markup; Web Performance handles delivery performance and Core Web Vitals.
+
+Resource identity and conceptual site structure remain with Information Architecture. Google's own crawling, rendering, indexing, duplicate clustering, and canonical selection mechanisms remain under How Google Search Works. Hreflang remains primarily International SEO. Technical audits, site migrations, crawl budget, XML sitemaps, robots.txt, faceted navigation, and mobile-first implementation remain workflows or subordinate concepts unless later evidence justifies deeper pages.
+
 ### On-Page SEO
 Document-level relevance and presentation.
 
