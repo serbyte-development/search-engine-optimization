@@ -15,10 +15,6 @@ paths:
   - ecommerce-seo/
   - international-seo/
   - ai-seo/
-read_more:
-  - pages/current-plan.md
-  - pages/research-findings.md
-  - pages/github-seo-hypothesis.md
 ---
 
 # Topical Graph

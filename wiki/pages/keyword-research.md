@@ -2,10 +2,6 @@
 summary: "Research synthesis for Keyword Research: durable child topics, evidence sources, metric limits, and boundaries with neighboring SEO disciplines."
 paths:
   - keyword-research/
-read_more:
-  - pages/topical-graph.md
-  - pages/editorial-source-methodology.md
-  - pages/research-findings.md
 ---
 
 # Keyword Research

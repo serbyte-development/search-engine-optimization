@@ -2,10 +2,6 @@
 summary: "Hypothesis and success criteria for testing whether GitHub repository architecture can behave like a topical website in organic search."
 paths:
   - README.md
-read_more:
-  - pages/topical-graph.md
-  - pages/current-plan.md
-  - pages/research-findings.md
 ---
 
 # GitHub SEO Hypothesis

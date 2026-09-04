@@ -4,10 +4,6 @@ paths:
   - how-google-search-works/
   - seo-fundamentals/
   - keyword-research/
-read_more:
-  - pages/topical-graph.md
-  - pages/keyword-research.md
-  - pages/research-findings.md
 ---
 
 # Current Plan

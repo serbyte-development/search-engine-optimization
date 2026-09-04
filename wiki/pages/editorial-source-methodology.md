@@ -1,9 +1,5 @@
 ---
 summary: "Evidence hierarchy, corroboration standard, confidence threshold, and research workflow for substantive public SEO claims."
-read_more:
-  - pages/content-authoring.md
-  - raw/source-manifest.md
-  - pages/current-plan.md
 ---
 
 # Editorial Source Methodology

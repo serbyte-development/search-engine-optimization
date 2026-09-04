@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "pages": {
+    "pages/content-authoring.md": {
+      "fingerprint": "sha256:7cfa587aa4090e78bbd71628193661f656239def670994593ba61a69e3a82227"
+    },
+    "pages/current-plan.md": {
+      "fingerprint": "sha256:8988fb8c01f6cea5bf72b3e40940d85c2a801649a7590e0159133451a7f3c11d"
+    },
+    "pages/github-seo-hypothesis.md": {
+      "fingerprint": "sha256:6fbd154e0762aa22f682bc9b38664470b1a7fe110cb1d9b806bee672ef60da65"
+    },
+    "pages/keyword-research.md": {
+      "fingerprint": "sha256:8c9a7deb9c15a6088c2c25c22657e33357b36085a20d029038a6a84c65c7f081"
+    },
+    "pages/research-findings.md": {
+      "fingerprint": "sha256:a0e716ab75fd3530b8819a6749b002c71654af916817e2946427209275d41895"
+    },
+    "pages/topical-graph.md": {
+      "fingerprint": "sha256:b2d12b82b81186472b7752e4e458070295b6e0a6dc2003b86aefb8664db1b035"
+    }
+  }
+}

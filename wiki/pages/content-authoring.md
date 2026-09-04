@@ -3,9 +3,6 @@ summary: "Rules for writing public README landing pages, including style, GitHub
 paths:
   - README.md
   - z-assets/
-read_more:
-  - pages/editorial-source-methodology.md
-  - pages/topical-graph.md
 ---
 
 # Content Authoring
@@ -60,7 +57,7 @@ Use images only when they materially improve understanding.
 Example:
 
 ```md
-![Google ranking flow from query understanding through reranking](/z-assets/images/how-google-search-works/google-ranking-flow.png)
+![Google Search ranking pipeline from query understanding through reranking](/z-assets/images/google-search-ranking-pipeline.svg)
 ```
 
 ## Internal Links

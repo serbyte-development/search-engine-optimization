@@ -1,8 +1,5 @@
 ---
 summary: "Mandatory startup context: the SEO knowledge-base experiment, public GitHub content model, and project-wide ontology constraints."
-read_more:
-  - pages/github-seo-hypothesis.md
-  - pages/current-plan.md
 ---
 
 # Project Overview

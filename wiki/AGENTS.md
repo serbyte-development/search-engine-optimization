@@ -9,20 +9,20 @@ Project knowledge for coding agents. Usage Steps:
 5. Verify drift-prone facts against repository evidence.
 
 Use `raw/index.md` only when supporting evidence is needed. Raw source bodies are preserved evidence, not maintained synthesis.
-Read `log.md` only when historical context or the reason behind past decisions matters.
+Read `decision-log.md` only when historical reasoning or why the project took its current direction matters.
 
 Routable pages use:
 
 `<descriptive-filename-slug>.md`:
-```yaml
+```
 ---
 summary: "Concise description of this page."
 paths:
   - src/related-files/
   - src/related-file.ts
-read_more:
-  - pages/related-wiki-page.md
 ---
+
+[content]
 ```
 
 For maintenance, read [maintenance.md](maintenance.md).
