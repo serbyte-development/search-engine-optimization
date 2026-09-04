@@ -16,12 +16,12 @@ Verified 2026-09-04.
 - `how-google-search-works/` has seven substantive Level 2 pages: crawling, indexing, query understanding, retrieval, ranking, whole-page ranking, and Knowledge Graph.
 - Deeper Google mechanism pages are substantive for Topicality, Navboost, Quality/Q*, PageRank, Twiddlers, RankEmbed, and Glue.
 - `seo-fundamentals/` is complete at Level 2 with Relevance, Authority, and Information Architecture. No deeper Fundamentals pages are currently justified.
-- `keyword-research/` research is complete at Level 2 and its root landing page is substantive. Keyword Discovery and Search Demand are now substantive. Search Intent, Keyword Clustering, and Keyword Selection remain to be built.
+- `keyword-research/` research is complete at Level 2 and its root landing page is substantive. Keyword Discovery, Search Demand, and Search Intent are now substantive. Keyword Clustering and Keyword Selection remain to be built.
 - No placeholder child scaffold exists. New public topic directories are created only when substantive `README.md` content is ready.
 
 ## Remaining Work
 
-Research and build the remaining three `keyword-research/` child pages, starting with Search Intent, then research and build the remaining root graphs from a blank slate:
+Research and build the remaining two `keyword-research/` child pages, starting with Keyword Clustering, then research and build the remaining root graphs from a blank slate:
 
 - `technical-seo/`
 - `on-page-seo/`

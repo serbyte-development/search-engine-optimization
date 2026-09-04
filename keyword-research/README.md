@@ -90,7 +90,7 @@ Google Trends is useful for relative temporal and geographic shape. Keyword Plan
 
 Content Warehouse independently documents internal query-level count and interaction structures. `ResearchScienceSearchNavboostQueryInfo` includes query counts, estimated impressions, long-click counts, and query-document interaction data. Those fields establish that query frequency and behavior exist as distinct internal information. Publisher access to these counts is unavailable, and equivalence with Keyword Planner metrics is unsupported.
 
-## Search Intent Is Contextual
+## [Search Intent](./search-intent/) Is Contextual
 
 Search intent is the inferred need or task behind a query.
 

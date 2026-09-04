@@ -112,6 +112,10 @@ Google patent `US8868548B2` provides another independent mechanism model. It des
 
 Search intent belongs here as a research conclusion about user need. Google's internal query expansion, rewriting, decomposition, and learned query representations remain under How Google Search Works / Query Understanding.
 
+The substantive landing page is now published at `keyword-research/search-intent/`. It models intent as an evidence-backed profile rather than a fixed property of a keyword: interpretation, user task, primary and secondary needs, context, SERP evidence, and confidence. The page distinguishes the historical Broder taxonomy, Google's rater taxonomy, and the current four-label practitioner taxonomy instead of presenting them as one Google system.
+
+Current research does not justify Level 3 children beneath Search Intent. Informational, navigational, commercial, transactional, local, mixed intent, and SERP intent analysis are components of the same inference problem rather than independently coherent domains.
+
 ## Keyword Clustering
 
 Keyword Clustering owns analytical grouping of related queries into search-opportunity sets.
