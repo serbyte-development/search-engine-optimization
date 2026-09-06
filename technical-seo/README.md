@@ -6,7 +6,7 @@ The work starts with each page's purpose. An article intended for search needs a
 
 ## How Technical SEO Supports Search
 
-To meet Google's minimum technical requirements, a page must be accessible to Googlebot, return a working `200` response from its server, and contain indexable content. This makes the page eligible for consideration. Google still decides whether to index it.[^requirements]
+To meet Google's minimum technical requirements, a page must be accessible to Googlebot, return a working `200` response from its server, and contain indexable content. Meeting these requirements makes the page eligible for consideration. Google still decides whether to index it.[^requirements]
 
 Technical SEO also supports how pages appear in search and the experience people have after visiting them. Structured data can enable eligible search features. Core Web Vitals measure loading, responsiveness, and visual stability.[^structured-data][^vitals]
 
@@ -22,17 +22,17 @@ These responsibilities fall into seven areas:
 | **Structured data** | Machine-readable descriptions of page content and eligibility for search features. |
 | **Web performance** | How efficiently pages load, respond to interactions, and remain visually stable. |
 
-A change in one area can affect the others. A rendering error can remove a canonical tag, a server rule can block an entire section, and a template change can affect thousands of URLs. For each issue, identify the behavior that needs to change and decide how you will verify the result.
+These areas interact. A rendering error can remove a canonical tag, a server rule can block an entire section, and a template change can affect thousands of URLs. For each issue, identify the behavior that needs to change and determine how you will verify the result.
 
 ## Crawlability: Make Important URLs Reachable
 
-Crawlers need to find and fetch the intended URLs. Link to important pages using crawlable `<a>` elements with an `href`. XML sitemaps provide another discovery source, especially for large or newly launched sites. A sitemap entry does not guarantee crawling or indexing. The search engine makes those decisions.[^links][^sitemaps]
+Crawlers need to find and fetch the intended URLs. Link to important pages with crawlable `<a>` elements that include an `href`. XML sitemaps provide another discovery source, especially for large or newly launched sites. A sitemap entry does not guarantee crawling or indexing. The search engine makes those decisions.[^links][^sitemaps]
 
-`robots.txt` controls crawler access to URL paths. Check that its rules allow access to the pages, scripts, and styles needed to understand public content. Google's open-source robots parser offers a direct view of how these rules are implemented.[^robots][^parser]
+`robots.txt` controls crawler access to URL paths. Check that its rules allow access to the pages, scripts, and styles needed to understand public content. Google's open-source robots parser provides a direct view of how these rules are implemented.[^robots][^parser]
 
 On larger sites, filter combinations, calendars, session parameters, and alternate sort orders can generate excessive numbers of URLs. **Faceted navigation**, such as product filters that combine several attributes, needs a deliberate crawl policy. Google's guidance explains how near-infinite URL combinations can consume crawling resources.[^facets]
 
-**Crawl budget** concerns the URLs Google can and wants to crawl. Detailed analysis is most useful for large sites, sites that change rapidly, or sites whose URLs are poorly discovered. Check server logs, crawl reports, and the URLs your site generates before attributing an indexing delay to crawl budget.[^crawl-budget]
+**Crawl budget** concerns the URLs Google can and wants to crawl. Detailed analysis is most useful for large sites, sites that change rapidly, or sites whose URLs are poorly discovered. Before attributing an indexing delay to crawl budget, check server logs, crawl reports, and the URLs your site generates.[^crawl-budget]
 
 ## Indexability: Control Which Content Can Enter Search
 
@@ -56,7 +56,7 @@ Technical eligibility does not guarantee that Google will select a page for its 
 
 Google selects a **canonical URL** to represent duplicate or very similar pages. Publishers can indicate a preferred URL through canonical annotations, redirects, sitemap inclusion, and consistent internal links. Google may choose a different URL.[^canonical]
 
-First establish whether the resources are genuinely duplicates. This is an [Information Architecture](../seo-fundamentals/information-architecture/) decision.
+First determine whether the resources are genuinely duplicates. This is an [Information Architecture](../seo-fundamentals/information-architecture/) decision.
 
 For example, a tracking URL such as `/guide?campaign=email` might show the same content as `/guide`. A `rel="canonical"` link in the duplicate page's `<head>` can point to the preferred URL:[^canonical-signals]
 
@@ -66,7 +66,7 @@ For example, a tracking URL such as `/guide?campaign=email` might show the same 
 
 With this annotation, both URLs remain usable. Use a redirect when visitors should be sent to the replacement URL.[^canonical-signals][^redirects]
 
-Keep these signals consistent. A sitemap, canonical tag, and internal links that favor different URLs send conflicting signals. Google describes redirects and canonical annotations as strong canonical signals; sitemap inclusion is a weaker signal.[^canonical-signals]
+Keep these signals aligned. A sitemap, canonical tag, and internal links that favor different URLs send conflicting signals. Google describes redirects and canonical annotations as strong canonical signals, while sitemap inclusion is a weaker signal.[^canonical-signals]
 
 Compare the publisher-declared canonical with Google's selected canonical in Search Console to see how Google interpreted the implementation.[^inspection]
 
@@ -100,13 +100,13 @@ Test pages in a fresh session as well as in a developer's logged-in browser. A p
 
 ## Structured Data: Describe the Visible Content
 
-Structured data gives an explicit, machine-readable description of page content. Google supports JSON-LD, Microdata, and RDFa, and generally recommends JSON-LD for maintainability. Supported markup can make a page eligible for **rich results**, which are enhanced search appearances.[^structured-data]
+Structured data provides an explicit, machine-readable description of page content. Google supports JSON-LD, Microdata, and RDFa, and generally recommends JSON-LD for maintainability. Supported markup can make a page eligible for **rich results**, which are enhanced search appearances.[^structured-data]
 
 Use the applicable feature documentation to choose types and properties. Keep the markup accurate, consistent with visible content, and available in the rendered page. Along with valid syntax, it must satisfy content, quality, and feature-specific requirements.[^structured-policies]
 
 Validate with the Rich Results Test, then check the relevant Search Console reports after deployment. Google chooses which eligible results to display. Correct markup does not guarantee a particular rich result.[^structured-policies]
 
-General markup implementation falls within Technical SEO. Product-specific applications connect to [Ecommerce SEO](../ecommerce-seo/), and location-specific business applications to [Local SEO](../local-seo/).
+General markup implementation falls within Technical SEO. Product-specific applications connect to [Ecommerce SEO](../ecommerce-seo/), and location-specific business applications connect to [Local SEO](../local-seo/).
 
 ## Web Performance: Improve the Page Experience
 
@@ -135,13 +135,13 @@ An audit should connect each observed problem to the implementation causing it, 
 | Expected rich results are absent | Supported feature requirements, markup validity, content consistency, and Search Console reports. |
 | Pages perform poorly for users | Field metrics, affected templates and devices, then lab diagnostics. |
 
-These checks connect symptoms to the mechanisms covered above. Each symptom can have several causes. Save a reproducible example before changing a shared template or server rule.
+These checks connect symptoms to the mechanisms covered above. Because each symptom can have several causes, save a reproducible example before changing a shared template or server rule.
 
-Search Console's **URL Inspection** shows Google's indexed information separately from a live test of the current page. Use the live test to check a deployed fix. Verify reprocessing and canonical selection separately; a live test cannot establish that Google has already completed them.[^inspection]
+Search Console's **URL Inspection** shows Google's indexed information separately from a live test of the current page. Use the live test to check a deployed fix. Verify reprocessing and canonical selection separately because a live test cannot establish that Google has already completed them.[^inspection]
 
 Use crawler output to find recurring implementation patterns, server logs to examine requests, and rendering tests to inspect the content delivered.
 
-Prioritize issues by the resources affected and the consequences. An accidental section-wide `noindex` has a different impact from a single broken link on an obsolete page. The audit provides evidence for the broader priorities set in [SEO Strategy](../seo-strategy/).
+Prioritize issues by the resources affected and their consequences. An accidental section-wide `noindex` has a different impact from a single broken link on an obsolete page. The audit provides evidence for the broader priorities set in [SEO Strategy](../seo-strategy/).
 
 ## Site Migrations: Coordinate Technical Changes
 

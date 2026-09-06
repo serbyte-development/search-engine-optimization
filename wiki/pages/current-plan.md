@@ -39,7 +39,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The root rewrite from `seo-web-editor-v4` was saved, reviewed, and validated. Its first turn, `seo-web-editor-v4_turn_1`, subsequently ended with `AGENT_IDLE_EXPIRED`. Continue using the same editor conversation for subsequent pages; the saved rewrite has already passed the main agent's review.
+The Technical SEO root rewrite from `seo-web-editor-v4` was completed, applied, and reviewed by the primary agent. Continue using the same editor conversation for subsequent public pages with the same writing-only scope.
 
 ## Working Rule
 
