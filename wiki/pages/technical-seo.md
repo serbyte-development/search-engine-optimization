@@ -6,7 +6,7 @@ paths:
 
 # Technical SEO
 
-Verified 2026-09-05.
+Verified 2026-09-06.
 
 ## Scope
 
@@ -18,7 +18,7 @@ The seven branches organize interacting publisher responsibilities. HTTP behavio
 
 ## Root Landing Page
 
-The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. No public child directories have been created; Crawlability is next.
+The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability is the first substantive child; Indexability is next.
 
 ## Current Level 2 Ontology
 
@@ -37,6 +37,8 @@ No public child directories should be created until each landing page is substan
 ## Crawlability
 
 Crawlability owns publisher controls and site behavior that determine whether search crawlers can discover and fetch URLs efficiently.
+
+The [public page](../../technical-seo/crawlability/README.md) is substantive. Its [focused research record](./crawlability.md) preserves the nine-family review, current-versus-historical behavior checks, and diagnostic limitations. No Level 3 directories were created.
 
 Substantive coverage includes:
 
