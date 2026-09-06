@@ -6,17 +6,19 @@ paths:
 
 # Technical SEO
 
-Verified 2026-09-04.
+Verified 2026-09-05.
 
 ## Scope
 
-Technical SEO owns the publisher-side systems that determine whether search engines can discover, access, render, interpret, index, consolidate, and efficiently serve a site's resources.
+Technical SEO owns publisher-side controls that affect how search engines discover, access, render, interpret, index, and consolidate resources, together with technical page delivery to users.
 
 The boundary is implementation. How Google Search Works explains Google's crawling and indexing mechanisms. Information Architecture decides what resources should exist and which URLs represent the same or different resources. Technical SEO implements the controls and delivery behavior that expose those decisions to search engines.
 
-The working system is:
+The seven branches organize interacting publisher responsibilities. HTTP behavior and rendering can affect access, index directives, canonical signals, and structured data at the same time.
 
-`discover and access URLs → control index participation → resolve duplicate URL signals → return correct HTTP behavior → render accessible content → expose structured machine-readable data → deliver performant pages`
+## Root Landing Page
+
+The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. No public child directories have been created; Crawlability is next.
 
 ## Current Level 2 Ontology
 
@@ -209,3 +211,21 @@ Demand supports prominent treatment of Core Web Vitals, XML sitemaps, audits, ca
 The research pass deliberately checked all nine preferred source families. Strongest direct evidence came from current Google Search technical documentation, Google Search engineer material, Content Warehouse indexing/document structures, court-released crawl/index evidence, Google-assigned crawler/sitemap patents, Google-authored crawling and structured-data research, the HTTP Archive Web Almanac, and current specialist/practitioner Technical SEO material.
 
 Search Quality Rater Guidelines contributed little to the ontology because they evaluate page quality and needs satisfaction rather than publisher crawl, render, index, canonical, HTTP, structured-data, or performance implementation. That source family was still deliberately checked before being rejected as a major Technical SEO source.
+
+## Root Page Evidence Review: 2026-09-05
+
+The root-page pass revisited all nine preferred source families. The [public page](../../technical-seo/README.md) contains the claim-level source links. This record preserves the scope and limitations of the additional review without changing captured raw evidence.
+
+| Source family | Material reviewed and contribution |
+| --- | --- |
+| Court evidence | [PXR0356](https://www.justice.gov/atr/media/1398871/dl), page 3, describes crawled titles and bodies in the organic search index and separately discusses query-time information. Used for the distinction between stored content and later search decisions. |
+| Internal artifacts | Content Warehouse `CompositeDoc` records duplicate and indexing-related structures. `IndexingDocjoinerDataVersion` tracks indexing data versions and timestamps, including sitemap-related signals. These establish documented representations; the version metadata provides no evidence of ranking weights. |
+| Patents | [US7769742B1](https://patents.google.com/patent/US7769742B1/en) documents a crawler scheduler using sitemap information. It supports the discovery/scheduling design and leaves exact current production behavior unestablished. Related patents in the same family should not be counted as independent corroboration. |
+| Search engineers | Martin Splitt and Lizzi Harvey's 2019 JavaScript explanation, Gary Illyes' 2024 faceted-navigation guidance, and his [March 2026 fetching explanation](https://developers.google.com/search/blog/2026/03/crawler-blog-post) informed rendering, URL-space, fetch-limit, and stateless-rendering concerns. The root avoids a numeric fetch-limit claim. |
+| Google-authored research | Searched crawling, incremental indexing, sitemap, and near-duplicate research. Retrieved the [2007 near-duplicate paper's bibliographic record](https://research.google/pubs/detecting-near-duplicates-for-web-crawling/); full paper retrieval was unsuccessful. No new algorithm or deployment claim was taken from the title or bibliography. |
+| Rater guidelines | Retrieved the September 11, 2025 guidelines and read the purpose-of-rating section, 0.1. It describes evaluation and improvement of Search. It supplies no implementation contract for the seven areas and adds no public control recommendation. |
+| Public implementations | Current technical requirements, robots and noindex rules, canonical signals, HTTP and redirect behavior, rendering, mobile parity, structured-data policies, Core Web Vitals, URL Inspection, and Google's open-source robots parser establish the public implementation behavior. |
+| Independent studies | The [2025 HTTP Archive SEO chapter](https://almanac.httparchive.org/en/2025/seo), published January 2026, supplies observational evidence about implementations, including raw/rendered canonical markup. Adoption statistics were not treated as evidence of ranking causality. |
+| Named practitioners | Patrick Stox's [Technical SEO guide](https://ahrefs.com/seo/technical-seo) supports diagnostic workflow coverage. Its older references to FID and retired mobile-testing tools were excluded; current Google guidance supplies the metrics and tools used publicly. |
+
+Root-page conclusions: crawl permission and index exclusion need separate treatment; canonical signals communicate a preference subject to Google's selection; JavaScript creates dependencies across several controls; valid structured data is only part of feature eligibility; a live URL test and Google's indexed state answer different diagnostic questions. Core Web Vitals coverage uses LCP, INP, and CLS with field/lab distinctions. The audit workflow applies these mechanisms to symptoms and remains project synthesis.

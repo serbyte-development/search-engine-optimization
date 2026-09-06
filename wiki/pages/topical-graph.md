@@ -73,6 +73,8 @@ Current Level 2 ontology:
 
 Technical SEO owns publisher-side search participation and delivery controls. Crawlability handles discovery/access and crawl efficiency; Indexability handles index directives and eligibility; Canonicalization implements preferred representative URL signals; Redirects and Status Codes handles HTTP behavior and URL lifecycle signaling; JavaScript SEO handles rendered search-visible output; Structured Data handles machine-readable Search markup; Web Performance handles delivery performance and Core Web Vitals.
 
+The root landing page is substantive as of 2026-09-05. It explains all seven areas and their interactions, with technical audits and migrations as shared workflows. The seven public child directories remain uncreated pending substantive page research and drafting.
+
 Resource identity and conceptual site structure remain with Information Architecture. Google's own crawling, rendering, indexing, duplicate clustering, and canonical selection mechanisms remain under How Google Search Works. Hreflang remains primarily International SEO. Technical audits, site migrations, crawl budget, XML sitemaps, robots.txt, faceted navigation, and mobile-first implementation remain workflows or subordinate concepts unless later evidence justifies deeper pages.
 
 ### On-Page SEO
