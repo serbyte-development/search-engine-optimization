@@ -78,7 +78,7 @@ After the primary agent finishes the research, technical draft, evidence review,
 
 On the subagent's first turn, have it read `wiki/AGENTS.md`, `wiki/pages/project-overview.md`, and this page so it understands the repository and writing standard. Reuse that same subagent conversation for later public pages.
 
-The active editor conversation is `seo-web-editor-v3`, started on 2026-09-06 at the user's request for a fresh editor after the Shellby refresh. It replaces `seo-web-editor-v2`. Send subsequent public pages as new turns to `seo-web-editor-v3` with the same writing-only scope.
+The active editor conversation is `seo-web-editor-v4`, started on 2026-09-06 at the user's request for a fresh writing-only editor. It replaces `seo-web-editor-v3`. Send subsequent public pages as new turns to `seo-web-editor-v4` with the same writing-only scope.
 
 The editorial subagent owns only human readability:
 
