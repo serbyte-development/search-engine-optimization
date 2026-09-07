@@ -2,7 +2,7 @@
   "version": 1,
   "pages": {
     "pages/canonicalization.md": {
-      "fingerprint": "sha256:43c60ffe642210c6c89fddf8fed8bd1befd7bccb80ea7c31a0d56d4927ce8739"
+      "fingerprint": "sha256:c4ca26adaef3dd68639bb51f03c7a0cf4a8374ccf29b5cb0223fff29801a97ea"
     },
     "pages/content-authoring.md": {
       "fingerprint": "sha256:7cfa587aa4090e78bbd71628193661f656239def670994593ba61a69e3a82227"
@@ -11,7 +11,7 @@
       "fingerprint": "sha256:f5079948710348e07e6cae503354614bb3df623b293fb1c24c77ae8d39a2ed8c"
     },
     "pages/current-plan.md": {
-      "fingerprint": "sha256:6ddf7fe106937b598784f1ce27d479ac48eb3d68c6e927d88b411f17d6e13032"
+      "fingerprint": "sha256:cec0a9540e92ceec44b89090f3c22230b2e8a4298f5437387c13ae73c85d0b38"
     },
     "pages/github-seo-hypothesis.md": {
       "fingerprint": "sha256:6fbd154e0762aa22f682bc9b38664470b1a7fe110cb1d9b806bee672ef60da65"
@@ -23,13 +23,13 @@
       "fingerprint": "sha256:ad7b058812e3f2a53e1c2d6ae5b97e2296ba41a715ad8f9bd8596d54ed79de97"
     },
     "pages/research-findings.md": {
-      "fingerprint": "sha256:d56f2e12f08e32718131500d4b48ec2da7e914a289931599efd73c5a1aebedd1"
+      "fingerprint": "sha256:c99079cda09bd3113797b0ea77b2190d738cbd387115f08fe680c6a045c5815d"
     },
     "pages/technical-seo.md": {
-      "fingerprint": "sha256:7d4d91cea52492a648896acede1b47c4da876fbe596321e2b64f1f4de20c8370"
+      "fingerprint": "sha256:d64c4359281ad4c6f93496301975c5a6e6d82e229aa3cd042f9fc5fd918bfad3"
     },
     "pages/topical-graph.md": {
-      "fingerprint": "sha256:605092eb3b60afd1c08ff34cf72b17334b84f91eb074fb352e0a50f006849df8"
+      "fingerprint": "sha256:20de76f8dbbbf9f99e95a20e3dc332ba4efd8a7be41b68526e117d4171da524d"
     }
   }
 }

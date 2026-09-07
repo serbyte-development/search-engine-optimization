@@ -1,8 +1,8 @@
 # Canonicalization
 
-Canonicalization is the publisher-side implementation used to signal which URL should represent a set of duplicate or very similar resources. Google groups duplicate pages during indexing and chooses a **canonical URL** as the representative. Publishers can influence that choice, while Google retains final canonical selection.[^canonicalization]
+Canonicalization is how publishers signal which URL should represent a set of duplicate or very similar resources. Google groups duplicate pages during indexing and chooses a **canonical URL** as the representative. Publishers can influence that choice, while Google retains final canonical selection.[^canonicalization]
 
-Start with the resource decision. If two URLs represent the same resource, align their technical signals around one preferred representative. If they represent different resources or different search needs, preserve that distinction in the site's [Information Architecture](../../seo-fundamentals/information-architecture/) and make the pages meaningfully different.
+Start by deciding whether the URLs represent the same resource. If they do, align their technical signals around one preferred representative. If they represent different resources or different search needs, preserve that distinction in the site's [Information Architecture](../../seo-fundamentals/information-architecture/) and make the pages meaningfully different.
 
 ## Decide Which URLs Represent the Same Resource
 
@@ -17,9 +17,9 @@ Duplicate URL sets can arise intentionally or accidentally. Common examples incl
 
 Google describes canonicalization as duplicate clustering followed by representative selection. Its systems can group pages whose primary content is the same or very similar.[^canonicalization]
 
-The publisher still needs to decide whether those URLs should represent one resource. A canonical signal should not substitute for an architecture decision. When two pages are meant to satisfy different needs, clarify the resource identity and content rather than pointing both toward one representative.
+The publisher still needs to decide whether those URLs should represent one resource. Canonical signals should not substitute for that architecture decision. When two pages are meant to satisfy different needs, clarify the resource identity and content rather than pointing both toward one representative.
 
-## Choose the Canonicalization Method That Matches the URL's Role
+## Choose a Canonicalization Method That Matches the URL's Role
 
 Google documents several publisher signals for expressing canonical preference. Their strength and use cases differ:[^signals]
 
@@ -45,7 +45,7 @@ For duplicate HTML pages that should remain accessible, place the canonical elem
 
 Google recommends using an absolute URL and including a self-referencing canonical on the preferred page itself.[^signals]
 
-For a non-HTML resource, such as a document that duplicates an HTML or another document version, a canonical HTTP header can express the relationship:[^signals]
+For a non-HTML resource, such as a document that duplicates an HTML page or another document version, a canonical HTTP header can express the relationship:[^signals]
 
 ```http
 HTTP/1.1 200 OK
@@ -70,7 +70,7 @@ A canonical element is one signal inside a larger implementation. Check that the
 
 Google explicitly warns against declaring different canonical URLs for the same page through different techniques. Its guidance also recommends linking internally to the URL you consider canonical.[^signals]
 
-This is especially important during migrations. Redirects, canonical annotations, internal links, and sitemaps should move together toward the new URL set.[^moves]
+Signal consistency is especially important during migrations. Redirects, canonical annotations, internal links, and sitemaps should move together toward the new URL set.[^moves]
 
 ## Keep Canonicalization Separate from Crawl and Index Controls
 
@@ -108,7 +108,7 @@ Regional pages in the same language can be similar enough for Google to treat th
 
 [International SEO](../../international-seo/) owns the language and regional targeting strategy. Canonicalization implements the representative relationship after that strategy is defined.
 
-Syndicated copies need a different decision. Current Google troubleshooting guidance recommends partner-side indexing controls when the goal is keeping partner copies out of Search. A canonical link often fits poorly because syndicated pages can differ materially from the original.[^troubleshooting]
+Syndicated copies require a separate decision. Current Google troubleshooting guidance recommends partner-side indexing controls when the goal is keeping partner copies out of Search. A canonical link often fits poorly because syndicated pages can differ materially from the original.[^troubleshooting]
 
 ## Diagnose Google-Selected Canonical Differences
 
@@ -132,7 +132,7 @@ Google's current troubleshooting guidance says an unexpected canonical can also 
 
 For canonical diagnosis, use URL Inspection instead of relying on `site:` or `inurl:` searches. Google Search engineer guidance identifies URL Inspection as the direct way to check Google-selected canonicals.[^engineer]
 
-## Apply the Control to the Actual Duplicate Scenario
+## Match the Control to the Duplicate Scenario
 
 | Scenario | Typical implementation direction |
 | --- | --- |
@@ -156,7 +156,7 @@ After changing canonicalization:
 5. Use URL Inspection to compare user-declared and Google-selected canonicals.
 6. Allow Google to recrawl and reprocess the affected URLs, then check the indexed state again.
 
-Canonical re-evaluation is not instantaneous. A successful live fetch only confirms the current implementation; Google's stored duplicate cluster and selected canonical can reflect an earlier processed state.[^inspection][^troubleshooting]
+Canonical re-evaluation is not instantaneous. A successful live fetch confirms only the current implementation; Google's stored duplicate cluster and selected canonical can reflect an earlier processed state.[^inspection][^troubleshooting]
 
 Google's [Indexing](../../how-google-search-works/indexing/) page covers the internal duplicate clustering and selection process. The publisher's responsibility is to define the intended resource relationship, implement coherent signals, and verify how Google interpreted them.
 
