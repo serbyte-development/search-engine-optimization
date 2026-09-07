@@ -18,12 +18,12 @@ Verified 2026-09-06.
 - Deeper Google mechanism pages are substantive for Topicality, Navboost, Quality/Q*, PageRank, Twiddlers, RankEmbed, and Glue.
 - `seo-fundamentals/` is complete at Level 2 with Relevance, Authority, and Information Architecture. No deeper Fundamentals pages are currently justified.
 - `keyword-research/` is complete at Level 2. Its root landing page and all five Level 2 children are substantive: Keyword Discovery, Search Demand, Search Intent, Keyword Clustering, and Keyword Selection.
-- `technical-seo/` has a substantive root landing page and a substantive Crawlability child. Six researched Level 2 children remain: Indexability, Canonicalization, Redirects and Status Codes, JavaScript SEO, Structured Data, and Web Performance.
+- `technical-seo/` has a substantive root landing page and substantive Crawlability and Indexability children. Five researched Level 2 children remain: Canonicalization, Redirects and Status Codes, JavaScript SEO, Structured Data, and Web Performance.
 - No placeholder child scaffold exists. New public topic directories are created only when substantive `README.md` content is ready.
 
 ## Remaining Work
 
-Research and build the six remaining Technical SEO Level 2 pages one at a time, starting with `indexability/`. For each page, validate and commit the substantive draft before sending that committed version to the persistent writing-only editor `seo-web-editor-v4`. After Technical SEO, research and build the remaining root graphs from a blank slate:
+Research and build the five remaining Technical SEO Level 2 pages one at a time, starting with `canonicalization/`. For each page, validate and commit the substantive draft before sending that committed version to the persistent writing-only editor `seo-web-editor-v4`. After Technical SEO, research and build the remaining root graphs from a blank slate:
 
 - `on-page-seo/`
 - `seo-content/`
@@ -39,7 +39,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The Technical SEO root rewrite from `seo-web-editor-v4` was completed, applied, and reviewed by the primary agent. Continue using the same editor conversation for subsequent public pages. The editor applies only worthwhile writing or presentation improvements directly to the target README; a no-op is valid. The primary agent reviews the resulting Git diff before the final editorial commit.
+The substantive Indexability draft has completed research and validation. After its baseline commit, send it to `seo-web-editor-v4` for the writing-only pass. Continue using the same editor conversation for subsequent public pages. The editor applies only worthwhile writing or presentation improvements directly to the target README; a no-op is valid. The primary agent reviews the resulting Git diff before the final editorial commit.
 
 ## Working Rule
 

@@ -9,6 +9,7 @@
 - [Editorial Agent](./pages/editorial-agent.md) — Canonical contract and two-commit workflow for the persistent writing-only editor that polishes public GitHub README landing pages.
 - [Editorial Source Methodology](./pages/editorial-source-methodology.md) — Evidence hierarchy, corroboration standard, confidence threshold, and research workflow for substantive public SEO claims.
 - [GitHub SEO Hypothesis](./pages/github-seo-hypothesis.md) — Hypothesis and success criteria for testing whether GitHub repository architecture can behave like a topical website in organic search.
+- [Indexability](./pages/indexability.md) — Indexability evidence review covering publisher eligibility, noindex controls, indexing diagnostics, access boundaries, and rejected Level 3 splits.
 - [Keyword Research](./pages/keyword-research.md) — Research synthesis for Keyword Research: durable child topics, evidence sources, metric limits, and boundaries with neighboring SEO disciplines.
 - [Research Findings](./pages/research-findings.md) — Durable research conclusions behind the repository ontology, GitHub-site hypothesis, and placement of SEO and Google Search concepts.
 - [Technical SEO](./pages/technical-seo.md) — Research synthesis for Technical SEO: Level 2 ontology, publisher-side search participation controls, implementation boundaries, and supporting evidence.

@@ -18,7 +18,7 @@ The seven branches organize interacting publisher responsibilities. HTTP behavio
 
 ## Root Landing Page
 
-The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability is the first substantive child; Indexability is next.
+The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability and Indexability are substantive children; Canonicalization is next.
 
 ## Current Level 2 Ontology
 
@@ -58,6 +58,8 @@ How Google Search Works / Crawling owns Google's crawler behavior and scheduling
 ## Indexability
 
 Indexability owns publisher-side eligibility and directives that determine whether fetched resources can be considered for Google's searchable index.
+
+The [public page](../../technical-seo/indexability/README.md) is substantive. Its [focused research record](./indexability.md) preserves the nine-family review, eligibility-versus-selection boundary, diagnostic limits, demand checks, and Level 3 decision. No Level 3 directories were created.
 
 Substantive coverage includes:
 

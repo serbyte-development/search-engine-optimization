@@ -5,25 +5,28 @@
       "fingerprint": "sha256:7cfa587aa4090e78bbd71628193661f656239def670994593ba61a69e3a82227"
     },
     "pages/crawlability.md": {
-      "fingerprint": "sha256:2654e795c969f266f6977837d100d9c137c318c6e7bd2e2c6a00a38b67ba3000"
+      "fingerprint": "sha256:7b4e718073031cebd9ee97b7618550670d7e57388b02fb16af15e2c9fc6058a5"
     },
     "pages/current-plan.md": {
-      "fingerprint": "sha256:9e2970d93bb87f8f699ace12001c1870c3209b285f49c8c21fd1d0a1139ef740"
+      "fingerprint": "sha256:1647943d2272a82bd8376b7212def6737f8c32f5b5b6f88dba0c6be71eb823ed"
     },
     "pages/github-seo-hypothesis.md": {
       "fingerprint": "sha256:6fbd154e0762aa22f682bc9b38664470b1a7fe110cb1d9b806bee672ef60da65"
+    },
+    "pages/indexability.md": {
+      "fingerprint": "sha256:aeff26ae50d96ff0eea6bf8af9f5e30988e5ef5951a7ceb6b71b334a1ae8f4ba"
     },
     "pages/keyword-research.md": {
       "fingerprint": "sha256:ad7b058812e3f2a53e1c2d6ae5b97e2296ba41a715ad8f9bd8596d54ed79de97"
     },
     "pages/research-findings.md": {
-      "fingerprint": "sha256:893268cfe6520ed3c45cdaa9f0fff6c8761c00a23c0a09ffabc458e274f0b010"
+      "fingerprint": "sha256:1adb324640d344165513b443b0e0f20e5334805970a2b17aa044c8df39c3ed0b"
     },
     "pages/technical-seo.md": {
-      "fingerprint": "sha256:9afa596a72c950821df3fb62651c5e65686116e72f1a41f0d813855c0582ea24"
+      "fingerprint": "sha256:fe9e3cfb93da92af9fc4c1e67677242a29d39c2f4f5841c686e5a870a2acef27"
     },
     "pages/topical-graph.md": {
-      "fingerprint": "sha256:1784509928a2f39eedbf98e32f656eef0ad52d6f5027985428b365840cc5ea94"
+      "fingerprint": "sha256:28b41070e38f4f342cf53d2a02bc161ae96bbf42ae38a8b5f31188f6b89963e9"
     }
   }
 }

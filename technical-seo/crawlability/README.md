@@ -57,7 +57,7 @@ To exclude a public page from Google's index, use a supported `noindex` robots m
 
 Protect private pages with authentication or another genuine access restriction. Robots rules are publicly visible and depend on crawlers honoring them, so they provide no access security.[^robots-intro]
 
-[Indexability](../#indexability-control-which-content-can-enter-search) covers inclusion and exclusion from search. Choose crawl rules based on whether fetching should be allowed.
+[Indexability](../indexability/) covers inclusion and exclusion from search. Choose crawl rules based on whether fetching should be allowed.
 
 ## Keep Pages and Supporting Resources Reachable
 
