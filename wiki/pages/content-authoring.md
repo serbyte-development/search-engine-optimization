@@ -74,21 +74,10 @@ GitHub already provides breadcrumbs and directory listings. Use README links pri
 
 ## Human-Facing Editorial Pass
 
-After the primary agent finishes the research, technical draft, evidence review, and ontology checks for a public page, send that completed page through one persistent writing-only subagent before final validation.
+After the primary agent finishes the research, technical draft, evidence review, ontology checks, and validation for a public page, **commit the substantive draft before editorial review**. Then send that committed page through the persistent writing-only editor defined in [Editorial Agent](./editorial-agent.md).
 
-On the subagent's first turn, have it read `wiki/AGENTS.md`, `wiki/pages/project-overview.md`, and this page so it understands the repository and writing standard. Reuse that same subagent conversation for later public pages.
+The editor applies worthwhile writing and GitHub Markdown improvements directly to the target README. It may leave the page unchanged when no meaningful improvement is available. The primary agent then reviews the Git diff, validates the accepted result, and creates the final editorial commit before syncing.
+
+The full two-commit workflow, editor permissions, presentation responsibilities, and guardrails live in [Editorial Agent](./editorial-agent.md). Do not duplicate or reinterpret that contract here.
 
 The active editor conversation is `seo-web-editor-v4`, started on 2026-09-06 at the user's request for a fresh writing-only editor. It replaces `seo-web-editor-v3`. Send subsequent public pages as new turns to `seo-web-editor-v4` with the same writing-only scope.
-
-The editorial subagent owns only human readability:
-
-- natural language
-- webpage flow and section order
-- transitions
-- sentence and paragraph clarity
-- scanability
-- repetition and awkward phrasing
-
-It does not fact-check, research, change ontology, reinterpret evidence, add claims, remove necessary caveats, change source conclusions, or alter ownership boundaries. It rewrites only the requested public page and preserves technical meaning, links, evidence, and GitHub Markdown.
-
-The primary agent reviews the rewrite for preserved meaning, runs final repository validation, and owns the final commit.

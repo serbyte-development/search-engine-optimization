@@ -6,6 +6,7 @@
 - [Content Authoring](./pages/content-authoring.md) — Rules for writing public README landing pages, including style, GitHub Markdown, images, links, and pre-publish checks.
 - [Crawlability](./pages/crawlability.md) — Crawlability evidence review, publisher-control boundaries, diagnostic limits, and rejected shortcuts.
 - [Current Plan](./pages/current-plan.md) — Current implementation state, remaining root research, and publication prerequisites for the SEO repository experiment.
+- [Editorial Agent](./pages/editorial-agent.md) — Canonical contract and two-commit workflow for the persistent writing-only editor that polishes public GitHub README landing pages.
 - [Editorial Source Methodology](./pages/editorial-source-methodology.md) — Evidence hierarchy, corroboration standard, confidence threshold, and research workflow for substantive public SEO claims.
 - [GitHub SEO Hypothesis](./pages/github-seo-hypothesis.md) — Hypothesis and success criteria for testing whether GitHub repository architecture can behave like a topical website in organic search.
 - [Keyword Research](./pages/keyword-research.md) — Research synthesis for Keyword Research: durable child topics, evidence sources, metric limits, and boundaries with neighboring SEO disciplines.
