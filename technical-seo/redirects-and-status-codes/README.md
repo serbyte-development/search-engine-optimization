@@ -1,12 +1,12 @@
 # Redirects and Status Codes
 
-Redirects and HTTP status codes tell clients what happened when they requested a URL and what should happen next. For Technical SEO, the response should match the resource's actual state: a working page should return success, a moved resource should redirect, a removed resource should return an unavailable response, and a temporary server failure should report a server error.
+Redirects and HTTP status codes describe how a URL request was handled and what should happen next. For Technical SEO, the response should match the resource's actual state: a working page should return success, a moved resource should redirect, a removed resource should return an unavailable response, and a temporary server failure should report a server error.
 
-That response becomes input to crawling, indexing, and canonicalization. Google documents different downstream behavior for successful responses, permanent and temporary redirects, client errors, and server errors.[^http]
+The response feeds into crawling, indexing, and canonicalization. Google documents different downstream behavior for successful responses, permanent and temporary redirects, client errors, and server errors.[^http]
 
 ## Return a Status That Matches the Resource State
 
-Use the response family that describes what the server actually did:
+Choose the response family that matches what the server actually did:
 
 | Resource state | Typical response | Search behavior |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ Google treats most `4xx` responses, except `429`, as content that does not exist
 
 ## Use Permanent Redirects for Permanent Moves
 
-When a resource has permanently moved and the old URL should no longer remain a destination, use a server-side permanent redirect when possible. Google documents `301` and `308` as permanent redirects and uses them as strong signals that the redirect target should be processed and shown as the canonical destination.[^redirects][^http]
+When a resource has permanently moved and the old URL should no longer be a destination, use a server-side permanent redirect when possible. Google documents `301` and `308` as permanent redirects and uses them as strong signals that the redirect target should be processed and shown as the canonical destination.[^redirects][^http]
 
 ```http
 HTTP/1.1 301 Moved Permanently
@@ -75,7 +75,7 @@ A redirect chain occurs when one redirect points to another redirect before reac
 /old-a -> /old-b -> /old-c -> /final
 ```
 
-Googlebot generally follows up to 10 redirect hops for ordinary web content, but Google's site-move guidance recommends redirecting directly to the final destination. When a chain cannot be avoided, Google recommends keeping it low, ideally no more than three hops and fewer than five.[^http][^moves]
+Googlebot generally follows up to 10 redirect hops for ordinary web content, but Google's site-move guidance recommends redirecting directly to the final destination. When a chain cannot be avoided, Google recommends keeping it short, ideally no more than three hops and fewer than five.[^http][^moves]
 
 Long chains add latency for users and crawlers. They also create more places for a bad target, loop, expired rule, or server failure to interrupt the path.
 
@@ -126,7 +126,7 @@ Use `503 Service Unavailable` for genuine temporary unavailability rather than r
 
 ## Treat Site Migrations as a Coordinated Redirect Workflow
 
-A site migration combines redirects with canonicalization, internal links, sitemaps, crawl access, server capacity, and monitoring. Redirects are the URL-lifecycle layer inside that broader workflow.
+A site migration combines redirects with canonicalization, internal links, sitemaps, crawl access, server capacity, and monitoring. Within that broader workflow, redirects handle the URL lifecycle.
 
 Before launch, map old URLs to relevant new destinations. Then:[^moves]
 

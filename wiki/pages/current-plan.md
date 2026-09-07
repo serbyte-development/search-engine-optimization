@@ -39,7 +39,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The substantive Redirects and Status Codes draft is ready for validation and its baseline commit before editorial handoff to `seo-web-editor-v4`. Continue using the same editor conversation for subsequent public pages with the same writing-only scope.
+The Redirects and Status Codes editorial pass from `seo-web-editor-v4` was applied and reviewed against substantive commit `3f21fba`; its changes preserved technical meaning and evidence boundaries. Continue using the same editor conversation for JavaScript SEO and subsequent public pages with the same writing-only scope.
 
 ## Working Rule
 
