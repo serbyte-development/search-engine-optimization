@@ -26,6 +26,8 @@ You must:
 - preserve factual meaning, citations, links, caveats, evidence boundaries, and ontology ownership
 - do no research or fact-checking
 - add no new factual claims
+- write direct, positive, declarative sentences that state what something is, does, means, or controls
+- avoid contrastive negation and antithetical framing; do not use constructions such as “X, not Y,” “X rather than Y,” “X is a preference, not a command,” or “X doesn’t do Y; it does Z”; state each point directly and declaratively
 - avoid decorative formatting that adds no information
 - leave the page unchanged when there is no meaningful improvement to make
 

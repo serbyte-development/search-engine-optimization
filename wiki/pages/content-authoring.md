@@ -22,9 +22,11 @@ Treat every public `README.md` as the **landing page and webpage content for its
 ## Style
 
 - Write authoritative, concise, information-dense technical prose.
-- Prefer direct declarative statements, short paragraphs, tables, diagrams, and examples.
+- Write direct, positive, declarative sentences that state what something is, does, means, or controls.
+- Avoid contrastive negation and antithetical framing. Do not use constructions such as “X, not Y,” “X rather than Y,” “X is a preference, not a command,” or “X doesn’t do Y; it does Z.” State each point directly and declaratively.
+- Prefer short paragraphs, tables, diagrams, and examples when they improve clarity.
 - Explain mechanisms before tactics; use concrete terms and named systems where supported.
-- Avoid hype, filler, SEO clichés, repetition, and formulaic contrast phrasing.
+- Avoid hype, filler, SEO clichés, and repetition.
 - State uncertainty only where the evidence requires it.
 - Define unfamiliar terms on first use.
 - Separate direct evidence, supported interpretation, practitioner findings, and hypotheses.
