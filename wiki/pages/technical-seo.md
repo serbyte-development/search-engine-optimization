@@ -6,7 +6,7 @@ paths:
 
 # Technical SEO
 
-Verified 2026-09-06.
+Verified 2026-09-07.
 
 ## Scope
 
@@ -18,7 +18,7 @@ The seven branches organize interacting publisher responsibilities. HTTP behavio
 
 ## Root Landing Page
 
-The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability, Indexability, and Canonicalization are substantive children; Redirects and Status Codes is next.
+The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability, Indexability, Canonicalization, and Redirects and Status Codes are substantive children; JavaScript SEO is next.
 
 ## Current Level 2 Ontology
 
@@ -96,6 +96,8 @@ Information Architecture owns the conceptual decision that two URLs represent th
 ## Redirects and Status Codes
 
 This branch owns HTTP response behavior and URL lifecycle signaling.
+
+The [public page](../../technical-seo/redirects-and-status-codes/README.md) is substantive. Its [focused research record](./redirects-and-status-codes.md) preserves the nine-family review, lifecycle boundary, diagnostics, demand checks, and Level 3 decision. No Level 3 directories were created.
 
 Substantive coverage includes:
 

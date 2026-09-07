@@ -18,7 +18,7 @@ Meeting all three makes a resource eligible for consideration; Google still deci
 
 Google can index HTML and many other text, document, image, video, and structured formats. The response `Content-Type` and the content Google receives help determine how the resource is processed.[^file-types]
 
-Detailed crawler access belongs to [Crawlability](../crawlability/). Detailed response behavior belongs to [Redirects and Status Codes](../#redirects-and-status-codes-return-the-right-response). Google's later processing and selection decisions belong to [How Google Search Works: Indexing](../../how-google-search-works/indexing/).
+Detailed crawler access belongs to [Crawlability](../crawlability/). Detailed response behavior belongs to [Redirects and Status Codes](../redirects-and-status-codes/). Google's later processing and selection decisions belong to [How Google Search Works: Indexing](../../how-google-search-works/indexing/).
 
 ## Use `noindex` to Exclude a Public Page
 
@@ -94,7 +94,7 @@ Use the reported state to route the problem to the right system:
 | --- | --- |
 | Google has not discovered or fetched the URL | Internal discovery, sitemap exposure, crawler access, and [Crawlability](../crawlability/) |
 | `noindex` is detected unexpectedly | Page HTML, response headers, CMS settings, mobile output, and shared templates |
-| Fetch returns a redirect, `4xx`, `5xx`, or another unintended response | [Redirects and Status Codes](../#redirects-and-status-codes-return-the-right-response) |
+| Fetch returns a redirect, `4xx`, `5xx`, or another unintended response | [Redirects and Status Codes](../redirects-and-status-codes/) |
 | Search-visible content or metadata differs after rendering | [JavaScript SEO](../#javascript-seo-verify-the-rendered-page) |
 | Google reports a duplicate or selects another canonical | [Canonicalization](../canonicalization/) |
 | **Crawled - currently not indexed** after publisher controls are correct | Google's [indexing decisions](../../how-google-search-works/indexing/), then content/relevance investigation where appropriate |

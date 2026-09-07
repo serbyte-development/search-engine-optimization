@@ -33,7 +33,7 @@ Google documents several publisher signals for expressing canonical preference. 
 
 Canonical signals can reinforce each other. Keep them pointed at the same representative.[^signals][^office-hours]
 
-Detailed redirect behavior belongs to [Redirects and Status Codes](../#redirects-and-status-codes-return-the-right-response). Canonicalization owns the preferred-representative relationship those redirects can express.
+Detailed redirect behavior belongs to [Redirects and Status Codes](../redirects-and-status-codes/). Canonicalization owns the preferred-representative relationship those redirects can express.
 
 ## Implement `rel="canonical"` Clearly
 

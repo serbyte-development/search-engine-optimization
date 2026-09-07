@@ -67,7 +67,7 @@ Test public pages without a logged-in browser session. When a page works for vis
 
 Resources needed to render the page must also be accessible. Google does not execute JavaScript files blocked by `robots.txt`. A reachable HTML document may still depend on unavailable scripts or data. Compare the initial response with rendered output and inspect failed resource requests.[^javascript]
 
-For detailed response behavior, see [Redirects and Status Codes](../#redirects-and-status-codes-return-the-right-response). [JavaScript SEO](../#javascript-seo-verify-the-rendered-page) covers content and links that depend on rendering.
+For detailed response behavior, see [Redirects and Status Codes](../redirects-and-status-codes/). [JavaScript SEO](../#javascript-seo-verify-the-rendered-page) covers content and links that depend on rendering.
 
 ## Stop URL Patterns from Growing Without Limit
 

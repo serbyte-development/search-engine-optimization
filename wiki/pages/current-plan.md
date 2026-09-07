@@ -9,7 +9,7 @@ paths:
 
 # Current Plan
 
-Verified 2026-09-06.
+Verified 2026-09-07.
 
 ## Current State
 
@@ -18,12 +18,12 @@ Verified 2026-09-06.
 - Deeper Google mechanism pages are substantive for Topicality, Navboost, Quality/Q*, PageRank, Twiddlers, RankEmbed, and Glue.
 - `seo-fundamentals/` is complete at Level 2 with Relevance, Authority, and Information Architecture. No deeper Fundamentals pages are currently justified.
 - `keyword-research/` is complete at Level 2. Its root landing page and all five Level 2 children are substantive: Keyword Discovery, Search Demand, Search Intent, Keyword Clustering, and Keyword Selection.
-- `technical-seo/` has a substantive root landing page and substantive Crawlability, Indexability, and Canonicalization children. Four researched Level 2 children remain: Redirects and Status Codes, JavaScript SEO, Structured Data, and Web Performance.
+- `technical-seo/` has a substantive root landing page and substantive Crawlability, Indexability, Canonicalization, and Redirects and Status Codes children. Three researched Level 2 children remain: JavaScript SEO, Structured Data, and Web Performance.
 - No placeholder child scaffold exists. New public topic directories are created only when substantive `README.md` content is ready.
 
 ## Remaining Work
 
-Research and build the four remaining Technical SEO Level 2 pages one at a time, starting with `redirects-and-status-codes/`. For each page, validate and commit the substantive draft before sending that committed version to the persistent writing-only editor `seo-web-editor-v4`. After Technical SEO, research and build the remaining root graphs from a blank slate:
+Research and build the three remaining Technical SEO Level 2 pages one at a time, starting with `javascript-seo/`. For each page, validate and commit the substantive draft before sending that committed version to the persistent writing-only editor `seo-web-editor-v4`. After Technical SEO, research and build the remaining root graphs from a blank slate:
 
 - `on-page-seo/`
 - `seo-content/`
@@ -39,7 +39,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The Canonicalization editorial pass from `seo-web-editor-v4` was applied and reviewed against substantive commit `f4b38b2`; its changes preserved technical meaning and evidence boundaries. Continue using the same editor conversation for Redirects and Status Codes and subsequent public pages with the same writing-only scope.
+The substantive Redirects and Status Codes draft is ready for validation and its baseline commit before editorial handoff to `seo-web-editor-v4`. Continue using the same editor conversation for subsequent public pages with the same writing-only scope.
 
 ## Working Rule
 

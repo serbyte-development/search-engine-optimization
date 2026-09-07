@@ -2,34 +2,37 @@
   "version": 1,
   "pages": {
     "pages/canonicalization.md": {
-      "fingerprint": "sha256:c4ca26adaef3dd68639bb51f03c7a0cf4a8374ccf29b5cb0223fff29801a97ea"
+      "fingerprint": "sha256:87e3c249ad261c28e93b64a45788e06b8ac19f3146898fc569d49720316b2aae"
     },
     "pages/content-authoring.md": {
       "fingerprint": "sha256:7cfa587aa4090e78bbd71628193661f656239def670994593ba61a69e3a82227"
     },
     "pages/crawlability.md": {
-      "fingerprint": "sha256:f5079948710348e07e6cae503354614bb3df623b293fb1c24c77ae8d39a2ed8c"
+      "fingerprint": "sha256:0862c4ce8e6f79deaf4d6cff196194269b87ac622742603fd6c2e7c1a1337263"
     },
     "pages/current-plan.md": {
-      "fingerprint": "sha256:cec0a9540e92ceec44b89090f3c22230b2e8a4298f5437387c13ae73c85d0b38"
+      "fingerprint": "sha256:3bdb73a04a9e3e7fb10f5f9d9b4333ce3f9453c91d3786f29839288f8d2f25ee"
     },
     "pages/github-seo-hypothesis.md": {
       "fingerprint": "sha256:6fbd154e0762aa22f682bc9b38664470b1a7fe110cb1d9b806bee672ef60da65"
     },
     "pages/indexability.md": {
-      "fingerprint": "sha256:cd3174d3b418b3cbc45cd8711be6afb9f63f565b6867978087d16b978b7670a1"
+      "fingerprint": "sha256:326a53363790270f3fca454e7611ff24570267e0bfed70912b06cbdf43e32157"
     },
     "pages/keyword-research.md": {
       "fingerprint": "sha256:ad7b058812e3f2a53e1c2d6ae5b97e2296ba41a715ad8f9bd8596d54ed79de97"
     },
+    "pages/redirects-and-status-codes.md": {
+      "fingerprint": "sha256:aa9f0694865ba93f7a34b09ea45baf1c9907f413443ffb799019da64e06a8ece"
+    },
     "pages/research-findings.md": {
-      "fingerprint": "sha256:c99079cda09bd3113797b0ea77b2190d738cbd387115f08fe680c6a045c5815d"
+      "fingerprint": "sha256:2a6c34c0043fb4aa34d39bd3ac4e8d0336ed15b19611e3c58c6fd3356db5fd9b"
     },
     "pages/technical-seo.md": {
-      "fingerprint": "sha256:d64c4359281ad4c6f93496301975c5a6e6d82e229aa3cd042f9fc5fd918bfad3"
+      "fingerprint": "sha256:e7dd978a1b2d0d466b6c66d546391e7617f4c159235a6f3abaa71693c6df447d"
     },
     "pages/topical-graph.md": {
-      "fingerprint": "sha256:20de76f8dbbbf9f99e95a20e3dc332ba4efd8a7be41b68526e117d4171da524d"
+      "fingerprint": "sha256:8ea1d4d71dac1548e81d36fa00c60ae2fe437aee0369e84ed16b3fbe9cb90424"
     }
   }
 }
