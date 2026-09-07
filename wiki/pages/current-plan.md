@@ -39,7 +39,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The substantive JavaScript SEO draft has completed research and validation. After its baseline commit, send it to `seo-web-editor-v4` for the writing-only pass. Continue using the same editor conversation for subsequent public pages with the same writing-only scope.
+The JavaScript SEO editorial pass from `seo-web-editor-v4` was applied and reviewed against substantive commit `6c64edc`; its changes preserved technical meaning and evidence boundaries. Continue using the same editor conversation for Structured Data and subsequent public pages with the same writing-only scope.
 
 ## Working Rule
 

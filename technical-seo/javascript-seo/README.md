@@ -1,8 +1,8 @@
 # JavaScript SEO
 
-JavaScript SEO is the technical work required when a page's search-visible content, links, metadata, navigation, or structured data depends on client-side execution. Google can render JavaScript with an evergreen Chromium renderer. The rendered page introduces dependencies that do not exist when the important content is already present in the initial HTML response.[^basics][^evergreen]
+JavaScript SEO covers the technical work required when a page's search-visible content, links, metadata, navigation, or structured data depends on client-side execution. Google can render JavaScript with an evergreen Chromium renderer. Rendering introduces dependencies that do not exist when important content is already present in the initial HTML response.[^basics][^evergreen]
 
-The practical goal is to make the intended page state available through a crawlable URL, accessible resources, a valid response, and rendered output that preserves the content and signals the page needs for Search.
+The goal is to make the intended page state available through a crawlable URL, accessible resources, a valid response, and rendered output that preserves the content and signals needed for Search.
 
 ## Understand Google's Crawl, Render, and Index Flow
 
@@ -20,7 +20,7 @@ flowchart LR
 
 Googlebot first fetches the URL and parses the response. It can discover ordinary HTML links before rendering. Pages returning `200` are generally queued for rendering unless an indexing directive stops processing. Web Rendering Service then executes JavaScript with headless Chromium, and Google processes the rendered HTML for content and additional links.[^basics]
 
-That separation matters because the initial response and rendered page can expose different information. A page can return a valid shell while the useful content, canonical, structured data, or navigation fails later during rendering.
+The initial response and rendered page can expose different information. A page can return a valid shell while useful content, canonical, structured data, or navigation fails later during rendering.
 
 [Google Indexing](../../how-google-search-works/indexing/) owns Google's downstream document processing. JavaScript SEO owns the publisher implementation that determines what the renderer receives and produces.
 
@@ -35,7 +35,7 @@ JavaScript frameworks can produce several rendering patterns. Evaluate search vi
 | **Client-side rendering (CSR)** | The initial response can contain an application shell while JavaScript fetches and builds important content in the browser. |
 | **Hydration** | Server- or statically-rendered HTML becomes interactive after client JavaScript initializes. |
 
-Google can process client-side rendered content, but server-side or pre-rendered HTML reduces the number of dependencies required before important content becomes available. Google also notes that not every crawler executes JavaScript.[^basics]
+Google can process client-side rendered content. Server-side or pre-rendered HTML reduces the number of dependencies required before important content becomes available. Google also notes that not every crawler executes JavaScript.[^basics]
 
 **Dynamic rendering**, where a server detects crawlers and serves them a rendered version while users receive a client-rendered version, remains documented as a workaround. Google recommends server-side rendering, static rendering, or hydration as longer-term solutions.[^dynamic]
 
@@ -69,7 +69,7 @@ Important navigation should resolve to crawlable URLs. Google can reliably extra
 
 For single-page applications, give each search-relevant view a real URL and use the History API for client-side navigation. Google advises against using URL fragments such as `#/products/123` to represent different page content.[^fix]
 
-A button, click handler, or application state transition can work for users without creating a URL Google can discover and revisit independently. Test deep links directly in a fresh session instead of navigating to them only through the running application.
+A button, click handler, or application state transition can work for users without creating a URL that Google can discover and revisit independently. Test deep links directly in a fresh session instead of reaching them only through the running application.
 
 ## Do Not Require User Interaction to Reveal Search Content
 
@@ -105,7 +105,7 @@ Google supports JavaScript-generated JSON-LD. Validate the rendered markup and c
 
 [Structured Data](../#structured-data-describe-the-visible-content) owns the general markup implementation until its substantive child page is published.
 
-## Return Meaningful Responses for SPA Routes
+## Return Meaningful HTTP Responses for SPA Routes
 
 Client-side routing can hide the real resource state behind a universal `200` application shell. A nonexistent product, article, or profile can therefore render an error message while the server still reports success.
 
@@ -135,7 +135,7 @@ Google supports web components and flattens light DOM and shadow DOM content dur
 
 ## Compare Raw and Rendered HTML
 
-The fastest way to find many JavaScript SEO problems is to compare what the server returns with what exists after rendering.
+A direct comparison between the server response and the rendered page can reveal many JavaScript SEO problems quickly.
 
 | Layer | Inspect for |
 | --- | --- |
