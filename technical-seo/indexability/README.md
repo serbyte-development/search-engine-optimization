@@ -1,8 +1,8 @@
 # Indexability
 
-Indexability is whether a resource is technically eligible to appear in search and whether the publisher allows it to be indexed. A page can be crawlable and still be excluded from the index. It can also satisfy every technical requirement and remain unindexed because Google makes additional indexing decisions.[^requirements]
+Indexability describes whether a resource is technically eligible to appear in search and whether the publisher allows it to be indexed. A crawlable page can still be excluded from the index. A page can also meet every technical requirement and remain unindexed because Google makes additional indexing decisions.[^requirements]
 
-The publisher's job is to make the intended state unambiguous: public search pages should be accessible, return usable content, and carry no exclusion directive; intentionally excluded public pages should expose a supported `noindex` rule; private pages should use real access protection.
+The publisher's job is to make the intended state unambiguous. Pages intended for Search should be accessible, return usable content, and carry no exclusion directive. Public pages intended for exclusion should expose a supported `noindex` rule. Private pages should use real access protection.
 
 ## Meet the Technical Eligibility Requirements
 
@@ -14,15 +14,15 @@ Google currently lists three minimum technical requirements for ordinary Search 
 | **The server returns a successful `200` response** | The response represents a working page rather than a redirect, client error, or server error. |
 | **The page has indexable content** | Google receives a supported content type and usable content it can process. |
 
-Meeting all three makes a resource eligible for consideration. It does not require Google to index the resource.[^requirements]
-
-Detailed crawler access belongs to [Crawlability](../crawlability/). Detailed response behavior belongs to [Redirects and Status Codes](../#redirects-and-status-codes-return-the-right-response). Google's later processing and selection decisions belong to [How Google Search Works: Indexing](../../how-google-search-works/indexing/).
+Meeting all three makes a resource eligible for consideration; Google still decides whether to index it.[^requirements]
 
 Google can index HTML and many other text, document, image, video, and structured formats. The response `Content-Type` and the content Google receives help determine how the resource is processed.[^file-types]
 
+Detailed crawler access belongs to [Crawlability](../crawlability/). Detailed response behavior belongs to [Redirects and Status Codes](../#redirects-and-status-codes-return-the-right-response). Google's later processing and selection decisions belong to [How Google Search Works: Indexing](../../how-google-search-works/indexing/).
+
 ## Use `noindex` to Exclude a Public Page
 
-For an HTML page that should remain accessible to visitors but absent from Google Search, place a supported `noindex` rule in the document's `<head>`:[^noindex]
+For an HTML page that should remain accessible to visitors while staying out of Google Search, place a supported `noindex` rule in the document's `<head>`:[^noindex]
 
 ```html
 <meta name="robots" content="noindex">
@@ -44,7 +44,8 @@ Google's default `all` rule places no indexing or serving restrictions. Explicit
 
 ## Keep Crawl Blocking Separate from Index Exclusion
 
-Google must fetch a resource before it can read a `noindex` rule. If `robots.txt` blocks the URL, Google may never see the directive. The blocked URL can still appear in Search based on information from elsewhere, such as links to the URL.[^noindex][^robots]
+> [!IMPORTANT]
+> Google must fetch a resource before it can read a `noindex` rule. If `robots.txt` blocks the URL, Google may never see the directive. The blocked URL can still appear in Search based on information from elsewhere, such as links to the URL.[^noindex][^robots]
 
 | Goal | Appropriate control |
 | --- | --- |
@@ -87,7 +88,7 @@ Search Console's **URL Inspection** separates Google's stored information about 
 
 The **Page Indexing** report groups site-wide reasons for indexed and non-indexed URLs. Google explicitly notes that a non-indexed URL can be correct, such as an intentional `noindex`, a duplicate, or a removed page.[^page-indexing]
 
-Use the reported state to hand the problem to the right system:
+Use the reported state to route the problem to the right system:
 
 | Observed state | First place to investigate |
 | --- | --- |
@@ -106,11 +107,11 @@ This boundary matters. Fixing a real access, response, directive, rendering, or 
 
 URL Inspection can request indexing for an individual eligible page. Google states that a successful request does not guarantee inclusion.[^inspection]
 
-The **Indexing API** is also specialized. Google currently permits it only for pages containing `JobPosting` or `BroadcastEvent` embedded in a `VideoObject`. It is not a general-purpose API for submitting ordinary web pages.[^indexing-api]
+The **Indexing API** is specialized. Google currently permits it only for pages containing `JobPosting` or `BroadcastEvent` embedded in a `VideoObject`. It is not a general-purpose API for submitting ordinary web pages.[^indexing-api]
 
 For ordinary pages, keep discovery paths, sitemaps, access, responses, directives, rendering, and canonical signals correct. Google then decides when to crawl and whether to index the resource.
 
-## Do Not Optimize an Indexing Ratio Without Context
+## Interpret Indexing Ratios in Context
 
 The Page Indexing report includes intentionally excluded URLs, duplicates, redirects, errors, and pages Google has not selected. A high count of non-indexed URLs does not establish one technical problem.[^page-indexing]
 

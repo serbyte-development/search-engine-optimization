@@ -39,7 +39,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The substantive Indexability draft has completed research and validation. After its baseline commit, send it to `seo-web-editor-v4` for the writing-only pass. Continue using the same editor conversation for subsequent public pages. The editor applies only worthwhile writing or presentation improvements directly to the target README; a no-op is valid. The primary agent reviews the resulting Git diff before the final editorial commit.
+The Indexability editorial pass from `seo-web-editor-v4` was applied and reviewed against substantive commit `655267c`; its changes preserved technical meaning and evidence boundaries. Continue using the same editor conversation for Canonicalization and subsequent public pages with the same writing-only scope.
 
 ## Working Rule
 
