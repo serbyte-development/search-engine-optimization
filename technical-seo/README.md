@@ -16,7 +16,7 @@ These responsibilities fall into seven areas:
 | --- | --- |
 | **[Crawlability](./crawlability/)** | Whether crawlers can discover and fetch the intended URLs and resources. |
 | **[Indexability](./indexability/)** | Technical eligibility for indexing and controls for excluding pages. |
-| **Canonicalization** | How the publisher signals a preferred URL for duplicate content. |
+| **[Canonicalization](./canonicalization/)** | How the publisher signals a preferred URL for duplicate content. |
 | **Redirects and status codes** | Server responses for successful requests, moves, removals, and failures. |
 | **JavaScript SEO** | Whether rendered pages expose the intended content, links, and metadata. |
 | **Structured data** | Machine-readable descriptions of page content and eligibility for search features. |

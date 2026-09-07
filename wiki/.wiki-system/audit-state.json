@@ -1,32 +1,35 @@
 {
   "version": 1,
   "pages": {
+    "pages/canonicalization.md": {
+      "fingerprint": "sha256:43c60ffe642210c6c89fddf8fed8bd1befd7bccb80ea7c31a0d56d4927ce8739"
+    },
     "pages/content-authoring.md": {
       "fingerprint": "sha256:7cfa587aa4090e78bbd71628193661f656239def670994593ba61a69e3a82227"
     },
     "pages/crawlability.md": {
-      "fingerprint": "sha256:7b4e718073031cebd9ee97b7618550670d7e57388b02fb16af15e2c9fc6058a5"
+      "fingerprint": "sha256:f5079948710348e07e6cae503354614bb3df623b293fb1c24c77ae8d39a2ed8c"
     },
     "pages/current-plan.md": {
-      "fingerprint": "sha256:74000aa7fae238ad56390ae97a6e3501103aa1e890009d6174b89bd21542aad3"
+      "fingerprint": "sha256:6ddf7fe106937b598784f1ce27d479ac48eb3d68c6e927d88b411f17d6e13032"
     },
     "pages/github-seo-hypothesis.md": {
       "fingerprint": "sha256:6fbd154e0762aa22f682bc9b38664470b1a7fe110cb1d9b806bee672ef60da65"
     },
     "pages/indexability.md": {
-      "fingerprint": "sha256:0dfdab3ac11d1b5e28b119ca0acf0b937346defd1c32f6b0a9a8e366441ecdc4"
+      "fingerprint": "sha256:cd3174d3b418b3cbc45cd8711be6afb9f63f565b6867978087d16b978b7670a1"
     },
     "pages/keyword-research.md": {
       "fingerprint": "sha256:ad7b058812e3f2a53e1c2d6ae5b97e2296ba41a715ad8f9bd8596d54ed79de97"
     },
     "pages/research-findings.md": {
-      "fingerprint": "sha256:eab0d545111c30cc8d8a70e627e8f9dfc23807cdfed310b23204bf439daa5c20"
+      "fingerprint": "sha256:d56f2e12f08e32718131500d4b48ec2da7e914a289931599efd73c5a1aebedd1"
     },
     "pages/technical-seo.md": {
-      "fingerprint": "sha256:6fb0bf581b634afc3d11d1008236c82ef4a8d6e25101e7905943bef7c44df7ad"
+      "fingerprint": "sha256:7d4d91cea52492a648896acede1b47c4da876fbe596321e2b64f1f4de20c8370"
     },
     "pages/topical-graph.md": {
-      "fingerprint": "sha256:cf735cc07661a7b3df67f5f9ee160644226964cc9d7d6ee782b94936f5c78994"
+      "fingerprint": "sha256:605092eb3b60afd1c08ff34cf72b17334b84f91eb074fb352e0a50f006849df8"
     }
   }
 }

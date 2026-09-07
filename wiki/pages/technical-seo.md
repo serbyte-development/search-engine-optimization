@@ -18,7 +18,7 @@ The seven branches organize interacting publisher responsibilities. HTTP behavio
 
 ## Root Landing Page
 
-The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability and Indexability are substantive children; Canonicalization is next.
+The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability, Indexability, and Canonicalization are substantive children; Redirects and Status Codes is next.
 
 ## Current Level 2 Ontology
 
@@ -77,6 +77,8 @@ Canonicalization stays separate because it asks which representative URL should 
 ## Canonicalization
 
 Canonicalization owns implementation of preferred-URL signals for duplicate or highly similar resources.
+
+The [public page](../../technical-seo/canonicalization/README.md) is substantive. Its [focused research record](./canonicalization.md) preserves the nine-family review, resource-identity boundary, signal hierarchy, diagnostic constraints, demand checks, and Level 3 decision. No Level 3 directories were created.
 
 Substantive coverage includes:
 

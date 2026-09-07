@@ -96,7 +96,7 @@ Use the reported state to route the problem to the right system:
 | `noindex` is detected unexpectedly | Page HTML, response headers, CMS settings, mobile output, and shared templates |
 | Fetch returns a redirect, `4xx`, `5xx`, or another unintended response | [Redirects and Status Codes](../#redirects-and-status-codes-return-the-right-response) |
 | Search-visible content or metadata differs after rendering | [JavaScript SEO](../#javascript-seo-verify-the-rendered-page) |
-| Google reports a duplicate or selects another canonical | [Canonicalization](../#canonicalization-align-duplicate-urls) |
+| Google reports a duplicate or selects another canonical | [Canonicalization](../canonicalization/) |
 | **Crawled - currently not indexed** after publisher controls are correct | Google's [indexing decisions](../../how-google-search-works/indexing/), then content/relevance investigation where appropriate |
 
 Google defines **Crawled - currently not indexed** as a page it crawled but did not index; it may or may not be indexed later, and Google says another crawl submission is unnecessary for that status.[^page-indexing]
