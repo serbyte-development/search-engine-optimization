@@ -18,7 +18,7 @@ The seven branches organize interacting publisher responsibilities. HTTP behavio
 
 ## Root Landing Page
 
-The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability, Indexability, Canonicalization, and Redirects and Status Codes are substantive children; JavaScript SEO is next.
+The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability, Indexability, Canonicalization, Redirects and Status Codes, and JavaScript SEO are substantive children; Structured Data is next.
 
 ## Current Level 2 Ontology
 
@@ -117,6 +117,8 @@ Site migrations remain a workflow rather than a Level 2 concept because they com
 ## JavaScript SEO
 
 JavaScript SEO owns technical implementation for sites whose search-visible content, links, metadata, or navigation depends on client-side execution.
+
+The [public page](../../technical-seo/javascript-seo/README.md) is substantive. Its [focused research record](./javascript-seo.md) preserves the nine-family review, rendering boundary, SPA and resource constraints, diagnostics, demand checks, and Level 3 decision. No Level 3 directories were created.
 
 Substantive coverage includes:
 

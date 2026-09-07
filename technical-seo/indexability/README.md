@@ -70,7 +70,7 @@ For content that has already appeared in Search and needs urgent suppression, Se
 
 Google uses the mobile version of a page for indexing. Sites that serve different mobile and desktop output should keep robots meta directives equivalent across both versions. A mobile-only `noindex` can cause a page intended for Search to disappear from the index.[^mobile]
 
-Rendering can also change the directives or content Google receives. When JavaScript controls metadata or page content, compare the initial response with the rendered page. [JavaScript SEO](../#javascript-seo-verify-the-rendered-page) owns those rendering mechanics.
+Rendering can also change the directives or content Google receives. When JavaScript controls metadata or page content, compare the initial response with the rendered page. [JavaScript SEO](../javascript-seo/) owns those rendering mechanics.
 
 For shared templates and CMS settings, test representative pages after deployments. Common accidental exclusion patterns include:
 
@@ -95,7 +95,7 @@ Use the reported state to route the problem to the right system:
 | Google has not discovered or fetched the URL | Internal discovery, sitemap exposure, crawler access, and [Crawlability](../crawlability/) |
 | `noindex` is detected unexpectedly | Page HTML, response headers, CMS settings, mobile output, and shared templates |
 | Fetch returns a redirect, `4xx`, `5xx`, or another unintended response | [Redirects and Status Codes](../redirects-and-status-codes/) |
-| Search-visible content or metadata differs after rendering | [JavaScript SEO](../#javascript-seo-verify-the-rendered-page) |
+| Search-visible content or metadata differs after rendering | [JavaScript SEO](../javascript-seo/) |
 | Google reports a duplicate or selects another canonical | [Canonicalization](../canonicalization/) |
 | **Crawled - currently not indexed** after publisher controls are correct | Google's [indexing decisions](../../how-google-search-works/indexing/), then content/relevance investigation where appropriate |
 

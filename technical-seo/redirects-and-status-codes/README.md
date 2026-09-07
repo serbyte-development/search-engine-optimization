@@ -65,7 +65,7 @@ Google can also interpret:
 
 JavaScript redirects depend on Web Rendering Service execution. If rendering fails, Google may never observe the redirect. Use them when the platform cannot provide a server-side or supported refresh redirect.[^redirects]
 
-[JavaScript SEO](../#javascript-seo-verify-the-rendered-page) covers rendering behavior beyond the redirect itself.
+[JavaScript SEO](../javascript-seo/) covers rendering behavior beyond the redirect itself.
 
 ## Redirect Directly to the Final Destination
 

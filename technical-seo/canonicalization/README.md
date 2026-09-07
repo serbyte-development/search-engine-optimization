@@ -100,7 +100,7 @@ Compare:
 
 The 2025 HTTP Archive SEO study found measurable differences between raw and rendered canonical implementations across the web. That observational evidence reinforces the value of checking both states on JavaScript-driven sites; it does not establish a ranking effect from any particular implementation pattern.[^http-archive]
 
-[JavaScript SEO](../#javascript-seo-verify-the-rendered-page) covers rendering mechanics in depth.
+[JavaScript SEO](../javascript-seo/) covers rendering mechanics in depth.
 
 ## Handle Regional and Syndicated Variants Deliberately
 

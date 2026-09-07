@@ -18,12 +18,12 @@ Verified 2026-09-07.
 - Deeper Google mechanism pages are substantive for Topicality, Navboost, Quality/Q*, PageRank, Twiddlers, RankEmbed, and Glue.
 - `seo-fundamentals/` is complete at Level 2 with Relevance, Authority, and Information Architecture. No deeper Fundamentals pages are currently justified.
 - `keyword-research/` is complete at Level 2. Its root landing page and all five Level 2 children are substantive: Keyword Discovery, Search Demand, Search Intent, Keyword Clustering, and Keyword Selection.
-- `technical-seo/` has a substantive root landing page and substantive Crawlability, Indexability, Canonicalization, and Redirects and Status Codes children. Three researched Level 2 children remain: JavaScript SEO, Structured Data, and Web Performance.
+- `technical-seo/` has a substantive root landing page and substantive Crawlability, Indexability, Canonicalization, Redirects and Status Codes, and JavaScript SEO children. Two researched Level 2 children remain: Structured Data and Web Performance.
 - No placeholder child scaffold exists. New public topic directories are created only when substantive `README.md` content is ready.
 
 ## Remaining Work
 
-Research and build the three remaining Technical SEO Level 2 pages one at a time, starting with `javascript-seo/`. For each page, validate and commit the substantive draft before sending that committed version to the persistent writing-only editor `seo-web-editor-v4`. After Technical SEO, research and build the remaining root graphs from a blank slate:
+Research and build the two remaining Technical SEO Level 2 pages one at a time, starting with `structured-data/`. For each page, validate and commit the substantive draft before sending that committed version to the persistent writing-only editor `seo-web-editor-v4`. After Technical SEO, research and build the remaining root graphs from a blank slate:
 
 - `on-page-seo/`
 - `seo-content/`
@@ -39,7 +39,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The Redirects and Status Codes editorial pass from `seo-web-editor-v4` was applied and reviewed against substantive commit `3f21fba`; its changes preserved technical meaning and evidence boundaries. Continue using the same editor conversation for JavaScript SEO and subsequent public pages with the same writing-only scope.
+The substantive JavaScript SEO draft has completed research and validation. After its baseline commit, send it to `seo-web-editor-v4` for the writing-only pass. Continue using the same editor conversation for subsequent public pages with the same writing-only scope.
 
 ## Working Rule
 

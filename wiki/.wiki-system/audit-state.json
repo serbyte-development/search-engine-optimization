@@ -2,37 +2,40 @@
   "version": 1,
   "pages": {
     "pages/canonicalization.md": {
-      "fingerprint": "sha256:87e3c249ad261c28e93b64a45788e06b8ac19f3146898fc569d49720316b2aae"
+      "fingerprint": "sha256:6279fae10e54a65da1e9e86feaacc81f32e824c25b580867b79167b914208ace"
     },
     "pages/content-authoring.md": {
       "fingerprint": "sha256:7cfa587aa4090e78bbd71628193661f656239def670994593ba61a69e3a82227"
     },
     "pages/crawlability.md": {
-      "fingerprint": "sha256:0862c4ce8e6f79deaf4d6cff196194269b87ac622742603fd6c2e7c1a1337263"
+      "fingerprint": "sha256:bb957daa1444ea6ef04d3e136573aa5aed67dd53e42a652ba02f2d0bade05ac6"
     },
     "pages/current-plan.md": {
-      "fingerprint": "sha256:2b79bb1bf33435be43b76f56578f9bf56f1641a074571e32a84cdeb7544463f9"
+      "fingerprint": "sha256:c41311bc1d0511cab837edc97459dc29493a5e0c49f8a5dfb7ba4c7186c31923"
     },
     "pages/github-seo-hypothesis.md": {
       "fingerprint": "sha256:6fbd154e0762aa22f682bc9b38664470b1a7fe110cb1d9b806bee672ef60da65"
     },
     "pages/indexability.md": {
-      "fingerprint": "sha256:326a53363790270f3fca454e7611ff24570267e0bfed70912b06cbdf43e32157"
+      "fingerprint": "sha256:ae7e78c7c6d05a5815b7ffb73d468e35baaa2764dfe6b8818cdb6fad4379810d"
+    },
+    "pages/javascript-seo.md": {
+      "fingerprint": "sha256:051e19f2db6097f5f274376ba54ec3677b94c9a43b018ce289cefe1c6fb660b0"
     },
     "pages/keyword-research.md": {
       "fingerprint": "sha256:ad7b058812e3f2a53e1c2d6ae5b97e2296ba41a715ad8f9bd8596d54ed79de97"
     },
     "pages/redirects-and-status-codes.md": {
-      "fingerprint": "sha256:b05c49301af316ce40f98c33ccd119446eb97af74934af0c9a372cbe3fb4111a"
+      "fingerprint": "sha256:82d5deb321f63f382b00a8ef9e7e06aafdfa689fe72992dabfa90379a967fa6f"
     },
     "pages/research-findings.md": {
-      "fingerprint": "sha256:e99cca0d2decc5b4e8e35981488e5977fa7d15a8d9bce4887d52ad5a6ecd55e5"
+      "fingerprint": "sha256:0b7843cbd931c6d596eb04f0451baf42529e5dd0fb4049cd6a407a51e2841801"
     },
     "pages/technical-seo.md": {
-      "fingerprint": "sha256:e6f654a855e3167e8dd86ff137830f8fbf19c708db4bd02d8f63114280199840"
+      "fingerprint": "sha256:5554777714cb59b23a1c583f7a5dfefcd413b8f5223c46cb1bb90345b22a28c3"
     },
     "pages/topical-graph.md": {
-      "fingerprint": "sha256:9f7b28fe89f04add704e0f38226c0b82fe1593e5f4f83affb4662cf657ead133"
+      "fingerprint": "sha256:9b9d984396cab89c99e69c6f7fbead53b1f1f2c00eca28ec882e4295be8bbf4c"
     }
   }
 }
