@@ -23,7 +23,7 @@ Verified 2026-09-06.
 
 ## Remaining Work
 
-Research and build the six remaining Technical SEO Level 2 pages one at a time, starting with `indexability/`. Use the persistent writing-only editor `seo-web-editor-v4` after each completed technical draft. After Technical SEO, research and build the remaining root graphs from a blank slate:
+Research and build the six remaining Technical SEO Level 2 pages one at a time, starting with `indexability/`. For each page, validate and commit the substantive draft before sending that committed version to the persistent writing-only editor `seo-web-editor-v4`. After Technical SEO, research and build the remaining root graphs from a blank slate:
 
 - `on-page-seo/`
 - `seo-content/`
@@ -39,8 +39,8 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The Technical SEO root rewrite from `seo-web-editor-v4` was completed, applied, and reviewed by the primary agent. Continue using the same editor conversation for subsequent public pages with the same writing-only scope.
+The Technical SEO root rewrite from `seo-web-editor-v4` was completed, applied, and reviewed by the primary agent. Continue using the same editor conversation for subsequent public pages. The editor applies only worthwhile writing or presentation improvements directly to the target README; a no-op is valid. The primary agent reviews the resulting Git diff before the final editorial commit.
 
 ## Working Rule
 
-Research each substantive page with the [Editorial Source Methodology](./editorial-source-methodology.md), write it with [Content Authoring](./content-authoring.md), and add child folders only where the evidence supports a distinct reader-facing topic.
+Research each substantive page with the [Editorial Source Methodology](./editorial-source-methodology.md), write it with [Content Authoring](./content-authoring.md), follow the two-commit [Editorial Agent](./editorial-agent.md) workflow, and add child folders only where the evidence supports a distinct reader-facing topic.
