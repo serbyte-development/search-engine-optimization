@@ -23,7 +23,7 @@ Verified 2026-09-08.
 
 ## Remaining Work
 
-After the Web Performance editorial and myth passes are complete, research and build the remaining root graphs from a blank slate:
+Research and build the remaining root graphs from a blank slate, starting with `on-page-seo/`:
 
 - `on-page-seo/`
 - `seo-content/`
@@ -45,7 +45,7 @@ The Web Performance editorial pass from `seo-web-editor-v4` was applied and revi
 
 Use the persistent myth scout `seo-myth-scout-v1` after each completed editorial pass. The scout reads the finished public page and supporting wiki research, searches Reddit and other practitioner discussion for conflicting recurring beliefs, and returns candidates to the primary agent. The primary agent owns truth validation, the private [SEO Myths](./seo-myths.md) backlog, and any separate public root-page myth commit.
 
-The initial Technical SEO scout pass is complete. The sitemap-indexing myth is published on the Technical SEO root. The Structured Data post-editor pass verified and published the seeded generic-ranking myth; its rich-result-guarantee finding remains a private candidate. The Core Web Vitals seed remains pending the Web Performance research pass; other scout findings remain private candidates until separately approved for publication.
+The Technical SEO myth passes are complete through Web Performance. The sitemap-indexing, structured-data-ranking, and Core Web Vitals ranking-growth myths are published on the Technical SEO root. The rich-result-guarantee and perfect-PageSpeed-score findings remain private candidates, together with earlier scout findings pending separate publication approval.
 
 ## Working Rule
 

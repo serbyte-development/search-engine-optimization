@@ -21,7 +21,7 @@ This page tracks myth candidates discovered from practitioner communities and va
 | --- | --- | --- | --- |
 | **Submitting a sitemap gets pages indexed.** | Published | Technical SEO / Crawlability | The completed Crawlability research establishes sitemaps as discovery hints without a crawling or indexing guarantee. The first myth-scout pass found repeated Reddit confusion around submitted/discovered sitemap URLs remaining unindexed. Published on the Technical SEO root. |
 | **Structured data improves organic rankings.** | Published | Technical SEO / Structured Data | The completed Structured Data research establishes that structured data by itself is not a generic ranking factor. The post-editor scout found repeated Reddit debate and causal attribution around schema-driven ranking gains. Published on the Technical SEO root. |
-| **Improving Core Web Vitals is a reliable ranking-growth strategy.** | Pending research | Technical SEO / Web Performance | Seed agreed for investigation. Final myth wording and correction should wait for the substantive Web Performance research pass. |
+| **Improving Core Web Vitals is a reliable ranking-growth strategy.** | Published | Technical SEO / Web Performance | The completed Web Performance research confirms CWV ranking use while finding no disclosed or dependable ranking-lift expectation. The post-editor scout found repeated Reddit overstatement of CWV as a ranking-growth tactic. Published on the Technical SEO root. |
 
 Do not add generic facts merely because they can be phrased as a misconception. A myth should reflect a real practitioner belief that changes decisions in a materially wrong direction.
 
@@ -85,4 +85,26 @@ The required post-editor pass ran `seo-myth-scout-v1` against the completed Stru
 - Community recurrence: [r/TechSEO: Schema is a requirement for most SERP features](https://www.reddit.com/r/TechSEO/comments/1t4zfli/schema_is_a_requirement_for_most_serp_features/) contains the useful distinction between eligibility and Google's presentation decision. [r/TechSEO: schema discussion](https://www.reddit.com/r/TechSEO/comments/faa9a5) and [r/TechSEO: Schema is not showing in SERP](https://www.reddit.com/r/TechSEO/comments/pfoo4v/schemas_is_not_showing_in_serp/) reflect the recurring expectation that valid markup should automatically produce the enhanced appearance.
 - Researched correction: valid markup can create eligibility for a supported Search experience. Google retains the presentation decision, and feature support can change or be retired.
 - Practical consequence: teams can repeatedly rewrite valid markup while the actual constraint is feature eligibility, availability, Search presentation, or retirement.
+- Scout recommendation: publish candidate. Retained privately pending separate publication approval.
+
+## 2026-09-08 Web Performance Scout Pass
+
+The required post-editor pass ran `seo-myth-scout-v1` against the completed Web Performance page and focused research record.
+
+### Published
+
+**Improving Core Web Vitals is a reliable ranking-growth strategy.**
+
+- Community recurrence: [r/SEO: Page Speed Effect On SEO](https://www.reddit.com/r/SEO/comments/146fxkd/) asks whether moving PageSpeed scores from 29/64 to 91/99 will greatly improve rankings and contains sharply conflicting practitioner outcomes. [r/SEO: How important is Core Web Vitals for SEO?](https://www.reddit.com/r/SEO/comments/ys68ci/) shows advice ranging from modest importance to claims that CWV drives most search performance. [r/TechSEO: Are Core Web Vitals still important for SEO in 2026?](https://www.reddit.com/r/TechSEO/comments/1qr9bs6/) provides the useful practitioner distinction that Google confirms ranking participation while practical weight remains small and undisclosed.
+- Researched correction: [Web Performance](./web-performance.md) establishes that Google explicitly uses Core Web Vitals in ranking systems and Content Warehouse Volt independently corroborates ranking use. Neither source supplies a practical ranking effect size. Current Google guidance says perfect scores pursued solely for SEO can be poor use of time, while practitioner and independent evidence finds ranking lift small, confounded, or difficult to isolate.
+- Practical consequence: teams can spend substantial engineering time chasing incremental CWV improvements while forecasting ranking gains the evidence cannot support.
+- Recommendation: published on the Technical SEO root with ranking participation preserved explicitly.
+
+### Private candidate
+
+**You need a high or perfect PageSpeed Insights score for SEO.**
+
+- Community recurrence: [r/SEO: Why so few SEO sites score 100](https://www.reddit.com/r/SEO/comments/1qby5ki/) treats sub-100 PageSpeed scores as evidence of weak technical SEO. [r/TechSEO: Did this page pass Core Web Vitals?](https://www.reddit.com/r/TechSEO/comments/1hnmaro/) shows confusion when field CWV passes while Lighthouse lab metrics look poor. [r/SEO: Real users or simulations?](https://www.reddit.com/r/SEO/comments/126m7pj/) asks whether ranking uses real-user CWV or Lighthouse simulations.
+- Researched correction: Lighthouse's performance score is a controlled lab diagnostic. Core Web Vitals status is defined by real-user field measurements at the 75th percentile. Search Console, CrUX, PageSpeed Insights field data, and first-party RUM answer different measurement questions from a Lighthouse score.
+- Practical consequence: teams can optimize a fluctuating synthetic score while the real-user LCP, INP, CLS, and business friction remain unresolved.
 - Scout recommendation: publish candidate. Retained privately pending separate publication approval.

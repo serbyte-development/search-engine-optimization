@@ -163,6 +163,12 @@ Google states that structured data by itself is not a generic ranking factor. It
 
 Those experiences can change result presentation and click behavior. Google treats structured-data eligibility separately from ordinary web ranking.[^structured-policies]
 
+### Improving Core Web Vitals is a reliable ranking-growth strategy
+
+Google uses Core Web Vitals in its ranking systems.[^page-experience] Google's public guidance supplies no expected ranking lift and says pursuing perfect scores solely for SEO can be a poor use of time. Relevance remains the stronger consideration when a page provides the best information for a query.[^page-experience]
+
+Treat ranking lift as a possible secondary outcome. Use [Web Performance](./web-performance/) work to improve real-user loading, responsiveness, stability, and business outcomes, then measure Search performance separately.
+
 ## How Technical SEO Connects to Other Disciplines
 
 [How Google Search Works](../how-google-search-works/) explains Google's internal search mechanisms. Technical SEO is responsible for the website behavior those systems encounter. [On-Page SEO](../on-page-seo/) and [SEO Content](../seo-content/) determine how a resource expresses and satisfies its subject. Technical implementation makes that content accessible and delivers it correctly.
