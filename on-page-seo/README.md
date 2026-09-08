@@ -138,6 +138,14 @@ For an existing page, work from the resource decision outward:
 
 Prioritize changes by the importance of the resource and the size of the mismatch. A misleading page title, missing main content, or broken internal-link pattern usually warrants attention before cosmetic wording changes.
 
+## Myths
+
+### Keyword density should be kept around 1% to 2%
+
+Google publishes no ideal keyword-density percentage. Search Essentials recommends using the language people search with in prominent and descriptive page locations, while Google's spam policies identify unnatural repetition used to manipulate ranking as keyword stuffing.[^essentials][^spam]
+
+Use terms where they accurately describe the resource, its sections, and the reader's task. A percentage target adds no documented Google requirement.
+
 ## Evidence and Interpretation
 
 Google's current Search documentation establishes the direct publisher guidance used on this page: prominent searcher language, title-link inputs, snippet generation, link context, image context, semantic HTML, helpful content, and spam boundaries.[^essentials][^title-links][^snippets][^links][^images]

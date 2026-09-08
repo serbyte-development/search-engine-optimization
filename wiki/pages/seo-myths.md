@@ -87,6 +87,42 @@ The required post-editor pass ran `seo-myth-scout-v1` against the completed Stru
 - Practical consequence: teams can repeatedly rewrite valid markup while the actual constraint is feature eligibility, availability, Search presentation, or retirement.
 - Scout recommendation: publish candidate. Retained privately pending separate publication approval.
 
+## On-Page SEO
+
+| Myth | Status | Owner | Current rationale |
+| --- | --- | --- | --- |
+| **Keyword density should be kept around 1% to 2%.** | Published | On-Page SEO / Page Content & Structure | The completed root research found no documented Google density target and preserves keyword stuffing as the relevant spam boundary. The post-editor scout found current Reddit discussions still optimizing toward fixed percentages. Published on the On-Page SEO root. |
+| **The exact target keyword must appear in the title, H1, URL, first paragraph, H2s, and throughout the body.** | Candidate | On-Page SEO / Page Content & Structure | Community discussions still use mandatory exact-match placement checklists. Research supports prominent, accurate terminology and semantic matching without a universal exact-match field formula. |
+| **SEO titles must stay under 60 characters.** | Candidate | On-Page SEO / Titles & Snippets | Current Reddit discussions still treat 60 characters as an SEO threshold. The researched title-link system uses multiple inputs and supplies no universal character-count ranking rule. |
+| **Meta descriptions improve organic rankings.** | Candidate | On-Page SEO / Titles & Snippets | Community discussions still attribute ranking movement to meta-description edits. The completed root research assigns meta descriptions to query-dependent snippet presentation. |
+| **Use exact-match anchor text systematically for internal links.** | Candidate | On-Page SEO / Internal Linking | Reddit discussions still seek exact-match ratios and formulas. Research supports descriptive anchors and surrounding context without a universal frequency formula. |
+| **Put the target keyword or location into every image alt text.** | Candidate | On-Page SEO / Image SEO | Community discussions still promote repeated target phrases across image alt text. The completed root research supports accurate image description and contextual relevance. |
+
+## 2026-09-08 On-Page SEO Scout Pass
+
+The required post-editor pass ran `seo-myth-scout-v1` against the completed On-Page SEO root and its focused research record.
+
+### Published
+
+**Keyword density should be kept around 1% to 2%.**
+
+- Community recurrence: [r/SEO: How do you handle keyword density for modern SEO?](https://www.reddit.com/r/SEO/comments/1vhydyi/how_do_you_handle_keyword_density_for_modern_seo/) debates percentage targets for current SEO, while knowledgeable replies reject fixed density formulas. [r/SEO: keyword density discussion](https://www.reddit.com/r/SEO/comments/1fjkvbu/) directly asks for an appropriate keyword-density percentage.
+- Researched correction: [On-Page SEO](./on-page-seo.md) establishes no documented Google target percentage. Search Essentials recommends relevant searcher language in prominent and descriptive locations, and Google's spam policies define unnatural manipulative repetition as keyword stuffing.
+- Practical consequence: writers can distort useful copy to satisfy arbitrary percentages or plugin scoring systems.
+- Recommendation: published on the On-Page SEO root.
+
+### Private candidates
+
+| Candidate | Community evidence | Research owner | Scout recommendation |
+| --- | --- | --- | --- |
+| **The exact target keyword must appear in the title, H1, URL, first paragraph, H2s, and throughout the body.** | [Exact-match primary keyword discussion](https://www.reddit.com/r/SEO/comments/1t9cxjv/how_much_do_exact_match_primary_keywords_still/), [keyword-based content creation discussion](https://www.reddit.com/r/SEO/comments/1w2eu6c/what_exactly_is_content_creation_based_on_keywords/), and [SEO headline question](https://www.reddit.com/r/SEO/comments/1f6vhkk/seo_headline_question/) show recurring placement formulas. | Page Content & Structure | Publish candidate |
+| **SEO titles must stay under 60 characters.** | [Meta tag character limits discussion](https://www.reddit.com/r/SEO/comments/1rqrkgs/are_meta_tag_character_limits_a_myth_in_seo/) and [title length discussion](https://www.reddit.com/r/SEO/comments/1sgt1sm/what_do_you_think_is_it_really_better_for_seo/) show continued treatment of the number as an optimization threshold. | Titles & Snippets | Publish candidate |
+| **Meta descriptions improve organic rankings.** | [Ranking decline after meta-description edits](https://www.reddit.com/r/SEO/comments/1nvtl5k/did_i_kill_my_websites_chances/) and [meta-description discussion](https://www.reddit.com/r/SEO/comments/1eiln59/) reflect recurring ranking attribution. | Titles & Snippets | Publish candidate |
+| **Use exact-match anchor text systematically for internal links.** | [Internal anchor-text discussion](https://www.reddit.com/r/SEO/comments/1h69ot6/) and [exact-match internal anchors](https://www.reddit.com/r/SEO/comments/1ds1je8/) show ratio and formula seeking. | Internal Linking | Publish candidate |
+| **Put the target keyword or location into every image alt text.** | [Repeated keyword in image alt discussion](https://www.reddit.com/r/SEO/comments/1aqmvql/) and [location/keyword alt-text discussion](https://www.reddit.com/r/SEO/comments/1it61s8/) show recurring keyword-first alt-text advice. | Image SEO | Publish candidate |
+
+The one-H1 and LSI-keyword beliefs were also found in community discussion. Their incremental practical consequence was weaker than the retained candidates, so they were rejected from this pass.
+
 ## 2026-09-08 Web Performance Scout Pass
 
 The required post-editor pass ran `seo-myth-scout-v1` against the completed Web Performance page and focused research record.

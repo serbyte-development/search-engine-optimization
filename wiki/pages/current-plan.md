@@ -46,7 +46,7 @@ The On-Page SEO root editorial pass from `seo-web-editor-v4` was applied and rev
 
 Use the persistent myth scout `seo-myth-scout-v1` after each completed editorial pass. The scout reads the finished public page and supporting wiki research, searches Reddit and other practitioner discussion for conflicting recurring beliefs, and returns candidates to the primary agent. The primary agent owns truth validation, the private [SEO Myths](./seo-myths.md) backlog, and any separate public root-page myth commit.
 
-The Technical SEO myth passes are complete through Web Performance. The sitemap-indexing, structured-data-ranking, and Core Web Vitals ranking-growth myths are published on the Technical SEO root. The rich-result-guarantee and perfect-PageSpeed-score findings remain private candidates, together with earlier scout findings pending separate publication approval.
+The Technical SEO myth passes are complete through Web Performance. The sitemap-indexing, structured-data-ranking, and Core Web Vitals ranking-growth myths are published on the Technical SEO root. The On-Page SEO root myth pass is also complete: the fixed-keyword-density myth is published, while exact-match placement, title-length, meta-description-ranking, exact-match internal-anchor, and keyword-stuffed-alt-text findings remain private candidates. The rich-result-guarantee and perfect-PageSpeed-score findings also remain private.
 
 ## Working Rule
 
