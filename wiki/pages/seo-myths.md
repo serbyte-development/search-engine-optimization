@@ -92,6 +92,8 @@ The required post-editor pass ran `seo-myth-scout-v1` against the completed Stru
 | Myth | Status | Owner | Current rationale |
 | --- | --- | --- | --- |
 | **Keyword density should be kept around 1% to 2%.** | Published | On-Page SEO / Page Content & Structure | The completed root research found no documented Google density target and preserves keyword stuffing as the relevant spam boundary. The post-editor scout found current Reddit discussions still optimizing toward fixed percentages. Published on the On-Page SEO root. |
+| **E-E-A-T is a ranking factor.** | Published | On-Page SEO / Page Content & Structure | Google's SEO Starter Guide directly rejects E-E-A-T as a ranking factor, while its helpful-content guidance treats E-E-A-T as an evaluation framework aligned with multiple underlying signals. A focused follow-up scout found recurring 2026 community debate about direct E-E-A-T ranking gains. Published on the On-Page SEO root. |
+| **Google gives every page a content-quality score based on how good the writing is.** | Published | On-Page SEO / Page Content & Structure | Court and internal evidence establishes real Quality/Q* ranking machinery, so the blanket claim that Google is content agnostic was rejected. The publishable myth targets the unsupported single prose-quality/content-score model and third-party-score proxy assumption. Published on the On-Page SEO root. |
 | **The exact target keyword must appear in the title, H1, URL, first paragraph, H2s, and throughout the body.** | Candidate | On-Page SEO / Page Content & Structure | Community discussions still use mandatory exact-match placement checklists. Research supports prominent, accurate terminology and semantic matching without a universal exact-match field formula. |
 | **SEO titles must stay under 60 characters.** | Candidate | On-Page SEO / Titles & Snippets | Current Reddit discussions still treat 60 characters as an SEO threshold. The researched title-link system uses multiple inputs and supplies no universal character-count ranking rule. |
 | **Meta descriptions improve organic rankings.** | Candidate | On-Page SEO / Titles & Snippets | Community discussions still attribute ranking movement to meta-description edits. The completed root research assigns meta descriptions to query-dependent snippet presentation. |
@@ -122,6 +124,25 @@ The required post-editor pass ran `seo-myth-scout-v1` against the completed On-P
 | **Put the target keyword or location into every image alt text.** | [Repeated keyword in image alt discussion](https://www.reddit.com/r/SEO/comments/1aqmvql/) and [location/keyword alt-text discussion](https://www.reddit.com/r/SEO/comments/1it61s8/) show recurring keyword-first alt-text advice. | Image SEO | Publish candidate |
 
 The one-H1 and LSI-keyword beliefs were also found in community discussion. Their incremental practical consequence was weaker than the retained candidates, so they were rejected from this pass.
+
+### 2026-09-08 On-Page SEO Follow-up Myth Pass
+
+The user proposed E-E-A-T and content-score misconceptions after the initial On-Page root myth pass. Persistent scout `seo-myth-scout-v1` ran a focused community check against the completed On-Page research and the existing Google Quality/Q* evidence.
+
+**E-E-A-T is a ranking factor.**
+
+- Community recurrence: 2026 Reddit discussions continue to ask whether E-E-A-T directly moves rankings and whether author bios, credentials, expert review, and first-hand-experience additions produce an algorithmic boost. Knowledgeable replies repeatedly distinguish the rater framework from direct ranking signals.
+- Researched correction: Google's SEO Starter Guide directly says E-E-A-T is not a ranking factor. Its helpful-content guidance says automated systems use a mix of factors that can identify aspects of E-E-A-T, while Search Quality Rater data is not used directly in ranking algorithms.
+- Practical consequence: teams can prioritize cosmetic trust-signaling checklists and forecast ranking gains from changes whose direct algorithmic effect is unestablished.
+- Recommendation: published on the On-Page SEO root.
+
+**Google gives every page a content-quality score based on how good the writing is.**
+
+- Original blanket correction rejected: Google is not content agnostic. Court-released evidence identifies Quality/Q* as real ranking machinery and describes Q* as a document/page-quality measure.
+- Researched correction: the disclosed Quality/Q* system is composite and includes page-level and site-level evidence such as PageRank, authority, low-quality, scam, demotion, and other signals. No evidence establishes one universal score that grades prose quality or maps third-party content-optimization scores to Google ranking.
+- Community recurrence: Reddit discussions repeatedly treat third-party content scores, editorial depth, or subjective content quality as if they approximate a Google grade, while other discussions make the opposite overstatement that Google cannot evaluate quality at all.
+- Practical consequence: publishers can chase tool scores or subjective writing improvements while assuming they map directly to a hidden Google content score.
+- Recommendation: published with the narrowed wording above.
 
 ## 2026-09-08 Web Performance Scout Pass
 

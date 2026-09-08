@@ -146,6 +146,18 @@ Google publishes no ideal keyword-density percentage. Search Essentials recommen
 
 Use terms where they accurately describe the resource, its sections, and the reader's task. A percentage target adds no documented Google requirement.
 
+### E-E-A-T is a ranking factor
+
+Google's SEO Starter Guide directly says E-E-A-T is not a ranking factor. Google's helpful-content guidance describes E-E-A-T as an evaluation framework and says automated ranking systems use a mix of factors that can identify aspects of experience, expertise, authoritativeness, and trustworthiness. Search quality raters evaluate those concepts, while rater data is not used directly in ranking algorithms.[^starter-guide][^helpful-content]
+
+Author bios, credentials, expert-review labels, and first-person language create no documented E-E-A-T score or direct ranking boost. Use them when they accurately help people understand who created the content, why the source is credible, and how the information was produced.
+
+### Google gives every page a content-quality score based on how good the writing is
+
+Google does have quality scoring machinery. Court-released engineer evidence identifies **Quality / Q\*** as a high-level ranking bucket and describes Q\* as a measure of document or page quality. The disclosed system combines multiple page-level and site-level signals, including authority and PageRank-related evidence.[^pxr0356][^pxr0357]
+
+Google has disclosed no universal prose-quality grade, public Q\* metric, or mapping from third-party content scores to its ranking systems. **[Google Quality and Q\*](../how-google-search-works/ranking/quality/)** covers the internal quality evidence in depth. Surfer, Clearscope, and similar content scores are tool-specific metrics whose relationship to Google's internal quality systems is unestablished.
+
 ## Evidence and Interpretation
 
 Google's current Search documentation establishes the direct publisher guidance used on this page: prominent searcher language, title-link inputs, snippet generation, link context, image context, semantic HTML, helpful content, and spam boundaries.[^essentials][^title-links][^snippets][^links][^images]
@@ -169,6 +181,8 @@ The 2025 HTTP Archive SEO chapter independently measures titles, meta descriptio
 [^links]: [Google: Link best practices for Google](https://developers.google.com/search/docs/crawling-indexing/links-crawlable).
 [^images]: [Google Images SEO best practices](https://developers.google.com/search/docs/appearance/google-images).
 [^spam]: [Google Search spam policies](https://developers.google.com/search/docs/essentials/spam-policies).
+[^starter-guide]: [Google: SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).
+[^helpful-content]: [Google: Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content).
 [^developer-guide]: [Google: SEO guide for web developers](https://developers.google.com/search/docs/fundamentals/get-started-developers).
 [^raters]: [Google Search Quality Rater Guidelines](https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf), sections 2.4, 2.4.1, and 3.2.
 [^pxr0356]: [DOJ PXR0356: interview with Google engineer Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl).

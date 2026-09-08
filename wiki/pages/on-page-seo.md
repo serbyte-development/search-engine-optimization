@@ -87,6 +87,10 @@ All nine preferred evidence families were deliberately searched before the ontol
 
 **Freshness belongs to SEO Content and Google mechanisms.** Editorial maintenance owns updates; query-dependent freshness mechanisms belong under How Google Search Works.
 
+**E-E-A-T is an evaluation framework, not a direct ranking factor.** Google's current SEO Starter Guide says E-E-A-T is not a ranking factor. Its helpful-content guidance says automated systems use a mix of factors that can identify aspects of E-E-A-T, especially for YMYL topics, while Search Quality Rater data is not used directly in ranking. On-Page implementations such as author bios, credentials, expert-review labels, or first-person language should not be presented as direct E-E-A-T ranking boosts.
+
+**Google quality machinery is broader than a content-writing score.** Court-released engineer evidence establishes Quality/Q* as a real high-level ranking bucket and Q* as a document/page-quality measure. Existing [Google Quality and Q*](../../how-google-search-works/ranking/quality/README.md) research shows a composite page/site system with PageRank, authority, low-quality, scam, demotion, and other inputs. No disclosed evidence establishes a universal prose-quality grade or a public metric equivalent to third-party content scores such as Surfer or Clearscope.
+
 ## Demand and Depth Decision
 
 Directional US Keyword Planner checks found approximately 2,900 average monthly searches for `on page seo`, 1,300 for `image seo`, 1,300 for `seo copywriting`, 1,000 for `internal linking seo`, 1,000 for `seo title`, 880 for `meta tags seo`, 720 for `content optimization seo`, 590 each for `alt text seo`, `meta description seo`, and `semantic seo`, 480 for `title tag seo`, 390 for `page title seo`, 320 each for `heading tags seo`, `keyword density`, and `on page optimization`, 260 each for `anchor text seo` and `headings seo`, 170 for `image alt text seo`, and 140 for `url structure seo`.
