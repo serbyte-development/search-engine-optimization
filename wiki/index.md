@@ -20,3 +20,4 @@
 - [Structured Data](./pages/structured-data.md) — Structured Data evidence review covering Search feature eligibility, ranking boundaries, markup accuracy, feature lifecycle, diagnostics, and Level 3 decisions.
 - [Technical SEO](./pages/technical-seo.md) — Research synthesis for Technical SEO: Level 2 ontology, publisher-side search participation controls, implementation boundaries, and supporting evidence.
 - [Topical Graph](./pages/topical-graph.md) — Canonical public SEO ontology: root authority hubs, current Google Search and Fundamentals hierarchy, and ownership boundaries.
+- [Web Performance](./pages/web-performance.md) — Web Performance evidence review covering Core Web Vitals, field and lab measurement, remediation, ranking limits, business impact, and Level 3 decisions.

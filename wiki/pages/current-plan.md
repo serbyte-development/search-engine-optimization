@@ -18,12 +18,12 @@ Verified 2026-09-08.
 - Deeper Google mechanism pages are substantive for Topicality, Navboost, Quality/Q*, PageRank, Twiddlers, RankEmbed, and Glue.
 - `seo-fundamentals/` is complete at Level 2 with Relevance, Authority, and Information Architecture. No deeper Fundamentals pages are currently justified.
 - `keyword-research/` is complete at Level 2. Its root landing page and all five Level 2 children are substantive: Keyword Discovery, Search Demand, Search Intent, Keyword Clustering, and Keyword Selection.
-- `technical-seo/` has a substantive root landing page and substantive Crawlability, Indexability, Canonicalization, Redirects and Status Codes, JavaScript SEO, and Structured Data children. One researched Level 2 child remains: Web Performance.
+- `technical-seo/` is complete at Level 2. Its root landing page and all seven children are substantive: Crawlability, Indexability, Canonicalization, Redirects and Status Codes, JavaScript SEO, Structured Data, and Web Performance. No Level 3 Technical SEO children are currently justified.
 - No placeholder child scaffold exists. New public topic directories are created only when substantive `README.md` content is ready.
 
 ## Remaining Work
 
-Research and build the remaining Technical SEO Level 2 page, `web-performance/`. Validate and commit the substantive draft before sending that committed version to the persistent writing-only editor `seo-web-editor-v4`. After Technical SEO, research and build the remaining root graphs from a blank slate:
+After the Web Performance editorial and myth passes are complete, research and build the remaining root graphs from a blank slate:
 
 - `on-page-seo/`
 - `seo-content/`
@@ -39,7 +39,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The Structured Data editorial pass from `seo-web-editor-v4` was applied and reviewed against substantive commit `b505a76`; the primary agent preserved the explicit generic-ranking boundary and accepted the remaining writing improvements. Continue using the same editor conversation for Web Performance and subsequent public pages with the same writing-only scope.
+The substantive Web Performance draft has completed research and primary-agent validation. After its baseline commit, send it to `seo-web-editor-v4` for the writing-only pass. Continue using the same editor conversation for subsequent public pages with the same writing-only scope.
 
 ## Myth Handoff
 

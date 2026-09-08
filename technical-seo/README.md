@@ -20,7 +20,7 @@ These responsibilities fall into seven areas:
 | **[Redirects and status codes](./redirects-and-status-codes/)** | Server responses for successful requests, moves, removals, and failures. |
 | **[JavaScript SEO](./javascript-seo/)** | Whether rendered pages expose the intended content, links, and metadata. |
 | **[Structured data](./structured-data/)** | Machine-readable descriptions of page content and eligibility for search features. |
-| **Web performance** | How efficiently pages load, respond to interactions, and remain visually stable. |
+| **[Web performance](./web-performance/)** | How efficiently pages load, respond to interactions, and remain visually stable. |
 
 These areas interact. A rendering error can remove a canonical tag, a server rule can block an entire section, and a template change can affect thousands of URLs. For each issue, identify the behavior that needs to change and determine how you will verify the result.
 

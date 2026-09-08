@@ -18,7 +18,7 @@ The seven branches organize interacting publisher responsibilities. HTTP behavio
 
 ## Root Landing Page
 
-The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, evidence-backed myths, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability, Indexability, Canonicalization, Redirects and Status Codes, JavaScript SEO, and Structured Data are substantive children; Web Performance is next.
+The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, evidence-backed myths, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. All seven Technical SEO Level 2 children are substantive.
 
 ## Current Level 2 Ontology
 
@@ -157,6 +157,8 @@ Vertical-specific applications can live primarily in the relevant specialization
 ## Web Performance
 
 Web Performance owns technical delivery performance that materially affects user experience and Search, including Core Web Vitals.
+
+The [public page](../../technical-seo/web-performance/README.md) is substantive. Its [focused research record](./web-performance.md) preserves the nine-family review, field-versus-lab boundary, ranking evidence, business-impact evidence, demand checks, and Level 3 decision. No Level 3 directories were created.
 
 Substantive coverage includes:
 
