@@ -19,7 +19,7 @@ This page tracks myth candidates discovered from practitioner communities and va
 
 | Myth | Status | Owner | Current rationale |
 | --- | --- | --- | --- |
-| **Submitting a sitemap gets pages indexed.** | Verified | Technical SEO / Crawlability | The completed Crawlability research establishes sitemaps as discovery hints without a crawling or indexing guarantee. The first myth-scout pass found repeated Reddit confusion around submitted/discovered sitemap URLs remaining unindexed. |
+| **Submitting a sitemap gets pages indexed.** | Published | Technical SEO / Crawlability | The completed Crawlability research establishes sitemaps as discovery hints without a crawling or indexing guarantee. The first myth-scout pass found repeated Reddit confusion around submitted/discovered sitemap URLs remaining unindexed. Published on the Technical SEO root. |
 | **Structured data improves organic rankings.** | Pending research | Technical SEO / Structured Data | Seed agreed for investigation. Final myth wording and correction should wait for the substantive Structured Data research pass. |
 | **Improving Core Web Vitals is a reliable ranking-growth strategy.** | Pending research | Technical SEO / Web Performance | Seed agreed for investigation. Final myth wording and correction should wait for the substantive Web Performance research pass. |
 
@@ -51,7 +51,7 @@ The first pass initialized persistent scout `seo-myth-scout-v1` against the comp
 - Community recurrence: [r/SEO: Indexation Problem & Sitemap](https://www.reddit.com/r/SEO/comments/1qvmglh/indexation_problem_sitemap/) treats roughly 400 URLs reported as discovered from a submitted sitemap as an indexing-stage question; a knowledgeable reply correctly explains that the count only establishes discovery from the sitemap. [r/SEO: Google Won't Use Your Sitemap File If Its Not Convinced Of New/Important Content](https://www.reddit.com/r/SEO/comments/1vcsdgd/google_wont_use_your_sitemap_file_if_its_not/) explicitly calls out the recurring advice to check XML sitemaps for `Crawled - currently not indexed` URLs even after discovery has already happened. [r/SEO: GSC sitemap index not showing all URLs](https://www.reddit.com/r/SEO/comments/1n1t7u1/gsc_sitemap_index_not_showing_all_urls/) contains the same confusion between sitemap state and indexing state.
 - Researched correction: [Crawlability](./crawlability.md) establishes that a sitemap supplies URL discovery information. Submission does not guarantee crawling or indexing, and a `Crawled - currently not indexed` state has already progressed beyond sitemap discovery.
 - Practical consequence: teams can keep rebuilding or resubmitting sitemaps while the actual issue sits in crawl demand, eligibility, canonicalization, content/resource decisions, or Google's later indexing selection.
-- Recommendation: publish on the Technical SEO root.
+- Recommendation: published on the Technical SEO root.
 
 ### Private candidates
 

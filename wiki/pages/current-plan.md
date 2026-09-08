@@ -45,6 +45,8 @@ The JavaScript SEO editorial pass from `seo-web-editor-v4` was applied and revie
 
 Use the persistent myth scout `seo-myth-scout-v1` after each completed editorial pass. The scout reads the finished public page and supporting wiki research, searches Reddit and other practitioner discussion for conflicting recurring beliefs, and returns candidates to the primary agent. The primary agent owns truth validation, the private [SEO Myths](./seo-myths.md) backlog, and any separate public root-page myth commit.
 
+The initial Technical SEO scout pass is complete. The sitemap-indexing myth was verified and published on the Technical SEO root. Structured Data and Core Web Vitals seeds remain pending their dedicated substantive research passes; additional scout findings remain private candidates until separately approved for publication.
+
 ## Working Rule
 
 Research each substantive page with the [Editorial Source Methodology](./editorial-source-methodology.md), write it with [Content Authoring](./content-authoring.md), follow the two-commit [Editorial Agent](./editorial-agent.md) workflow, run the required [SEO Myth Scout](./myth-scout.md) pass after the editorial result is committed, and add child folders only where the evidence supports a distinct reader-facing topic.

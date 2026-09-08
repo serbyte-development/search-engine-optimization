@@ -149,6 +149,14 @@ Moving to a new domain, changing URLs, switching platforms, or changing how page
 
 After deployment, check representative URLs, retest shared templates and important user journeys, and monitor crawling and indexing as Google processes the change. Confirm the intended behavior before treating the migration as operationally complete, even when the new site is already reachable.
 
+## Myths
+
+### Submitting a sitemap gets pages indexed
+
+A sitemap gives Google a source for discovering URLs. Submitting one does not guarantee that Google will crawl or index those URLs.[^sitemaps]
+
+When Search Console reports **Discovered - currently not indexed**, Google already knows the URL exists and has not crawled it yet. When it reports **Crawled - currently not indexed**, Google has fetched the URL and has not indexed it. Rebuilding or repeatedly resubmitting the sitemap does not force either URL into the index.[^page-indexing]
+
 ## How Technical SEO Connects to Other Disciplines
 
 [How Google Search Works](../how-google-search-works/) explains Google's internal search mechanisms. Technical SEO is responsible for the website behavior those systems encounter. [On-Page SEO](../on-page-seo/) and [SEO Content](../seo-content/) determine how a resource expresses and satisfies its subject. Technical implementation makes that content accessible and delivers it correctly.
@@ -174,6 +182,7 @@ This page's seven-part organization and audit workflow are a practical synthesis
 [^canonical]: [Google: What is URL canonicalization?](https://developers.google.com/search/docs/crawling-indexing/canonicalization).
 [^canonical-signals]: [Google: Specify a canonical URL](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls).
 [^inspection]: [Google Search Console: URL Inspection tool](https://support.google.com/webmasters/answer/9012289).
+[^page-indexing]: [Google Search Console: Page indexing report](https://support.google.com/webmasters/answer/7440203).
 [^http]: [Google: How HTTP status codes affect crawling and downstream processing](https://developers.google.com/crawling/docs/troubleshooting/http-status-codes).
 [^redirects]: [Google: Redirects and Google Search](https://developers.google.com/search/docs/crawling-indexing/301-redirects).
 [^moves]: [Google: Site moves with URL changes](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes).
