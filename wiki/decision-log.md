@@ -30,3 +30,7 @@ Public SEO pages now receive a second writing-only pass after research and techn
 ## 2026-09-04 - Split Technical SEO into seven implementation systems
 
 Blank-slate Technical SEO research separated publisher implementation from Google's internal crawling/indexing mechanisms and from Information Architecture's resource-identity decisions. The durable Level 2 model is Crawlability, Indexability, Canonicalization, Redirects and Status Codes, JavaScript SEO, Structured Data, and Web Performance. XML sitemaps, robots.txt, crawl budget, audits, migrations, facets, mobile-first implementation, and hreflang remain subordinate or cross-cutting because they either implement one of those systems or belong primarily to another root.
+
+## 2026-09-07 — Added post-editor myth discovery
+
+Public SEO myths are now discovered after substantive research and the writing pass are complete. The persistent myth scout uses the finished page and supporting wiki research as technical ground truth, searches Reddit and other practitioner discussion to find beliefs people actually hold, and may return no publishable myth. Community evidence establishes recurrence and practical relevance; the normal editorial evidence hierarchy establishes the correction. Public README files remain reader-facing and must not expose agent, wiki, commit, or repository-building workflow details.

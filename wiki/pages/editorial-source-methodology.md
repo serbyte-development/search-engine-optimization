@@ -63,6 +63,16 @@ Use evidence according to what it can actually establish:
 - Search Quality Rater Guidelines establish evaluation concepts, not direct ranking signals.
 - Practitioner experiments and expert observations can support field conclusions, tactics, and hypotheses, but should not be presented as internal Google facts.
 
+## Community Evidence and Myth Discovery
+
+Community discussion has a separate role from technical truth validation. Reddit and similar practitioner communities can establish that a belief is genuinely held, repeated, misunderstood, or operationalized in the field. They are especially useful for discovering myths worth addressing after a researched page is complete.
+
+Comments from knowledgeable recurring practitioners can provide useful field corroboration, practical nuance, counterexamples, and reader language. Evaluate those comments as practitioner evidence under the same evidence boundaries above.
+
+Do not use Reddit consensus to decide whether a technical claim is true. The completed repository research and the preferred evidence hierarchy determine the correction. Community evidence establishes the existence and practical relevance of the misconception.
+
+The persistent [SEO Myth Scout](./myth-scout.md) runs after the researched page and writing pass are complete, so it can compare community beliefs against an already-established technical baseline.
+
 ## Per-Page Research Workflow
 
 Before writing substantive content for a topic:

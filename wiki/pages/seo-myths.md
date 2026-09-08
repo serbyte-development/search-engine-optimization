@@ -1,0 +1,66 @@
+---
+summary: "Private backlog of SEO myth candidates, validation state, community evidence, ownership, and publication decisions."
+---
+
+# SEO Myths
+
+This page tracks myth candidates discovered from practitioner communities and validated against completed repository research. It is private maintainer context. Public root pages contain only myths that survive review and materially help readers.
+
+## Status Model
+
+- **Seed**: known candidate queued for a future myth-discovery pass.
+- **Candidate**: community evidence shows the belief is genuinely held or repeated.
+- **Verified**: completed repository research supports treating the belief as materially false or misleading.
+- **Published**: added to the owning public root's `## Myths` section.
+- **Rejected**: too trivial, weakly evidenced, semantically narrow, isolated, or not materially harmful.
+- **Pending research**: plausible myth whose technical correction depends on a substantive page that is not complete yet.
+
+## Technical SEO
+
+| Myth | Status | Owner | Current rationale |
+| --- | --- | --- | --- |
+| **Submitting a sitemap gets pages indexed.** | Verified | Technical SEO / Crawlability | The completed Crawlability research establishes sitemaps as discovery hints without a crawling or indexing guarantee. The first myth-scout pass found repeated Reddit confusion around submitted/discovered sitemap URLs remaining unindexed. |
+| **Structured data improves organic rankings.** | Pending research | Technical SEO / Structured Data | Seed agreed for investigation. Final myth wording and correction should wait for the substantive Structured Data research pass. |
+| **Improving Core Web Vitals is a reliable ranking-growth strategy.** | Pending research | Technical SEO / Web Performance | Seed agreed for investigation. Final myth wording and correction should wait for the substantive Web Performance research pass. |
+
+Do not add generic facts merely because they can be phrased as a misconception. A myth should reflect a real practitioner belief that changes decisions in a materially wrong direction.
+
+## Recording a Scout Result
+
+For each candidate worth retaining, record:
+
+- owning root and relevant completed page
+- status
+- common wording of the belief
+- Reddit/community threads showing the belief is held or repeated
+- practitioner comments that materially improve the correction
+- researched correction and supporting wiki page
+- practical consequence of believing the myth
+- publish/reject decision and rationale
+
+Keep raw community quotations concise. Prefer links and summarized evidence unless the exact wording is important.
+
+## 2026-09-07 Technical SEO Scout Pass
+
+The first pass initialized persistent scout `seo-myth-scout-v1` against the completed Technical SEO root and its substantive children through JavaScript SEO.
+
+### Verified
+
+**Submitting a sitemap gets pages indexed.**
+
+- Community recurrence: [r/SEO: Indexation Problem & Sitemap](https://www.reddit.com/r/SEO/comments/1qvmglh/indexation_problem_sitemap/) treats roughly 400 URLs reported as discovered from a submitted sitemap as an indexing-stage question; a knowledgeable reply correctly explains that the count only establishes discovery from the sitemap. [r/SEO: Google Won't Use Your Sitemap File If Its Not Convinced Of New/Important Content](https://www.reddit.com/r/SEO/comments/1vcsdgd/google_wont_use_your_sitemap_file_if_its_not/) explicitly calls out the recurring advice to check XML sitemaps for `Crawled - currently not indexed` URLs even after discovery has already happened. [r/SEO: GSC sitemap index not showing all URLs](https://www.reddit.com/r/SEO/comments/1n1t7u1/gsc_sitemap_index_not_showing_all_urls/) contains the same confusion between sitemap state and indexing state.
+- Researched correction: [Crawlability](./crawlability.md) establishes that a sitemap supplies URL discovery information. Submission does not guarantee crawling or indexing, and a `Crawled - currently not indexed` state has already progressed beyond sitemap discovery.
+- Practical consequence: teams can keep rebuilding or resubmitting sitemaps while the actual issue sits in crawl demand, eligibility, canonicalization, content/resource decisions, or Google's later indexing selection.
+- Recommendation: publish on the Technical SEO root.
+
+### Private candidates
+
+These were discovered from completed research and community discussion. They are retained for later review and are not approved for public publication by this pass.
+
+| Candidate | Community evidence | Research owner | Scout recommendation |
+| --- | --- | --- | --- |
+| **Blocking a URL in `robots.txt` keeps it out of Google.** | [r/SEO discussion of noindex vs robots.txt](https://www.reddit.com/r/SEO/comments/tkspdq/) and [internal-search disallow/noindex discussion](https://www.reddit.com/r/SEO/comments/xon51k/) show recurring confusion and contradictory advice. | Crawlability + Indexability | Publish candidate |
+| **404s hurt SEO, so redirect every missing URL to the homepage.** | [r/SEO thread asking whether hundreds of 404s should redirect home](https://www.reddit.com/r/SEO/comments/1q0c5ng/large_number_of_404s_in_gsc_redirect_to_homepage/) and [soft-404 discussion](https://www.reddit.com/r/SEO/comments/1uwxk8s/can_someone_help_me_understand_404_and_soft_404/) show the operational confusion. | Redirects and Status Codes | Publish candidate |
+| **A canonical tag tells Google which URL it must index.** | [r/SEO: Google-selected canonical differs from user-declared canonical](https://www.reddit.com/r/SEO/comments/1iw3zzs/) includes the direct practitioner correction that `rel=canonical` is a signal. | Canonicalization | Publish candidate |
+| **Request Indexing forces Google to index the page.** | [r/SEO: Crawled - currently not indexed](https://www.reddit.com/r/SEO/comments/1fiadd0/) includes repeated resubmission advice; [Google discourages force-indexing discussion](https://www.reddit.com/r/SEO/comments/1r9w27j/google_discourages_force_indexing_your_pages_to/) documents the opposing practitioner/Google guidance. | Indexability | Publish candidate |
+| **React/JavaScript pages require SSR because Google cannot index client-rendered content.** | [r/SEO: React site had almost zero Google impressions](https://www.reddit.com/r/SEO/comments/1txdhtz/my_react_site_had_almost_zero_google_impressions/) frames an empty initial shell as proof that Google cannot index the client-rendered site. | JavaScript SEO | Publish candidate |

@@ -41,6 +41,10 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 The JavaScript SEO editorial pass from `seo-web-editor-v4` was applied and reviewed against substantive commit `6c64edc`; its changes preserved technical meaning and evidence boundaries. Continue using the same editor conversation for Structured Data and subsequent public pages with the same writing-only scope.
 
+## Myth Handoff
+
+Use the persistent myth scout `seo-myth-scout-v1` after each completed editorial pass. The scout reads the finished public page and supporting wiki research, searches Reddit and other practitioner discussion for conflicting recurring beliefs, and returns candidates to the primary agent. The primary agent owns truth validation, the private [SEO Myths](./seo-myths.md) backlog, and any separate public root-page myth commit.
+
 ## Working Rule
 
-Research each substantive page with the [Editorial Source Methodology](./editorial-source-methodology.md), write it with [Content Authoring](./content-authoring.md), follow the two-commit [Editorial Agent](./editorial-agent.md) workflow, and add child folders only where the evidence supports a distinct reader-facing topic.
+Research each substantive page with the [Editorial Source Methodology](./editorial-source-methodology.md), write it with [Content Authoring](./content-authoring.md), follow the two-commit [Editorial Agent](./editorial-agent.md) workflow, run the required [SEO Myth Scout](./myth-scout.md) pass after the editorial result is committed, and add child folders only where the evidence supports a distinct reader-facing topic.

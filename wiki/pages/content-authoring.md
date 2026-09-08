@@ -19,6 +19,8 @@ Treat every public `README.md` as the **landing page and webpage content for its
 - Link to child and related pages where deeper coverage helps the reader, while keeping the landing page coherent on its own.
 - Apply the same principle to the root `README.md`: it is the site's home page.
 
+Public README files contain only reader-facing content. Do not expose how the repository is being built or maintained: agent names, conversation IDs, wiki workflow, research passes, commit strategy, ontology planning state, publication sequencing, or other internal implementation details belong in `wiki/`.
+
 ## Style
 
 - Write authoritative, concise, information-dense technical prose.
@@ -83,3 +85,11 @@ The editor applies worthwhile writing and GitHub Markdown improvements directly 
 The full two-commit workflow, editor permissions, presentation responsibilities, and guardrails live in [Editorial Agent](./editorial-agent.md). Do not duplicate or reinterpret that contract here.
 
 The active editor conversation is `seo-web-editor-v4`, started on 2026-09-06 at the user's request for a fresh writing-only editor. It replaces `seo-web-editor-v3`. Send subsequent public pages as new turns to `seo-web-editor-v4` with the same writing-only scope.
+
+## Myth Discovery Pass
+
+After the accepted editorial result is committed, run the persistent myth scout defined in [SEO Myth Scout](./myth-scout.md) before moving to the next substantive page.
+
+The myth scout must perform a community-discovery pass every time. A no-op is valid when no myth is worth publishing. The primary agent reviews all candidates against the completed research and records durable findings in [SEO Myths](./seo-myths.md).
+
+When a verified myth belongs on a public root page, the primary agent adds a concise reader-facing entry under `## Myths`, validates it against the existing research, and commits that root-page change separately. The scout never edits public README files.

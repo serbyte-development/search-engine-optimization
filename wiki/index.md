@@ -15,5 +15,7 @@
 - [Keyword Research](./pages/keyword-research.md) — Research synthesis for Keyword Research: durable child topics, evidence sources, metric limits, and boundaries with neighboring SEO disciplines.
 - [Redirects and Status Codes](./pages/redirects-and-status-codes.md) — Redirect and HTTP status-code evidence review covering URL lifecycle behavior, error handling, migrations, diagnostics, and Level 3 decisions.
 - [Research Findings](./pages/research-findings.md) — Durable research conclusions behind the repository ontology, GitHub-site hypothesis, and placement of SEO and Google Search concepts.
+- [SEO Myth Scout](./pages/myth-scout.md) — Canonical instruction and workflow for the persistent SEO myth scout that finds community misconceptions after researched public pages are complete.
+- [SEO Myths](./pages/seo-myths.md) — Private backlog of SEO myth candidates, validation state, community evidence, ownership, and publication decisions.
 - [Technical SEO](./pages/technical-seo.md) — Research synthesis for Technical SEO: Level 2 ontology, publisher-side search participation controls, implementation boundaries, and supporting evidence.
 - [Topical Graph](./pages/topical-graph.md) — Canonical public SEO ontology: root authority hubs, current Google Search and Fundamentals hierarchy, and ownership boundaries.
