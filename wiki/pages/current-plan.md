@@ -39,7 +39,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The substantive Structured Data draft has completed research and primary-agent validation. After its baseline commit, send it to `seo-web-editor-v4` for the writing-only pass. Continue using the same editor conversation for Web Performance and subsequent public pages with the same writing-only scope.
+The Structured Data editorial pass from `seo-web-editor-v4` was applied and reviewed against substantive commit `b505a76`; the primary agent preserved the explicit generic-ranking boundary and accepted the remaining writing improvements. Continue using the same editor conversation for Web Performance and subsequent public pages with the same writing-only scope.
 
 ## Myth Handoff
 

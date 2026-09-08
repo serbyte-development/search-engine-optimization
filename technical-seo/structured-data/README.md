@@ -2,7 +2,8 @@
 
 Structured data is machine-readable markup that describes entities, properties, and relationships on a page using a standardized vocabulary. Google can use it to understand page information and to make eligible content available for supported Search experiences such as rich results.[^intro][^gallery]
 
-Google documents structured data as a machine-readable understanding and Search-feature mechanism. Its direct Search value comes from clearer page information and eligibility for supported experiences such as rich results.[^ranking]
+> [!IMPORTANT]
+> Google states that structured data by itself is not a generic ranking factor. Its documented direct Search value comes from clearer page information and eligibility for supported experiences such as rich results.[^ranking]
 
 ## Understand the Structured Data Pipeline
 
@@ -62,7 +63,7 @@ Choose the format your templates can keep accurate. Google treats all three supp
 
 ## Meet the Full Eligibility Requirements
 
-A valid JSON-LD block is only one part of rich-result eligibility. Google requires the page and markup to satisfy several layers of requirements.[^policies]
+A valid JSON-LD block establishes one part of rich-result eligibility. Google requires the page and markup to satisfy several additional layers of requirements.[^policies]
 
 | Requirement | What to verify |
 | --- | --- |
@@ -81,11 +82,11 @@ Structured data should describe the page users actually receive. Google requires
 
 Generate dynamic properties such as prices, availability, dates, ratings, and job status from the same source of truth used by the visible page. Separate data pipelines increase the risk that the markup and visible content drift apart.
 
-Google's JavaScript guidance makes the same point for dynamically generated markup. When structured data is generated through JavaScript or Google Tag Manager, source values from the page or application data instead of maintaining a second copy of the information.[^javascript]
+Google's JavaScript guidance makes the same point for dynamically generated markup. When structured data is generated through JavaScript or Google Tag Manager, source values directly from the page or application data so the visible content and markup share the same information.[^javascript]
 
 [JavaScript SEO](../javascript-seo/) covers the rendering dependencies that determine whether Google receives dynamically generated JSON-LD.
 
-## Treat Publisher Markup as an Assertion That Must Stay Accurate
+## Keep Publisher Markup Accurate
 
 Structured data supplies explicit claims about the page, such as an organization's identity, a product's price, an event's start time, or a dataset's description.
 
@@ -107,7 +108,7 @@ Use different tools for different failure layers.
 
 The Rich Results Test reports eligibility for supported Search experiences. Live Search presentation remains a separate Google decision.[^rich-test][^policies]
 
-Search Console rich result reports are samples of detected items rather than a complete inventory of every structured data object on the site. Use URL Inspection for URLs that are absent from those reports.[^rich-report]
+Search Console rich result reports provide samples of detected items. Use URL Inspection for URLs outside those samples.[^rich-report]
 
 ## Understand Structured Data Manual Actions
 
@@ -123,7 +124,7 @@ Structured data implementation sits on top of Search product features, and those
 
 Google retired several structured-data-powered Search appearances during 2025 and removed related Search Console support afterward. In May 2026, Google also deprecated the FAQ rich result. Google explicitly stated that page rankings remained unchanged by the 2025 presentation retirements.[^simplifying][^updates]
 
-The Search Gallery and Search documentation changelog are the current sources of truth for supported features. Keep schema generators and audit rules aligned with current support instead of treating an old feature list as permanent.[^gallery][^updates]
+The Search Gallery and Search documentation changelog are the current sources of truth for supported features. Keep schema generators and audit rules aligned as feature support changes.[^gallery][^updates]
 
 Unsupported or retired markup can remain valid Schema.org. Its Google Search-specific presentation value can disappear when the consuming Search feature is retired.[^simplifying]
 
@@ -133,9 +134,9 @@ Start with the exact layer where the result changed.
 
 | Observation | First checks |
 | --- | --- |
-| Structured data is not detected | Raw HTML, rendered DOM, script execution, syntax, and page access. |
-| Markup is detected but invalid | Required properties, value formats, nesting, and feature-specific rules. |
-| Markup is valid but no rich result appears | Page indexing, policy compliance, feature availability, result eligibility, and Google's presentation choice. |
+| Structured data detection fails | Raw HTML, rendered DOM, script execution, syntax, and page access. |
+| Detected markup is invalid | Required properties, value formats, nesting, and feature-specific rules. |
+| Valid markup produces no rich result | Page indexing, policy compliance, feature availability, result eligibility, and Google's presentation choice. |
 | Many pages fail at once | Shared template, CMS plugin, deployment, JavaScript generation, or upstream data source. |
 | A formerly supported appearance disappears broadly | Search documentation changelog and feature retirement announcements. |
 | Search Console reports a manual action | Misleading, hidden, spammy, or otherwise noncompliant markup/content. |
@@ -143,7 +144,7 @@ Start with the exact layer where the result changed.
 
 Search Console's structured data debugging guidance starts by checking indexing status, validating the markup, and confirming Google can access the affected pages.[^debug]
 
-## Roll Out Structured Data at Template Scale Carefully
+## Roll Out Structured Data Carefully at Template Scale
 
 Structured data is often generated by templates, CMS plugins, ecommerce systems, or shared application components. A small logic error can therefore affect thousands of pages.
 
@@ -173,7 +174,7 @@ Google's Dataset Search research shows a concrete search system that relies on S
 
 Google-assigned rich-result patents document historical systems that assembled enhanced search-result presentations from structured information. Patent publication establishes historical mechanism research; current product behavior comes from current Search documentation.[^patent]
 
-Targeted review of the Search antitrust record and the Search Quality Rater Guidelines produced no stronger publisher schema-markup contract. Current Google Search documentation is the direct source for implementation behavior.
+Current Google Search documentation provides the direct publisher schema-markup contract. The Search antitrust record and Search Quality Rater Guidelines review added no stronger schema-specific implementation evidence.
 
 </details>
 
