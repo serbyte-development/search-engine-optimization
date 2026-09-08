@@ -5,6 +5,7 @@ paths:
   - seo-fundamentals/
   - keyword-research/
   - technical-seo/
+  - on-page-seo/
 ---
 
 # Current Plan
@@ -19,13 +20,13 @@ Verified 2026-09-08.
 - `seo-fundamentals/` is complete at Level 2 with Relevance, Authority, and Information Architecture. No deeper Fundamentals pages are currently justified.
 - `keyword-research/` is complete at Level 2. Its root landing page and all five Level 2 children are substantive: Keyword Discovery, Search Demand, Search Intent, Keyword Clustering, and Keyword Selection.
 - `technical-seo/` is complete at Level 2. Its root landing page and all seven children are substantive: Crawlability, Indexability, Canonicalization, Redirects and Status Codes, JavaScript SEO, Structured Data, and Web Performance. No Level 3 Technical SEO children are currently justified.
+- `on-page-seo/` has a substantive root landing page and a researched four-child Level 2 ontology: Page Content & Structure, Titles & Snippets, Internal Linking, and Image SEO. The public child directories remain uncreated until each landing page is substantive.
 - No placeholder child scaffold exists. New public topic directories are created only when substantive `README.md` content is ready.
 
 ## Remaining Work
 
-Research and build the remaining root graphs from a blank slate, starting with `on-page-seo/`:
+Research and build the four On-Page SEO Level 2 pages one at a time, starting with `page-content-and-structure/`. After On-Page SEO, research and build the remaining root graphs from a blank slate:
 
-- `on-page-seo/`
 - `seo-content/`
 - `link-building/`
 - `local-seo/`
@@ -39,7 +40,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The Web Performance editorial pass from `seo-web-editor-v4` was applied and reviewed against substantive commit `4e3b877`; the primary agent preserved the ranking-versus-business evidence boundary and accepted the remaining writing improvements. Continue using the same editor conversation for subsequent public pages with the same writing-only scope.
+The substantive On-Page SEO root has completed ontology research and primary-agent validation. After its baseline commit, send it to `seo-web-editor-v4` for the writing-only pass. Continue using the same editor conversation for subsequent public pages with the same writing-only scope.
 
 ## Myth Handoff
 

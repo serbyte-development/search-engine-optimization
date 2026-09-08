@@ -1,0 +1,98 @@
+---
+summary: "On-Page SEO ontology research covering page content, titles and snippets, internal linking, image SEO, evidence boundaries, and rejected child concepts."
+paths:
+  - on-page-seo/
+---
+
+# On-Page SEO
+
+Reviewed 2026-09-08. The [public root](../../on-page-seo/README.md) owns the reader-facing explanation and claim-linked sources. This page preserves the research synthesis, ontology boundaries, and depth decisions.
+
+## Scope
+
+On-Page SEO owns publisher-controlled implementation inside individual pages that expresses a selected resource and search opportunity through visible document content, Search-result presentation inputs, contextual internal links, and images.
+
+The workflow begins after Keyword Research selects the opportunity and Information Architecture decides what resource should exist. SEO Content owns planning, creation, editorial quality, topical coverage, and maintenance. Technical SEO owns crawl/index controls, canonicalization, rendering, structured data, and delivery performance. How Google Search Works owns Google's retrieval, term weighting, semantic matching, topicality, passage, and ranking mechanisms.
+
+## Current Level 2 Ontology
+
+Four concepts justify durable standalone coverage:
+
+1. `page-content-and-structure/`
+2. `titles-and-snippets/`
+3. `internal-linking/`
+4. `image-seo/`
+
+No public child directories should be created until each landing page is substantive.
+
+### Page Content & Structure
+
+Owns the implementation of the visible document after the resource and target exist: body text, terminology, main heading, supporting headings, sections, prominence, local semantic organization, boilerplate handling, and search-relevant semantic HTML.
+
+Headings, H1 usage, keyword placement, lexical relevance, semantic terms, entities, document zones, and boilerplate remain subordinate concepts. Google's BM25-style history, learned semantic matching, term weighting, passage systems, and proximity mechanisms belong to How Google Search Works.
+
+### Titles & Snippets
+
+Owns publisher inputs to organic title-link and snippet presentation: HTML titles, visible main titles, heading alignment, meta descriptions, snippet-eligible page text, and snippet controls.
+
+Title tags and snippets each have real depth, but they form one coherent Search-result-facing publisher system. Google's title-link and snippet-generation algorithms remain Google-owned mechanisms.
+
+### Internal Linking
+
+Owns page-level implementation of relationships through crawlable links, anchor text, surrounding context, link placement, fragment links, and rendered link presentation.
+
+Information Architecture owns which resources should relate, hierarchy, conceptual prominence, and resource identity. Crawlability owns whether links and destinations are technically accessible. Link Building owns external link acquisition and off-site relationships.
+
+### Image SEO
+
+Owns page-level visual relevance and description: image selection, nearby textual context, alt text, captions, filenames where useful, and integration of images into the document.
+
+Technical SEO owns image crawl access, rendering, structured data, delivery, lazy loading, and performance. Specialized product and local image strategy can receive deeper treatment in their owning vertical roots.
+
+## Preferred-Source Coverage
+
+All nine preferred evidence families were deliberately searched before the ontology was locked.
+
+| Family | Evidence reviewed and interpretation boundary |
+| --- | --- |
+| Court evidence | DOJ PXR0356 and PXR0357 document crawled titles/bodies, anchors, ABC/topicality context, historical BM25-style ranking, term/query relevance, and a large modern multi-signal ranking stack. They support titles, document text, and anchors as substantive inputs while disclosing no current page-element weights or publisher formula. |
+| Internal artifacts | Content Warehouse exposes `AnchorsAnchor`, title-candidate systems, snippet features, entity annotations, headings/sections, salient terms, boilerplate, page-structure models, and image-related data. These establish internal processing surfaces and relationships without proving current ranking weight or activation of every field. |
+| Google patents | Google-assigned patents including `US7716216B1` describe semantic distance, titles/headings/body zones, term proximity, and historical document-field treatment; anchor-context and boilerplate patents were also reviewed. Patent publication establishes mechanism research rather than current deployment or weight. |
+| Search engineers | Current Search Advocate and Search Central explanations of title links, snippets, links, images, helpful content, and spam behavior were reviewed. No current Search engineer disclosure supplies fixed title length, heading count, keyword density, keyword-placement percentage, or element-weight formulas. |
+| Google-authored research | Classic Google/IR research and modern semantic-retrieval work support combined lexical, semantic, anchor, and passage-level document evidence. Research establishes studied mechanisms and results; current Web Search production use requires separate evidence. |
+| Search Quality Rater Guidelines | The September 11, 2025 guidelines were visually checked at printed pages 13 and 21. They treat the title as part of Main Content and evaluate Main Content through purpose, effort, originality, skill, and accuracy. They are evaluation guidance and supply no direct ranking weights. |
+| Public Google implementations | Current Search Essentials, title-link, snippet, link, image, web-developer, helpful-content, and spam documentation provides the strongest direct publisher contract. Google explicitly recommends searcher language in prominent and descriptive page locations. |
+| Independent studies | The 2025 HTTP Archive SEO chapter independently measures title elements, meta descriptions, headings, images, and links across large datasets. SearchPilot and other controlled tests were reviewed selectively for titles, meta descriptions, internal links, and image/alt changes. Experimental outcomes vary by implementation; observational prevalence is not ranking causality. |
+| Named practitioners | Current Ahrefs and Semrush On-Page material, Search Engine Land taxonomy, and practitioner discussions were reviewed for workflow structure and field evidence. Practitioner guides strongly converge on titles/meta, page content/headings, internal links, and images while often mixing Technical SEO and SEO Content concerns into checklist-style definitions. |
+
+## Findings That Constrain Future Writing
+
+**Document relevance combines lexical and semantic evidence.** Court evidence supports historical BM25-style term matching plus modern learned systems. Page Content & Structure should teach accurate terminology, coverage, prominence, and organization without presenting keyword density, TF-IDF scores, or entity counts as Google formulas.
+
+**Titles are publisher inputs to a generated title-link system.** Google can use the `<title>` element, visible page title, headings, prominent text, anchors, incoming link text, and other documented sources. A dedicated title child would split one Search-result presentation workflow unnecessarily.
+
+**Snippets are query-dependent.** Google primarily generates snippets from page content and sometimes uses the meta description. Meta descriptions belong to Search-result presentation and should not be described as a generic ranking lever.
+
+**Headings carry structure and prominence without a disclosed formula.** Internal artifacts and patents support meaningful section/document-zone representations. Current Google guidance supplies no universal one-H1 rule, heading-count target, or heading-keyword frequency.
+
+**Internal linking has unusually strong multi-source support.** Google's public guidance, court evidence, and `AnchorsAnchor` all support anchor wording and surrounding context as meaningful page-level signals. IA retains ownership of the underlying resource graph.
+
+**Image SEO clears the standalone threshold.** Google maintains dedicated Image Search guidance and a distinct Google Images surface; US demand for `image seo` is substantial. Page-level visual meaning has enough depth beyond delivery/performance mechanics to justify a child.
+
+**URL optimization stays with existing owners.** Resource naming and path structure begin with Information Architecture; redirects, canonicalization, crawl behavior, and URL lifecycle stay under Technical SEO. On-Page pages can reference readable URLs contextually.
+
+**Semantic SEO is too broad for a single child.** It crosses document relevance, entities, content, Information Architecture, structured data, Google language systems, and AI-search concerns.
+
+**Video SEO is deferred.** Demand is substantial, but durable ownership currently spans SEO Content, video indexing, Structured Data, Technical SEO, and platform-specific YouTube optimization. Revisit during SEO Content or a later specialization pass.
+
+**Freshness belongs to SEO Content and Google mechanisms.** Editorial maintenance owns updates; query-dependent freshness mechanisms belong under How Google Search Works.
+
+## Demand and Depth Decision
+
+Directional US Keyword Planner checks found approximately 2,900 average monthly searches for `on page seo`, 1,300 for `image seo`, 1,300 for `seo copywriting`, 1,000 for `internal linking seo`, 1,000 for `seo title`, 880 for `meta tags seo`, 720 for `content optimization seo`, 590 each for `alt text seo`, `meta description seo`, and `semantic seo`, 480 for `title tag seo`, 390 for `page title seo`, 320 each for `heading tags seo`, `keyword density`, and `on page optimization`, 260 each for `anchor text seo` and `headings seo`, 170 for `image alt text seo`, and 140 for `url structure seo`.
+
+Additional media checks found approximately 1,000 average monthly searches for `video seo` and `video search optimization`, 590 for `youtube video seo`, 390 for `image optimization seo`, and 210 for `google image seo`. Demand informed naming and depth without overriding ownership boundaries.
+
+Decision: use four Level 2 concepts under On-Page SEO: `page-content-and-structure`, `titles-and-snippets`, `internal-linking`, and `image-seo`. Keep headings, title tags, meta descriptions, anchors, alt text, semantic HTML, keyword placement, and document zones subordinate. Keep URL structure, structured data, page experience, freshness, content creation, and Google ranking mechanisms with their existing owners. Defer Video SEO pending broader specialization research.
+
+No public On-Page child directories were created during this ontology/root pass.

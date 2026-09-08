@@ -6,11 +6,12 @@ paths:
   - seo-fundamentals/
   - keyword-research/
   - technical-seo/
+  - on-page-seo/
 ---
 
 # Research Findings
 
-Verified 2026-09-04.
+Verified 2026-09-08.
 
 ## GitHub as Site Architecture
 
@@ -91,3 +92,9 @@ The JavaScript SEO depth pass confirms that rendering creates a second publisher
 The Structured Data depth pass confirms that the durable domain is machine-readable Search-feature implementation rather than a ranking lever. Google directly states that structured data by itself is not a generic ranking factor, and its policies state that structured-data manual actions affect rich-result eligibility without changing ordinary web ranking. Schema.org is broader than Google's supported Search features, eligible markup does not guarantee display, and Search feature support can be retired independently of ranking. Google Dataset Search research also shows that publisher markup is useful structured evidence whose factual accuracy still requires validation. Product, LocalBusiness, Article, Recipe, JobPosting, JSON-LD, rich-result diagnostics, and feature-specific policies remain parts of one Structured Data domain, so no Level 3 child is currently justified.
 
 The Web Performance depth pass confirms that Core Web Vitals are a real-user measurement layer inside a broader delivery-performance system. Google explicitly says CWV are used by ranking systems, and Content Warehouse Volt structures independently document field CWV data used for ranking changes; neither source discloses practical weight. Current Google guidance says perfect scores pursued purely for SEO can be poor use of time, while practitioner and independent evidence finds ranking effects small or difficult to isolate. Field data should establish the real-user problem, lab tools should diagnose the bottleneck, and business outcomes often provide the stronger prioritization case. LCP, INP, CLS, PageSpeed Insights, TTFB, RUM, caching, image/resource delivery, JavaScript cost, and performance budgets remain parts of one Web Performance domain, so no Level 3 child is currently justified.
+
+## On-Page SEO Boundary
+
+Blank-slate On-Page SEO research produced four durable Level 2 concepts: Page Content & Structure, Titles & Snippets, Internal Linking, and Image SEO. The central boundary is page-level publisher expression after Keyword Research selects an opportunity and Information Architecture defines the resource. SEO Content owns planning, creation, quality, coverage, and maintenance; Technical SEO owns machine/delivery controls; Google-specific weighting, semantic retrieval, topicality, passage systems, and ranking remain under How Google Search Works.
+
+The evidence supports grouping body text, headings, sections, terminology, prominence, and semantic document organization into Page Content & Structure. Titles and snippets form one Search-result-facing system because Google generates title links and query-dependent snippets from multiple publisher inputs. Internal Linking clears the standalone threshold through strong public guidance, court evidence, Content Warehouse anchor structures, and substantial practitioner implementation depth. Image SEO clears the threshold through dedicated Google Images guidance, a distinct Search surface, page-level visual semantics, and strong query demand. URL optimization, semantic SEO, meta tags, freshness, E-E-A-T, keyword density, schema, and page experience remain subordinate or owned elsewhere. Video SEO is deferred pending broader specialization research.

@@ -19,7 +19,7 @@ paths:
 
 # Topical Graph
 
-Verified 2026-09-07.
+Verified 2026-09-08.
 
 ## Purpose
 
@@ -79,6 +79,16 @@ Resource identity and conceptual site structure remain with Information Architec
 
 ### On-Page SEO
 Document-level relevance and presentation.
+
+Current Level 2 ontology:
+
+`page-content-and-structure`, `titles-and-snippets`, `internal-linking`, `image-seo`
+
+On-Page SEO owns publisher-controlled implementation inside individual pages after the search opportunity and resource decision exist. Page Content & Structure handles visible body text, headings, sections, terminology, prominence, and local semantic organization. Titles & Snippets handles publisher inputs to organic title-link and snippet presentation. Internal Linking handles page-level anchor text, surrounding context, placement, and crawlable link presentation. Image SEO handles page-level visual relevance, alt text, nearby context, captions, and image integration.
+
+Keyword Research owns target selection. Information Architecture owns resource identity, hierarchy, and conceptual relationships. SEO Content owns planning, creation, editorial quality, topical coverage, and maintenance. Technical SEO owns crawl/index controls, canonicalization, rendering, structured data, and delivery performance. How Google Search Works owns lexical/semantic retrieval, term weighting, passage systems, topicality, freshness mechanisms, and ranking.
+
+The root landing page is substantive. No public On-Page child directories exist yet; create each only when its substantive landing page is ready. URL optimization, semantic SEO, meta tags, headings, title tags, snippets, freshness, E-E-A-T, keyword density, schema, and page experience do not currently justify separate On-Page Level 2 branches. Video SEO remains deferred for later specialization research.
 
 ### Link Building
 External linking, anchors, authority acquisition, and link relationships.
