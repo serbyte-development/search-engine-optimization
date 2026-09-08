@@ -40,7 +40,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The substantive On-Page SEO root has completed ontology research and primary-agent validation. After its baseline commit, send it to `seo-web-editor-v4` for the writing-only pass. Continue using the same editor conversation for subsequent public pages with the same writing-only scope.
+The On-Page SEO root editorial pass from `seo-web-editor-v4` was applied and reviewed against substantive commit `02e6789`; its changes preserved the four-system ontology, factual meaning, citations, and evidence boundaries. Continue using the same editor conversation for Page Content & Structure and subsequent public pages with the same writing-only scope.
 
 ## Myth Handoff
 

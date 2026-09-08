@@ -1,10 +1,10 @@
 # On-Page SEO
 
-On-Page SEO is the page-level implementation that expresses what a resource is about, helps search engines connect it to relevant searches, and shapes how the page can appear in organic results.
+On-Page SEO is the page-level implementation that expresses a resource's subject, helps search engines connect it to relevant searches, and shapes how the page can appear in organic results.
 
-The work begins after [Keyword Research](../keyword-research/) has selected a search opportunity and [Information Architecture](../seo-fundamentals/information-architecture/) has established the resource that should satisfy it. On-Page SEO turns that decision into a clear document through visible content, headings, titles, snippets, links, and images.
+The work begins after [Keyword Research](../keyword-research/) has selected a search opportunity and [Information Architecture](../seo-fundamentals/information-architecture/) has established the resource that should satisfy it. On-Page SEO implements that decision through visible content, headings, titles, snippets, links, and images.
 
-Google's current Search Essentials recommends using the words people search with in prominent page locations such as the title and main heading, and in descriptive locations such as alt text and link text.[^essentials] Google's ranking systems combine lexical and semantic evidence. Useful page optimization accurately expresses the subject and need; Google supplies no universal keyword-frequency formula.[^pxr0357][^spam]
+Google's current Search Essentials recommends using the words people search with in prominent page locations such as the title and main heading, and in descriptive locations such as alt text and link text.[^essentials] Google's ranking systems combine lexical and semantic evidence. Useful page optimization accurately expresses the subject and need. Google's published guidance provides no universal keyword-frequency formula.[^pxr0357][^spam]
 
 ## The Four On-Page Systems
 
@@ -41,7 +41,7 @@ Google publishes no universal keyword-density target. Its spam policies identify
 
 HTML structure should reflect the visible document. A clear main title, descriptive headings, paragraphs, lists, tables, and other appropriate elements make the page easier to understand and maintain. Google's developer guidance recommends semantic HTML and visible text that remains accessible in the DOM.[^developer-guide]
 
-Internal Google structures also represent headings, document sections, boilerplate, entities, and salient terms. Those artifacts establish that document structure exists inside Google's processing systems. They do not disclose a universal heading formula or a page-element weight that publishers can optimize directly.[^internal]
+Internal Google structures also represent headings, document sections, boilerplate, entities, and salient terms. Those artifacts establish that document structure exists inside Google's processing systems. Universal heading formulas and directly optimizable page-element weights remain undisclosed.[^internal]
 
 Content planning, editorial depth, originality, updates, and maintenance belong to [SEO Content](../seo-content/). On-Page SEO owns how the finished resource expresses that content on the page.
 
@@ -65,7 +65,7 @@ Google primarily creates organic snippets from page content and can choose diffe
 <meta name="description" content="A practical technical SEO audit covering crawlability, indexability, rendering, canonicalization, structured data, and web performance.">
 ```
 
-Write meta descriptions as accurate summaries for users evaluating the result. The snippet system remains query-dependent, so Google can select visible page text instead.[^snippets]
+Write meta descriptions as accurate summaries for users evaluating the result. The snippet system remains query-dependent and can select visible page text.[^snippets]
 
 Publishers can also control snippet availability with directives such as `nosnippet`, `max-snippet`, and `data-nosnippet` when the page has a specific presentation requirement.[^snippets]
 
@@ -111,7 +111,7 @@ Image compression, loading behavior, rendering dependencies, crawl access, and p
 
 ## Keep Neighboring SEO Work in Its Primary Domain
 
-Several common On-Page checklists combine unrelated systems. Keeping ownership clear makes diagnosis and documentation more useful.
+Several common On-Page checklists combine unrelated systems. Clear ownership makes diagnosis and documentation more useful.
 
 | Topic | Primary home |
 | --- | --- |
@@ -145,13 +145,13 @@ Google's current Search documentation establishes the direct publisher guidance 
 <details>
 <summary>What the deeper evidence establishes</summary>
 
-Court-released Google evidence describes the organic index in terms of crawled titles and bodies, anchors as foundational document evidence, historical BM25-style ranking, and a modern ranking stack with many raw and learned signals. This establishes the importance of document text and anchor relationships while leaving current element weights undisclosed.[^pxr0356][^pxr0357]
+Court-released Google evidence describes the organic index in terms of crawled titles and bodies, anchors as foundational document evidence, historical BM25-style ranking, and a modern ranking stack with many raw and learned signals. This establishes the importance of document text and anchor relationships. Current element weights remain undisclosed.[^pxr0356][^pxr0357]
 
-Content Warehouse exposes detailed structures for anchors, title candidates, snippets, headings, page sections, entities, boilerplate, and salient terms. These artifacts support treating titles, snippets, document structure, and internal links as real processing surfaces. Field existence alone does not establish current ranking weight or causal importance.[^anchors][^internal]
+Content Warehouse exposes detailed structures for anchors, title candidates, snippets, headings, page sections, entities, boilerplate, and salient terms. These artifacts support treating titles, snippets, document structure, and internal links as real processing surfaces. Field existence alone provides insufficient evidence of current ranking weight or causal importance.[^anchors][^internal]
 
 Google patents describe historical mechanisms that treat document zones and semantic term proximity differently, including titles, headings, and body text. Patent evidence documents technical approaches considered by Google and leaves current production use unresolved.[^patent]
 
-The 2025 HTTP Archive SEO chapter independently measures titles, meta descriptions, headings, images, and links across large web datasets. Its prevalence measurements describe implementation patterns and do not establish ranking causality.[^http-archive]
+The 2025 HTTP Archive SEO chapter independently measures titles, meta descriptions, headings, images, and links across large web datasets. Its prevalence measurements describe implementation patterns; ranking causality remains unestablished.[^http-archive]
 
 </details>
 
