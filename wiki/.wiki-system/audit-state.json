@@ -11,7 +11,7 @@
       "fingerprint": "sha256:bb957daa1444ea6ef04d3e136573aa5aed67dd53e42a652ba02f2d0bade05ac6"
     },
     "pages/current-plan.md": {
-      "fingerprint": "sha256:8db96278311a9d4d652317a0e0c65e894a05f6afd8af8c423a300a8faddf8f61"
+      "fingerprint": "sha256:dc9786a18f34c232190337641a00ba62faae46c043acedf5fdfd552818eae53a"
     },
     "pages/github-seo-hypothesis.md": {
       "fingerprint": "sha256:6fbd154e0762aa22f682bc9b38664470b1a7fe110cb1d9b806bee672ef60da65"
@@ -20,7 +20,7 @@
       "fingerprint": "sha256:ae7e78c7c6d05a5815b7ffb73d468e35baaa2764dfe6b8818cdb6fad4379810d"
     },
     "pages/javascript-seo.md": {
-      "fingerprint": "sha256:aa7f1c483089293054b61385fc6697a8f85624b7dd89c7f019d16d6a3a30519c"
+      "fingerprint": "sha256:5fd733f7b86bae007ce136e1497e3b6518c9ad7ee6cc8a07323e852fa14c9e6b"
     },
     "pages/keyword-research.md": {
       "fingerprint": "sha256:ad7b058812e3f2a53e1c2d6ae5b97e2296ba41a715ad8f9bd8596d54ed79de97"
@@ -29,13 +29,16 @@
       "fingerprint": "sha256:82d5deb321f63f382b00a8ef9e7e06aafdfa689fe72992dabfa90379a967fa6f"
     },
     "pages/research-findings.md": {
-      "fingerprint": "sha256:b37f801819ab8002a1f5b0a78a168ba92e0245b793c2dbc5a92ac2d433e33fc8"
+      "fingerprint": "sha256:ada84862e68b50e4493359a1d766dbe3c8b5c24da4fe1d224f997c0d0c4473dc"
+    },
+    "pages/structured-data.md": {
+      "fingerprint": "sha256:1eebd85da67ec875ebdec251355fc83436e8682856a44f3c4d2fa066bb7e6d22"
     },
     "pages/technical-seo.md": {
-      "fingerprint": "sha256:96082ba74879b183c23eb55c7a62982ec39553d9ead13c36b30114140e8d6f2c"
+      "fingerprint": "sha256:74d199d0a0cff05e524945669982ae31297358dc25cf90b1ca18cc8bdb870e1a"
     },
     "pages/topical-graph.md": {
-      "fingerprint": "sha256:3bb333c17cf9c1182a9679b9463938b3887dc48d01bc312fd6bdb99237edc312"
+      "fingerprint": "sha256:f33b63c29ce69a54b75e137d6e3c304d6110bb5f511715362a5fa690cb948428"
     }
   }
 }

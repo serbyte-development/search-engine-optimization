@@ -6,7 +6,7 @@ paths:
 
 # Technical SEO
 
-Verified 2026-09-07.
+Verified 2026-09-08.
 
 ## Scope
 
@@ -18,7 +18,7 @@ The seven branches organize interacting publisher responsibilities. HTTP behavio
 
 ## Root Landing Page
 
-The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, evidence-backed myths, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability, Indexability, Canonicalization, Redirects and Status Codes, and JavaScript SEO are substantive children; Structured Data is next.
+The public `technical-seo/README.md` is substantive. It explains each of the seven areas, the interactions between controls, symptom-led technical audits, coordinated migrations, evidence-backed myths, and contextual handoffs to neighboring disciplines. Claim-linked footnotes preserve source traceability. Crawlability, Indexability, Canonicalization, Redirects and Status Codes, JavaScript SEO, and Structured Data are substantive children; Web Performance is next.
 
 ## Current Level 2 Ontology
 
@@ -137,6 +137,8 @@ JavaScript SEO cross-cuts crawlability, indexability, canonicalization, and stru
 ## Structured Data
 
 Structured Data owns publisher implementation of machine-readable markup used by Google to understand eligible page information and support Search features.
+
+The [public page](../../technical-seo/structured-data/README.md) is substantive. Its [focused research record](./structured-data.md) preserves the nine-family review, ranking boundary, Search-feature lifecycle, diagnostic limits, demand checks, and Level 3 decision. No Level 3 directories were created.
 
 Substantive coverage includes:
 

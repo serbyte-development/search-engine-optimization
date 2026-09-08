@@ -103,7 +103,7 @@ Google recommends setting the canonical URL in the source HTML when possible. If
 
 Google supports JavaScript-generated JSON-LD. Validate the rendered markup and confirm that it remains consistent with the visible page content and the applicable Search feature requirements.[^structured-js]
 
-[Structured Data](../#structured-data-describe-the-visible-content) owns the general markup implementation until its substantive child page is published.
+[Structured Data](../structured-data/) owns the general markup implementation.
 
 ## Return Meaningful HTTP Responses for SPA Routes
 

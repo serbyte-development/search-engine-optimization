@@ -17,5 +17,6 @@
 - [Research Findings](./pages/research-findings.md) — Durable research conclusions behind the repository ontology, GitHub-site hypothesis, and placement of SEO and Google Search concepts.
 - [SEO Myth Scout](./pages/myth-scout.md) — Canonical instruction and workflow for the persistent SEO myth scout that finds community misconceptions after researched public pages are complete.
 - [SEO Myths](./pages/seo-myths.md) — Private backlog of SEO myth candidates, validation state, community evidence, ownership, and publication decisions.
+- [Structured Data](./pages/structured-data.md) — Structured Data evidence review covering Search feature eligibility, ranking boundaries, markup accuracy, feature lifecycle, diagnostics, and Level 3 decisions.
 - [Technical SEO](./pages/technical-seo.md) — Research synthesis for Technical SEO: Level 2 ontology, publisher-side search participation controls, implementation boundaries, and supporting evidence.
 - [Topical Graph](./pages/topical-graph.md) — Canonical public SEO ontology: root authority hubs, current Google Search and Fundamentals hierarchy, and ownership boundaries.
