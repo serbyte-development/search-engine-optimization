@@ -11,7 +11,7 @@
       "fingerprint": "sha256:bb957daa1444ea6ef04d3e136573aa5aed67dd53e42a652ba02f2d0bade05ac6"
     },
     "pages/current-plan.md": {
-      "fingerprint": "sha256:b40f151caff9aceb938ac9c82e028520d7d10b381da6e8dad8cce344be43ecdd"
+      "fingerprint": "sha256:13fa82d14b80cff0ba19ce1b03c850963ee8c011e66ecfeaad0557597b707bc5"
     },
     "pages/github-seo-hypothesis.md": {
       "fingerprint": "sha256:6fbd154e0762aa22f682bc9b38664470b1a7fe110cb1d9b806bee672ef60da65"
@@ -29,19 +29,19 @@
       "fingerprint": "sha256:82d5deb321f63f382b00a8ef9e7e06aafdfa689fe72992dabfa90379a967fa6f"
     },
     "pages/research-findings.md": {
-      "fingerprint": "sha256:e42aabcecdedd8b061258487f838c2c655683d62c8ee36c1c58c8d2496bfa0d0"
+      "fingerprint": "sha256:ce1f5c1af43d7669b63a163235a1f7d2b0f3508cf079adeb1f2f0039f6f2d28f"
     },
     "pages/structured-data.md": {
       "fingerprint": "sha256:08e29b86961cb91cdf3fb9b9e550a0b33adf1d9b3757e719ddc5e95c2d539571"
     },
     "pages/technical-seo.md": {
-      "fingerprint": "sha256:cffaf2808edb2cb55cb03c73e88948919a4833b27a40eeb0d4b1bdb414586515"
+      "fingerprint": "sha256:26f29c282c082e9f71513c1016eab08a86a85a2b4aa720739333ed1736c3da2f"
     },
     "pages/topical-graph.md": {
-      "fingerprint": "sha256:dd3ca0d17ac7cb670f21cfeb491d157e7e0711b2dfbb5ebe6eb98a04cc2ab0a9"
+      "fingerprint": "sha256:8ebd7a63b5b5439e5fca4e2f9e12407a219eba3c82cf7c4367e69a237b74cecc"
     },
     "pages/web-performance.md": {
-      "fingerprint": "sha256:97b7f1a179e7f366b8d2295322426eb7317d27f6f5c291120bcfb47e6b4e9e88"
+      "fingerprint": "sha256:a4ae768d5ab87d73ae01e42a32f24867293c298a9068dfb85a846731338c55a2"
     }
   }
 }

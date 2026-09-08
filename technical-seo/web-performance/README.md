@@ -2,7 +2,7 @@
 
 Web performance is the technical work of delivering pages quickly, responsively, and stably across the devices and networks people actually use. Core Web Vitals provide Google's current real-user metrics for loading, responsiveness, and visual stability. The broader performance system also includes server response time, resource delivery, browser rendering, main-thread work, caching, and third-party code.[^vitals][^performance]
 
-Performance work should begin with the user experience that is actually slow. Field data identifies the affected users and page types. Lab tools then help isolate the network, rendering, or execution work causing the delay.
+Begin performance work with the user experience that is actually slow. Field data identifies the affected users and page types. Lab tools then help isolate the network, rendering, or execution work causing the delay.
 
 ## Measure the Current Core Web Vitals
 
@@ -18,7 +18,7 @@ Evaluate the thresholds at the **75th percentile** of page visits, with mobile a
 
 The metric set can evolve. INP replaced First Input Delay in 2024, and Google's Web Vitals documentation explicitly describes stable metrics as replaceable when a better measure becomes available.[^vitals]
 
-That lifecycle supports Web Performance as the durable technical discipline above any one fixed metric set.
+Web Performance remains the durable technical discipline as individual metrics evolve.
 
 ## Use Field Data to Establish the Real Problem
 
@@ -26,7 +26,7 @@ That lifecycle supports Web Performance as the durable technical discipline abov
 
 Search Console groups similar URLs and reports LCP, INP, and CLS separately for mobile and desktop. Its group values use the 75th percentile over the previous 28 days. URLs without enough CrUX data can be omitted or represented through a broader origin group.[^search-console]
 
-This makes Search Console useful for finding recurring template-level problems. It is less suitable for diagnosing one specific request or interaction.
+Search Console is useful for finding recurring template-level problems. Diagnosing one specific request or interaction requires a more targeted view.
 
 For higher-resolution investigation, instrument your own **real-user monitoring (RUM)**. Google's Web Vitals guidance recommends first-party RUM when detailed pageview telemetry is needed to diagnose and react to regressions.[^vitals]
 
@@ -59,7 +59,7 @@ Treat the Lighthouse performance score as a lab summary. Core Web Vitals status 
 
 ## Improve LCP by Fixing the Slow Phase
 
-LCP measures when the page's largest visible content element finishes rendering. The total time can be decomposed into four phases:[^lcp]
+LCP measures when the page's largest visible content element finishes rendering. Its total time breaks into four phases:[^lcp]
 
 1. **Time to First Byte (TTFB):** time before the HTML response starts arriving.
 2. **Resource load delay:** time before the browser discovers and begins fetching the LCP resource.
@@ -87,7 +87,7 @@ INP evaluates responsiveness across interactions during a page visit. A slow int
 
 Long main-thread tasks can increase input delay. Expensive event handlers increase processing time. Large DOM changes and rendering work can increase presentation delay.[^inp]
 
-Typical remediation includes:
+Typical fixes include:
 
 - reducing unnecessary JavaScript execution
 - breaking up or yielding long tasks
@@ -168,11 +168,11 @@ Lab budgets provide fast feedback before deployment. Field monitoring confirms w
 
 Google states that Core Web Vitals are used by its ranking systems. Internal Content Warehouse documentation for Volt also describes Core Web Vitals field data and says its per-document Volt data is used for ranking changes.[^page-experience][^internal]
 
-Those sources establish ranking use without disclosing the weight of the signals. Google's current guidance says perfect scores pursued purely for SEO can be a poor use of time and that relevance remains the primary consideration when a page provides the best information for a query.[^page-experience]
+Those sources establish ranking use. The signal weights remain undisclosed. Google's current guidance says perfect scores pursued purely for SEO can be a poor use of time and that relevance remains the primary consideration when a page provides the best information for a query.[^page-experience]
 
 Current practitioner evidence reaches a similar practical conclusion. Patrick Stox describes Core Web Vitals as a small ranking consideration and reports little expectation of measurable ranking improvement from optimization alone. He also notes that historical rollout periods overlap with other Google updates, making ranking impact difficult to isolate.[^stox]
 
-Measure the business outcome independently. Faster experiences can materially affect user behavior even when Search position barely moves. Rakuten 24 reported large conversion and revenue gains in an A/B test where the optimized variant differed through performance work, while Farfetch reported a 1% to 5% conversion uplift after an LCP optimization experiment.[^rakuten][^farfetch]
+Measure ranking and business outcomes as separate variables. Faster experiences can materially affect user behavior. Rakuten 24 reported large conversion and revenue gains in an A/B test where the optimized variant differed through performance work, while Farfetch reported a 1% to 5% conversion uplift after an LCP optimization experiment.[^rakuten][^farfetch]
 
 A 2026 Nuvemshop case study provides a more recent large-platform example: its LCP health improved from 57% to 96% and its Core Web Vitals pass rate from 48% to 72%; the same mobile Google-organic store cohort also showed an 8.9% year-over-year increase in conversion rate. The cohort result is observational, with performance as one of several possible contributors to the change.[^nuvemshop]
 
@@ -198,7 +198,7 @@ Current Google Search documentation establishes that Core Web Vitals are real-us
 <details>
 <summary>What the deeper evidence establishes</summary>
 
-Content Warehouse's `IndexingMobileVoltCoreWebVitals` documents LCP, INP, CLS, and historical FID as 75th-percentile field data carried in Volt. `IndexingMobileVoltVoltPerDocData` is documented as data used for ranking changes and says only Core Web Vitals and the secure signal are stored there. These internal descriptions establish a ranking-related representation without disclosing current weights, thresholds, or the magnitude of any ranking effect.[^internal]
+Content Warehouse's `IndexingMobileVoltCoreWebVitals` documents LCP, INP, CLS, and historical FID as 75th-percentile field data carried in Volt. `IndexingMobileVoltVoltPerDocData` is documented as data used for ranking changes and says only Core Web Vitals and the secure signal are stored there. These internal descriptions establish a ranking-related representation. Current weights, thresholds, and the magnitude of any ranking effect remain undisclosed.[^internal]
 
 Google's historical `US9229989B1` patent describes using resource load times in ranking search results. It documents a performance-aware ranking mechanism considered by Google. Current Core Web Vitals implementation requires separate evidence.[^patent]
 
