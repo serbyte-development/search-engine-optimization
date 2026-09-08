@@ -20,7 +20,7 @@ This page tracks myth candidates discovered from practitioner communities and va
 | Myth | Status | Owner | Current rationale |
 | --- | --- | --- | --- |
 | **Submitting a sitemap gets pages indexed.** | Published | Technical SEO / Crawlability | The completed Crawlability research establishes sitemaps as discovery hints without a crawling or indexing guarantee. The first myth-scout pass found repeated Reddit confusion around submitted/discovered sitemap URLs remaining unindexed. Published on the Technical SEO root. |
-| **Structured data improves organic rankings.** | Pending research | Technical SEO / Structured Data | Seed agreed for investigation. Final myth wording and correction should wait for the substantive Structured Data research pass. |
+| **Structured data improves organic rankings.** | Published | Technical SEO / Structured Data | The completed Structured Data research establishes that structured data by itself is not a generic ranking factor. The post-editor scout found repeated Reddit debate and causal attribution around schema-driven ranking gains. Published on the Technical SEO root. |
 | **Improving Core Web Vitals is a reliable ranking-growth strategy.** | Pending research | Technical SEO / Web Performance | Seed agreed for investigation. Final myth wording and correction should wait for the substantive Web Performance research pass. |
 
 Do not add generic facts merely because they can be phrased as a misconception. A myth should reflect a real practitioner belief that changes decisions in a materially wrong direction.
@@ -64,3 +64,25 @@ These were discovered from completed research and community discussion. They are
 | **A canonical tag tells Google which URL it must index.** | [r/SEO: Google-selected canonical differs from user-declared canonical](https://www.reddit.com/r/SEO/comments/1iw3zzs/) includes the direct practitioner correction that `rel=canonical` is a signal. | Canonicalization | Publish candidate |
 | **Request Indexing forces Google to index the page.** | [r/SEO: Crawled - currently not indexed](https://www.reddit.com/r/SEO/comments/1fiadd0/) includes repeated resubmission advice; [Google discourages force-indexing discussion](https://www.reddit.com/r/SEO/comments/1r9w27j/google_discourages_force_indexing_your_pages_to/) documents the opposing practitioner/Google guidance. | Indexability | Publish candidate |
 | **React/JavaScript pages require SSR because Google cannot index client-rendered content.** | [r/SEO: React site had almost zero Google impressions](https://www.reddit.com/r/SEO/comments/1txdhtz/my_react_site_had_almost_zero_google_impressions/) frames an empty initial shell as proof that Google cannot index the client-rendered site. | JavaScript SEO | Publish candidate |
+
+## 2026-09-08 Structured Data Scout Pass
+
+The required post-editor pass ran `seo-myth-scout-v1` against the completed Structured Data page and its focused research record.
+
+### Published
+
+**Structured data improves organic rankings.**
+
+- Community recurrence: [r/SEO: Repeat SEO myth, Google again says structured data](https://www.reddit.com/r/SEO/comments/1jzuycv/repeat_seo_myth_google_again_says_structured_data/) includes comments describing structured data as a ranking factor or tie-breaker and challenges to causal attribution from observed ranking changes. [r/TechSEO: Does schema markup help SEO rankings or only rich results?](https://www.reddit.com/r/TechSEO/comments/1pi4o6v/does_schema_markup_help_seo_rankings_or_only_rich/) directly debates ranking effects versus understanding and rich-result eligibility. [r/SEO: Does schema markup impact SERP rank?](https://www.reddit.com/r/SEO/comments/1v8fi7n/does_schema_markup_impact_serp_rank_moz_case/) shows the same disagreement continuing in 2026.
+- Researched correction: [Structured Data](./structured-data.md) establishes Google's explicit statement that structured data by itself is not a generic ranking factor. Its documented uses include machine-readable understanding and eligibility for supported Search experiences. Search presentation can affect click behavior while remaining a separate layer from generic web ranking.
+- Practical consequence: teams can spend disproportionate effort on schema specifically to move rankings and then attribute unrelated ranking movement or feature-driven traffic changes to a generic schema effect.
+- Recommendation: published on the Technical SEO root.
+
+### Private candidate
+
+**Valid structured data guarantees a rich result.**
+
+- Community recurrence: [r/TechSEO: Schema is a requirement for most SERP features](https://www.reddit.com/r/TechSEO/comments/1t4zfli/schema_is_a_requirement_for_most_serp_features/) contains the useful distinction between eligibility and Google's presentation decision. [r/TechSEO: schema discussion](https://www.reddit.com/r/TechSEO/comments/faa9a5) and [r/TechSEO: Schema is not showing in SERP](https://www.reddit.com/r/TechSEO/comments/pfoo4v/schemas_is_not_showing_in_serp/) reflect the recurring expectation that valid markup should automatically produce the enhanced appearance.
+- Researched correction: valid markup can create eligibility for a supported Search experience. Google retains the presentation decision, and feature support can change or be retired.
+- Practical consequence: teams can repeatedly rewrite valid markup while the actual constraint is feature eligibility, availability, Search presentation, or retirement.
+- Scout recommendation: publish candidate. Retained privately pending separate publication approval.

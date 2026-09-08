@@ -157,6 +157,12 @@ A sitemap gives Google a source for discovering URLs. Submitting one does not gu
 
 When Search Console reports **Discovered - currently not indexed**, Google already knows the URL exists and has not crawled it yet. When it reports **Crawled - currently not indexed**, Google has fetched the URL and has not indexed it. Rebuilding or repeatedly resubmitting the sitemap does not force either URL into the index.[^page-indexing]
 
+### Structured data improves organic rankings
+
+Google states that structured data by itself is not a generic ranking factor. Its documented Search uses include helping Google understand page information and making eligible pages available for supported Search experiences such as rich results.[^structured-ranking][^structured-data]
+
+Those experiences can change result presentation and click behavior. Google treats structured-data eligibility separately from ordinary web ranking.[^structured-policies]
+
 ## How Technical SEO Connects to Other Disciplines
 
 [How Google Search Works](../how-google-search-works/) explains Google's internal search mechanisms. Technical SEO is responsible for the website behavior those systems encounter. [On-Page SEO](../on-page-seo/) and [SEO Content](../seo-content/) determine how a resource expresses and satisfies its subject. Technical implementation makes that content accessible and delivers it correctly.
@@ -190,6 +196,7 @@ This page's seven-part organization and audit workflow are a practical synthesis
 [^mobile]: [Google: Mobile-first indexing best practices](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing).
 [^fetching]: [Gary Illyes: Inside Googlebot, crawling, fetching, and processing bytes](https://developers.google.com/search/blog/2026/03/crawler-blog-post).
 [^structured-data]: [Google: Introduction to structured data markup](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data).
+[^structured-ranking]: [Google: Rich Results and Search Console FAQ, structured data and rankings](https://developers.google.com/search/blog/2020/08/rich-results-search-console).
 [^structured-policies]: [Google: General structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies).
 [^vitals]: [Philip Walton: Web Vitals](https://web.dev/articles/vitals).
 [^page-experience]: [Google: Understanding page experience](https://developers.google.com/search/docs/appearance/page-experience).
