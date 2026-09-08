@@ -152,11 +152,11 @@ Google's SEO Starter Guide directly says E-E-A-T is not a ranking factor. Google
 
 Author bios, credentials, expert-review labels, and first-person language create no documented E-E-A-T score or direct ranking boost. Use them when they accurately help people understand who created the content, why the source is credible, and how the information was produced.
 
-### Google gives every page a content-quality score based on how good the writing is
+### Google is content agnostic
 
-Google does have quality scoring machinery. Court-released engineer evidence identifies **Quality / Q\*** as a high-level ranking bucket and describes Q\* as a measure of document or page quality. The disclosed system combines multiple page-level and site-level signals, including authority and PageRank-related evidence.[^pxr0356][^pxr0357]
+Google is not content agnostic. Court-released engineer evidence says ranking-signal development uses webpage content and structure alongside other evidence, and describes Quality / Q\* as a live document-quality ranking component. Google's current ranking documentation also describes systems for original content, reliable information, helpful content, and high-quality reviews.[^pxr0356][^pxr0357][^ranking-systems]
 
-Google has disclosed no universal prose-quality grade, public Q\* metric, or mapping from third-party content scores to its ranking systems. **[Google Quality and Q\*](../how-google-search-works/ranking/quality/)** covers the internal quality evidence in depth. Surfer, Clearscope, and similar content scores are tool-specific metrics whose relationship to Google's internal quality systems is unestablished.
+Internal documentation goes further: `contentEffort` is an LLM-based effort estimate for article pages, while compressed quality data contains user-generated-content effort scoring and specialized high- and low-quality review classifiers.[^content-quality] This establishes content-derived quality evaluation. It does not establish one universal model that reads every page like an editor or assigns a simple prose-quality score. **[Google Quality and Q\*](../how-google-search-works/ranking/quality/)** covers the broader composite quality system, including PageRank, authority, and other page- and site-level evidence.
 
 ## Evidence and Interpretation
 
@@ -183,6 +183,8 @@ The 2025 HTTP Archive SEO chapter independently measures titles, meta descriptio
 [^spam]: [Google Search spam policies](https://developers.google.com/search/docs/essentials/spam-policies).
 [^starter-guide]: [Google: SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).
 [^helpful-content]: [Google: Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content).
+[^ranking-systems]: [Google: A guide to Google Search ranking systems](https://developers.google.com/search/docs/appearance/ranking-systems-guide).
+[^content-quality]: [Google Content Warehouse: QualityNsrPQData](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.QualityNsrPQData.html) and [CompressedQualitySignals](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompressedQualitySignals.html).
 [^developer-guide]: [Google: SEO guide for web developers](https://developers.google.com/search/docs/fundamentals/get-started-developers).
 [^raters]: [Google Search Quality Rater Guidelines](https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf), sections 2.4, 2.4.1, and 3.2.
 [^pxr0356]: [DOJ PXR0356: interview with Google engineer Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl).

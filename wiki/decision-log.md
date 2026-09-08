@@ -35,6 +35,10 @@ Blank-slate Technical SEO research separated publisher implementation from Googl
 
 Public SEO myths are now discovered after substantive research and the writing pass are complete. The persistent myth scout uses the finished page and supporting wiki research as technical ground truth, searches Reddit and other practitioner discussion to find beliefs people actually hold, and may return no publishable myth. Community evidence establishes recurrence and practical relevance; the normal editorial evidence hierarchy establishes the correction. Public README files remain reader-facing and must not expose agent, wiki, commit, or repository-building workflow details.
 
+## 2026-09-08 — Rejected content agnosticism after focused quality review
+
+An initial On-Page myth treated a universal prose-quality score as unsupported and avoided claiming that Google directly evaluates content quality. A focused follow-up review separated Q* from prose quality and then found stronger independent evidence: PXR0356 says ranking-signal development uses webpage content and structure, current Google documentation confirms production systems for original/helpful/reliable/review quality, and Content Warehouse documents LLM-based article-effort estimation plus specialized content-quality classifiers. The durable conclusion is that Google is not content agnostic, while no evidence establishes one universal editor-like writing score applied to every page.
+
 ## 2026-09-08 — Split On-Page SEO into four publisher systems
 
 Blank-slate On-Page research separated page-level publisher implementation from content creation, information architecture, technical delivery, and Google's internal ranking mechanisms. The durable Level 2 model is Page Content & Structure, Titles & Snippets, Internal Linking, and Image SEO. The model groups individual elements such as headings, title tags, meta descriptions, anchors, and alt text beneath coherent publisher workflows instead of mirroring Google's internal processing components one-for-one. Video SEO remains deferred because its durable scope currently crosses several roots and platform-specific systems.

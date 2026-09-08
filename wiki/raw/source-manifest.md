@@ -446,6 +446,18 @@ Directional US Keyword Planner checks found approximately 27,100 average monthly
 
 Decision: publish `technical-seo/web-performance/` as one substantive Level 2 landing page with no Level 3 children. Core Web Vitals remains the primary Search-facing measurement framework; PageSpeed Insights, LCP/INP/CLS, TTFB, RUM, delivery optimization, and performance budgets remain subordinate. The seeded Core Web Vitals ranking-growth myth remains for the required post-editor myth-scout pass.
 
+## 2026-09-08 On-Page content-quality myth adjudication
+
+The user challenged whether Google's Quality/Q* evidence actually demonstrated content-reading quality evaluation or could be explained mainly through links, authority, and behavioral inputs. A focused follow-up pass separated those questions.
+
+- **Court evidence:** PXR0356 states that the majority of ranking signals are developed using relevant data including webpage content and structure, user clicks, and human-rater label data, then regression. The same exhibit describes Quality as a high-level ranking bucket, Q* as page quality/trustworthiness, and PageRank as one Quality input. PXR0357 independently describes Q* as Google's measure of document quality. This proves a live composite quality system while showing that non-content inputs remain important.
+- **Current public Google systems:** the ranking-systems guide documents original-content systems, reliable-information systems, the Reviews system for high-quality reviews, and the former Helpful Content system as work incorporated into core ranking systems in March 2024. Current people-first guidance says automated systems use multiple factors to prioritize helpful content. These are production statements, not rater-only concepts.
+- **Internal content-derived quality features:** `QualityNsrPQData.contentEffort` is documented as an LLM-based effort estimation for article pages. `CompressedQualitySignals` contains `ugcDiscussionEffortScore`, product-review high-quality/low-quality classification and promotion/demotion fields, plus broader Q* inputs such as `lowQuality`, `siteAuthority`, `scamness`, and `unauthoritativeScore`. These structures establish direct content-derived quality modeling but do not disclose universal deployment or weights for every field.
+- **Originality:** Content Warehouse `PerDocData.OriginalContentScore` documents an originality score for pages with little content. Field existence establishes that originality can be algorithmically represented; its exact current ranking role remains unproven from the field alone.
+- **Community evidence:** current Reddit discussions explicitly argue that Google is "content agnostic" and relies on links, authority, or user behavior to determine quality, making the misconception materially recurrent.
+
+Decision: publish **"Google is content agnostic"** as the On-Page myth. Correct it with the evidence for production content-quality systems and content-derived classifiers. Preserve the boundary that Google has disclosed no single universal model that reads every page like an editor and assigns a simple prose-quality score.
+
 ## 2026-09-08 On-Page SEO root ontology and landing page
 
 The On-Page SEO root pass researched the domain from a blank slate and deliberately checked all nine preferred evidence families before locking the Level 2 model.
