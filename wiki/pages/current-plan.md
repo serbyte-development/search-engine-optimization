@@ -20,12 +20,12 @@ Verified 2026-09-08.
 - `seo-fundamentals/` is complete at Level 2 with Relevance, Authority, and Information Architecture. No deeper Fundamentals pages are currently justified.
 - `keyword-research/` is complete at Level 2. Its root landing page and all five Level 2 children are substantive: Keyword Discovery, Search Demand, Search Intent, Keyword Clustering, and Keyword Selection.
 - `technical-seo/` is complete at Level 2. Its root landing page and all seven children are substantive: Crawlability, Indexability, Canonicalization, Redirects and Status Codes, JavaScript SEO, Structured Data, and Web Performance. No Level 3 Technical SEO children are currently justified.
-- `on-page-seo/` has a substantive root landing page and a researched four-child Level 2 ontology: Page Content & Structure, Titles & Snippets, Internal Linking, and Image SEO. The public child directories remain uncreated until each landing page is substantive.
+- `on-page-seo/` has a substantive root landing page and substantive Page Content & Structure child. Its researched Level 2 ontology also includes Titles & Snippets, Internal Linking, and Image SEO; those public directories remain uncreated until each landing page is substantive.
 - No placeholder child scaffold exists. New public topic directories are created only when substantive `README.md` content is ready.
 
 ## Remaining Work
 
-Research and build the four On-Page SEO Level 2 pages one at a time, starting with `page-content-and-structure/`. After On-Page SEO, research and build the remaining root graphs from a blank slate:
+Research and build the three remaining On-Page SEO Level 2 pages one at a time, starting with `titles-and-snippets/`. After On-Page SEO, research and build the remaining root graphs from a blank slate:
 
 - `seo-content/`
 - `link-building/`
@@ -40,7 +40,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The On-Page SEO root editorial pass from `seo-web-editor-v4` was applied and reviewed against substantive commit `02e6789`; its changes preserved the four-system ontology, factual meaning, citations, and evidence boundaries. Continue using the same editor conversation for Page Content & Structure and subsequent public pages with the same writing-only scope.
+The substantive Page Content & Structure draft has completed research and primary-agent validation. After its baseline commit, send it through a fresh writing-only editor and reuse that editor for subsequent public pages unless the user replaces it.
 
 ## Myth Handoff
 

@@ -10,7 +10,7 @@ Google's current Search Essentials recommends using the words people search with
 
 | Area | Scope |
 | --- | --- |
-| **Page Content & Structure** | The visible body text, headings, sections, terminology, prominence, and document organization that express the page's subject and purpose. |
+| **[Page Content & Structure](./page-content-and-structure/)** | The visible body text, headings, sections, terminology, prominence, and document organization that express the page's subject and purpose. |
 | **Titles & Snippets** | Publisher inputs that shape Google's title link and organic snippet, including the `<title>` element, visible page titles, page text, and meta descriptions. |
 | **Internal Linking** | Page-level implementation of contextual links, anchor text, surrounding text, placement, and crawlable destinations. |
 | **Image SEO** | How images are selected, described, placed, and connected to surrounding page content for web and image search. |
@@ -19,7 +19,7 @@ These systems interact. A heading can reinforce the page topic and also become a
 
 ## Page Content & Structure: Express the Resource Clearly
 
-The page should make its purpose and subject apparent from the main content itself. Use the language people use for the topic where that language accurately describes the resource. Place important concepts naturally in prominent locations such as the main heading, introductory content, descriptive section headings, and supporting body text.[^essentials]
+The page should make its purpose and subject apparent from the main content itself. Use the language people use for the topic where that language accurately describes the resource. Google explicitly recommends searcher language in prominent locations such as the title and main heading.[^essentials] Descriptive sections and supporting body text should express the rest of the resource clearly.
 
 Headings organize the document into understandable sections. They help readers scan the page and give search systems visible structure to interpret. Google also uses headings and other visually prominent text as possible inputs when generating title links.[^title-links]
 

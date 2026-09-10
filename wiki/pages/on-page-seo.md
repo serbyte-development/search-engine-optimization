@@ -29,6 +29,8 @@ No public child directories should be created until each landing page is substan
 
 Owns the implementation of the visible document after the resource and target exist: body text, terminology, main heading, supporting headings, sections, prominence, local semantic organization, boilerplate handling, and search-relevant semantic HTML.
 
+The [public page](../../on-page-seo/page-content-and-structure/README.md) is substantive. Its [focused research record](./page-content-and-structure.md) preserves the nine-family review, relevance and quality boundaries, document-structure evidence, formula rejections, demand checks, experiments, and Level 3 decision. No Level 3 directories were created.
+
 Headings, H1 usage, keyword placement, lexical relevance, semantic terms, entities, document zones, and boilerplate remain subordinate concepts. Google's BM25-style history, learned semantic matching, term weighting, passage systems, and proximity mechanisms belong to How Google Search Works.
 
 ### Titles & Snippets
@@ -99,4 +101,4 @@ Additional media checks found approximately 1,000 average monthly searches for `
 
 Decision: use four Level 2 concepts under On-Page SEO: `page-content-and-structure`, `titles-and-snippets`, `internal-linking`, and `image-seo`. Keep headings, title tags, meta descriptions, anchors, alt text, semantic HTML, keyword placement, and document zones subordinate. Keep URL structure, structured data, page experience, freshness, content creation, and Google ranking mechanisms with their existing owners. Defer Video SEO pending broader specialization research.
 
-No public On-Page child directories were created during this ontology/root pass.
+Page Content & Structure is substantive. The remaining three public On-Page child directories stay uncreated until each landing page is substantive.
