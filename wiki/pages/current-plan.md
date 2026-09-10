@@ -40,7 +40,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The substantive Page Content & Structure draft has completed research and primary-agent validation. After its baseline commit, send it through a fresh writing-only editor and reuse that editor for subsequent public pages unless the user replaces it.
+The Page Content & Structure editorial pass from `seo-web-editor-v5` was applied and reviewed against substantive commit `b6b4832`; its changes preserved factual meaning, citations, evidence boundaries, and the no-Level-3 decision. Continue using the same editor conversation for subsequent public pages unless the user replaces it.
 
 ## Myth Handoff
 

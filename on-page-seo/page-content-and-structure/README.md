@@ -1,6 +1,6 @@
 # Page Content & Structure
 
-Page Content & Structure is the On-Page SEO work that expresses an already-decided resource through its visible text, headings, sections, terminology, and document organization.
+Page Content & Structure covers the On-Page SEO work that expresses a defined resource through visible text, headings, sections, terminology, and document organization.
 
 The search opportunity should already exist through [Keyword Research](../../keyword-research/), and [Information Architecture](../../seo-fundamentals/information-architecture/) should already define the resource. This page focuses on how that resource is expressed inside the document. Editorial planning, creation, originality, and maintenance remain with [SEO Content](../../seo-content/).
 
@@ -8,7 +8,7 @@ Google uses document terms as direct relevance evidence and combines lexical mat
 
 ## How Page Content Becomes Search Evidence
 
-Court-released Google evidence identifies **Body**, described as terms in the document, as one of the fundamental inputs to Google's query-dependent Topicality system. The same record describes Google's evolution from BM25-style term matching toward ranking systems that combine many traditional and learned signals.[^pxr0356][^pxr0357]
+Court-released Google evidence identifies **Body**, described as terms in the document, as a fundamental input to Google's query-dependent Topicality system. The same record describes Google's evolution from BM25-style term matching toward ranking systems that combine traditional and learned signals.[^pxr0356][^pxr0357]
 
 ```mermaid
 flowchart LR
@@ -22,32 +22,32 @@ flowchart LR
     G --> M[Lexical and learned semantic matching]
 ```
 
-This creates two durable implementation responsibilities:
+For publishers, this creates two durable implementation responsibilities:
 
 - use accurate terminology that makes the subject explicit
 - organize related information into a document whose sections make sense together
 
 Google's internal ranking mechanisms, term weights, embeddings, and passage systems belong to [How Google Search Works](../../how-google-search-works/). Page Content & Structure owns the publisher-controlled document those systems receive.
 
-## Use Searcher Language Where It Describes the Resource
+## Use Searcher Language When It Fits the Resource
 
 Google Search Essentials recommends using words people would use to find the content and placing those words in prominent and descriptive page locations.[^essentials]
 
 For the visible document:
 
 - make the main heading describe the resource directly
-- use the established terminology for important concepts
-- use query language when it accurately matches the meaning of the section
+- use established terminology for important concepts
+- use query language when it accurately matches the section
 - include synonyms, variants, entities, and related concepts when the explanation requires them
-- keep the terminology consistent with the page's actual purpose
+- keep terminology consistent with the page's purpose
 
 Google's language-matching systems can connect pages with related queries when the page uses synonyms or different wording. Exact repetition of every search-term variation is unnecessary.[^starter]
 
-Court evidence independently supports both forms of matching. Traditional term matching remains meaningful. Learned query-document systems such as RankEmbed add semantic representations beyond literal word overlap.[^pxr0357]
+Court evidence independently supports traditional term matching and learned query-document systems such as RankEmbed, which add semantic representations beyond literal word overlap.[^pxr0357]
 
 ## Organize the Document into Meaningful Sections
 
-Headings give readers a fast representation of the page's structure and label the sections below them. Google also processes headings and visually prominent text as document information. Its public guidance supplies no universal heading-count or heading-order ranking formula.[^starter][^title-links]
+Headings give readers a quick view of the page's structure and label the sections below them. Google also processes headings and visually prominent text as document information. Google publishes no universal heading-count or heading-order ranking formula.[^starter][^title-links]
 
 A useful hierarchy usually has:
 
@@ -58,15 +58,15 @@ H1: The page's main subject
   H2: Another major part
 ```
 
-Use that hierarchy because it communicates the document clearly. Google says semantic heading order is valuable for screen readers. Search can process headings that are out of order, and Google publishes no ideal number of headings for a page.[^starter]
+This hierarchy communicates the document clearly. Google says semantic heading order is valuable for screen readers. Search can process headings that are out of order, and Google publishes no ideal number of headings for a page.[^starter]
 
-Internal Google artifacts add a narrower evidence layer. Google represents document regions, sections, headings, entity mentions, and salient terms in internal systems. Some internal structures distinguish mentions occurring in titles, H1s, anchors, and other content regions. Those fields establish that structural location is represented inside Google. Universal H1 boosts and publisher-facing weights for heading levels remain undisclosed.[^internal-structure]
+Internal Google artifacts add a narrower evidence layer. Google represents document regions, sections, headings, entity mentions, and salient terms in internal systems. Some structures distinguish mentions in titles, H1s, anchors, and other content regions. Those fields establish that Google represents structural location. Universal H1 boosts and publisher-facing weights for heading levels remain undisclosed.[^internal-structure]
 
-Historical Google patents also describe detecting headings, titles, lists, and other meaningful document structures when calculating semantic relationships between query terms. Patent publication documents a mechanism Google developed. Current Web Search use and weighting remain undisclosed.[^semantic-distance]
+Historical Google patents also describe detecting headings, titles, lists, and other meaningful document structures when calculating semantic relationships between query terms. The patent documents a mechanism Google developed. Current Web Search use and weighting remain undisclosed.[^semantic-distance]
 
 ## Keep Related Information Together
 
-Document structure can express relationships that raw word counts miss. A heading can establish the subject of the paragraphs, lists, tables, or examples beneath it. Related concepts should therefore live in sections where their relationship is apparent to a reader.
+Document structure can express relationships that raw word counts miss. A heading can establish the subject of the paragraphs, lists, tables, or examples beneath it. Keep related concepts in sections where their relationship is apparent to a reader.
 
 Google research and court evidence support modern semantic matching and passage-level document processing. Those mechanisms justify clear topical organization. Google provides no supported chunk length, paragraph length, or passage-size target for publishers.[^semantic-retrieval][^pxr0357]
 
@@ -78,7 +78,7 @@ Navigation, legal text, global promotional blocks, headers, footers, and other r
 
 Google has developed systems that distinguish boilerplate from substantive page content. Internal document structures include boilerplate annotations, and a Google patent describes detecting common elements across related pages and classifying those elements as boilerplate. These sources establish the technical concept. A universal boilerplate penalty and current ranking weight remain undisclosed.[^boilerplate][^internal-structure]
 
-The implementation goal is straightforward: page-specific information should be easy for people to identify and should carry the page's subject directly. Google's current Search guidance also recommends making main content easy to distinguish from other page elements.[^ai-guide]
+Make page-specific information easy for people to identify and ensure it carries the page's subject directly. Google's current Search guidance also recommends making main content easy to distinguish from other page elements.[^ai-guide]
 
 ## Let Content Length Follow the Resource
 
@@ -90,7 +90,7 @@ Large observational studies can show correlations between longer pages, traffic,
 
 ## Treat Optimization Scores as Diagnostics
 
-Content optimization tools often calculate scores from term usage, competing pages, entities, subtopics, headings, or proprietary NLP models. Those scores can help expose a missing concept or an unusual document pattern. They are tool-specific measurements.
+Content optimization tools often calculate scores from term usage, competing pages, entities, subtopics, headings, or proprietary NLP models. These tool-specific measurements can help expose a missing concept or an unusual document pattern.
 
 Ahrefs compared content scores from five optimization tools against Google rankings and found weak correlations across the tested sample. The study was small and correlational. Causal value for any score remains unestablished.[^content-scores]
 
@@ -114,11 +114,12 @@ Court evidence separately establishes Quality / Q* as live ranking machinery. Q*
 
 Internal documentation shows that Google can derive quality-related information from the content itself. `QualityNsrPQData.contentEffort` is documented as an LLM-based effort estimate for article pages. `PerDocData` also contains an `OriginalContentScore` for pages with little content, while other quality structures contain specialized UGC and review-quality fields.[^content-quality]
 
-These disclosures establish content-derived quality modeling. Evidence for one universal model that reads every page like an editor or produces a reproducible prose-quality score is absent. The deeper Google-side system is covered in [Google Quality and Q*](../../how-google-search-works/ranking/quality/).
+> [!NOTE]
+> These disclosures establish content-derived quality modeling. Evidence for one universal model that reads every page like an editor or produces a reproducible prose-quality score is absent. The deeper Google-side system is covered in [Google Quality and Q*](../../how-google-search-works/ranking/quality/).
 
 For On-Page implementation, focus on the observable document: accurate information, clear organization, meaningful detail, useful evidence, and page-specific substance. [SEO Content](../../seo-content/) owns the editorial process that creates and maintains those qualities.
 
-## Keep Text Accessible to Google's Document Processing
+## Keep Important Text in the DOM
 
 Important visible text should exist in the DOM. Google's developer guidance says text generated only through CSS `content` is currently ignored for indexing and recommends semantic HTML where practical.[^developer]
 
@@ -139,11 +140,11 @@ Several familiar On-Page formulas exceed the available evidence:
 | **Reach a minimum word count** | Google explicitly rejects a preferred word-count target.[^starter] |
 | **Reach a specific content or NLP score** | Third-party scores are proprietary proxies and show weak ranking correlations in available studies.[^content-scores] |
 
-The practical standard is whether the document expresses the intended resource clearly enough for readers and search systems to interpret it.
+The practical standard is a document that expresses the intended resource clearly enough for readers and search systems to interpret it.
 
 ## Diagnose Page Content from the Actual Mismatch
 
-Start with the page behavior that is wrong, then inspect the document layer that could explain it.
+Start with the observed mismatch, then inspect the document layer that could explain it.
 
 | Observation | First checks |
 | --- | --- |
@@ -166,11 +167,11 @@ These experiments support testing meaningful document changes at template scale.
 
 When testing is practical:
 
-1. define the document problem before changing the page
-2. change one coherent content or structure hypothesis
-3. test comparable pages or templates where possible
-4. measure organic traffic and query/ranking changes separately from conversion outcomes
-5. retain changes that improve the resource even when a ranking effect cannot be isolated
+1. Define the document problem before changing the page.
+2. Change one coherent content or structure hypothesis.
+3. Test comparable pages or templates where possible.
+4. Measure organic traffic and query/ranking changes separately from conversion outcomes.
+5. Retain changes that improve the resource even when a ranking effect cannot be isolated.
 
 ## Evidence and Interpretation
 

@@ -84,7 +84,7 @@ The editor applies worthwhile writing and GitHub Markdown improvements directly 
 
 The full two-commit workflow, editor permissions, presentation responsibilities, and guardrails live in [Editorial Agent](./editorial-agent.md). Do not duplicate or reinterpret that contract here.
 
-The active editor conversation is `seo-web-editor-v4`, started on 2026-09-06 at the user's request for a fresh writing-only editor. It replaces `seo-web-editor-v3`. Send subsequent public pages as new turns to `seo-web-editor-v4` with the same writing-only scope.
+The active editor conversation is `seo-web-editor-v5`, started on 2026-09-10 after local work moved to Austin's MacBook and new subagent conversations were required. It replaces `seo-web-editor-v4`. Send subsequent public pages as new turns to `seo-web-editor-v5` with the same writing-only scope.
 
 ## Myth Discovery Pass
 
