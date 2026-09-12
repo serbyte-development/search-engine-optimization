@@ -84,7 +84,7 @@ The editor applies worthwhile writing and GitHub Markdown improvements directly 
 
 The full two-commit workflow, editor permissions, presentation responsibilities, and guardrails live in [Editorial Agent](./editorial-agent.md). Do not duplicate or reinterpret that contract here.
 
-The active editor conversation is `seo-web-editor-v5`, started on 2026-09-10 after local work moved to Austin's MacBook and new subagent conversations were required. It replaces `seo-web-editor-v4`. Send subsequent public pages as new turns to `seo-web-editor-v5` with the same writing-only scope.
+Persistent editor conversations are session-scoped and can be lost when the connector resets. Reuse the current editor when it remains available; otherwise initialize a replacement from [Editorial Agent](./editorial-agent.md) before the next public README editorial pass. The primary agent still reviews every editorial diff before accepting it.
 
 ## Myth Discovery Pass
 

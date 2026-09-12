@@ -158,6 +158,12 @@ Google is not content agnostic. Court-released engineer evidence says ranking-si
 
 Internal documentation goes further: `contentEffort` is an LLM-based effort estimate for article pages, while compressed quality data contains user-generated-content effort scoring and specialized high- and low-quality review classifiers.[^content-quality] This establishes content-derived quality evaluation. It does not establish one universal model that reads every page like an editor or assigns a simple prose-quality score. **[Google Quality and Q\*](../how-google-search-works/ranking/quality/)** covers the broader composite quality system, including PageRank, authority, and other page- and site-level evidence.
 
+### The exact target keyword must appear in every important page location
+
+Google recommends using the words people search with in prominent locations such as the page title and main heading, and in descriptive locations such as link text and alt text.[^essentials] Its language-matching systems can also connect a page with related searches when the page uses synonyms or different wording.[^starter-guide]
+
+Use the exact phrase where it accurately describes the resource. A fixed checklist requiring the same phrase in the title, H1, URL, first paragraph, H2s, and repeated body text has no documented Google requirement. Clear terminology and meaningful page structure provide the useful implementation standard.
+
 ## Evidence and Interpretation
 
 Google's current Search documentation establishes the direct publisher guidance used on this page: prominent searcher language, title-link inputs, snippet generation, link context, image context, semantic HTML, helpful content, and spam boundaries.[^essentials][^title-links][^snippets][^links][^images]

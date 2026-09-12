@@ -94,7 +94,10 @@ The required post-editor pass ran `seo-myth-scout-v1` against the completed Stru
 | **Keyword density should be kept around 1% to 2%.** | Published | On-Page SEO / Page Content & Structure | The completed root research found no documented Google density target and preserves keyword stuffing as the relevant spam boundary. The post-editor scout found current Reddit discussions still optimizing toward fixed percentages. Published on the On-Page SEO root. |
 | **E-E-A-T is a ranking factor.** | Published | On-Page SEO / Page Content & Structure | Google's SEO Starter Guide directly rejects E-E-A-T as a ranking factor, while its helpful-content guidance treats E-E-A-T as an evaluation framework aligned with multiple underlying signals. A focused follow-up scout found recurring 2026 community debate about direct E-E-A-T ranking gains. Published on the On-Page SEO root. |
 | **Google is content agnostic.** | Published | On-Page SEO / Page Content & Structure | Focused adjudication found production content-quality systems plus internal content-derived quality features, including LLM-based article-effort estimation, UGC effort scoring, and specialized review-quality classifiers. The correction preserves that Google has no disclosed universal prose-quality grade. Published on the On-Page SEO root. |
-| **The exact target keyword must appear in the title, H1, URL, first paragraph, H2s, and throughout the body.** | Candidate | On-Page SEO / Page Content & Structure | Community discussions still use mandatory exact-match placement checklists. Research supports prominent, accurate terminology and semantic matching without a universal exact-match field formula. |
+| **The exact target keyword must appear in the title, H1, URL, first paragraph, H2s, and throughout the body.** | Published | On-Page SEO / Page Content & Structure | The completed child research supports accurate searcher language and prominent terminology while finding no universal exact-match field formula or first-100-words threshold. The post-editor scout found the full placement checklist recurring directly in practitioner discussions. Published on the On-Page SEO root. |
+| **A high Surfer, Clearscope, TF-IDF, or NLP content score means the page should rank better.** | Candidate | On-Page SEO / Page Content & Structure | Practitioners still optimize toward score thresholds and compare tool scores with ranking competitors. The completed child research treats these scores as tool-specific diagnostics and finds no public Google-equivalent content-score target. |
+| **Longer content ranks better, so match or exceed the top-ranking competitor's word count.** | Candidate | On-Page SEO / Page Content & Structure | Community advice still recommends fixed long-form targets and competitor word-count matching. Google publishes no preferred word count, and available observational relationships are confounded. |
+| **Repeated template or boilerplate copy causes a duplicate-content penalty and must always be rewritten uniquely.** | Candidate | On-Page SEO / Page Content & Structure | Community discussions continue to attribute ranking problems to repeated sitewide blocks. Research establishes boilerplate recognition without a universal boilerplate penalty; meaningful page-specific substance and resource identity remain the useful checks. |
 | **SEO titles must stay under 60 characters.** | Candidate | On-Page SEO / Titles & Snippets | Current Reddit discussions still treat 60 characters as an SEO threshold. The researched title-link system uses multiple inputs and supplies no universal character-count ranking rule. |
 | **Meta descriptions improve organic rankings.** | Candidate | On-Page SEO / Titles & Snippets | Community discussions still attribute ranking movement to meta-description edits. The completed root research assigns meta descriptions to query-dependent snippet presentation. |
 | **Use exact-match anchor text systematically for internal links.** | Candidate | On-Page SEO / Internal Linking | Reddit discussions still seek exact-match ratios and formulas. Research supports descriptive anchors and surrounding context without a universal frequency formula. |
@@ -143,6 +146,27 @@ The user proposed E-E-A-T and content-score misconceptions after the initial On-
 - Evidence boundary: Quality/Q* is composite and includes non-content evidence such as PageRank and site authority. The evidence does not establish one universal prose-quality model applied to every page, nor any equivalence between third-party content scores and Google's internal systems.
 - Practical consequence: treating Google as content agnostic can lead teams to dismiss originality, effort, review quality, and other content-derived signals while over-attributing outcomes to links or behavior alone.
 - Recommendation: published on the On-Page SEO root after focused court, internal, public-Google, and community adjudication.
+
+### 2026-09-12 Page Content & Structure Scout Pass
+
+The required post-editor pass ran `seo-myth-scout-v2` against the completed Page Content & Structure page and its focused research record.
+
+**The exact target keyword must appear in the title, H1, URL, first paragraph, H2s, and throughout the body.**
+
+- Community recurrence: current Reddit discussions directly repeat mandatory placement checklists covering the title, H1, first paragraph, H2s, URL, and repeated body usage.
+- Researched correction: [Page Content & Structure](./page-content-and-structure.md) supports accurate searcher language in prominent and descriptive locations while Google's language systems can match synonyms and related wording. No universal exact-match field checklist or first-100-words threshold is established.
+- Practical consequence: writers can force awkward headings, repetitive prose, and unnecessary exact-match wording across otherwise useful pages.
+- Recommendation: published on the On-Page SEO root.
+
+### Private candidates from this pass
+
+| Candidate | Research owner | Scout recommendation |
+| --- | --- | --- |
+| **A high Surfer, Clearscope, TF-IDF, or NLP content score means the page should rank better.** | Page Content & Structure | Publish candidate; retained privately pending separate publication judgment. |
+| **Longer content ranks better, so match or exceed the top-ranking competitor's word count.** | Page Content & Structure | Publish candidate; retained privately pending separate publication judgment. |
+| **Repeated template or boilerplate copy causes a duplicate-content penalty and must always be rewritten uniquely.** | Page Content & Structure | Publish candidate with narrow wording; retained privately pending separate publication judgment. |
+
+The one-H1 belief remains recurrent but has comparatively low practical consequence, so it stays rejected as a standalone myth. The first-100-words rule is covered by the published exact-match placement myth. LSI, entity-quota, and semantic-keyword formulas substantially overlap the retained content-score candidate.
 
 ## 2026-09-08 Web Performance Scout Pass
 

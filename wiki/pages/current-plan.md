@@ -40,13 +40,13 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The Page Content & Structure editorial pass from `seo-web-editor-v5` was applied and reviewed against substantive commit `b6b4832`; its changes preserved factual meaning, citations, evidence boundaries, and the no-Level-3 decision. Continue using the same editor conversation for subsequent public pages unless the user replaces it.
+The Page Content & Structure editorial pass from `seo-web-editor-v5` was applied and reviewed against substantive commit `b6b4832`; its changes preserved factual meaning, citations, evidence boundaries, and the no-Level-3 decision. The 2026-09-12 connector reset made that editor conversation unavailable. Initialize a replacement persistent editor from [Editorial Agent](./editorial-agent.md) before the next public README editorial pass.
 
 ## Myth Handoff
 
-Use the persistent myth scout `seo-myth-scout-v1` after each completed editorial pass. The scout reads the finished public page and supporting wiki research, searches Reddit and other practitioner discussion for conflicting recurring beliefs, and returns candidates to the primary agent. The primary agent owns truth validation, the private [SEO Myths](./seo-myths.md) backlog, and any separate public root-page myth commit.
+Use the persistent myth scout `seo-myth-scout-v2` after each completed editorial pass. The scout reads the finished public page and supporting wiki research, searches Reddit and other practitioner discussion for conflicting recurring beliefs, and returns candidates to the primary agent. The primary agent owns truth validation, the private [SEO Myths](./seo-myths.md) backlog, and any separate public root-page myth commit.
 
-The Technical SEO myth passes are complete through Web Performance. The sitemap-indexing, structured-data-ranking, and Core Web Vitals ranking-growth myths are published on the Technical SEO root. The On-Page SEO root now publishes fixed keyword density, E-E-A-T as a ranking factor, and content agnosticism as myths. Exact-match placement, title-length, meta-description-ranking, exact-match internal-anchor, and keyword-stuffed-alt-text findings remain private candidates. The rich-result-guarantee and perfect-PageSpeed-score findings also remain private.
+The Technical SEO myth passes are complete through Web Performance. The sitemap-indexing, structured-data-ranking, and Core Web Vitals ranking-growth myths are published on the Technical SEO root. The On-Page SEO root now publishes fixed keyword density, E-E-A-T as a ranking factor, content agnosticism, and mandatory exact-match placement as myths. Content-score formulas, longer-content rules, repeated-boilerplate penalties, title-length, meta-description-ranking, exact-match internal-anchor, and keyword-stuffed-alt-text findings remain private candidates. The rich-result-guarantee and perfect-PageSpeed-score findings also remain private.
 
 ## Working Rule
 
