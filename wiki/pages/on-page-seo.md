@@ -6,7 +6,7 @@ paths:
 
 # On-Page SEO
 
-Reviewed 2026-09-08. The [public root](../../on-page-seo/README.md) owns the reader-facing explanation and claim-linked sources. This page preserves the research synthesis, ontology boundaries, and depth decisions.
+Reviewed 2026-09-14. The [public root](../../on-page-seo/README.md) owns the reader-facing explanation and claim-linked sources. This page preserves the research synthesis, ontology boundaries, and depth decisions.
 
 ## Scope
 
@@ -23,7 +23,7 @@ Four concepts justify durable standalone coverage:
 3. `internal-linking/`
 4. `image-seo/`
 
-No public child directories should be created until each landing page is substantive.
+Page Content & Structure and Titles & Snippets are substantive. Internal Linking and Image SEO remain uncreated until each landing page is substantive.
 
 ### Page Content & Structure
 
@@ -38,6 +38,8 @@ Headings, H1 usage, keyword placement, lexical relevance, semantic terms, entiti
 Owns publisher inputs to organic title-link and snippet presentation: HTML titles, visible main titles, heading alignment, meta descriptions, snippet-eligible page text, and snippet controls.
 
 Title tags and snippets each have real depth, but they form one coherent Search-result-facing publisher system. Google's title-link and snippet-generation algorithms remain Google-owned mechanisms.
+
+The [public page](../../on-page-seo/titles-and-snippets/README.md) is substantive. Its [focused research record](./titles-and-snippets.md) preserves the fresh nine-family review, title-link source and rewrite evidence, title-length boundary, query-dependent snippet generation, meta-description role, snippet controls, ranking boundaries, and Level 3 decision. No Level 3 directories were created.
 
 ### Internal Linking
 
@@ -101,4 +103,4 @@ Additional media checks found approximately 1,000 average monthly searches for `
 
 Decision: use four Level 2 concepts under On-Page SEO: `page-content-and-structure`, `titles-and-snippets`, `internal-linking`, and `image-seo`. Keep headings, title tags, meta descriptions, anchors, alt text, semantic HTML, keyword placement, and document zones subordinate. Keep URL structure, structured data, page experience, freshness, content creation, and Google ranking mechanisms with their existing owners. Defer Video SEO pending broader specialization research.
 
-Page Content & Structure is substantive. The remaining three public On-Page child directories stay uncreated until each landing page is substantive.
+Page Content & Structure and Titles & Snippets are substantive, and neither currently has a Level 3 child. Internal Linking and Image SEO remain uncreated until each landing page is substantive.

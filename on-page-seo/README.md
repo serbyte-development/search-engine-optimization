@@ -11,7 +11,7 @@ Google's current Search Essentials recommends using the words people search with
 | Area | Scope |
 | --- | --- |
 | **[Page Content & Structure](./page-content-and-structure/)** | The visible body text, headings, sections, terminology, prominence, and document organization that express the page's subject and purpose. |
-| **Titles & Snippets** | Publisher inputs that shape Google's title link and organic snippet, including the `<title>` element, visible page titles, page text, and meta descriptions. |
+| **[Titles & Snippets](./titles-and-snippets/)** | Publisher inputs that shape Google's title link and organic snippet, including the `<title>` element, visible page titles, page text, and meta descriptions. |
 | **Internal Linking** | Page-level implementation of contextual links, anchor text, surrounding text, placement, and crawlable destinations. |
 | **Image SEO** | How images are selected, described, placed, and connected to surrounding page content for web and image search. |
 

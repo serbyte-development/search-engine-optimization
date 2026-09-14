@@ -19,7 +19,7 @@ paths:
 
 # Topical Graph
 
-Verified 2026-09-08.
+Verified 2026-09-14.
 
 ## Purpose
 
@@ -88,7 +88,7 @@ On-Page SEO owns publisher-controlled implementation inside individual pages aft
 
 Keyword Research owns target selection. Information Architecture owns resource identity, hierarchy, and conceptual relationships. SEO Content owns planning, creation, editorial quality, topical coverage, and maintenance. Technical SEO owns crawl/index controls, canonicalization, rendering, structured data, and delivery performance. How Google Search Works owns lexical/semantic retrieval, term weighting, passage systems, topicality, freshness mechanisms, and ranking.
 
-The root landing page and `page-content-and-structure` are substantive. Page Content & Structure currently has no Level 3 children. `titles-and-snippets`, `internal-linking`, and `image-seo` remain uncreated until each substantive landing page is ready. URL optimization, semantic SEO, meta tags, headings, title tags, snippets, freshness, E-E-A-T, keyword density, schema, and page experience do not currently justify separate On-Page Level 2 branches. Video SEO remains deferred for later specialization research.
+The root landing page, `page-content-and-structure`, and `titles-and-snippets` are substantive. Page Content & Structure and Titles & Snippets currently have no Level 3 children. `internal-linking` and `image-seo` remain uncreated until each substantive landing page is ready. URL optimization, semantic SEO, meta tags, headings, title tags, snippets, freshness, E-E-A-T, keyword density, schema, and page experience do not currently justify separate On-Page Level 2 branches. Video SEO remains deferred for later specialization research.
 
 ### Link Building
 External linking, anchors, authority acquisition, and link relationships.

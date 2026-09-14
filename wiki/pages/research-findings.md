@@ -11,7 +11,7 @@ paths:
 
 # Research Findings
 
-Verified 2026-09-08.
+Verified 2026-09-14.
 
 ## GitHub as Site Architecture
 
@@ -100,3 +100,5 @@ Blank-slate On-Page SEO research produced four durable Level 2 concepts: Page Co
 The evidence supports grouping body text, headings, sections, terminology, prominence, and semantic document organization into Page Content & Structure. Titles and snippets form one Search-result-facing system because Google generates title links and query-dependent snippets from multiple publisher inputs. Internal Linking clears the standalone threshold through strong public guidance, court evidence, Content Warehouse anchor structures, and substantial practitioner implementation depth. Image SEO clears the threshold through dedicated Google Images guidance, a distinct Search surface, page-level visual semantics, and strong query demand. URL optimization, semantic SEO, meta tags, freshness, E-E-A-T, keyword density, schema, and page experience remain subordinate or owned elsewhere. Video SEO is deferred pending broader specialization research.
 
 The Page Content & Structure depth pass confirms one integrated document system with no current Level 3 split. Court evidence establishes Body terms as fundamental query-relevance evidence while learned systems add semantic query-document matching. Current Google guidance explicitly rejects fixed word counts and ideal heading-count/order formulas, and supplies no first-100-words, keyword-density, entity-count, TF-IDF, or third-party content-score target. Internal artifacts and historical patents show substantial representation of headings, sections, document regions, boilerplate, entities, originality, and content-derived quality, while current weights remain undisclosed. Controlled field experiments show context-dependent gains and inconclusive results from heading, structure, prominence, and content changes. Headings, semantic terminology, boilerplate, word count, and optimization scores therefore remain sections inside Page Content & Structure.
+
+The Titles & Snippets depth pass confirms one integrated Search-result presentation system with no current Level 3 split. Google documents title links as generated from multiple publisher and web sources, including the HTML title, visible title, headings, prominent text, `og:title`, anchors, incoming links, and `WebSite` structured data. Google documents width-based truncation with no fixed title character limit. Snippets remain query-dependent and primarily derive from visible page content, with meta descriptions available as optional snippet inputs. `nosnippet`, `max-snippet`, and `data-nosnippet` provide explicit presentation controls. Publisher inputs stay under On-Page SEO while Google's title and snippet generation remain under How Google Search Works.
