@@ -40,7 +40,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The Page Content & Structure editorial pass from `seo-web-editor-v5` was applied and reviewed against substantive commit `b6b4832`; its changes preserved factual meaning, citations, evidence boundaries, and the no-Level-3 decision. The 2026-09-12 connector reset made that editor conversation unavailable. Titles & Snippets now has an accepted substantive draft with no Level 3 split. Its writing-only editorial pass remains pending after the root baseline commit. Initialize a replacement persistent editor from [Editorial Agent](./editorial-agent.md) before that pass.
+The Titles & Snippets editorial pass from `seo-web-editor-v6` was applied and reviewed against substantive commit `3282141`; the accepted changes preserved factual meaning, citations, evidence boundaries, and the no-Level-3 decision. Reuse this editor conversation for subsequent public pages unless it is replaced.
 
 ## Myth Handoff
 
