@@ -1,14 +1,14 @@
 # Internal Linking
 
-Internal Linking is the page-level implementation of relationships between resources on the same site. A useful internal link gives people a clear route to another resource and gives search systems a crawlable connection, descriptive anchor text, and surrounding context.
+Internal linking implements page-level relationships between resources on the same site. A useful internal link gives readers a clear route to another resource and gives search systems a crawlable connection, descriptive anchor text, and surrounding context.
 
-[Information Architecture](../../seo-fundamentals/information-architecture/) decides which resources should exist, how they relate, and which relationships deserve prominence. Internal Linking implements those decisions inside source pages. [Technical SEO](../../technical-seo/) owns rendering, crawler access, response behavior, and indexing controls. [Link Building](../../link-building/) owns external link acquisition.
+[Information Architecture](../../seo-fundamentals/information-architecture/) decides which resources should exist, how they relate, and which relationships deserve prominence. Internal Linking implements those decisions through links inside source pages. [Technical SEO](../../technical-seo/) owns rendering, crawler access, response behavior, and indexing controls. [Link Building](../../link-building/) owns external link acquisition.
 
-Google says links help it discover pages and act as a signal when determining page relevance. Its current guidance recommends crawlable HTML links, descriptive anchor text, and useful contextual placement.[^links]
+Google says links help it discover pages and act as a signal for page relevance. Its current guidance recommends crawlable HTML links, descriptive anchor text, and useful contextual placement.[^links]
 
 ## Make Internal Links Crawlable
 
-Google can reliably extract links written as `<a>` elements with an `href` that resolves to a web address.[^links]
+Google can reliably extract links from `<a>` elements whose `href` resolves to a web address.[^links]
 
 ```html
 <p>
@@ -19,11 +19,11 @@ Google can reliably extract links written as `<a>` elements with an `href` that 
 
 JavaScript-generated links can work when the rendered HTML exposes a normal crawlable anchor. Google Search Central has also confirmed that links inside interactive menus can be followed when the rendered menu contains `<a href>` links.[^office-dec22]
 
-Use the link itself to implement the relationship. Rendering failures, blocked resources, response errors, and crawl restrictions belong to [Technical SEO](../../technical-seo/).
+Implement the relationship with a crawlable link. Rendering failures, blocked resources, response errors, and crawl restrictions belong to [Technical SEO](../../technical-seo/).
 
-## Describe the Destination in the Anchor Text
+## Use Anchor Text to Describe the Destination
 
-Anchor text should tell a reader what the destination contains. Google recommends descriptive, reasonably concise wording that relates to both the source context and the target page.[^links]
+Anchor text should describe what the destination contains. Google recommends descriptive, reasonably concise wording that relates to both the source context and the target page.[^links]
 
 ```html
 <!-- Clear destination -->
@@ -34,13 +34,13 @@ Generic wording such as `click here` gives less destination information. Google 
 
 Use the natural name or description of the destination when it fits the sentence. Google also advises against keyword stuffing in anchor text.[^links]
 
-Repeated internal anchors are common. Google has explicitly said that repeated labels in menus and recurring product links are normal.[^office-nov22] A stable navigation label can therefore remain stable. An exact-match percentage or forced anchor-variation target has no documented Google basis.
+Repeated internal anchors are common. Google says repeated labels in menus and recurring product links are normal.[^office-nov22] Stable navigation labels can remain consistent. An exact-match percentage or forced anchor-variation target has no documented Google basis.
 
 When an image is the link, Google can use the image's `alt` text as anchor text.[^links]
 
-## Give the Link Useful Surrounding Context
+## Use Surrounding Context to Explain the Relationship
 
-Google says the words before and after a link matter. A link placed inside a relevant sentence gives the destination a clear relationship to the source passage.[^links]
+Google says the words before and after a link matter. Placing a link inside a relevant sentence gives the destination a clear relationship to the source passage.[^links]
 
 ```html
 <p>
@@ -64,11 +64,11 @@ Link placement can affect user visibility and the information available around a
 
 Controlled experiments reinforce that boundary. SearchPilot reported a positive result from adding homepage-footer links on one site. A 2026 travel experiment found no noticeable impact from the same popular-destination link block placed in two different source-page contexts.[^searchpilot-footer][^searchpilot-2026]
 
-Choose placement from the relationship and user task. Test large template-level changes when the site has enough traffic to measure them.
+Choose placement based on the relationship and user task. Test large template-level changes when the site has enough traffic to measure them.
 
 ## Separate Discovery, Relevance, and Relative Importance
 
-An internal link can contribute to several Search processes at once:
+An internal link can contribute to several Search processes:
 
 | Effect | Publisher implication |
 | --- | --- |
@@ -104,7 +104,7 @@ Google Search Central says Search generally considers the whole page and usually
 
 Use fragments for navigation within long resources. A separate URL should correspond to a genuinely separate resource decision owned by Information Architecture.
 
-## Use `nofollow` for Link Qualification
+## Qualify Links When the Relationship Requires It
 
 Ordinary trusted links need no `rel` qualification. Google documents `nofollow`, `ugc`, and `sponsored` for relationships that need qualification.[^qualify]
 
@@ -128,7 +128,7 @@ Google's documentation supports useful relationships and descriptive implementat
 | **Only the first link to a destination counts.** | Current Google guidance provides no first-link-priority rule. Internal anchor records preserve order and context. Current weighting remains undisclosed.[^anchors] |
 | **Remove links to concentrate PageRank mechanically.** | Evaluate discovery, relationship context, relative importance, and usability together. Google discourages explicit internal-link restriction for PageRank manipulation.[^office-dec22] |
 
-## Audit the Relationship Implementation
+## Audit Internal-Link Implementation
 
 Review internal links from the source page outward:
 
