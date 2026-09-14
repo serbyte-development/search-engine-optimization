@@ -11,6 +11,7 @@
 - [Editorial Source Methodology](./pages/editorial-source-methodology.md) — Evidence hierarchy, corroboration standard, confidence threshold, and research workflow for substantive public SEO claims.
 - [GitHub SEO Hypothesis](./pages/github-seo-hypothesis.md) — Hypothesis and success criteria for testing whether GitHub repository architecture can behave like a topical website in organic search.
 - [Indexability](./pages/indexability.md) — Indexability evidence review covering publisher eligibility, noindex controls, indexing diagnostics, access boundaries, and rejected Level 3 splits.
+- [Internal Linking](./pages/internal-linking.md) — Internal Linking evidence review covering crawlable implementation, anchor text, surrounding context, placement, navigation, PageRank boundaries, discovery, link depth, fragments, nofollow, formulas, experiments, and Level 3 decisions.
 - [JavaScript SEO](./pages/javascript-seo.md) — JavaScript SEO evidence review covering rendering, SPA routing, rendered signals, resource dependencies, diagnostics, and Level 3 decisions.
 - [Keyword Research](./pages/keyword-research.md) — Research synthesis for Keyword Research: durable child topics, evidence sources, metric limits, and boundaries with neighboring SEO disciplines.
 - [On-Page SEO](./pages/on-page-seo.md) — On-Page SEO ontology research covering page content, titles and snippets, internal linking, image SEO, evidence boundaries, and rejected child concepts.

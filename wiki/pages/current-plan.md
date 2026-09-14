@@ -20,12 +20,12 @@ Verified 2026-09-14.
 - `seo-fundamentals/` is complete at Level 2 with Relevance, Authority, and Information Architecture. No deeper Fundamentals pages are currently justified.
 - `keyword-research/` is complete at Level 2. Its root landing page and all five Level 2 children are substantive: Keyword Discovery, Search Demand, Search Intent, Keyword Clustering, and Keyword Selection.
 - `technical-seo/` is complete at Level 2. Its root landing page and all seven children are substantive: Crawlability, Indexability, Canonicalization, Redirects and Status Codes, JavaScript SEO, Structured Data, and Web Performance. No Level 3 Technical SEO children are currently justified.
-- `on-page-seo/` has a substantive root landing page plus substantive Page Content & Structure and Titles & Snippets children. Its remaining researched Level 2 children are Internal Linking and Image SEO; those public directories remain uncreated until each landing page is substantive.
+- `on-page-seo/` has a substantive root landing page plus substantive Page Content & Structure, Titles & Snippets, and Internal Linking children. Its remaining researched Level 2 child is Image SEO; that public directory remains uncreated until its landing page is substantive.
 - No placeholder child scaffold exists. New public topic directories are created only when substantive `README.md` content is ready.
 
 ## Remaining Work
 
-Research and build the two remaining On-Page SEO Level 2 pages one at a time, starting with `internal-linking/`, followed by `image-seo/`. After On-Page SEO, research and build the remaining root graphs from a blank slate:
+Research and build the remaining On-Page SEO Level 2 page, `image-seo/`. After On-Page SEO, research and build the remaining root graphs from a blank slate:
 
 - `seo-content/`
 - `link-building/`
@@ -40,13 +40,13 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The Titles & Snippets editorial pass from `seo-web-editor-v6` was applied and reviewed against substantive commit `3282141`; the accepted changes preserved factual meaning, citations, evidence boundaries, and the no-Level-3 decision. Reuse this editor conversation for subsequent public pages unless it is replaced.
+The Titles & Snippets editorial pass from `seo-web-editor-v6` was applied and reviewed against substantive commit `3282141`; the accepted changes preserved factual meaning, citations, evidence boundaries, and the no-Level-3 decision. Internal Linking now has a provisionally accepted substantive draft with no Level 3 split. Its writing-only editorial pass remains pending after the root baseline commit. Reuse `seo-web-editor-v6` for that pass unless it is replaced.
 
 ## Myth Handoff
 
 Use the persistent myth scout `seo-myth-scout-v2` after each completed editorial pass. The scout reads the finished public page and supporting wiki research, searches Reddit and other practitioner discussion for conflicting recurring beliefs, and returns candidates to the primary agent. The primary agent owns truth validation, the private [SEO Myths](./seo-myths.md) backlog, and any separate public root-page myth commit.
 
-The Technical SEO myth passes are complete through Web Performance. The sitemap-indexing, structured-data-ranking, and Core Web Vitals ranking-growth myths are published on the Technical SEO root. The Titles & Snippets myth pass is complete: the On-Page SEO root now also publishes the generated-title-control myth and the meta-description-ranking myth. The 60-character title rule and the belief that rewritten meta descriptions are pointless are verified and retained privately. Content-score formulas, longer-content rules, repeated-boilerplate penalties, exact-match internal-anchor, and keyword-stuffed-alt-text findings remain private candidates. The rich-result-guarantee and perfect-PageSpeed-score findings also remain private.
+The Technical SEO myth passes are complete through Web Performance. The sitemap-indexing, structured-data-ranking, and Core Web Vitals ranking-growth myths are published on the Technical SEO root. The Titles & Snippets myth pass is complete: the On-Page SEO root now also publishes the generated-title-control myth and the meta-description-ranking myth. The 60-character title rule and the belief that rewritten meta descriptions are pointless are verified and retained privately. The Internal Linking myth pass remains pending until its editorial pass is complete. Content-score formulas, longer-content rules, repeated-boilerplate penalties, exact-match internal-anchor, and keyword-stuffed-alt-text findings remain private candidates. The rich-result-guarantee and perfect-PageSpeed-score findings also remain private.
 
 ## Working Rule
 

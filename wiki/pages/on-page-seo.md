@@ -23,7 +23,7 @@ Four concepts justify durable standalone coverage:
 3. `internal-linking/`
 4. `image-seo/`
 
-Page Content & Structure and Titles & Snippets are substantive. Internal Linking and Image SEO remain uncreated until each landing page is substantive.
+Page Content & Structure, Titles & Snippets, and Internal Linking are substantive. Image SEO remains uncreated until its landing page is substantive.
 
 ### Page Content & Structure
 
@@ -46,6 +46,8 @@ The [public page](../../on-page-seo/titles-and-snippets/README.md) is substantiv
 Owns page-level implementation of relationships through crawlable links, anchor text, surrounding context, link placement, fragment links, and rendered link presentation.
 
 Information Architecture owns which resources should relate, hierarchy, conceptual prominence, and resource identity. Crawlability owns whether links and destinations are technically accessible. Link Building owns external link acquisition and off-site relationships.
+
+The [public page](../../on-page-seo/internal-linking/README.md) is substantive. Its [focused research record](./internal-linking.md) preserves the fresh nine-family review, crawlable-link contract, anchor and context evidence, navigation and placement boundaries, discovery and PageRank distinctions, orphan/link-depth implications, fragment and `nofollow` handling, formula rejections, controlled experiments, and Level 3 decision. No Level 3 directories were created.
 
 ### Image SEO
 
@@ -103,4 +105,4 @@ Additional media checks found approximately 1,000 average monthly searches for `
 
 Decision: use four Level 2 concepts under On-Page SEO: `page-content-and-structure`, `titles-and-snippets`, `internal-linking`, and `image-seo`. Keep headings, title tags, meta descriptions, anchors, alt text, semantic HTML, keyword placement, and document zones subordinate. Keep URL structure, structured data, page experience, freshness, content creation, and Google ranking mechanisms with their existing owners. Defer Video SEO pending broader specialization research.
 
-Page Content & Structure and Titles & Snippets are substantive, and neither currently has a Level 3 child. Internal Linking and Image SEO remain uncreated until each landing page is substantive.
+Page Content & Structure, Titles & Snippets, and Internal Linking are substantive, and none currently has a Level 3 child. Image SEO remains uncreated until its landing page is substantive.

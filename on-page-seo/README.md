@@ -12,7 +12,7 @@ Google's current Search Essentials recommends using the words people search with
 | --- | --- |
 | **[Page Content & Structure](./page-content-and-structure/)** | The visible body text, headings, sections, terminology, prominence, and document organization that express the page's subject and purpose. |
 | **[Titles & Snippets](./titles-and-snippets/)** | Publisher inputs that shape Google's title link and organic snippet, including the `<title>` element, visible page titles, page text, and meta descriptions. |
-| **Internal Linking** | Page-level implementation of contextual links, anchor text, surrounding text, placement, and crawlable destinations. |
+| **[Internal Linking](./internal-linking/)** | Page-level implementation of contextual links, anchor text, surrounding text, placement, and crawlable destinations. |
 | **Image SEO** | How images are selected, described, placed, and connected to surrounding page content for web and image search. |
 
 These systems interact. A heading can reinforce the page topic and also become an input to Google's title-link system. An image gains context from nearby text. An internal link connects the current page to another resource while its anchor and surrounding words describe that destination.
