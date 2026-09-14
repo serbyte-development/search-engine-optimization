@@ -176,6 +176,18 @@ Google documents meta descriptions as optional inputs to organic snippets. Page 
 
 Use meta descriptions as accurate result-preview candidates for important pages. Evaluate description changes through snippet appearance, clicks, and traffic. Treat ranking movement as a separate diagnosis.
 
+### Nofollow or remove internal links to concentrate PageRank and improve rankings
+
+Ordinary internal links support discovery, describe resource relationships through anchor text and surrounding context, and can contribute to relative-importance signals. Google documents `nofollow` as a relationship qualification and advises against limiting ordinary internal links simply to manipulate PageRank.[^qualify-links][^internal-link-office-hours]
+
+Google exposes no publisher formula for the exact PageRank transferred through a specific internal link. Keep useful relationships crawlable and navigable. Removing or qualifying useful links can weaken discovery paths, descriptive context, and site navigation.
+
+### Use exact-match anchor text systematically for internal links
+
+Google recommends descriptive, reasonably concise anchor text that tells people and Search what the destination contains. The words around the link also add context.[^links]
+
+Use destination wording that fits the source sentence and resource relationship. Repeated stable anchors can be normal in menus and recurring product links. Google documents no exact-match percentage, quota, or forced anchor-variation rule.[^internal-anchor-office-hours]
+
 ## Evidence and Interpretation
 
 Google's current Search documentation establishes the direct publisher guidance used on this page: prominent searcher language, title-link inputs, snippet generation, link context, image context, semantic HTML, helpful content, and spam boundaries.[^essentials][^title-links][^snippets][^links][^images]
@@ -197,6 +209,9 @@ The 2025 HTTP Archive SEO chapter independently measures titles, meta descriptio
 [^title-links]: [Google: Influence your title links in search results](https://developers.google.com/search/docs/appearance/title-link).
 [^snippets]: [Google: Control your snippets in search results](https://developers.google.com/search/docs/appearance/snippet).
 [^links]: [Google: Link best practices for Google](https://developers.google.com/search/docs/crawling-indexing/links-crawlable).
+[^qualify-links]: [Google: Qualify your outbound links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links).
+[^internal-link-office-hours]: [Google Search Central SEO Office Hours, December 2022](https://developers.google.com/search/help/office-hours/2022/december), including internal-link discovery and PageRank guidance.
+[^internal-anchor-office-hours]: [Google Search Central SEO Office Hours, November 2022](https://developers.google.com/search/help/office-hours/2022/november), including repeated internal-anchor guidance.
 [^images]: [Google Images SEO best practices](https://developers.google.com/search/docs/appearance/google-images).
 [^spam]: [Google Search spam policies](https://developers.google.com/search/docs/essentials/spam-policies).
 [^starter-guide]: [Google: SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).
