@@ -164,6 +164,18 @@ Google recommends using the words people search with in prominent locations such
 
 Use the exact phrase where it accurately describes the resource. A fixed checklist requiring the same phrase in the title, H1, URL, first paragraph, H2s, and repeated body text has no documented Google requirement. Clear terminology and meaningful page structure provide the useful implementation standard.
 
+### Google should use the exact title tag I wrote
+
+Google generates title links automatically from multiple sources, including the HTML `<title>`, main visual title, headings, `og:title`, prominent text, page text, anchors, incoming link text, and `WebSite` structured data.[^title-links]
+
+Keep these publisher-controlled inputs accurate and coherent. When Google displays another title, inspect stale or inaccurate titles, boilerplate, competing prominent text, language mismatches, link text, and recrawl timing.[^title-links]
+
+### Meta descriptions improve organic rankings
+
+Google documents meta descriptions as optional inputs to organic snippets. Page content is the primary snippet source, and Google can generate different snippets for different searches.[^snippets]
+
+Use meta descriptions as accurate result-preview candidates for important pages. Evaluate description changes through snippet appearance, clicks, and traffic. Treat ranking movement as a separate diagnosis.
+
 ## Evidence and Interpretation
 
 Google's current Search documentation establishes the direct publisher guidance used on this page: prominent searcher language, title-link inputs, snippet generation, link context, image context, semantic HTML, helpful content, and spam boundaries.[^essentials][^title-links][^snippets][^links][^images]
