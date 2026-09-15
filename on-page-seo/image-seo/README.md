@@ -1,10 +1,10 @@
 # Image SEO
 
-Image SEO makes a visual understandable as part of a page and useful to visual search systems. The work starts with the image itself and continues through the document context that explains its role.
+Image SEO makes a visual understandable within a page and useful to visual search systems. The work begins with the image itself and extends through the document context that explains its role.
 
-Google's image systems represent much more than one HTML attribute. Internal image data includes Image Search selection, canonical image IDs, near-duplicate clusters, visual regions, OCR, query-specific image-content signals, visual-quality fields, and interaction signals. Google research and patents independently describe hybrid text and visual retrieval, visual similarity, clustering, and representative-image selection.[^image-data][^ordering-patent][^visualrank][^query-distance]
+Google's internal image data spans Image Search selection, canonical image IDs, near-duplicate clusters, visual regions, OCR, query-specific image-content signals, visual-quality fields, and interaction signals. Google research and patents independently describe hybrid text and visual retrieval, visual similarity, clustering, and representative-image selection.[^image-data][^ordering-patent][^visualrank][^query-distance]
 
-Court-released evidence adds two useful boundaries. Image Search records hovers, clicks, and further interactions around thumbnail results, and Google's Search verticals have their own ranking systems.[^upx0228][^pxr0356]
+Court-released evidence adds two useful system boundaries. Image Search records hovers, clicks, and further interactions around thumbnail results, and Google's Search verticals have their own ranking systems.[^upx0228][^pxr0356]
 
 For publishers, the practical model has four layers:
 
@@ -19,23 +19,23 @@ For publishers, the practical model has four layers:
 
 ## Choose a Visual That Carries the Intended Meaning
 
-Start with the visual itself. Google internal image structures represent regions, OCR, image-content features, visual-quality outputs, aesthetics, engagingness, and click-derived image-quality signals.[^image-data] Google research has also shown that visual features can improve image relevance and representative-image selection beyond text-only retrieval.[^visualrank][^canonical-research]
+Start with the visual itself. Google internal image structures represent regions, OCR, image-content features, visual-quality outputs, aesthetics, engagingness, and click-derived image-quality signals.[^image-data] Google research has also shown that visual features can improve image relevance and representative-image selection in hybrid retrieval systems.[^visualrank][^canonical-research]
 
 Use an image that helps readers recognize, understand, compare, verify, or inspect something that matters to the page. Product photos should represent the actual item or variant. Diagrams should make the process or relationship legible. Charts should show data clearly enough for readers to interpret the result.
 
-Visual quality has a real system-level meaning. Current evidence leaves a universal publisher threshold unresolved. Internal structures include visual-quality and engagingness fields, and a Google patent describes selecting representative or high-quality images from a set using visual features.[^image-data][^representative-patent] Use clear, legible, representative images. Apply exact resolution or aspect-ratio requirements when a Search feature, structured-data type, or publishing surface defines them.
+Visual quality appears explicitly in the system-level evidence. Current evidence leaves a universal publisher threshold unresolved. Internal structures include visual-quality and engagingness fields, and a Google patent describes selecting representative or high-quality images from a set using visual features.[^image-data][^representative-patent] Use clear, legible, representative images. Apply exact resolution or aspect-ratio requirements when a Search feature, structured-data type, or publishing surface defines them.
 
 ## Connect the Image to Relevant Page Context
 
 Search systems can combine image content with text associated with the image. Google's image-ordering patent describes relevance from associated text alongside visual similarity, and Search engineer guidance says nearby descriptive text, captions, and image titles help Google understand a visual.[^ordering-patent][^office-nov22]
 
-Place a meaningful image beside the text it supports. A chart belongs near the interpretation of its trend. A screenshot belongs near the instruction it demonstrates. A photo of a product, place, or person belongs near text that identifies the pictured subject.
+Place a meaningful image beside the text it supports. Put a chart near the interpretation of its trend, a screenshot near the instruction it demonstrates, and a photo of a product, place, or person near text that identifies the pictured subject.
 
 Use captions when readers need visible context such as a label, source, date, condition, explanation, or takeaway. Google's current publisher guidance also recommends relevant landing-page text and captions around images.[^images]
 
 ## Use Alt Text as One Explicit Semantic Input
 
-Alt text is an explicit textual alternative for an image. Google says it combines alt text with computer vision and page content when understanding image subject matter.[^images] That makes alt text one input inside a visual-plus-document system.
+Alt text provides an explicit textual alternative for an image. Google says it combines alt text with computer vision and page content when understanding image subject matter.[^images] Alt text therefore functions as one input within a visual-plus-document system.
 
 Write alt text according to the image's function for the reader. W3C accessibility guidance provides the clearest role model:[^w3c-images][^w3c-decision]
 
@@ -58,13 +58,13 @@ Write alt text according to the image's function for the reader. W3C accessibili
 
 Use search terms when they accurately identify information the image conveys. Google's guidance warns against filling alt attributes with keywords.[^images] Repeating a target keyword or location across every image can produce inaccurate alternatives and weaker accessibility.
 
-Controlled tests also limit broad ranking claims. SearchPilot's 2021 test of repeated keyword-rich alt text and its 2026 test of more descriptive listing alt text both produced inconclusive standard-organic results.[^searchpilot-2021][^searchpilot-2026] Alt text remains valuable for accessibility, explicit image semantics, Image Search understanding, and linked-image meaning.
+Controlled tests also limit broad ranking claims. SearchPilot's 2021 test of repeated keyword-rich alt text and its 2026 test of more descriptive listing alt text both produced inconclusive standard-organic results.[^searchpilot-2021][^searchpilot-2026] Alt text remains useful for accessibility, explicit image semantics, Image Search understanding, and linked-image meaning.
 
 ## Treat Duplicate and Reused Images as an Image-System Problem
 
 Google's internal image data includes near-duplicate features, cluster IDs, and a rank within the near-duplicate cluster. Google patents separately describe near-duplicate retrieval, grouped image results, and canonical or representative images within clusters.[^image-data][^retrieval-patent][^grouping-patent]
 
-This evidence supports a clustering model for reused and similar visuals. Use a repeated image where it genuinely serves the current page, and describe its current role through nearby text and alt treatment.
+This evidence supports a clustering model for reused and similar visuals. Use a repeated image where it genuinely serves the current page, then describe its current role through nearby text and alt treatment.
 
 Google's recommendation to reference one reused asset through the same image URL is primarily a crawl and caching efficiency instruction.[^images] [Technical SEO](../../technical-seo/) owns that implementation.
 
@@ -72,11 +72,11 @@ Google's recommendation to reference one reused asset through the same image URL
 
 Google calls image filenames a source of **very light clues** about subject matter. Gary Illyes has described descriptive filenames as generally helpful "a little" and advised sites with huge image inventories to consider whether the benefit justifies the work.[^images][^office-may23]
 
-Give new assets short descriptive filenames when practical. Filename work stays behind image selection, page context, and accessible semantics in priority. Large-scale image URL renaming belongs to Technical SEO.
+Give new assets short descriptive filenames when practical. Prioritize image selection, page context, and accessible semantics ahead of filename work. Large-scale image URL renaming belongs to Technical SEO.
 
 ## Treat Linked Images as Links
 
-When an image is the content of a link, its alternative also carries link meaning. Google can use linked-image alt text as anchor text, and W3C functional-image guidance says the alternative should communicate the destination or action.[^links][^w3c-functional]
+When an image is the content of a link, its alternative also carries link meaning. Google can use linked-image alt text as anchor text. W3C functional-image guidance says the alternative should communicate the destination or action.[^links][^w3c-functional]
 
 ```html
 <a href="../../technical-seo/canonicalization/">
@@ -120,7 +120,7 @@ Image SEO owns the semantic layer around an eligible visual: its relevance to th
 7. **Use lightweight metadata deliberately.** Keep filenames descriptive for new assets and preserve rights or provenance metadata when it serves a documented need.
 8. **Escalate technical failures.** Send image discovery, crawl, rendering, delivery, structured-data, and performance issues to Technical SEO.
 
-The strongest Image SEO work keeps these signals coherent. The visual shows the right thing, the page explains why it matters, and publisher-controlled semantics accurately describe its role.
+Strong Image SEO keeps these signals coherent. The visual shows the right thing, the page explains why it matters, and publisher-controlled semantics accurately describe its role.
 
 [^upx0228]: [DOJ UPX0228: Google is magical](https://www.justice.gov/atr/media/1316476/dl?inline=), including the Image Search interaction slide.
 [^pxr0356]: [DOJ PXR0356: interview with Google engineer Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl), section VI on separate ranking for Search features and verticals.

@@ -25,7 +25,7 @@ Verified 2026-09-14.
 
 ## Remaining Work
 
-Finish the Image SEO publication sequence: create the substantive baseline commit, run the writing-only editorial pass, review and commit the accepted editorial result, then run the required myth-discovery pass.
+Finish the Image SEO publication sequence by committing the accepted editorial result, then run the required myth-discovery pass.
 
 After On-Page SEO, research and build the remaining root graphs from a blank slate:
 
@@ -42,7 +42,7 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The Internal Linking editorial pass from `seo-web-editor-v6` was applied and reviewed against substantive commit `dd2a41f`; the accepted changes preserved factual meaning, citations, evidence boundaries, and the no-Level-3 decision. Image SEO is substantively integrated and awaits its baseline commit before editorial review. Reuse `seo-web-editor-v6` for that pass unless it is replaced.
+The Internal Linking editorial pass from `seo-web-editor-v6` was applied and reviewed against substantive commit `dd2a41f`; the accepted changes preserved factual meaning, citations, evidence boundaries, and the no-Level-3 decision. The Image SEO editorial pass from `seo-web-editor-v6` was applied and accepted against substantive commit `f9b4a8c`; the accepted changes preserved factual meaning, citations, the mechanism-first and source-balanced evidence model, ownership boundaries, and the no-Level-3 decision.
 
 ## Myth Handoff
 
