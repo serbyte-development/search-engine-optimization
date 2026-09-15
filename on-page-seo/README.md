@@ -188,6 +188,12 @@ Google recommends descriptive, reasonably concise anchor text that tells people 
 
 Use destination wording that fits the source sentence and resource relationship. Repeated stable anchors can be normal in menus and recurring product links. Google documents no exact-match percentage, quota, or forced anchor-variation rule.[^internal-anchor-office-hours]
 
+### Put the target keyword or location into every image alt text
+
+Alt text should describe the image's information or function in its page context. Decorative or fully redundant images can use `alt=""`.[^w3c-alt] Google also processes visual content and surrounding document context, and internal image data exposes visual regions, OCR, and query associations.[^images][^image-data]
+
+Repeating target terms across every image can create inaccurate alternatives and weaker accessibility. Use keywords or locations when they accurately identify what the image communicates. Google warns against keyword stuffing in alt text.[^images]
+
 ## Evidence and Interpretation
 
 Google's current Search documentation establishes the direct publisher guidance used on this page: prominent searcher language, title-link inputs, snippet generation, link context, image context, semantic HTML, helpful content, and spam boundaries.[^essentials][^title-links][^snippets][^links][^images]
@@ -213,6 +219,8 @@ The 2025 HTTP Archive SEO chapter independently measures titles, meta descriptio
 [^internal-link-office-hours]: [Google Search Central SEO Office Hours, December 2022](https://developers.google.com/search/help/office-hours/2022/december), including internal-link discovery and PageRank guidance.
 [^internal-anchor-office-hours]: [Google Search Central SEO Office Hours, November 2022](https://developers.google.com/search/help/office-hours/2022/november), including repeated internal-anchor guidance.
 [^images]: [Google Images SEO best practices](https://developers.google.com/search/docs/appearance/google-images).
+[^image-data]: [Google Content Warehouse: ImageData](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.ImageData.html).
+[^w3c-alt]: [W3C WAI: Alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/).
 [^spam]: [Google Search spam policies](https://developers.google.com/search/docs/essentials/spam-policies).
 [^starter-guide]: [Google: SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).
 [^helpful-content]: [Google: Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content).

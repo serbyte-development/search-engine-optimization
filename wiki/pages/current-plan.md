@@ -25,9 +25,7 @@ Verified 2026-09-14.
 
 ## Remaining Work
 
-Finish the Image SEO publication sequence by committing the accepted editorial result, then run the required myth-discovery pass.
-
-After On-Page SEO, research and build the remaining root graphs from a blank slate:
+The On-Page SEO research, editorial, and myth sequence is complete. Research and build the remaining root graphs from a blank slate:
 
 - `seo-content/`
 - `link-building/`
@@ -48,7 +46,7 @@ The Internal Linking editorial pass from `seo-web-editor-v6` was applied and rev
 
 Use the persistent myth scout `seo-myth-scout-v2` after each completed editorial pass. The scout reads the finished public page and supporting wiki research, searches Reddit and other practitioner discussion for conflicting recurring beliefs, and returns candidates to the primary agent. The primary agent owns truth validation, the private [SEO Myths](./seo-myths.md) backlog, and any separate public root-page myth commit.
 
-The Technical SEO myth passes are complete through Web Performance. The sitemap-indexing, structured-data-ranking, and Core Web Vitals ranking-growth myths are published on the Technical SEO root. The Titles & Snippets myth pass is complete: the On-Page SEO root publishes the generated-title-control myth and the meta-description-ranking myth, with the 60-character title rule and rewritten-description-pointless belief verified and retained privately. The Internal Linking myth pass is complete: the root publishes the PageRank-sculpting myth and exact-match internal-anchor myth; fixed internal-link count, fixed placement multiplier, and universal three-click rules are verified and retained privately; first-link-priority and orphan-pages-as-invisible were rejected as standalone myths. The Image SEO myth pass is pending until the accepted editorial result is committed; its keyword-stuffed-alt-text finding remains a private candidate. Content-score formulas, longer-content rules, repeated-boilerplate penalties, rich-result-guarantee, and perfect-PageSpeed-score findings remain private.
+The Technical SEO myth passes are complete through Web Performance. The sitemap-indexing, structured-data-ranking, and Core Web Vitals ranking-growth myths are published on the Technical SEO root. The Titles & Snippets myth pass is complete: the On-Page SEO root publishes the generated-title-control myth and the meta-description-ranking myth, with the 60-character title rule and rewritten-description-pointless belief verified and retained privately. The Internal Linking myth pass is complete: the root publishes the PageRank-sculpting myth and exact-match internal-anchor myth; fixed internal-link count, fixed placement multiplier, and universal three-click rules are verified and retained privately; first-link-priority and orphan-pages-as-invisible were rejected as standalone myths. The Image SEO myth pass is complete: the root publishes the keyword-or-location-in-every-alt-text myth; image-understanding-without-alt, universal-non-empty-alt, and filename-ranking-lever findings are verified and retained privately; geotagging/EXIF ranking claims are deferred to Local SEO; reused-image penalties and fixed-dimension formulas were rejected as standalone myths. The full On-Page SEO research, editorial, and myth sequence is complete. Content-score formulas, longer-content rules, repeated-boilerplate penalties, rich-result-guarantee, and perfect-PageSpeed-score findings remain private.
 
 ## Working Rule
 
