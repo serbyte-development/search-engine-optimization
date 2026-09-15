@@ -20,12 +20,14 @@ Verified 2026-09-14.
 - `seo-fundamentals/` is complete at Level 2 with Relevance, Authority, and Information Architecture. No deeper Fundamentals pages are currently justified.
 - `keyword-research/` is complete at Level 2. Its root landing page and all five Level 2 children are substantive: Keyword Discovery, Search Demand, Search Intent, Keyword Clustering, and Keyword Selection.
 - `technical-seo/` is complete at Level 2. Its root landing page and all seven children are substantive: Crawlability, Indexability, Canonicalization, Redirects and Status Codes, JavaScript SEO, Structured Data, and Web Performance. No Level 3 Technical SEO children are currently justified.
-- `on-page-seo/` has a substantive root landing page plus substantive Page Content & Structure, Titles & Snippets, and Internal Linking children. Its remaining researched Level 2 child is Image SEO; that public directory remains uncreated until its landing page is substantive.
+- `on-page-seo/` is complete at Level 2. Its root landing page and all four children are substantive: Page Content & Structure, Titles & Snippets, Internal Linking, and Image SEO. No Level 3 On-Page children are currently justified.
 - No placeholder child scaffold exists. New public topic directories are created only when substantive `README.md` content is ready.
 
 ## Remaining Work
 
-Research and build the remaining On-Page SEO Level 2 page, `image-seo/`. After On-Page SEO, research and build the remaining root graphs from a blank slate:
+Finish the Image SEO publication sequence: create the substantive baseline commit, run the writing-only editorial pass, review and commit the accepted editorial result, then run the required myth-discovery pass.
+
+After On-Page SEO, research and build the remaining root graphs from a blank slate:
 
 - `seo-content/`
 - `link-building/`
@@ -40,13 +42,13 @@ The experiment also still needs an indexing/ranking baseline before publication 
 
 ## Editor Handoff
 
-The Internal Linking editorial pass from `seo-web-editor-v6` was applied and reviewed against substantive commit `dd2a41f`; the accepted changes preserved factual meaning, citations, evidence boundaries, and the no-Level-3 decision. Reuse `seo-web-editor-v6` for subsequent public pages unless it is replaced.
+The Internal Linking editorial pass from `seo-web-editor-v6` was applied and reviewed against substantive commit `dd2a41f`; the accepted changes preserved factual meaning, citations, evidence boundaries, and the no-Level-3 decision. Image SEO is substantively integrated and awaits its baseline commit before editorial review. Reuse `seo-web-editor-v6` for that pass unless it is replaced.
 
 ## Myth Handoff
 
 Use the persistent myth scout `seo-myth-scout-v2` after each completed editorial pass. The scout reads the finished public page and supporting wiki research, searches Reddit and other practitioner discussion for conflicting recurring beliefs, and returns candidates to the primary agent. The primary agent owns truth validation, the private [SEO Myths](./seo-myths.md) backlog, and any separate public root-page myth commit.
 
-The Technical SEO myth passes are complete through Web Performance. The sitemap-indexing, structured-data-ranking, and Core Web Vitals ranking-growth myths are published on the Technical SEO root. The Titles & Snippets myth pass is complete: the On-Page SEO root publishes the generated-title-control myth and the meta-description-ranking myth, with the 60-character title rule and rewritten-description-pointless belief verified and retained privately. The Internal Linking myth pass is complete: the root publishes the PageRank-sculpting myth and exact-match internal-anchor myth; fixed internal-link count, fixed placement multiplier, and universal three-click rules are verified and retained privately; first-link-priority and orphan-pages-as-invisible were rejected as standalone myths. Image SEO remains the next On-Page page and its keyword-stuffed-alt-text finding remains a private candidate. Content-score formulas, longer-content rules, repeated-boilerplate penalties, rich-result-guarantee, and perfect-PageSpeed-score findings remain private.
+The Technical SEO myth passes are complete through Web Performance. The sitemap-indexing, structured-data-ranking, and Core Web Vitals ranking-growth myths are published on the Technical SEO root. The Titles & Snippets myth pass is complete: the On-Page SEO root publishes the generated-title-control myth and the meta-description-ranking myth, with the 60-character title rule and rewritten-description-pointless belief verified and retained privately. The Internal Linking myth pass is complete: the root publishes the PageRank-sculpting myth and exact-match internal-anchor myth; fixed internal-link count, fixed placement multiplier, and universal three-click rules are verified and retained privately; first-link-priority and orphan-pages-as-invisible were rejected as standalone myths. The Image SEO myth pass is pending until the accepted editorial result is committed; its keyword-stuffed-alt-text finding remains a private candidate. Content-score formulas, longer-content rules, repeated-boilerplate penalties, rich-result-guarantee, and perfect-PageSpeed-score findings remain private.
 
 ## Working Rule
 

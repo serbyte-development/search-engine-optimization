@@ -10,6 +10,7 @@
 - [Editorial Agent](./pages/editorial-agent.md) — Canonical contract and two-commit workflow for the persistent writing-only editor that polishes public GitHub README landing pages.
 - [Editorial Source Methodology](./pages/editorial-source-methodology.md) — Evidence hierarchy, corroboration standard, confidence threshold, and research workflow for substantive public SEO claims.
 - [GitHub SEO Hypothesis](./pages/github-seo-hypothesis.md) — Hypothesis and success criteria for testing whether GitHub repository architecture can behave like a topical website in organic search.
+- [Image SEO](./pages/image-seo.md) — Image SEO evidence review covering visual understanding, image retrieval, document context, image indexing and clustering, publisher semantics, implementation boundaries, and depth decisions.
 - [Indexability](./pages/indexability.md) — Indexability evidence review covering publisher eligibility, noindex controls, indexing diagnostics, access boundaries, and rejected Level 3 splits.
 - [Internal Linking](./pages/internal-linking.md) — Internal Linking evidence review covering crawlable implementation, anchor text, surrounding context, placement, navigation, PageRank boundaries, discovery, link depth, fragments, nofollow, formulas, experiments, and Level 3 decisions.
 - [JavaScript SEO](./pages/javascript-seo.md) — JavaScript SEO evidence review covering rendering, SPA routing, rendered signals, resource dependencies, diagnostics, and Level 3 decisions.

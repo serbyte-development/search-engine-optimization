@@ -23,7 +23,7 @@ Four concepts justify durable standalone coverage:
 3. `internal-linking/`
 4. `image-seo/`
 
-Page Content & Structure, Titles & Snippets, and Internal Linking are substantive. Image SEO remains uncreated until its landing page is substantive.
+All four Level 2 concepts are substantive: Page Content & Structure, Titles & Snippets, Internal Linking, and Image SEO.
 
 ### Page Content & Structure
 
@@ -55,6 +55,8 @@ Owns page-level visual relevance and description: image selection, nearby textua
 
 Technical SEO owns image crawl access, rendering, structured data, delivery, lazy loading, and performance. Specialized product and local image strategy can receive deeper treatment in their owning vertical roots.
 
+The [public page](../../on-page-seo/image-seo/README.md) is substantive. Its [focused research record](./image-seo.md) preserves the fresh nine-family review and the reweighted multi-source model: visual understanding and retrieval, document context, image-specific indexing and clustering, publisher semantics, and query or interaction evidence all contribute to the system. Alt text is one semantic and accessibility input within that broader model. Filenames remain low priority, metadata remains narrow rights/provenance support, and technical image eligibility stays with Technical SEO. No Level 3 directories were created.
+
 ## Preferred-Source Coverage
 
 All nine preferred evidence families were deliberately searched before the ontology was locked.
@@ -83,7 +85,7 @@ All nine preferred evidence families were deliberately searched before the ontol
 
 **Internal linking has unusually strong multi-source support.** Google's public guidance, court evidence, and `AnchorsAnchor` all support anchor wording and surrounding context as meaningful page-level signals. IA retains ownership of the underlying resource graph.
 
-**Image SEO clears the standalone threshold.** Google maintains dedicated Image Search guidance and a distinct Google Images surface; US demand for `image seo` is substantial. Page-level visual meaning has enough depth beyond delivery/performance mechanics to justify a child.
+**Image SEO is a multi-source visual-search implementation system.** Court evidence establishes a distinct Image Search interaction and ranking boundary. Content Warehouse exposes image-specific selection, canonicalization, near-duplicate clustering, visual regions, OCR, query associations, and click-quality structures. Google patents and research independently document visual similarity, representative-image selection, clustering, and hybrid text-plus-visual retrieval. Public Google documentation supplies the publisher implementation contract for alt text, nearby context, image links, filenames, and eligibility. This supports one substantive Image SEO child without elevating any single publisher field into the organizing model.
 
 **URL optimization stays with existing owners.** Resource naming and path structure begin with Information Architecture; redirects, canonicalization, crawl behavior, and URL lifecycle stay under Technical SEO. On-Page pages can reference readable URLs contextually.
 
@@ -105,4 +107,4 @@ Additional media checks found approximately 1,000 average monthly searches for `
 
 Decision: use four Level 2 concepts under On-Page SEO: `page-content-and-structure`, `titles-and-snippets`, `internal-linking`, and `image-seo`. Keep headings, title tags, meta descriptions, anchors, alt text, semantic HTML, keyword placement, and document zones subordinate. Keep URL structure, structured data, page experience, freshness, content creation, and Google ranking mechanisms with their existing owners. Defer Video SEO pending broader specialization research.
 
-Page Content & Structure, Titles & Snippets, and Internal Linking are substantive, and none currently has a Level 3 child. Image SEO remains uncreated until its landing page is substantive.
+Page Content & Structure, Titles & Snippets, Internal Linking, and Image SEO are substantive. None currently has a Level 3 child.
