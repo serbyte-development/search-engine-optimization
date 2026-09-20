@@ -258,6 +258,26 @@ For each defined resource:
 9. **Set acceptance criteria.** Define what creation and review must deliver.
 10. **Hand off to production.** Let Content Creation & Quality resolve the remaining research and build the resource.
 
+## Myths
+
+### The best SEO brief copies the top results and prescribes every heading, keyword, and word-count target
+
+Top-ranking pages, related queries, and People Also Ask questions are planning evidence. They can reveal recurring needs, useful terminology, and candidate subtopics. They can also represent tangents, separate intents, copied conventions, or material outside the defined resource scope.[^query-refinement]
+
+Use those observations to generate research questions. Define the brief around the reader task, required coverage, evidence, assets, original contribution, and acceptance criteria. Google discloses no publisher-facing formula for topical completeness, and proprietary content scores have shown weak relationships with rankings in limited independent analysis.[^content-scores][^content-briefs]
+
+### The dominant SERP format is mandatory
+
+The SERP shows how Google is currently resolving an opportunity. It provides useful observational evidence about current result types and formats. [Search Intent](../../keyword-research/search-intent/) also documents mixed intent, contextual variation, and the limits of treating one result set as a permanent statement of user need.
+
+The Search Quality Rater Guidelines recognize many legitimate forms of Main Content, including text, video, images, calculators, maps, product functionality, and community content.[^raters] Choose the format that performs the defined reader task. Return the decision to Information Architecture when research reveals that the resource needs a different identity.
+
+### Google's information-gain patent exposes a ranking factor publishers can score
+
+Google patent US11720613B2 documents a design for estimating contextual information gain of linked documents relative to information a user has already encountered.[^information-gain]
+
+Patent publication establishes the documented mechanism. Universal current deployment, ranking weight, and a reproducible publisher-side score remain unestablished. Plan original contribution when it improves the resource for readers and the task being served.
+
 ## Evidence and Interpretation
 
 Court-released Google engineer interviews provide direct evidence for document terms, query-dependent topicality, query decomposition, and semantic query-document representations. Google information-retrieval research supports the existence of multi-aspect and reformulated information needs. These mechanisms support task-specific coverage planning. They provide no publisher completeness formula.
