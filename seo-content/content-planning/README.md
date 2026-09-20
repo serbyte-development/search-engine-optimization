@@ -2,9 +2,9 @@
 
 Content Planning turns a selected search opportunity and defined resource into an editorial specification that a creator can execute and a reviewer can verify.
 
-[Keyword Research](../../keyword-research/) supplies the selected opportunity, query relationships, demand evidence, and intent profile. [Information Architecture](../../seo-fundamentals/information-architecture/) supplies the resource identity and its relationship to neighboring resources. Content Planning decides what this resource needs to accomplish, what belongs inside it, what evidence and assets it requires, and what makes the finished work acceptable.
+[Keyword Research](../../keyword-research/) supplies the selected opportunity, query relationships, demand evidence, and intent profile. [Information Architecture](../../seo-fundamentals/information-architecture/) supplies the resource identity and its relationship to neighboring resources. Content Planning defines what the resource must accomplish, what belongs inside it, what evidence and assets it requires, and what makes the finished work acceptable.
 
-Court-released Google engineer evidence places document **Body** terms inside query-dependent Topicality and describes learned systems such as RankEmbed that represent semantic query-document relationships.[^pxr0356][^pxr0357] Planning therefore shapes the substance that later becomes relevance evidence while leaving page-level expression to [On-Page SEO](../../on-page-seo/).
+Court-released Google engineer evidence places document **Body** terms inside query-dependent Topicality and describes learned systems such as RankEmbed that represent semantic query-document relationships.[^pxr0356][^pxr0357] Planning shapes the substance that later becomes relevance evidence. [On-Page SEO](../../on-page-seo/) owns its page-level expression.
 
 ## The Planning Workflow
 
@@ -22,9 +22,9 @@ flowchart LR
     A --> C[Content creation and quality]
 ```
 
-The output is a **content brief**. It records the editorial decisions that should survive the handoff into research, drafting, review, design, and implementation.
+The output is a **content brief** that carries the editorial decisions into research, drafting, review, design, and implementation.
 
-## Start With a Stable Handoff
+## Validate the Handoff
 
 Planning begins with three decisions from neighboring disciplines:
 
@@ -34,15 +34,15 @@ Planning begins with three decisions from neighboring disciplines:
 | **Intent profile** | [Search Intent](../../keyword-research/search-intent/) | Likely task, mixed or secondary intents, context, SERP observations, uncertainty |
 | **Resource identity** | [Information Architecture](../../seo-fundamentals/information-architecture/) | What the resource represents, why it exists separately, its parent and neighboring resources |
 
-[SEO Strategy](../../seo-strategy/) determines portfolio priority, sequencing, budget, and resourcing. Content Planning works at the individual-resource level.
+[SEO Strategy](../../seo-strategy/) determines portfolio priority, sequencing, budget, and resourcing. Content Planning works at the individual resource level.
 
-Planning can expose a bad upstream assumption. If research shows that the intended resource should actually be two resources, belongs inside an existing resource, or needs a fundamentally different identity such as a tool or category page, return that decision to Information Architecture before writing the brief.
+Planning can expose an upstream assumption that needs revision. If research shows that the intended resource should be two resources, belongs inside an existing resource, or needs a fundamentally different identity such as a tool or category page, return that decision to Information Architecture before writing the brief.
 
-## Define the Resource Job
+## Define the Reader Task
 
 Start by stating the task the resource should help the reader complete.
 
-A useful purpose statement identifies:
+A useful task statement identifies:
 
 - the problem, question, comparison, decision, or action the resource addresses
 - the intended outcome for the reader
@@ -52,9 +52,9 @@ A useful purpose statement identifies:
 
 The task can be narrow or complex. Google research on whole-session relevance describes exploratory, comparative, and breadth-oriented search tasks that require several aspects around one theme.[^whole-session] Separate Google research shows users reformulating queries as they clarify complex information needs.[^query-refinement]
 
-This supports resource-specific planning. A simple factual resource can be complete with very little material. A complex comparative or exploratory resource can require several connected dimensions, examples, or forms of evidence.
+This supports resource-specific planning. A simple factual resource can be complete with little material. A complex comparative or exploratory resource can require several connected dimensions, examples, or forms of evidence.
 
-## Plan Topical Coverage Around the Task
+## Bound Scope and Coverage
 
 For Content Planning, **topical coverage** is the information, evidence, examples, functionality, and supporting assets required for the resource to perform its assigned reader task within its established scope.
 
@@ -69,7 +69,7 @@ Coverage planning combines several evidence types:
 | **Customer and first-party evidence** | Real questions, objections, examples, decision criteria | Represents the observed audience; broader populations may differ |
 | **Neighboring site resources** | Existing ownership, prerequisites, useful links, scope boundaries | Architecture can change as the site evolves |
 
-Google's disclosed ranking architecture supports both lexical and semantic query-document relevance.[^pxr0356][^pxr0357] Google research also shows that query refinements can correspond to different aspects of one information need.[^query-refinement] These mechanisms support researching the language and aspects associated with a task. They provide no publisher-facing topical-completeness formula.
+Google's disclosed ranking architecture supports lexical and semantic query-document relevance.[^pxr0356][^pxr0357] Google research also shows that query refinements can correspond to different aspects of one information need.[^query-refinement] These mechanisms support researching the language and aspects associated with a task. They provide no publisher-facing topical-completeness formula.
 
 A practical coverage process is:
 
@@ -82,11 +82,11 @@ A practical coverage process is:
 
 Google discloses no universal requirement for word count, section count, entity count, keyword frequency, or a topical-coverage percentage. A 2025 Ahrefs comparison of five proprietary content-scoring tools across 20 keywords found weak relationships between their scores and rankings overall; the small correlational study also cannot establish ranking causality.[^content-scores]
 
-Use scores and competitor counts as prompts for investigation when useful. The resource task and evidence determine completeness.
+Use scores and competitor counts as prompts for investigation when useful. Let the resource task and evidence determine completeness.
 
-## Use the SERP as Evidence, Then Investigate Further
+## Inspect SERP, Competitors, and Subject Evidence
 
-The live SERP is useful because it shows how Google is currently resolving the selected opportunity. [Search Intent](../../keyword-research/search-intent/) owns the upstream interpretation of that evidence. Content Planning uses it to inform the editorial specification.
+The live SERP shows how Google is currently resolving the selected opportunity. [Search Intent](../../keyword-research/search-intent/) owns the upstream interpretation of that evidence. Content Planning uses it to inform the editorial specification.
 
 Inspect representative queries for:
 
@@ -98,22 +98,22 @@ Inspect representative queries for:
 - freshness or date sensitivity
 - contradictions, weak explanations, missing proof, and opportunities for a stronger resource
 
-Treat recurring competitor patterns as candidate requirements. A common section can represent an important reader need, a convention copied between publishers, or both. Subject evidence and the reader task decide its value.
+Treat recurring competitor patterns as candidate requirements. A common section can represent an important reader need, a convention copied between publishers, or both. Use subject evidence and the reader task to decide its value.
 
 The Search Quality Rater Guidelines explicitly evaluate pages according to purpose and recognize that some page types may have few strong examples available.[^raters] Existing results therefore provide a current comparison set and leave room for stronger approaches.
 
 ### Page-level content gaps are planning evidence
 
-Industry tools commonly use competitor keyword gaps to discover missing opportunities.[^content-gap] That workflow has two different scopes in this knowledge base:
+Industry tools commonly use competitor keyword gaps to discover missing opportunities.[^content-gap] That workflow has two scopes in this knowledge base:
 
 - **Site or portfolio gaps** belong to Keyword Research and SEO Strategy because they identify opportunities the site may want to pursue.
 - **Resource-level gaps** can inform Content Planning when they expose a missing aspect inside an already-defined resource.
 
 A competitor covering a topic creates a research lead. The brief should include it only when it advances the assigned reader task.
 
-## Choose a Delivery Format That Fits the Task
+## Choose Format and Assets
 
-Content format is part of planning because some tasks require specific forms of information or functionality.
+Some tasks require specific forms of information or functionality, so format belongs in the plan.
 
 | Reader task | Possible delivery needs |
 | --- | --- |
@@ -128,7 +128,7 @@ The Search Quality Rater Guidelines treat text, video, images, calculators, maps
 
 Current SERP patterns can strengthen the case for a format. They remain observational evidence. If the task clearly requires a different resource identity, reopen the Information Architecture decision.
 
-### Plan supporting assets before production
+### Plan supporting assets
 
 Identify assets whose absence would weaken the resource:
 
@@ -142,9 +142,9 @@ Identify assets whose absence would weaken the resource:
 
 SEO Content owns the planning, creation, sourcing, licensing, and maintenance of these assets. [On-Page SEO](../../on-page-seo/) owns their page-level presentation, and [Technical SEO](../../technical-seo/) owns delivery and rendering constraints.
 
-## Plan Evidence and Original Contribution
+## Plan Proof and Original Contribution
 
-The brief should identify the proof the creator needs before drafting important claims.
+Identify the proof the creator needs before drafting important claims.
 
 Useful evidence requirements include:
 
@@ -156,7 +156,7 @@ Useful evidence requirements include:
 - comparison criteria and methodology for evaluative content
 - explicit uncertainty where evidence remains incomplete or contradictory
 
-The Search Quality Rater Guidelines use concepts such as purpose, effort, originality, skill, and accuracy when evaluating Main Content.[^raters] These provide a useful editorial vocabulary. They are evaluation concepts, with no disclosed one-to-one ranking weights.
+The Search Quality Rater Guidelines use concepts such as purpose, effort, originality, skill, and accuracy when evaluating Main Content.[^raters] These provide a useful editorial vocabulary. They are evaluation concepts with no disclosed one-to-one ranking weights.
 
 ### Plan useful differentiation
 
@@ -171,13 +171,13 @@ Original contribution can come from:
 - clearer visual explanation
 - a decision framework that makes complex evidence actionable
 
-Novelty has value when it improves the resource. Standard facts and established procedures should remain accurate even when the correct answer resembles other reliable sources.
+Novelty has value when it improves the resource. Standard facts and established procedures should remain accurate when the correct answer resembles other reliable sources.
 
 Google patent US11720613B2 documents a design for estimating contextual information gain of linked documents relative to information a user has already encountered.[^information-gain] Patent evidence establishes a documented mechanism. It provides no publisher-reproducible "information gain score" or proof of a universal current Search ranking factor that content teams can optimize directly.
 
 ## Write the Content Brief
 
-The brief should preserve the important planning decisions while leaving room for research and creation to improve the resource.
+The brief should preserve the important planning decisions and leave room for research and creation to improve the resource.
 
 | Brief field | What to record |
 | --- | --- |
@@ -194,7 +194,7 @@ The brief should preserve the important planning decisions while leaving room fo
 | **Acceptance criteria** | Conditions the finished resource must satisfy |
 | **Open questions** | Issues the creator should resolve through research |
 
-Ryan Law's practitioner methodology for Ahrefs similarly emphasizes the article goal, audience, important subtopics, uniqueness, and practical instructions while warning that an over-prescribed brief can remove useful flexibility from the creator.[^content-briefs]
+Ryan Law's practitioner methodology for Ahrefs similarly emphasizes the article goal, audience, important subtopics, uniqueness, and practical instructions. It warns that an over-prescribed brief can remove useful flexibility from the creator.[^content-briefs]
 
 ### A brief and an outline serve different purposes
 
@@ -204,9 +204,9 @@ An outline can help when the topic has strong dependencies, a procedure must fol
 
 Working titles can also help communicate the intended resource. Final title-link inputs and snippet presentation belong to On-Page SEO.
 
-## Define Acceptance Criteria Before Drafting
+## Set Acceptance Criteria
 
-Separate **ready to draft** from **ready to publish**.
+Define **ready to draft** and **ready to publish** separately.
 
 A plan is ready for creation when:
 
@@ -229,7 +229,7 @@ The brief can also specify publication criteria for the finished work:
 
 Content Creation & Quality performs the research, drafting, production, and review that satisfy these criteria.
 
-## Keep Adjacent Planning Work in Its Primary Domain
+## Keep Adjacent Work in Its Primary Domain
 
 | Activity | Primary home |
 | --- | --- |
@@ -250,8 +250,8 @@ For each defined resource:
 1. **Validate the handoff.** Confirm the opportunity, intent evidence, resource identity, and strategic assignment.
 2. **State the reader task.** Define the outcome the resource should support.
 3. **Bound the scope.** List required coverage, exclusions, and neighboring resources.
-4. **Study the solution environment.** Inspect representative SERPs, competitors, primary sources, and first-party audience evidence.
-5. **Choose the delivery mode.** Define the resource format and necessary assets.
+4. **Study the evidence.** Inspect representative SERPs, competitors, primary sources, and first-party audience evidence.
+5. **Choose the format and assets.** Define the delivery form and necessary assets.
 6. **Plan the proof.** Identify source, SME, data, testing, and freshness requirements.
 7. **Plan the contribution.** State what will make the resource especially useful where differentiation matters.
 8. **Write the brief.** Preserve the decisions and open research questions.
@@ -260,7 +260,7 @@ For each defined resource:
 
 ## Evidence and Interpretation
 
-Court-released Google engineer interviews provide direct evidence for document terms, query-dependent topicality, query decomposition, and semantic query-document representations. Google information-retrieval research supports the existence of multi-aspect and reformulated information needs. These mechanisms explain why coverage must be task-specific while providing no publisher completeness formula.
+Court-released Google engineer interviews provide direct evidence for document terms, query-dependent topicality, query decomposition, and semantic query-document representations. Google information-retrieval research supports the existence of multi-aspect and reformulated information needs. These mechanisms support task-specific coverage planning. They provide no publisher completeness formula.
 
 The Search Quality Rater Guidelines provide evaluation concepts around page purpose, Main Content formats, effort, originality, skill, and accuracy. Rater criteria are not disclosed ranking weights. Google patents document possible mechanisms with separate production-use limits. Practitioner sources from Ahrefs are used for content-brief and competitor-analysis workflows, with those workflows labeled as practitioner methods.
 
