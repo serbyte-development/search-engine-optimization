@@ -17,9 +17,16 @@ Repository checked 2026-09-20.
 
 ## Resume point
 
-The On-Page research, editorial, and myth sequence finished with Image SEO on 2026-09-14. Continue with an unfinished root:
+SEO Content root research established the initial editorial-lifecycle model and the parent landing page on 2026-09-20. Continue the cluster by researching and building its children in this order unless new evidence changes the boundaries:
 
-- [SEO Content](../../seo-content/)
+1. **Content Planning**
+2. **Content Creation & Quality**
+3. **Content Maintenance & Lifecycle**
+
+Create each child directory only after focused research supports a substantive landing page. Programmatic SEO remains a deferred cross-root ownership question recorded in root `MEMORY.md`.
+
+After SEO Content, the unfinished roots are:
+
 - [Link Building](../../link-building/)
 - [Local SEO](../../local-seo/)
 - [SEO Strategy](../../seo-strategy/)
@@ -30,7 +37,11 @@ The On-Page research, editorial, and myth sequence finished with Image SEO on 20
 
 These roots currently contain brief introductions and await substantive research and child-structure decisions.
 
-## Continue a root
+## Continue SEO Content
+
+For each planned child, read the SEO Content parent, relevant neighboring pages, root `MEMORY.md`, and [Project Memory](./project-memory.md). Assign the [Deep Research Agent](./research-agent.md) to investigate the child from a blank slate before creating its directory. [Content Authoring](./content-authoring.md) provides the writing and review loop.
+
+## Continue another root
 
 The main agent chooses an unfinished root and reads its public README, relevant neighboring pages, and [Project Memory](./project-memory.md). Assign the [Deep Research Agent](./research-agent.md) to investigate its structure from a blank slate. [Content Authoring](./content-authoring.md) provides the suggested writing and review loop.
 

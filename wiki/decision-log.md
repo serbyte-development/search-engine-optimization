@@ -37,3 +37,7 @@ Blank-slate On-Page research separated page-level publisher implementation from 
 ## 2026-09-20 - Refocused wiki on project continuation
 
 The wiki accumulated public SEO explanations and a second topic tree, increasing reading cost and creating competing maintenance surfaces. Keep project purpose, working contracts, resume state, unresolved choices, and durable decision rationale in the wiki. Public READMEs own SEO explanations and evidence. This boundary governs future wiki additions.
+
+## 2026-09-20 - Split SEO Content into three editorial lifecycle workflows
+
+Blank-slate root research defined SEO Content as the editorial lifecycle of an already-selected search opportunity and already-defined resource. The initial Level 2 model is Content Planning, Content Creation & Quality, and Content Maintenance & Lifecycle. Content audits stay inside lifecycle because their output is a keep/update/rewrite/consolidate/retire decision; content quality stays with creation because production and quality review share evidence and workflow. Programmatic SEO remains deferred until focused research resolves its ownership across content production, strategy, information architecture, and technical implementation.
