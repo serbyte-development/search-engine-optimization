@@ -1,62 +1,11 @@
 {
   "version": 1,
   "pages": {
-    "pages/canonicalization.md": {
-      "fingerprint": "sha256:6279fae10e54a65da1e9e86feaacc81f32e824c25b580867b79167b914208ace"
-    },
-    "pages/content-authoring.md": {
-      "fingerprint": "sha256:7cfa587aa4090e78bbd71628193661f656239def670994593ba61a69e3a82227"
-    },
-    "pages/crawlability.md": {
-      "fingerprint": "sha256:bb957daa1444ea6ef04d3e136573aa5aed67dd53e42a652ba02f2d0bade05ac6"
-    },
     "pages/current-plan.md": {
-      "fingerprint": "sha256:95e0c0dae9b1509b11013c3b85640cf865842578e7be583bf296a9e769fecc5b"
+      "fingerprint": "sha256:e3597134b0ac423c5ffae78b0bfe0f55727f99e55e03625351adc8bc4bc86b08"
     },
-    "pages/github-seo-hypothesis.md": {
-      "fingerprint": "sha256:6fbd154e0762aa22f682bc9b38664470b1a7fe110cb1d9b806bee672ef60da65"
-    },
-    "pages/image-seo.md": {
-      "fingerprint": "sha256:f24459085f3e18d05663842d875f7f0922beaa2d5675ce1626a14bcac43e2b67"
-    },
-    "pages/indexability.md": {
-      "fingerprint": "sha256:ae7e78c7c6d05a5815b7ffb73d468e35baaa2764dfe6b8818cdb6fad4379810d"
-    },
-    "pages/internal-linking.md": {
-      "fingerprint": "sha256:0977101729a8a329bdb7c598de3233653f6c82af561ba7b64706a95e0af26f4d"
-    },
-    "pages/javascript-seo.md": {
-      "fingerprint": "sha256:5fd733f7b86bae007ce136e1497e3b6518c9ad7ee6cc8a07323e852fa14c9e6b"
-    },
-    "pages/keyword-research.md": {
-      "fingerprint": "sha256:ad7b058812e3f2a53e1c2d6ae5b97e2296ba41a715ad8f9bd8596d54ed79de97"
-    },
-    "pages/on-page-seo.md": {
-      "fingerprint": "sha256:f0355ebf1b9563838ffa287a2c1179b001ae322e1f413285059dc68fc06f5b6a"
-    },
-    "pages/page-content-and-structure.md": {
-      "fingerprint": "sha256:5f8662eac331c088e03a5f6c337d47c6e6e10ec3f97ff8b789cd4bea25667f15"
-    },
-    "pages/redirects-and-status-codes.md": {
-      "fingerprint": "sha256:82d5deb321f63f382b00a8ef9e7e06aafdfa689fe72992dabfa90379a967fa6f"
-    },
-    "pages/research-findings.md": {
-      "fingerprint": "sha256:8869e4981b81a7fbcff397ce3f77d4c7d782a3aaa75e83dbe64101d6c9ddffa5"
-    },
-    "pages/structured-data.md": {
-      "fingerprint": "sha256:08e29b86961cb91cdf3fb9b9e550a0b33adf1d9b3757e719ddc5e95c2d539571"
-    },
-    "pages/technical-seo.md": {
-      "fingerprint": "sha256:2b98f9a93703bc979e005659de9b4736f9d5e7a94485e53ec51e4c073633292f"
-    },
-    "pages/titles-and-snippets.md": {
-      "fingerprint": "sha256:ff15fc79ca6e8edb451ce48e66dec9c00efcc41e31ffa2c644950311bc2837ff"
-    },
-    "pages/topical-graph.md": {
-      "fingerprint": "sha256:069cbdcb910256b858ee6beebbbaa2e05d22013125d707fba813afe5a154321f"
-    },
-    "pages/web-performance.md": {
-      "fingerprint": "sha256:a4ae768d5ab87d73ae01e42a32f24867293c298a9068dfb85a846731338c55a2"
+    "pages/seo-myths.md": {
+      "fingerprint": "sha256:e5fd593e3365c600aa20a91b6bf0ac8f663b5c32ea081b225b0d8f448621588e"
     }
   }
 }

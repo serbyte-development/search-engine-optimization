@@ -14,15 +14,6 @@ Format:
 [What changed in the project's direction or understanding, why, and any rejected alternative or discovered constraint worth preserving.]
 ```
 
-<!--
-Examples:
-
-## 2026-09-03 — Moved background jobs to a durable queue
-
-Background jobs were moved out of the web process because serverless instances could terminate before work completed and retries could cause duplicate execution.
-
--->
-
 ## 2026-09-04 — Added persistent human-facing editorial pass
 
 Public SEO pages now receive a second writing-only pass after research and technical drafting are complete. One persistent editorial subagent is reused across pages so human readability, natural webpage flow, transitions, and scanability stay consistent. The subagent does not research or fact-check and cannot change ontology, evidence conclusions, or technical boundaries; the primary agent retains those responsibilities and performs final validation.
@@ -42,3 +33,7 @@ An initial On-Page myth treated a universal prose-quality score as unsupported a
 ## 2026-09-08 — Split On-Page SEO into four publisher systems
 
 Blank-slate On-Page research separated page-level publisher implementation from content creation, information architecture, technical delivery, and Google's internal ranking mechanisms. The durable Level 2 model is Page Content & Structure, Titles & Snippets, Internal Linking, and Image SEO. The model groups individual elements such as headings, title tags, meta descriptions, anchors, and alt text beneath coherent publisher workflows instead of mirroring Google's internal processing components one-for-one. Video SEO remains deferred because its durable scope currently crosses several roots and platform-specific systems.
+
+## 2026-09-20 - Refocused wiki on project continuation
+
+The wiki accumulated public SEO explanations and a second topic tree, increasing reading cost and creating competing maintenance surfaces. Keep project purpose, working contracts, resume state, unresolved choices, and durable decision rationale in the wiki. Public READMEs own SEO explanations and evidence. This boundary governs future wiki additions.

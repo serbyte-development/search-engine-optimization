@@ -1,95 +1,33 @@
 ---
-summary: "Rules for writing public README landing pages, including style, GitHub Markdown, images, links, and pre-publish checks."
-paths:
-  - README.md
-  - z-assets/
+summary: "How to produce a public landing page and complete its research, editorial, and myth-review cycle."
 ---
 
 # Content Authoring
 
-Before researching or drafting substantive public content, follow the [Editorial Source Methodology](./editorial-source-methodology.md). It defines the preferred research sources, corroboration rules, and evidence boundaries for SEO claims.
+## Public page contract
 
-## README files are landing pages
+Each public README is a standalone landing page for its directory topic. Explain the topic directly; link children where deeper coverage helps. Existing public READMEs provide examples.
 
-Treat every public `README.md` as the **landing page and webpage content for its directory URL**. Its job is to satisfy that directory topic directly as a standalone webpage.
+Write concise, authoritative, direct sentences. Explain mechanisms before tactics. Preserve meaningful uncertainty and distinguish direct evidence, inference, practitioner findings, and project synthesis. Avoid filler, em dashes, contrastive framing, and repeated explanations.
 
-- Write the README as a standalone webpage that directly satisfies the topic represented by its URL.
-- Cover the parent topic comprehensively enough that the landing page is useful even if the reader never opens a child page.
-- Explain the parent topic directly on the landing page; use child pages for substantially deeper treatment.
-- Link to child and related pages where deeper coverage helps the reader, while keeping the landing page coherent on its own.
-- Apply the same principle to the root `README.md`: it is the site's home page.
+Use GitHub Markdown when it improves comprehension: short paragraphs, headings, tables, examples, alerts, details, code blocks, or Mermaid. Use relative contextual links; GitHub supplies breadcrumbs and directory listings.
 
-Public README files contain only reader-facing content. Do not expose how the repository is being built or maintained: agent names, conversation IDs, wiki workflow, research passes, commit strategy, ontology planning state, publication sequencing, or other internal implementation details belong in `wiki/`.
+Use images when they explain something useful. Store shared assets in `z-assets/images/`, use descriptive kebab-case filenames and alt text, and keep surrounding prose understandable independently.
 
-## Style
+Public pages contain reader-facing SEO guidance. Agent instructions, conversation IDs, research progress, wiki workflow, and commit sequencing belong in this wiki.
 
-- Write authoritative, concise, information-dense technical prose.
-- Write direct, positive, declarative sentences that state what something is, does, means, or controls.
-- Avoid contrastive negation and antithetical framing. Do not use constructions such as “X, not Y,” “X rather than Y,” “X is a preference, not a command,” or “X doesn’t do Y; it does Z.” State each point directly and declaratively.
-- Prefer short paragraphs, tables, diagrams, and examples when they improve clarity.
-- Explain mechanisms before tactics; use concrete terms and named systems where supported.
-- Avoid hype, filler, SEO clichés, and repetition.
-- State uncertainty only where the evidence requires it.
-- Define unfamiliar terms on first use.
-- Separate direct evidence, supported interpretation, practitioner findings, and hypotheses.
+## Page completion cycle
 
-## GitHub Markdown
+1. Research using [Editorial Source Methodology](./editorial-source-methodology.md).
+2. Draft the substantive page. Validate claims, citations, relative links, rendering, and topic ownership.
+3. Commit the substantive draft.
+4. Run the [Editorial Agent](./editorial-agent.md). Review its complete diff for factual meaning, claim strength, caveats, citations, links, and ownership. Validate and commit accepted changes before syncing. An unchanged editorial result completes the review without an empty commit.
+5. Run the [Myth Scout](./myth-scout.md), including a community search for every completed substantive page.
+6. Adjudicate candidates. Record only useful unresolved work or publication decisions in [Myth Backlog](./seo-myths.md). Add worthwhile verified myths to the owning root's `## Myths` section and commit that public change separately.
+7. Update [Current Plan](./current-plan.md) with the resume point.
 
-Use GitHub-flavored Markdown when it improves clarity:
+The substantive commit preserves an inspectable factual baseline for editorial review. The primary agent owns evidence, ontology, validation, acceptance, and public myth publication.
 
-- headings for structure
-- tables for comparisons and evidence matrices
-- fenced code blocks for implementation examples
-- `diff` fenced blocks as a visual highlighting device: prefix a line with `+` for green or `-` for red when that emphasis improves scanning; ordinary prose and examples can use this treatment
-- GitHub alerts for important caveats
-- `<details>` for secondary depth
-- Mermaid for useful process/system diagrams
-- relative links for internal navigation
+## Wiki updates
 
-Avoid decorative formatting that adds no information.
-
-## Images
-
-Use images only when they materially improve understanding.
-
-- Prefer Mermaid when a diagram can be expressed cleanly in Markdown.
-- Store shared images under `z-assets/images/`.
-- Use descriptive kebab-case filenames.
-- Always write descriptive alt text.
-- Keep the surrounding text understandable without the image.
-
-Example:
-
-```md
-![Google Search ranking pipeline from query understanding through reranking](/z-assets/images/google-search-ranking-pipeline.svg)
-```
-
-## Internal Links
-
-GitHub already provides breadcrumbs and directory listings. Use README links primarily for useful contextual relationships.
-
-## Pre-publish Check
-
-- Claims trace to approved evidence sources.
-- Formatting improves scanability.
-- Contextual links are natural.
-- Images have descriptive filenames and alt text.
-- No section exists only to increase length.
-
-## Human-Facing Editorial Pass
-
-After the primary agent finishes the research, technical draft, evidence review, ontology checks, and validation for a public page, **commit the substantive draft before editorial review**. Then send that committed page through the persistent writing-only editor defined in [Editorial Agent](./editorial-agent.md).
-
-The editor applies worthwhile writing and GitHub Markdown improvements directly to the target README. It may leave the page unchanged when no meaningful improvement is available. The primary agent then reviews the Git diff, validates the accepted result, and creates the final editorial commit before syncing.
-
-The full two-commit workflow, editor permissions, presentation responsibilities, and guardrails live in [Editorial Agent](./editorial-agent.md). Do not duplicate or reinterpret that contract here.
-
-Persistent editor conversations are session-scoped and can be lost when the connector resets. Reuse the current editor when it remains available; otherwise initialize a replacement from [Editorial Agent](./editorial-agent.md) before the next public README editorial pass. The primary agent still reviews every editorial diff before accepting it.
-
-## Myth Discovery Pass
-
-After the accepted editorial result is committed, run the persistent myth scout defined in [SEO Myth Scout](./myth-scout.md) before moving to the next substantive page.
-
-The myth scout must perform a community-discovery pass every time. A no-op is valid when no myth is worth publishing. The primary agent reviews all candidates against the completed research and records durable findings in [SEO Myths](./seo-myths.md).
-
-When a verified myth belongs on a public root page, the primary agent adds a concise reader-facing entry under `## Myths`, validates it against the existing research, and commits that root-page change separately. The scout never edits public README files.
+Store claim-level evidence and SEO explanations in the public page. Preserve private knowledge only when it changes how future work should proceed. Record important unresolved choices or durable reasoning once, and link to their owner.

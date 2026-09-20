@@ -1,20 +1,22 @@
 ---
-summary: "Mandatory startup context: the SEO knowledge-base experiment, public GitHub content model, and project-wide ontology constraints."
+summary: "Project purpose, the GitHub publishing experiment, and global rules for continuing the work."
 ---
 
 # Project Overview
 
-This repository is both an open-source SEO knowledge base and a live experiment in whether GitHub repository architecture can behave like a topical website in organic search.
+This repository is an open-source SEO knowledge base and an experiment in publishing a topical website through GitHub. The root README serves as the homepage; topic directories and their READMEs serve as landing pages. Contextual links connect related resources.
 
-## Mental Model
+The experiment asks whether directory and file URLs can independently index and earn meaningful visibility for SEO queries beyond developer-documentation searches. Validation and the next work are tracked in [Current Plan](./current-plan.md).
 
-The public repository is the site. The root `README.md` is the homepage, first-level topic directories are authority hubs, every public directory `README.md` is that directory's landing page, and nested directories/files provide deeper coverage. Contextual links connect related resources into a graph.
+## Global rules
 
-`wiki/` is private maintainer context. Public topical content stays outside it.
+- Preserve the initial 13 root topics unless substantial evidence justifies changing them.
+- Research child topics before creating directories. Create each child with substantive landing-page content.
+- Give each concept one primary home and link related topics contextually.
+- Keep public pages reader-facing. Keep project instructions and handoffs in this wiki.
 
-## Global Invariants
+## Wiki scope
 
-- The 13 first-level authority hubs are the locked initial root ontology. Change a root only when substantial evidence shows the model is wrong.
-- Child structure is evidence-driven. Do not create placeholder topic directories before substantive landing-page content is ready.
-- Give each concept one primary ontology home; represent cross-cutting relationships with contextual links instead of duplicate branches.
-- Public SEO claims follow the [Editorial Source Methodology](./editorial-source-methodology.md); content structure and style follow [Content Authoring](./content-authoring.md).
+Keep project purpose, working methods, unresolved work, and decisions whose reasoning is expensive to reconstruct. Public READMEs own SEO explanations, evidence, and the topic hierarchy. Link to those sources when continuing work. Update this wiki when project context or a handoff changes.
+
+Start with [Current Plan](./current-plan.md), then follow its task-specific links.
