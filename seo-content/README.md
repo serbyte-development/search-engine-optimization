@@ -23,7 +23,7 @@ Three editorial systems organize the cluster:
 
 | Area | Scope |
 | --- | --- |
-| **Content Planning** | Defines the resource's editorial purpose, audience task, scope, coverage, evidence needs, format, assets, and brief. |
+| **[Content Planning](./content-planning/)** | Defines the resource's editorial purpose, audience task, scope, coverage, evidence needs, format, assets, and brief. |
 | **Content Creation & Quality** | Researches, sources, drafts, edits, validates, and improves the substantive content for originality, accuracy, useful detail, and production quality. |
 | **Content Maintenance & Lifecycle** | Audits existing content and decides when to keep, update, rewrite, consolidate, repurpose, or retire it as information, demand, and site needs change. |
 
