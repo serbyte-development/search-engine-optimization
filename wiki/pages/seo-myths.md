@@ -3,12 +3,13 @@ summary: "Unpublished myth candidates, the Local SEO research question, and conc
 paths:
   - technical-seo/
   - on-page-seo/
+  - seo-content/
   - local-seo/
 ---
 
 # Myth Backlog
 
-Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths) and [On-Page SEO Myths](../../on-page-seo/README.md#myths).
+Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths), [On-Page SEO Myths](../../on-page-seo/README.md#myths), and [SEO Content Myths](../../seo-content/README.md#myths).
 
 [Myth Scout](./myth-scout.md) owns discovery instructions.
 

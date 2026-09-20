@@ -158,6 +158,26 @@ For a new or existing resource:
 
 The lifecycle is resource-specific. The next action should resolve the actual limitation in the resource.
 
+## Myths
+
+### Updating the publication date makes old content fresh for Google
+
+Google represents significant updates and query-dependent freshness. Internal document data includes `lastSignificantUpdate` and semantic dates, while Google's freshness patent models document changes alongside other freshness evidence.[^perdoc][^freshness-patent]
+
+Update a resource when its facts, task, coverage, or underlying subject have materially changed. A publication-date change alone provides weak evidence of a substantive revision.
+
+### Google automatically penalizes AI-generated content
+
+Google Search Liaison Danny Sullivan described the relevant concerns as usefulness and scaled content abuse, including content produced at scale by AI or humans for ranking purposes.[^search-liaison-ai] Internal Google artifacts also represent an LLM-based content-effort estimate for article pages.[^quality-nsr]
+
+Apply the same editorial review to AI-assisted production: verify accuracy, sourcing, originality, useful contribution, and fitness for the resource's purpose.
+
+### Topical coverage means publishing every keyword and subtopic
+
+Coverage follows the defined resource and reader task. Keyword Research supplies demand evidence, Information Architecture decides resource boundaries, and SEO Content plans the substance inside each resource. Google's disclosed systems support both lexical and semantic query-document relevance.[^pxr0356][^pxr0357][^hybrid]
+
+Use related searches and subject knowledge to identify useful coverage. Keep each resource focused on the task it exists to satisfy.
+
 ## Evidence and Interpretation
 
 Court-released Google engineer interviews provide the strongest direct evidence here for the relationship between document content, topicality, learned query-document representations, and Google's separate quality systems. Content Warehouse artifacts establish represented concepts such as article-effort estimation, original-content scoring, significant updates, and semantic dates. Universal weights and present deployment for every field remain unresolved.
@@ -173,3 +193,4 @@ Google-authored information-retrieval research and patents establish documented 
 [^freshness-patent]: [Google patent US8549014B2: Document scoring based on document content update](https://patents.google.com/patent/US8549014B2/en).
 [^enrichment-test]: [SearchPilot: The SEO Impact of Enriching Page Content](https://www.searchpilot.com/resources/case-studies/the-seo-impact-of-enriching-page-content).
 [^remove-seo-text]: [SearchPilot: How does removing SEO text impact SEO performance?](https://www.searchpilot.com/resources/case-studies/removing-seo-text-2024).
+[^search-liaison-ai]: [Search Engine Roundtable: Interview with Google Search Liaison Danny Sullivan on the August 2024 core update](https://www.seroundtable.com/interview-google-august-core-update-38024.html).
