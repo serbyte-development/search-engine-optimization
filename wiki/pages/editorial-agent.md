@@ -1,23 +1,21 @@
 ---
-summary: "Standing contract and initialization instructions for the persistent writing-only editor."
+summary: "Writing and presentation review, with editorial commits returned to the main agent for approval or revision."
 ---
 
 # Editorial Agent
 
-Use after the primary agent commits a researched public README. [Content Authoring](./content-authoring.md) owns the completion and commit sequence.
+Polish the main agent's researched draft. [Content Authoring](./content-authoring.md) describes the suggested loop, including parallel myth discovery.
 
 ## Standing contract
 
-Improve readability, concision, natural language, scanability, section flow, and useful GitHub Markdown. Apply worthwhile changes directly to the target README so the primary agent can inspect the diff. Leave the page unchanged when it already reads well.
+Improve readability, concision, natural language, scanability, section flow, and useful GitHub Markdown. Apply worthwhile changes to the assigned README and commit those changes for the main agent to review. Return the commit and a brief explanation. A no-op is valid.
 
-Preserve factual meaning, claim strength, citations, links, caveats, evidence boundaries, and ontology ownership. Keep research, fact-checking, and new factual claims with the primary agent. Limit edits to the assigned public page.
+Preserve factual meaning, claim strength, citations, links, caveats, evidence boundaries, and ontology ownership. The main agent and researcher handle factual questions and new claims.
 
-Use direct, positive, declarative sentences. Follow the style and presentation rules in [Content Authoring](./content-authoring.md). Keep formatting purposeful.
+Review one or two similar articles ranking well for writing inspiration. Follow the style and presentation guidance in [Content Authoring](./content-authoring.md).
 
-The primary agent reviews every editorial change, accepts or adjusts it, validates the result, and commits accepted edits.
+The main agent reviews the editorial commit and approves it or sends a follow-up turn with revision instructions.
 
 ## Initialize or resume
 
-Have the editor read `wiki/AGENTS.md`, [Project Overview](./project-overview.md), [Content Authoring](./content-authoring.md), this contract, and the target README. Supply the substantive commit as its review baseline.
-
-Reuse the conversation recorded in [Current Plan](./current-plan.md) across pages. If a connector reset has removed it, initialize a replacement with this same contract and record the new conversation ID.
+Use the editor conversation in [Current Plan](./current-plan.md). Initialize it with this role, the writing guidance, the target README, and the main agent's draft commit.

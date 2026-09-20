@@ -2,6 +2,14 @@
 
 Wiki pages and raw-source metadata are agent-authored. Generated indexes are derived routing artifacts.
 
+## Wiki scope
+
+Keep project purpose, working methods, unresolved work, and decisions whose reasoning is expensive to reconstruct. Public READMEs own SEO explanations, evidence, and the topic hierarchy. Link to those sources when continuing work. Update this wiki when project context or a handoff changes.
+
+Before retaining a note, identify the future decision it changes and why the repository cannot supply that context cheaply. A decision entry records a choice, its non-obvious reason, and any known condition for reopening it.
+
+Use [Project Memory](pages/project-memory.md) for durable lessons useful across future pages. Use [Current Plan](pages/current-plan.md) for progress and next steps. Keep standing workflow contracts in their existing pages and link to them when needed.
+
 ## Front Matter Metadata
 
 - `summary` is required for routable pages and should stay concise. `wiki clean` warns above 240 characters.

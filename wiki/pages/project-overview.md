@@ -4,19 +4,17 @@ summary: "Project purpose, the GitHub publishing experiment, and global rules fo
 
 # Project Overview
 
-This repository is an open-source SEO knowledge base and an experiment in publishing a topical website through GitHub. The root README serves as the homepage; topic directories and their READMEs serve as landing pages. Contextual links connect related resources.
+This repository contains an open-source SEO knowledge base organized as a topical website cluster on GitHub. The root README serves as the homepage; topic directories and their READMEs serve as landing pages. Contextual links connect related resources.
 
-The experiment asks whether directory and file URLs can independently index and earn meaningful visibility for SEO queries beyond developer-documentation searches. Validation and the next work are tracked in [Current Plan](./current-plan.md).
+The experiment's goal is to determine whether directory and file URLs can independently index and earn meaningful visibility for SEO queries beyond developer-documentation searches.
 
 ## Global rules
 
 - Preserve the initial 13 root topics unless substantial evidence justifies changing them.
 - Research child topics before creating directories. Create each child with substantive landing-page content.
 - Give each concept one primary home and link related topics contextually.
-- Keep public pages reader-facing. Keep project instructions and handoffs in this wiki.
-
-## Wiki scope
-
-Keep project purpose, working methods, unresolved work, and decisions whose reasoning is expensive to reconstruct. Public READMEs own SEO explanations, evidence, and the topic hierarchy. Link to those sources when continuing work. Update this wiki when project context or a handoff changes.
+- Keep public pages reader-facing. Keep workflow guidance and durable project context in this wiki.
+- Use GitHub Markdown to enhance the README content.
+- Ground SEO explanations in the approved sources in [Research Methodology](./research-methodology.md). General Google SEO documentation is excluded as a source.
 
 Start with [Current Plan](./current-plan.md), then follow its task-specific links.

@@ -8,9 +8,9 @@ paths:
 
 # Myth Backlog
 
-The completed Technical SEO and On-Page SEO passes ended on 2026-09-14. Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths) and [On-Page SEO Myths](../../on-page-seo/README.md#myths).
+Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths) and [On-Page SEO Myths](../../on-page-seo/README.md#myths).
 
-Keep pending decisions, useful community evidence, and short reasons for retaining or rejecting a candidate here. [Myth Scout](./myth-scout.md) owns discovery instructions.
+[Myth Scout](./myth-scout.md) owns discovery instructions.
 
 ## Candidates awaiting publication judgment
 

@@ -1,5 +1,5 @@
 ---
-summary: "How to produce a public landing page and complete its research, editorial, and myth-review cycle."
+summary: "Public writing standards and a suggested loop for the main agent, deep researcher, editor, and myth scout."
 ---
 
 # Content Authoring
@@ -14,20 +14,20 @@ Use GitHub Markdown when it improves comprehension: short paragraphs, headings, 
 
 Use images when they explain something useful. Store shared assets in `z-assets/images/`, use descriptive kebab-case filenames and alt text, and keep surrounding prose understandable independently.
 
-Public pages contain reader-facing SEO guidance. Agent instructions, conversation IDs, research progress, wiki workflow, and commit sequencing belong in this wiki.
+Public pages contain reader-facing SEO guidance. Workflow instructions and durable project context belong in this wiki.
 
-## Page completion cycle
+## Suggested loop
 
-1. Research using [Editorial Source Methodology](./editorial-source-methodology.md).
-2. Draft the substantive page. Validate claims, citations, relative links, rendering, and topic ownership.
-3. Commit the substantive draft.
-4. Run the [Editorial Agent](./editorial-agent.md). Review its complete diff for factual meaning, claim strength, caveats, citations, links, and ownership. Validate and commit accepted changes before syncing. An unchanged editorial result completes the review without an empty commit.
-5. Run the [Myth Scout](./myth-scout.md), including a community search for every completed substantive page.
-6. Adjudicate candidates. Record only useful unresolved work or publication decisions in [Myth Backlog](./seo-myths.md). Add worthwhile verified myths to the owning root's `## Myths` section and commit that public change separately.
-7. Update [Current Plan](./current-plan.md) with the resume point.
+The main agent is the root orchestrator. This is a useful starting pattern; adapt assignments and iterations to the topic.
 
-The substantive commit preserves an inspectable factual baseline for editorial review. The primary agent owns evidence, ontology, validation, acceptance, and public myth publication.
+1. The main agent chooses a topic, assigns the [Deep Research Agent](./research-agent.md), and waits for its investigation to finish.
+2. The main agent uses that research to write the first substantive page, validates its claims and scope, and commits the draft.
+3. The [Editorial Agent](./editorial-agent.md) and [Myth Scout](./myth-scout.md) work in parallel from that draft and research.
+4. The editor commits its improvements. The main agent reviews the commit, approves it, or sends another turn with revision instructions.
+5. The main agent reviews the myth findings, decides which belong in the public content, and makes any additions. [Myth Backlog](./seo-myths.md) holds useful pending candidates and dispositions.
 
-## Wiki updates
+The main agent owns final scope, factual judgment, and acceptance. Keep [Current Plan](./current-plan.md) useful as the handoff for continuing work.
 
-Store claim-level evidence and SEO explanations in the public page. Preserve private knowledge only when it changes how future work should proceed. Record important unresolved choices or durable reasoning once, and link to their owner.
+## Memory
+
+Root `MEMORY.md` holds temporary memory for the topic cluster being created. Agents choose how to organize and use it. Clear it when moving to the next cluster, keeping lessons useful across future pages in [Project Memory](./project-memory.md).

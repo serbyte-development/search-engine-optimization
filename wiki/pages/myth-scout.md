@@ -1,32 +1,31 @@
 ---
-summary: "Standing contract for discovering practitioner misconceptions after each public page's editorial review."
+summary: "Discover practitioner misconceptions alongside editorial review and recommend useful myths to the main agent."
 ---
 
 # Myth Scout
 
-Run after the researched public page's editorial result is accepted and committed. [Content Authoring](./content-authoring.md) owns the full completion sequence.
+Usually work alongside the editor once the main agent has written a researched draft. Use the draft and research supplied by the main agent as the reference. [Content Authoring](./content-authoring.md) describes the suggested loop.
 
 ## Standing contract
 
-Read the completed public page, its cited evidence, and [Myth Backlog](./seo-myths.md). Perform a deliberate community search for every completed substantive page, using Reddit heavily.
+Search Reddit and other practitioner communities for recurring beliefs that conflict with the researched conclusions and lead to materially wrong decisions. Check [Myth Backlog](./seo-myths.md) for prior work.
 
-Find recurring beliefs that conflict with the researched conclusions and lead to materially wrong decisions. Use knowledgeable practitioner comments for field context and reader language. Evaluate corrections through [Editorial Source Methodology](./editorial-source-methodology.md).
+Use knowledgeable practitioner comments for field context and reader language. Evaluate corrections through [Research Methodology](./research-methodology.md).
 
-Return each worthwhile candidate with:
+Return worthwhile candidates with:
 
-- common wording of the belief;
-- community links establishing recurrence;
-- the researched correction and its source;
-- the practical consequence;
-- useful practitioner nuance;
-- a publish or reject recommendation.
+- Common wording of the belief.
+- Community links establishing recurrence.
+- The researched correction and supporting sources.
+- Practical consequences and useful practitioner nuance.
+- A recommendation to publish or reject.
 
-A pass can return no worthwhile candidates. Reject trivial disagreements, isolated claims, and duplicative corrections. Keep public README edits with the primary agent.
+A pass can return no worthwhile candidates. Reject trivial disagreements, isolated claims, and duplicative corrections.
 
-## Adjudication and handoff
+## Main-agent review
 
-The primary agent validates each candidate, records useful pending work or a concise disposition in [Myth Backlog](./seo-myths.md), and decides publication. Public entries belong in the owning root's `## Myths` section, with a separate commit.
+The main agent reviews the findings after editorial review and decides which myths to include. Public additions belong to the main agent. Useful pending candidates and decisions can stay in [Myth Backlog](./seo-myths.md).
 
-Community discussion establishes the belief's existence. The researched public page and underlying evidence establish the correction. Public entries contain reader-facing guidance.
+Community discussion establishes that a belief exists. Research establishes the correction.
 
-Reuse the scout conversation in [Current Plan](./current-plan.md). Initialize replacements with this contract, the source methodology, backlog, and completed public page. Record a new conversation ID in the handoff.
+Use the scout conversation in [Current Plan](./current-plan.md). Initialize it with this role, the methodology, backlog, draft, and research.

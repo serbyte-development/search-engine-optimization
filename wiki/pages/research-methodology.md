@@ -2,9 +2,11 @@
 summary: "Required research breadth, evidence limits, corroboration, and claim-strength judgment for public SEO writing."
 ---
 
-# Editorial Source Methodology
+# Research Methodology
 
-Research before drafting substantive public content. Search each preferred source family; decide that a family contributes nothing only after checking it. Mechanism and ontology research should include indirect evidence that exposes useful relationships or constraints.
+Research before drafting substantive public content. Search each approved source family; decide that a family contributes nothing only after checking it. Mechanism and ontology research should include indirect evidence that exposes useful relationships or constraints.
+
+Build SEO explanations from the source families below. General Google SEO documentation is excluded as a source.
 
 ## Source families
 
@@ -16,12 +18,10 @@ Research before drafting substantive public content. Search each preferred sourc
 | Search engineers | Talks, interviews, and technical explanations from people who worked on the relevant systems. Check role, date, and scope. |
 | Google-authored Search and IR research | Studied mechanisms and experimental results. Establish deployment separately unless explicit. |
 | Search Quality Rater Guidelines | Evaluation concepts and terminology. Establish algorithmic ranking use separately. |
-| Public Google implementations and technical guidance | Observable crawler/parser/rendering behavior and publisher contracts. Check current behavior and feature support. |
+| Public Google implementations | Crawler/parser/rendering source, protocols, and observable behavior provide direct implementation evidence. Check current behavior. |
 | Strong independent studies | Controlled, reproducible, or methodologically sound tests. Preserve population limits, confounding, and causal boundaries. |
 | Public Google commentary | Public statements from Google Search engineers and representatives can clarify how Search behaves. Check speaker, date, role, and context. |
 | Named practitioners | Field observations from Austin Serb, WebLinkr, 0_2_hero, Joey Hopkins for local search, and other relevant experts. Label field evidence appropriately. |
-
-Use additional rigorous sources when they materially improve understanding.
 
 ## Claim judgment
 
@@ -29,7 +29,7 @@ Seek independent evidence types for important claims. Assess directness, indepen
 
 State conclusions as strongly as the evidence supports. The established editorial threshold is roughly 85% confidence, used as a judgment aid. Record precise probabilities only when an actual calculation supports them.
 
-Separate direct evidence, supported inference, practitioner findings, and project synthesis. Drop unsupported claims. Link evidence where the public page makes the claim; preserve source limits there. Keep research logs out of the maintained wiki unless an unresolved question affects the next worker.
+Separate direct evidence, supported inference, practitioner findings, and project synthesis. Drop unsupported claims. Link evidence where the public page makes the claim; preserve source limits there.
 
 ## Community evidence
 
