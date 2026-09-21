@@ -1,10 +1,10 @@
 # Content Maintenance & Lifecycle
 
-Content Maintenance & Lifecycle evaluates existing resources, diagnoses what changed, chooses the appropriate lifecycle action, executes the editorial work, and measures the result.
+Content Maintenance & Lifecycle evaluates existing resources, diagnoses what changed, chooses a lifecycle action, executes the editorial work, and measures the result.
 
 The workflow begins with a published resource. [Content Planning](../content-planning/) defines the resource's editorial job, and [Content Creation & Quality](../content-creation-and-quality/) produces the accepted substantive content. Maintenance determines whether that resource still deserves its current form, scope, evidence, and level of investment.
 
-Google internally represents several freshness concepts, including a document's last significant update, semantic dates, time sensitivity, and date-related data used by freshness systems.[^perdoc] These mechanisms show that freshness is more nuanced than page age. The lifecycle decision still belongs to the publisher and depends on the resource's task, accuracy, demand, value, and future usefulness.
+Google internally represents several freshness concepts, including a document's last significant update, semantic dates, time sensitivity, and date-related data used by freshness systems.[^perdoc] These mechanisms show that freshness extends beyond page age. The publisher's lifecycle decision depends on the resource's task, accuracy, demand, value, and future usefulness.
 
 ## The Lifecycle Workflow
 
@@ -20,11 +20,11 @@ flowchart LR
     M --> R[Set next review trigger]
 ```
 
-The core artifact is a **lifecycle decision record**. It preserves the evidence, diagnosis, action, implementation handoffs, expected mechanism, measurement plan, and next review condition.
+The core artifact is a **lifecycle decision record** that preserves the evidence, diagnosis, action, implementation handoffs, expected mechanism, measurement plan, and next review condition.
 
-## Inventory the Resource Before Judging It
+## Inventory the Resource
 
-Start with the resource itself, not a traffic threshold.
+Start with the resource itself. Treat traffic as one evidence input.
 
 Record:
 
@@ -58,7 +58,7 @@ Useful questions include:
 
 A resource can have low organic traffic and still deserve to exist.
 
-## Measure the Evidence That Can Change the Decision
+## Measure Decision Evidence
 
 A content audit should collect enough evidence to choose an action. A generic score compresses different problems into one number.
 
@@ -77,9 +77,9 @@ A content audit should collect enough evidence to choose an action. A generic sc
 | **Maintenance burden** | Update cost, data dependencies, legal review, specialized expertise |
 | **Future usefulness** | Expected audience, product plans, emerging demand, archival value |
 
-Ahrefs' practitioner content-audit workflow similarly combines search traffic, backlinks, technical state, business purpose, opportunity, and priority before assigning actions.[^audit] Its thresholds are practitioner heuristics. The durable principle is to preserve the underlying evidence.
+Ahrefs' practitioner content-audit workflow similarly combines search traffic, backlinks, technical state, business purpose, opportunity, and priority before assigning actions.[^audit] Its thresholds are practitioner heuristics. Preserve the underlying evidence behind any score or action.
 
-## Diagnose the Cause Before Changing the Content
+## Diagnose the Cause
 
 Performance decline is an observation. Content staleness is one possible cause.
 
@@ -96,7 +96,7 @@ When a page loses traffic or rankings, investigate several systems:
 
 Google-authored research documents that query intent can shift around events, seasons, and changing cultural context.[^shifting-intent] The query string can remain unchanged while the useful answer changes.
 
-Practitioners often call a sustained organic decline **content decay**.[^decay] Use that term for the observed pattern. Diagnose the cause separately.
+Practitioners often call a sustained organic decline **content decay**.[^decay] The term describes the observed pattern. Diagnose its cause separately.
 
 ## Treat Freshness as Task-Dependent
 
@@ -124,13 +124,13 @@ Patent publication establishes a documented design. Current production formulas 
 
 For maintenance, treat a resource as stale when the information required by its task has materially changed. Update the substance that became wrong, incomplete, misleading, or poorly matched to the current need.
 
-Changing a visible date alone does not repair stale information.
+Changing a visible date leaves stale information unresolved.
 
 ### Keep `lastmod` accurate
 
 Google says accurate sitemap `lastmod` values can help schedule recrawls and should represent significant page modifications.[^lastmod] This makes `lastmod` useful lifecycle infrastructure when it reflects real changes. It is documented as a crawl-scheduling input, with no direct ranking bonus established.
 
-## Choose the Lifecycle Action
+## Choose a Lifecycle Action
 
 The audit should end with a concrete decision.
 
@@ -148,7 +148,7 @@ The audit should end with a concrete decision.
 
 Leave a resource stable when its facts, evidence, purpose, and format continue to serve the task.
 
-Age alone creates a review trigger. It does not create a mandatory edit.
+Age can create a review trigger. The diagnosis determines whether an edit is needed.
 
 ### Correct
 
@@ -210,15 +210,15 @@ After the editorial and architectural decision, route implementation by intended
 
 [Redirects and Status Codes](../../technical-seo/redirects-and-status-codes/) and [Indexability](../../technical-seo/indexability/) own those mechanics.
 
-Do not invent an unrelated redirect destination simply to avoid a missing page.
+Redirect only to a genuinely relevant replacement.
 
 ## Prune Resources for a Diagnosed Reason
 
-Low or zero organic traffic alone does not establish that a resource should be deleted or excluded from Search.
+Low or zero organic traffic is insufficient evidence for deleting a resource or excluding it from Search.
 
 A controlled SearchPilot experiment provides a useful counterexample. Thin nutrition-information pages with low traffic were candidates for retirement, but enriching that page type produced nearly a 20% organic-traffic uplift in the tested context.[^enrichment-test]
 
-Published practitioner pruning successes can be informative and still carry substantial causal uncertainty. Large cleanup projects often combine deletion with architecture, crawl, rendering, navigation, content, or technical changes.[^pruning] Current evidence does not support a universal claim that broad pruning improves the rankings of the remaining site.
+Published practitioner pruning successes can be informative and still carry substantial causal uncertainty. Large cleanup projects often combine deletion with architecture, crawl, rendering, navigation, content, or technical changes.[^pruning] Current evidence provides no universal support for broad pruning as a way to improve rankings across the remaining site.
 
 Before retiring a low-traffic page, check:
 
@@ -232,11 +232,11 @@ Before retiring a low-traffic page, check:
 - maintenance cost
 - whether another page can genuinely replace it
 
-Pruning is a resource decision. It is not a page-count optimization target.
+Pruning should follow a resource-level diagnosis.
 
 ## Preserve Useful Material During Consolidation and Retirement
 
-Lifecycle work can destroy accumulated value when execution focuses only on URLs.
+Lifecycle work can destroy accumulated value when execution focuses on URLs and overlooks the material attached to them.
 
 Before merging or retiring resources, identify:
 
@@ -250,7 +250,7 @@ Before merging or retiring resources, identify:
 
 Preserve material that advances the surviving resource's task. Archive material when historical access matters even if Search visibility is no longer the goal.
 
-## Measure the Outcome of Material Changes
+## Measure the Outcome
 
 Record a baseline before changing the resource.
 
@@ -273,9 +273,9 @@ Controlled SEO split testing provides stronger causal evidence when many compara
 
 For consolidations, measure both the retired resources and the surviving resource.
 
-## Use Risk-Based and Trigger-Based Review
+## Set the Next Review Trigger
 
-A universal refresh calendar fits few content systems.
+Review cadence should reflect content risk and change frequency.
 
 Review more often when:
 
@@ -342,8 +342,8 @@ Current practitioner descriptions of programmatic SEO center on structured data,
 3. **Measure current evidence.** Check accuracy, freshness, demand, visibility, business value, links, overlap, cost, and future usefulness.
 4. **Diagnose the cause.** Separate staleness from demand, intent, SERP, competition, technical, publisher, and ranking-system changes.
 5. **Choose the action.** Keep, correct, update, rewrite, consolidate, repurpose, or retire.
-6. **Resolve ownership handoffs.** Send resource-identity decisions to Information Architecture and URL/index-state mechanics to Technical SEO.
-7. **Execute the editorial work.** Preserve useful evidence, assets, provenance, and accumulated value.
+6. **Execute the editorial work.** Preserve useful evidence, assets, provenance, and accumulated value.
+7. **Resolve architecture and technical handoffs.** Send resource-identity decisions to Information Architecture and URL/index-state mechanics to Technical SEO.
 8. **Measure the result.** Compare against the recorded baseline and account for external changes.
 9. **Record the decision.** Preserve rationale, evidence, confidence, and implementation details.
 10. **Set the next trigger.** Use risk, source changes, demand shifts, product changes, or performance signals to determine the next review.
