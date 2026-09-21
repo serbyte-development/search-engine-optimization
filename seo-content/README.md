@@ -25,7 +25,7 @@ Three editorial systems organize the cluster:
 | --- | --- |
 | **[Content Planning](./content-planning/)** | Defines the resource's editorial purpose, audience task, scope, coverage, evidence needs, format, assets, and brief. |
 | **[Content Creation & Quality](./content-creation-and-quality/)** | Researches, sources, drafts, edits, validates, and improves the substantive content for originality, accuracy, useful detail, and production quality. |
-| **Content Maintenance & Lifecycle** | Audits existing content and decides when to keep, update, rewrite, consolidate, repurpose, or retire it as information, demand, and site needs change. |
+| **[Content Maintenance & Lifecycle](./content-maintenance-and-lifecycle/)** | Audits existing content and decides when to keep, update, rewrite, consolidate, repurpose, or retire it as information, demand, and site needs change. |
 
 These systems form a loop. Maintenance can reveal that an existing resource needs a new brief, additional research, a rewrite, or retirement. Newly published resources enter the same lifecycle and remain subject to later review.
 
