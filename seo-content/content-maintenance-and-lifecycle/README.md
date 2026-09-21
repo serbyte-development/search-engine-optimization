@@ -348,6 +348,28 @@ Current practitioner descriptions of programmatic SEO center on structured data,
 9. **Record the decision.** Preserve rationale, evidence, confidence, and implementation details.
 10. **Set the next trigger.** Use risk, source changes, demand shifts, product changes, or performance signals to determine the next review.
 
+## Myths
+
+### Delete or `noindex` every page with zero organic traffic
+
+Low or zero organic traffic is one performance observation. It does not establish that the resource has no value or cannot recover.
+
+A controlled SearchPilot test provides a useful counterexample: thin nutrition-information pages with low traffic were candidates for retirement, yet enriching that page type produced nearly a 20% organic-traffic uplift in the tested context.[^enrichment-test]
+
+Before retiring a low-traffic resource, diagnose its task, recoverability, business value, backlinks, citations, support or historical role, maintenance cost, future demand, and relationship to other resources.
+
+### Every page should be refreshed on a fixed schedule
+
+Freshness requirements depend on the information need. Current prices, regulations, product versions, statistics, and recurring events can require frequent review. Stable historical or conceptual resources can remain useful for much longer.[^raters]
+
+Google internally represents time sensitivity, semantic dates, and significant updates as distinct concepts.[^perdoc] Use risk-based and event-driven review triggers that reflect how quickly the underlying information can change.
+
+### A ranking decline proves the content is stale
+
+Ranking and traffic declines can result from changing demand, shifting intent, new SERP features, stronger competitors, technical problems, publisher changes, or broader ranking-system changes. Google-authored research independently shows that query intent can change over time even when the query string stays the same.[^shifting-intent]
+
+Treat **content decay** as the observed decline pattern.[^decay] Diagnose the cause before choosing an update, rewrite, consolidation, retirement, or technical fix.
+
 ## Evidence and Interpretation
 
 Content Warehouse provides strong internal evidence that Google represents significant updates, semantic dates, time sensitivity, and other freshness-related concepts. Court-released material and Google research independently support fresh queries and time-varying information needs. Google patents document historical freshness and update mechanisms with production-use limits.
