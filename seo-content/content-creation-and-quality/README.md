@@ -1,6 +1,6 @@
 # Content Creation & Quality
 
-Content Creation & Quality turns an approved content brief into a verified substantive resource and its supporting evidence, assets, and provenance.
+Content Creation & Quality turns an approved content brief into a verified substantive resource with supporting evidence, assets, and provenance.
 
 [Content Planning](../content-planning/) defines the reader task, scope, evidence requirements, format, original-contribution plan, and acceptance criteria. Content Creation & Quality performs the research and production work required to satisfy that specification. [On-Page SEO](../../on-page-seo/) later owns page-level expression such as final headings, terminology placement, titles, snippets, links, and image presentation.
 
@@ -21,13 +21,14 @@ flowchart LR
     P --> H[Accepted resource handoff]
 ```
 
-Creation and quality form one production loop. Source selection affects accuracy. Original work affects contribution. Drafting affects usefulness. Verification and editing test the same artifact against the brief.
+Creation and quality form one production loop. Source selection affects accuracy. Original work affects contribution. Drafting affects usefulness. Verification and review test the resource against the brief.
 
 ## Define Quality Around the Resource Purpose
 
 For this guide, **editorial content quality** is how well the substantive content performs its defined purpose with appropriate accuracy, evidence, contribution, expertise or experience, effort, skill, and depth for the task.
 
-This is an editorial model for production. Google's **Quality/Q*** is a broader ranking system containing page-level and site-level evidence, including PageRank and other signals.[^pxr0356][^pxr0357]
+> [!NOTE]
+> Editorial content quality here is a production model. Google's **Quality/Q*** is a broader ranking system containing page-level and site-level evidence, including PageRank and other signals.[^pxr0356][^pxr0357]
 
 Several evidence layers inform the production standard:
 
@@ -42,7 +43,7 @@ Several evidence layers inform the production standard:
 
 The Search Quality Rater Guidelines evaluate Main Content according to purpose and use concepts including effort, originality, talent or skill, and accuracy.[^raters] The appropriate standard changes with the task and consequences. These are evaluation concepts; Google's ranking weights remain undisclosed.
 
-## Build a Research Record Before Drafting
+## Build the Research Record
 
 Start production by converting the brief into a research record.
 
@@ -60,11 +61,9 @@ Record:
 
 This record gives drafting and later fact-checking the same traceable foundation. It also gives Content Maintenance & Lifecycle the provenance needed to diagnose staleness during future updates.
 
-## Research Claims From Appropriate Sources
+## Research the Evidence
 
-Choose sources according to the claim being made.
-
-A useful production standard is to trace important claims to the source closest to the underlying fact, then add independent corroboration when the consequences, controversy, or uncertainty justify it.
+Choose sources according to the claim. Trace important claims to the source closest to the underlying fact, then add independent corroboration when the consequences, controversy, or uncertainty justify it.
 
 | Claim type | Strong starting evidence |
 | --- | --- |
@@ -89,9 +88,9 @@ For consequential claims, keep enough information for a reviewer to reconstruct 
 - important limitations
 - whether the final statement is direct evidence, supported inference, practitioner observation, or editorial synthesis
 
-Citation count is a weak proxy for quality. Claim-source alignment is the useful standard.
+Evaluate evidence through claim-source alignment. Citation count alone is a weak proxy for quality.
 
-## Create Original and Expert Contribution Where the Task Needs It
+## Create Original and Expert Contribution
 
 Originality can come from new information or from substantive work applied to existing information.
 
@@ -111,13 +110,13 @@ Google's internal `ContentAttributions` structure records credit from one page t
 
 `PerDocData.OriginalContentScore` has a narrow documented scope: the field is present only for pages with little content.[^perdoc] That limitation makes it unsuitable as a general publisher originality metric.
 
-### Paraphrase and contribution answer different questions
+### Evaluate substantive contribution
 
-Lexically different wording establishes that text has changed. Meaningful contribution asks whether the resource adds useful information, evidence, expertise, experience, analysis, examples, or functionality.
+Lexically different wording establishes that text has changed. Evaluate substantive contribution through the useful information, evidence, expertise, experience, analysis, examples, or functionality the resource adds.
 
-Passing a plagiarism detector can help identify copied language. It provides no measure of substantive contribution.
+Use plagiarism detection to identify copied language, then evaluate substantive contribution separately.
 
-Controlled SearchPilot experiments show why unique wording requires context. One 2022 test gained almost 14% after replacing templated copy with unique content, while a later series of 16 tests across six international domains produced 12 inconclusive results.[^unique-test][^unique-series] Unique prose can matter in a particular resource; production quality depends on the job that prose performs.
+Controlled SearchPilot experiments show why unique wording requires context. One 2022 test gained almost 14% after replacing templated copy with unique content. A later series of 16 tests across six international domains produced 12 inconclusive results.[^unique-test][^unique-series] Unique prose can matter in a particular resource; production quality depends on the job that prose performs.
 
 ## Use Experience and Expertise for the Claims They Support
 
@@ -129,7 +128,7 @@ The rater guidelines treat both as trust-relevant depending on the page purpose 
 
 An author bio, credential, or expert-review label can help readers understand provenance when it is accurate. The production value comes from the knowledge, experience, review, and accountability reflected in the content. [On-Page SEO](../../on-page-seo/) covers the separate myth that E-E-A-T is a direct ranking factor.
 
-## Draft From the Evidence and Reader Task
+## Draft From the Evidence and Task
 
 The draft should convert the research record into a resource that performs the task specified in the brief.
 
@@ -148,7 +147,7 @@ Content length follows the work required by the resource. Controlled tests have 
 
 ### SEO copywriting sits inside drafting
 
-SEO copywriting is the writing work that communicates the resource clearly while preserving its search relevance and, where appropriate, supporting a commercial action.
+SEO copywriting is the writing work that communicates the resource clearly, preserves its search relevance, and supports a commercial action where appropriate.
 
 The broader industry term often mixes keyword selection, intent analysis, outlining, drafting, metadata, and internal links.[^seo-writing] This knowledge base assigns those activities to their primary disciplines. Creation & Quality owns the substantive writing and editing. Keyword Research owns target selection, Content Planning owns the brief, and On-Page SEO owns page-element implementation.
 
@@ -169,9 +168,9 @@ For material claims:
 
 Google-authored Knowledge-Based Trust research studied factual correctness as a distinct source-trustworthiness dimension across billions of extracted facts.[^kbt] The paper provides research evidence for factual correctness as a trust concept. Current Search deployment remains unestablished.
 
-## Produce and Validate Supporting Content
+## Validate Supporting Assets
 
-The substantive resource can include more than prose. Create and verify the assets required by the brief:
+Create and verify the supporting assets required by the brief:
 
 - tables and datasets
 - screenshots and photographs
@@ -185,44 +184,6 @@ The substantive resource can include more than prose. Create and verify the asse
 Apply the same provenance and accuracy standards to these assets. Label measured values, generated examples, simulated data, and illustrative diagrams appropriately.
 
 [Image SEO](../../on-page-seo/image-seo/) owns page-level image meaning and presentation. [Technical SEO](../../technical-seo/) owns delivery, rendering, structured data, and performance implementation.
-
-## Add Stronger QA to AI-Assisted Production
-
-AI-assisted creation remains subject to the same editorial acceptance criteria. The workflow needs stronger verification where generated material introduces additional failure modes.
-
-The September 2025 rater guidelines evaluate generative-AI use through the resulting page purpose and quality.[^raters] Google's March 2024 scaled-content abuse framing focuses on low-value content produced at scale to manipulate rankings across automated, human, and mixed production.[^scaled-content]
-
-Independent AI research provides a practical QA reason. FActScore shows that long-form model output can mix supported and unsupported atomic claims, motivating claim-level factual verification.[^factscore] Nature research on semantic entropy independently documents confident false or unsubstantiated generations and methods that detect only a subset of those failures.[^semantic-entropy]
-
-For AI-assisted production:
-
-- verify generated factual claims against inspected sources
-- resolve every generated citation to a real source before publication
-- check numbers, names, dates, quotations, and technical details independently
-- compare generated summaries with the underlying source and verify every material claim
-- review for duplicated structure, unsupported generalization, and lost caveats
-- preserve human or accountable editorial review for consequential claims
-- record where original data, expert input, or firsthand experience actually came from
-
-A controlled SearchPilot test of AI-generated content produced a 12.6% predicted organic uplift in its US market and an inconclusive result in Australia.[^ai-test] The experiment establishes that AI origin did not prevent a positive result in that context. It provides no universal ranking benefit or safety guarantee.
-
-## Scale Multiplies Production Defects
-
-Scaled and programmatic production require quality controls at the system level as well as the individual-resource level.
-
-Practitioner workflows describe programmatic SEO as producing many resources from structured data, repeatable templates, and automated or semi-automated publishing systems.[^programmatic] That operating model crosses several disciplines, so full Programmatic SEO ownership remains deferred in this knowledge base.
-
-Creation & Quality owns the production controls that scale with the content:
-
-- source and dataset validation
-- template-level claim review
-- representative sample review before full publication
-- edge-case and anomaly testing
-- duplicate or low-value output detection
-- source freshness and update rules
-- escalation rules for pages requiring human or expert judgment
-
-Google's scaled-content abuse framing applies to low-value ranking-oriented scale across automated, human, and mixed production.[^scaled-content] The production method provides one diagnostic input. Reader value, accuracy, contribution, and purpose remain central editorial questions.
 
 ## Run Editorial Quality Review
 
@@ -243,6 +204,48 @@ Review the finished substantive resource against both the brief and the evidence
 
 Internal Google artifacts make clear that quality representation varies by content type. `CompressedQualitySignals` includes specialized UGC and product-review quality fields alongside broader page and site signals.[^compressed-quality] Editorial review should likewise reflect the resource's actual purpose and medium.
 
+## Run Production QA
+
+Production QA adds checks for production methods that introduce repeatable failure modes.
+
+### AI-assisted production
+
+AI-assisted creation remains subject to the same editorial acceptance criteria. Generated material requires stronger verification where it introduces additional failure modes.
+
+The September 2025 rater guidelines evaluate generative-AI use through the resulting page purpose and quality.[^raters] Google's March 2024 scaled-content abuse framing focuses on low-value content produced at scale to manipulate rankings across automated, human, and mixed production.[^scaled-content]
+
+Independent AI research provides a practical QA reason. FActScore shows that long-form model output can mix supported and unsupported atomic claims, motivating claim-level factual verification.[^factscore] Nature research on semantic entropy independently documents confident false or unsubstantiated generations and methods that detect only a subset of those failures.[^semantic-entropy]
+
+For AI-assisted production:
+
+- verify generated factual claims against inspected sources
+- resolve every generated citation to a real source before publication
+- check numbers, names, dates, quotations, and technical details independently
+- compare generated summaries with the underlying source and verify every material claim
+- review for duplicated structure, unsupported generalization, and lost caveats
+- preserve human or accountable editorial review for consequential claims
+- record where original data, expert input, or firsthand experience actually came from
+
+A controlled SearchPilot test of AI-generated content produced a 12.6% predicted organic uplift in its US market and an inconclusive result in Australia.[^ai-test] The experiment establishes that AI origin did not prevent a positive result in that context. It provides no universal ranking benefit or safety guarantee.
+
+### Scaled and programmatic production
+
+Scaled and programmatic production require quality controls at the system level as well as the individual-resource level.
+
+Practitioner workflows describe programmatic SEO as producing many resources from structured data, repeatable templates, and automated or semi-automated publishing systems.[^programmatic] That operating model crosses several disciplines, so full Programmatic SEO ownership remains deferred in this knowledge base.
+
+Creation & Quality owns the production controls that scale with the content:
+
+- source and dataset validation
+- template-level claim review
+- representative sample review before full publication
+- edge-case and anomaly testing
+- duplicate or low-value output detection
+- source freshness and update rules
+- escalation rules for pages requiring human or expert judgment
+
+Google's scaled-content abuse framing applies to low-value ranking-oriented scale across automated, human, and mixed production.[^scaled-content] The production method provides one diagnostic input. Reader value, accuracy, contribution, and purpose remain central editorial questions.
+
 ## Apply Acceptance Criteria and Hand Off
 
 The resource is ready for downstream implementation when:
@@ -257,7 +260,7 @@ The resource is ready for downstream implementation when:
 - remaining open issues are explicit
 - On-Page and Technical implementation dependencies have clear owners
 
-The handoff should include the accepted content, assets, relevant evidence/provenance, and unresolved constraints. On-Page SEO can then optimize the visible page implementation without reconstructing the editorial reasoning.
+The handoff should include the accepted content, assets, relevant evidence/provenance, and unresolved constraints. This gives On-Page SEO the editorial reasoning needed to optimize the visible page implementation.
 
 ## Keep Neighboring Work in Its Primary Domain
 
@@ -272,7 +275,7 @@ The handoff should include the accepted content, assets, relevant evidence/prove
 | AI Overviews, AI Mode, LLM citations, AI crawlers, generative-search visibility | [AI SEO](../../ai-seo/) |
 | Audits, staleness diagnosis, updates, rewrites, consolidation, pruning, retirement | Content Maintenance & Lifecycle |
 
-AI used to create ordinary web content belongs in this production workflow. AI-mediated search visibility belongs to AI SEO.
+AI-assisted creation of ordinary web content belongs in this production workflow. [AI SEO](../../ai-seo/) owns AI-mediated search visibility.
 
 ## A Practical Creation and Quality Checklist
 
