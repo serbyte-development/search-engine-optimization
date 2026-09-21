@@ -9,7 +9,7 @@ paths:
 
 # Myth Backlog
 
-Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths), [On-Page SEO Myths](../../on-page-seo/README.md#myths), [SEO Content Myths](../../seo-content/README.md#myths), and [Content Planning Myths](../../seo-content/content-planning/README.md#myths).
+Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths), [On-Page SEO Myths](../../on-page-seo/README.md#myths), [SEO Content Myths](../../seo-content/README.md#myths), [Content Planning Myths](../../seo-content/content-planning/README.md#myths), and [Content Creation & Quality Myths](../../seo-content/content-creation-and-quality/README.md#myths).
 
 [Myth Scout](./myth-scout.md) owns discovery instructions.
 

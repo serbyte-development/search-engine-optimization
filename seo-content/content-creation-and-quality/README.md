@@ -290,6 +290,40 @@ AI-assisted creation of ordinary web content belongs in this production workflow
 9. **Run production QA.** Apply AI, automation, scale, or template-specific checks where relevant.
 10. **Hand off the accepted resource.** Preserve content, assets, provenance, open issues, and implementation dependencies.
 
+## Myths
+
+### Passing a plagiarism checker proves the content is original
+
+Plagiarism detection can identify copied or closely matching language. Substantive originality comes from the useful information, evidence, experience, expertise, analysis, examples, data, or functionality the resource contributes.
+
+Google's internal `ContentAttributions` structure represents credit from one page to another, and Google patents document mechanisms for identifying original and copied content.[^attributions][^originality-patent] A plagiarism score provides no equivalent measure of reader value or substantive contribution.
+
+Evaluate what the resource adds after the wording changes.
+
+### More citations and authority links directly improve rankings
+
+Citations are useful when they let readers and reviewers verify claims, inspect evidence, and understand provenance. Their value depends on claim-source alignment.
+
+Google's `ContentAttributions` documentation describes attribution that gives credit to the attributed page and is used during ranking to promote that page.[^attributions] It provides no publisher-facing citation quota or formula for the citing page.
+
+Choose sources because they support the claim. Preserve enough provenance to make the evidence reviewable.
+
+### Human-written content is inherently higher quality than AI-assisted content
+
+Production method provides one part of the quality diagnosis. The finished resource still needs appropriate accuracy, evidence, contribution, expertise or experience, effort, skill, and verification.
+
+Google's scaled-content framing covers low-value ranking-oriented production across automated, human, and mixed methods.[^scaled-content] A controlled SearchPilot AI-content test produced a positive US result and an inconclusive Australian result.[^ai-test]
+
+AI-detector scores and human rewriting also leave the core QA questions unresolved. Verify claims, citations, provenance, originality, and reader value directly.
+
+### Programmatic SEO is automatically spam
+
+Programmatic production uses repeatable templates, structured data, and automated or semi-automated publishing to create resources at scale.[^programmatic]
+
+Google's scaled-content abuse framing focuses on low-value content produced at scale to manipulate rankings across automated, human, and mixed production methods.[^scaled-content] Scale increases the impact of both useful systems and production defects.
+
+Evaluate the dataset, resource identity, factual accuracy, usefulness, template quality, edge cases, and QA process. Full Programmatic SEO ownership remains a cross-disciplinary question in this guide.
+
 ## Evidence and Interpretation
 
 Court-released Google engineer interviews directly establish Quality/Q* as ranking machinery and describe ranking-signal development using webpage content and human-rater label data. Content Warehouse artifacts establish represented content-derived concepts including article effort, specialized review/UGC quality, limited originality scoring, and source attribution. Their exact current weights and universal deployment remain undisclosed.
