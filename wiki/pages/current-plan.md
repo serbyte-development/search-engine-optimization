@@ -17,17 +17,17 @@ Repository checked 2026-09-21.
 
 ## Resume point
 
-The SEO Content cluster finished on 2026-09-21. Its researched Level 2 structure is:
+Link Building root research established its parent landing page and initial Level 2 architecture on 2026-09-21:
 
-1. [Content Planning](../../seo-content/content-planning/)
-2. [Content Creation & Quality](../../seo-content/content-creation-and-quality/)
-3. [Content Maintenance & Lifecycle](../../seo-content/content-maintenance-and-lifecycle/)
+1. **Link Prospecting & Outreach**
+2. **Link Earning & Linkable Assets**
+3. **Digital PR**
+4. **Backlink Analysis & Monitoring**
 
-All three children remain single pages with no deeper children. Programmatic SEO remains a deferred cross-root ownership question because its workflow spans Strategy, Information Architecture, Content, On-Page, Technical, Analytics, and Maintenance.
+Research each child from a blank slate before creating its directory. Root `MEMORY.md` holds the temporary Link Building cluster handoff.
 
-Continue with an unfinished root:
+After Link Building, the unfinished roots are:
 
-- [Link Building](../../link-building/)
 - [Local SEO](../../local-seo/)
 - [SEO Strategy](../../seo-strategy/)
 - [SEO Analytics & Measurement](../../seo-analytics/)
@@ -36,6 +36,10 @@ Continue with an unfinished root:
 - [AI SEO](../../ai-seo/)
 
 These roots currently contain brief introductions and await substantive research and child-structure decisions.
+
+## Continue Link Building
+
+For each planned child, read the Link Building parent, relevant neighboring pages, root `MEMORY.md`, and [Project Memory](./project-memory.md). Assign the [Deep Research Agent](./research-agent.md) to investigate the child from a blank slate before creating its directory. [Content Authoring](./content-authoring.md) provides the writing and review loop.
 
 ## Continue another root
 

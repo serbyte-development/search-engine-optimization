@@ -41,3 +41,7 @@ The wiki accumulated public SEO explanations and a second topic tree, increasing
 ## 2026-09-20 - Split SEO Content into three editorial lifecycle workflows
 
 Blank-slate root research defined SEO Content as the editorial lifecycle of an already-selected search opportunity and already-defined resource. The initial Level 2 model is Content Planning, Content Creation & Quality, and Content Maintenance & Lifecycle. Content audits stay inside lifecycle because their output is a keep/update/rewrite/consolidate/retire decision; content quality stays with creation because production and quality review share evidence and workflow. Programmatic SEO remains deferred until focused research resolves its ownership across content production, strategy, information architecture, and technical implementation.
+
+## 2026-09-21 - Split Link Building into four external-relationship workflows
+
+Blank-slate root research defined Link Building as acquisition and stewardship of external hyperlinks, separate from Authority's conceptual model of link-derived strength and Internal Linking's same-site implementation. The initial Level 2 model is Link Prospecting & Outreach, Link Earning & Linkable Assets, Digital PR, and Backlink Analysis & Monitoring. Individual tactics such as competitor backlink analysis, broken-link building, resource-page outreach, guest contributions, unlinked mentions, and reclamation stay subordinate because they share the workflows and evidence of those four systems.
