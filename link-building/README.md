@@ -277,6 +277,28 @@ Use metrics and formulas to generate investigation when useful. Evaluate the act
 8. **Monitor meaningful changes.** Detect important link losses, broken targets, and acquisition-quality problems.
 9. **Reclaim or iterate when worthwhile.** Repair valuable relationships and improve the next campaign from observed evidence.
 
+## Myths
+
+### Domain Authority or Domain Rating is Google's authority score
+
+Moz Domain Authority, Ahrefs Domain Rating, Semrush Authority Score, and similar metrics are third-party models. They can help compare and filter large datasets inside the tool that created them.
+
+Google's disclosed systems separately represent production PageRank, site-level authority information, source-page quality, anchor context, spam information, and other link properties.[^pagerank][^quality][^anchors]
+
+Use commercial authority metrics as workflow proxies. They do not reveal Google's PageRank, Q*, `siteAuthority`, or the ranking value of a specific link.
+
+### Nofollow links never count for anything
+
+Google changed `nofollow` in 2019 so `nofollow`, `sponsored`, and `ugc` act as hints about which links Search should consider or exclude.[^nofollow]
+
+The attribute describes the relationship. A qualified link can still create referral traffic, discovery, reputation, and business value. Google exposes no publisher formula for when a particular qualified link contributes to ranking systems.
+
+### There is a safe anchor-text percentage for backlinks
+
+Google uses anchor text as relevance evidence and internally represents surrounding context, phrase patterns, spam information, trusted anchors, and changing-anchor statistics.[^pxr0356][^anchors][^spam][^anchor-stats][^trusted]
+
+Those systems provide no publisher-facing percentage for exact-match, branded, partial-match, naked-URL, or generic anchors. Treat externally controlled anchor wording as part of the real source-to-target relationship and evaluate it in context.
+
 ## Evidence and Interpretation
 
 Court-released Google engineer interviews directly establish Anchors as query-dependent relevance evidence and PageRank as a current input to Google's Quality systems. Content Warehouse artifacts provide deeper structural evidence for anchor text, source context, source quality, PageRank-related weighting, timing, redundancy, and spam processing. Exact current weights and publisher-facing formulas remain undisclosed.
