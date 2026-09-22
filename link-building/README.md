@@ -12,7 +12,7 @@ Four Level 2 workflows organize the cluster:
 
 | Area | Reader job |
 | --- | --- |
-| **Link Prospecting & Outreach** | Find plausible linking opportunities, qualify them, make relevant requests, and track placements. |
+| **[Link Prospecting & Outreach](./link-prospecting-and-outreach/)** | Find plausible linking opportunities, qualify them, make relevant requests, and track placements. |
 | **Link Earning & Linkable Assets** | Create or expose resources that other publishers independently choose to reference. |
 | **Digital PR** | Turn newsworthy data, expertise, events, or stories into earned media coverage, mentions, and links. |
 | **Backlink Analysis & Monitoring** | Understand the existing backlink graph, measure acquisition, detect meaningful losses, reclaim value, and diagnose risk. |
