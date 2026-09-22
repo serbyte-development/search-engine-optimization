@@ -10,7 +10,7 @@ paths:
 
 # Myth Backlog
 
-Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths), [On-Page SEO Myths](../../on-page-seo/README.md#myths), [SEO Content Myths](../../seo-content/README.md#myths), [Content Planning Myths](../../seo-content/content-planning/README.md#myths), [Content Creation & Quality Myths](../../seo-content/content-creation-and-quality/README.md#myths), [Content Maintenance & Lifecycle Myths](../../seo-content/content-maintenance-and-lifecycle/README.md#myths), and [Link Building Myths](../../link-building/README.md#myths).
+Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths), [On-Page SEO Myths](../../on-page-seo/README.md#myths), [SEO Content Myths](../../seo-content/README.md#myths), [Content Planning Myths](../../seo-content/content-planning/README.md#myths), [Content Creation & Quality Myths](../../seo-content/content-creation-and-quality/README.md#myths), [Content Maintenance & Lifecycle Myths](../../seo-content/content-maintenance-and-lifecycle/README.md#myths), [Link Building Myths](../../link-building/README.md#myths), and [Link Prospecting & Outreach Myths](../../link-building/link-prospecting-and-outreach/README.md#myths).
 
 [Myth Scout](./myth-scout.md) owns discovery instructions.
 

@@ -2,10 +2,10 @@
   "version": 1,
   "pages": {
     "pages/current-plan.md": {
-      "fingerprint": "sha256:6d94641653671f3f0c4cc3cef64edd138f7b68f39eb41b6d3012f63b69c2bfa3"
+      "fingerprint": "sha256:e3e9f449fdfd5a9485b9cf68a3d846caa3a627a5821f0b2b17f65d13e76e1227"
     },
     "pages/seo-myths.md": {
-      "fingerprint": "sha256:03e861b563309d2a78b62ce29a24f5cf0a20d22a1c768400c07dc1353789bdb6"
+      "fingerprint": "sha256:1cdd9e1d3309086e25b0fd125fa57a77d91e37be8b5ca1b8821fecd4c6ce258a"
     }
   }
 }

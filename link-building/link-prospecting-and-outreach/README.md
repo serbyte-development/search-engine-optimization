@@ -166,6 +166,8 @@ A separate 2019 Backlinko/Pitchbox analysis of 12 million outreach emails found 
 
 These are observational outreach datasets from different populations and periods. They support relevance and thoughtful personalization as useful operating practices. They do not establish a universal reply-rate benchmark or causal uplift for every tactic.
 
+Subject-line findings are similarly campaign-specific. The Backlinko/Pitchbox study found higher response rates for longer, more descriptive subject lines in its sample.[^backlinko-study] Use the subject line to identify the real context of the request. Test wording against your own campaign history and skip universal character targets.
+
 ### Avoid fake personalization
 
 Adding a recipient's name, article title, or generic compliment can make a template look personalized without improving the actual request.
@@ -321,6 +323,36 @@ Unlinked mentions belong here when no hyperlink previously existed. A genuinely 
 9. **Measure the funnel.** Separate reply, positive-response, placement, and live-link rates.
 10. **Measure downstream outcomes.** Track search, referral, conversion, and relationship effects separately.
 
+## Myths
+
+### A backlink from a page with organic traffic is inherently stronger
+
+Estimated organic traffic is useful for prospect triage and referral planning. Current Google evidence does not expose it as a link-weight input.
+
+An Ahrefs observational study across 44,589 SERPs found that counts of backlinks and referring domains from pages with estimated organic traffic did not correlate more strongly with rankings than the corresponding overall counts.[^traffic-study] The study is correlational and uses third-party traffic estimates, so it cannot reveal Google's exact link weighting.
+
+Evaluate the source page, graph relationship, context, editorial independence, and target fit. Use traffic as one prospecting clue.
+
+### `.edu` and `.gov` backlinks receive an inherent authority bonus
+
+Google states that top-level domains such as `.com`, `.org`, and `.gov` do not receive a ranking advantage simply because of the TLD.[^tld]
+
+The same source-page evaluation applies to educational and government pages. A legitimate university research page or government resource can be valuable because of the actual page, source, context, links, and audience. The domain suffix alone provides no documented special multiplier.
+
+### A paid guest post is safe when the site has high DR or traffic
+
+Third-party authority and traffic metrics do not override the relationship that created the link.
+
+Google's spam policy includes buying or selling links for ranking purposes and paid articles whose links pass ranking credit.[^spam-policy] Google's guidance on large-scale guest and contributor campaigns also identifies keyword-rich links and campaigns whose main purpose is link acquisition as link-scheme risk.[^guest-campaigns]
+
+A guest contribution can legitimately inform another publication's audience. Evaluate the editorial purpose, compensation, relationship qualification, and actual source page. High vendor metrics do not make a manipulative placement compliant.
+
+### All reciprocal links are spam
+
+Websites can naturally reference one another when each link serves its own readers. Google's spam policy specifically identifies **excessive** link exchanges and partner pages created for cross-linking as manipulative patterns.[^spam-policy]
+
+Evaluate each direction independently. A reciprocal relationship with a real editorial or business reason differs from a campaign whose primary rule is exchanging links for ranking credit.
+
 ## Evidence and Interpretation
 
 Google's court-released and internal technical evidence establishes the link context used for qualification: anchor wording, source context, source-page information, PageRank-related data, and spam systems. Google's public spam policies establish relationship boundaries around paid links, excessive exchanges, automation, directories, and distributed content.
@@ -343,3 +375,5 @@ Prospecting tactics and outreach operations are publisher workflows. Current evi
 [^gmail]: [Gmail Help: Email sender guidelines](https://support.google.com/mail/answer/81126?hl=en).
 [^spam-policy]: [Google Search spam policies: link spam](https://developers.google.com/search/docs/essentials/spam-policies#link-spam).
 [^guest-campaigns]: [Google: A reminder about links in large-scale article campaigns](https://developers.google.com/search/blog/2017/05/a-reminder-about-links-in-large-scale), May 25, 2017.
+[^traffic-study]: [Ahrefs: Do Links From Pages With Traffic Help You Rank Higher?](https://ahrefs.com/blog/links-with-traffic-study/), February 19, 2019.
+[^tld]: [Google Search Central: Site position in Google Search results FAQ](https://developers.google.com/search/help/site-position-in-search-faq), updated May 6, 2026.
