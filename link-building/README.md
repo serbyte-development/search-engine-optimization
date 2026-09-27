@@ -13,7 +13,7 @@ Four Level 2 workflows organize the cluster:
 | Area | Reader job |
 | --- | --- |
 | **[Link Prospecting & Outreach](./link-prospecting-and-outreach/)** | Find plausible linking opportunities, qualify them, make relevant requests, and track placements. |
-| **Link Earning & Linkable Assets** | Create or expose resources that other publishers independently choose to reference. |
+| **[Link Earning & Linkable Assets](./link-earning-and-linkable-assets/)** | Create or expose resources that other publishers independently choose to reference. |
 | **Digital PR** | Turn newsworthy data, expertise, events, or stories into earned media coverage, mentions, and links. |
 | **Backlink Analysis & Monitoring** | Understand the existing backlink graph, measure acquisition, detect meaningful losses, reclaim value, and diagnose risk. |
 
@@ -142,7 +142,7 @@ Common prospect sources include:
 
 Competitor backlink analysis generates leads. A competitor link shows that a relationship has existed; the current source page and target fit still require review.
 
-### Link Earning & Linkable Assets
+### [Link Earning & Linkable Assets](./link-earning-and-linkable-assets/)
 
 Some resources attract links because they satisfy a recurring reference need.
 
