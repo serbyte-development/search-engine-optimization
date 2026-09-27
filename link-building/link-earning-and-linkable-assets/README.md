@@ -1,8 +1,8 @@
 # Link Earning & Linkable Assets
 
-Link Earning & Linkable Assets is the workflow for identifying recurring external reference needs, creating resources that satisfy them, helping relevant publishers discover those resources, and preserving the material they choose to cite.
+**Link earning** involves identifying recurring external reference needs, creating resources that satisfy them, helping relevant publishers discover them, and preserving what they cite. A **linkable asset** is a resource with a defensible reason for another publisher to reference it.
 
-The useful unit is the **reference relationship**: a publisher has a reason to support a claim, attribute a contribution, explain background, enable an action, or direct readers to a primary resource. A linkable asset earns attention when it performs that job well enough for another publisher to choose it independently.
+Plan around the **reference relationship**: a publisher needs to support a claim, attribute a contribution, explain background, enable an action, or direct readers to a primary resource. The asset serves that need, and the publisher independently decides whether to cite it.
 
 [SEO Content](../../seo-content/) owns the research, production, sourcing, licensing, and substantive maintenance of the resource. Link Earning owns the external reference strategy: the linking audience, reference need, citation requirements, distribution plan, and interpretation of the backlink response.
 
@@ -10,29 +10,24 @@ The useful unit is the **reference relationship**: a publisher has a reason to s
 
 ```mermaid
 flowchart LR
-    A[Identify publishing audience] --> N[Observe reference needs]
-    N --> B[Write reference-need brief]
-    B --> C[Create resource with SEO Content]
-    C --> R[Make cited material ready to evaluate]
-    R --> D[Distribute through relevant discovery routes]
-    D --> E[Observe independent citations]
-    E --> M[Preserve cited material]
-    M --> O[Measure and iterate]
+    A[Audience and reference need] --> B[Brief and resource]
+    B --> C[Citation readiness]
+    C --> D[Discovery and citations]
+    D --> E[Preservation and measurement]
+    E --> A
 ```
 
-The primary planning artifact is a **reference-need brief**. It explains who may cite the resource, the publishing job the reference performs, the exact material likely to be cited, how that audience discovers resources, and what must remain accurate after publication.
+Use a **reference-need brief** to record who may cite the resource, why, which material they need, how they discover it, and what must remain accurate after publication.
 
 ## Start With the Reference Job
 
-Publishers link for different reasons.
+An exploratory study of journalism textbooks and educator interviews found links described as ways to expose sources, provide background, deepen explanations, and show other perspectives.[^journalistic-hyperlink]
 
-An exploratory study of journalism textbooks and educator interviews found links described as ways to expose sources, provide background, deepen explanations, and show other perspectives.[^journalistic-hyperlink] A separate large study of links in source-code comments found reference purposes including attribution, explanation, background information, licenses, and development issues.[^source-code-links]
+A separate large study of links in source-code comments found purposes including attribution, explanation, background information, licenses, and development issues.[^source-code-links]
 
-These populations differ from the whole web, but they support a useful planning question:
+These findings describe specific publishing populations. Use them to inform the planning question:
 
 > What job does the external reference perform for the publisher and its readers?
-
-Common reference jobs include:
 
 | Reference job | What the publisher needs |
 | --- | --- |
@@ -45,21 +40,21 @@ Common reference jobs include:
 
 The same format can serve several jobs. An original study may support a claim, provide a reusable chart, and supply a dataset. A calculator may be cited as a tool, an implementation example, or a methodology reference.
 
-Choose the contribution from the reference need. Avoid starting with a format such as "infographic," "survey," or "ultimate guide" and assuming the format itself creates link demand.
+Choose the contribution and format around the reference need. An infographic, survey, or guide still needs a clear reason to be cited.
 
 ## Define the Linking Audience by What It Publishes
 
-A linking audience is the set of people who create or maintain resources that could reasonably need the asset.
+A **linking audience** consists of people who create or maintain resources that could reasonably need the asset.
 
 Examples include:
 
-- researchers looking for evidence or data
-- journalists looking for primary material, statistics, or expert evidence
-- developers maintaining documentation or implementation guides
-- educators assembling explanations and teaching resources
-- analysts publishing comparisons, benchmarks, or market commentary
-- curators maintaining directories, reference pages, or recommended-resource lists
-- subject-matter publishers explaining the same problem from another angle
+- **Researchers** looking for evidence or data
+- **Journalists** looking for primary material, statistics, or expert evidence
+- **Developers** maintaining documentation or implementation guides
+- **Educators** assembling explanations and teaching resources
+- **Analysts** publishing comparisons, benchmarks, or market commentary
+- **Curators** maintaining directories, reference pages, or recommended-resource lists
+- **Subject-matter publishers** explaining the same problem from another angle
 
 This audience can differ from the commercial buyer or ordinary search audience.
 
@@ -67,7 +62,7 @@ A software buyer may compare features. A developer writing an integration guide 
 
 ### Inspect the cited unit
 
-Study the relationship at a finer level than the referring domain:
+Inspect the source passage and the specific material it references:
 
 **source passage → reference purpose → cited part of destination → publisher decision**
 
@@ -84,9 +79,9 @@ Study uncited alternatives and unlinked reuse where possible. Looking only at su
 
 ## Write a Reference-Need Brief
 
-Before commissioning the resource, record the external-reference case.
+Record these decisions before commissioning the resource.
 
-| Field | Decision |
+| Field | Question to answer |
 | --- | --- |
 | **Publishing audience** | Who maintains the potential reference, and for whom? |
 | **Reference need** | What claim, explanation, action, attribution, or source requirement needs support? |
@@ -103,8 +98,6 @@ The brief can justify a resource with modest direct search demand when the refer
 
 ## Choose an Asset That Satisfies the Need
 
-Linkable assets are resources with a defensible reason to be referenced. The asset family follows the work the publisher needs to perform.
-
 | Asset family | Potential reference value | Primary qualification |
 | --- | --- | --- |
 | **Original studies, surveys, experiments, benchmarks** | Supplies evidence unavailable elsewhere | Methodology and population support the stated conclusion |
@@ -114,19 +107,16 @@ Linkable assets are resources with a defensible reason to be referenced. The ass
 | **Maps, diagrams, photographs, visualizations** | Supplies visual evidence or explains a difficult relationship | Units, underlying data, attribution, accessibility, and reuse conditions are clear |
 | **Primary documents and case evidence** | Exposes the material underlying another account or analysis | Authenticity, context, completeness, and preservation are defensible |
 
-### Original research creates a reason to cite when the method holds up
+### Original research needs a defensible method
 
 Originality can create a reference opportunity. The method determines what the result can support.
 
 For surveys, benchmarks, and experiments, preserve:
 
-- population and sampling frame
-- collection period
-- units and definitions
-- exclusions and missing data
-- uncertainty and known limitations
-- sponsor or commercial relationships
-- enough methodology to reproduce or evaluate the result
+- **Scope:** population, sampling frame, collection period, units, and definitions
+- **Limitations:** exclusions, missing data, uncertainty, and known limitations
+- **Relationships:** sponsors and commercial relationships
+- **Method:** enough detail to reproduce or evaluate the result
 
 A newer statistic can measure a different population or definition. Check the underlying denominator and method before presenting it as a replacement for an older finding.
 
@@ -134,9 +124,9 @@ A newer statistic can measure a different population or definition. Check the un
 
 A statistics page, database, or reference collection can add value through verification, organization, normalization, comparison, interpretation, and maintenance.
 
-Keep the primary sources visible. A useful compilation should make clear which material is original, which material is derived, and what the collection contributes beyond copying other citations.
+Keep primary sources visible. Show which material is original, which is derived, and what the collection contributes.
 
-### Functional assets need inspectable assumptions
+### Tools need visible assumptions
 
 Calculators, benchmarks, code, and interactive tools can become reference destinations when other publishers can understand what they do and how results are produced.
 
@@ -146,7 +136,9 @@ Expose important inputs, units, assumptions, methods, limitations, and version i
 
 Useful content becomes easier to reference when another publisher can inspect the evidence, identify the cited material, and preserve the relationship.
 
-Several mature data-citation frameworks converge on these properties. FORCE11's Joint Declaration of Data Citation Principles emphasizes credit, evidence, persistent identification, access, and verification of the cited version or portion.[^force11] W3C's Data on the Web Best Practices covers provenance, quality information, licensing, identifiers, version indicators, and version history.[^w3c-data] The FAIR principles separately emphasize findability, accessibility, interoperability, and reuse.[^fair]
+Data-citation frameworks provide useful guidance. FORCE11's Joint Declaration of Data Citation Principles emphasizes credit, evidence, persistent identification, access, and verification of the cited version or portion.[^force11]
+
+W3C's Data on the Web Best Practices covers provenance, quality information, licensing, identifiers, version indicators, and version history.[^w3c-data] The FAIR principles emphasize findability, accessibility, interoperability, and reuse.[^fair]
 
 Applied to linkable assets, citation readiness includes:
 
@@ -156,13 +148,11 @@ Applied to linkable assets, citation readiness includes:
 4. **Clear reuse conditions.** Licensing, attribution, embed, download, or quotation requirements are understandable.
 5. **Accountable maintenance.** Material revisions, corrections, ownership, and superseded evidence can be reconstructed.
 
-These properties reduce evaluation and reuse friction. They do not guarantee that a publisher will cite the resource.
+These properties make evaluation and reuse easier. The publisher still decides whether to cite the resource.
 
 ## Distribute Where Publishers Discover Sources
 
-Independent citations still require discovery.
-
-Distribution can include:
+Help publishers discover the resource through routes they already use:
 
 - search visibility for reference-oriented queries
 - subject newsletters and professional communities
@@ -176,11 +166,11 @@ Google's Dataset Search research is a concrete example of a discovery system des
 
 ### Promotion and earned citation can coexist
 
-An earned link describes the publisher's decision. It does not require the publisher to discover the resource without promotion.
+An earned link reflects the publisher's independent decision. Promotion can introduce the resource while leaving that decision with the publisher.
 
 Ahrefs documented a 2020 statistics-page campaign that combined a curated resource with outreach to publishers already citing related statistics. The case reported 515 emails, 473 delivered messages, links from 27 contacted websites, and five additional websites that linked without recorded outreach.[^ahrefs-stats]
 
-The campaign combines several interventions and has no untreated control, so its conversion rate is specific to that campaign. It still demonstrates an important workflow: research the reference need, create a resource for it, and deliberately expose the resource to people already performing that publishing job.
+The campaign combined several interventions and had no untreated control. Its conversion rate is specific to that campaign. It illustrates a workflow: research a reference need, create a resource for it, and promote it to publishers with that need.
 
 Use [Link Prospecting & Outreach](../link-prospecting-and-outreach/) when the work becomes a one-to-one placement request. Use Digital PR when the primary workflow becomes journalist research, story development, timing, pitching, and media coverage.
 
@@ -190,9 +180,9 @@ A link can remain live while the evidence behind it stops supporting the source 
 
 Pew Research Center checked nearly one million sampled Common Crawl pages from 2013 through 2023 and found substantial disappearance among older web content.[^pew-decay] Separate scholarly research on web references describes **content drift**, where a reachable destination changes after it has been cited.[^content-drift]
 
-Treat availability and citation integrity as separate states:
+Check the destination's availability, function, and evidence separately:
 
-| State | Example | Response |
+| Dimension | Failure example | Response |
 | --- | --- | --- |
 | **Availability** | A cited report or file disappears | Restore it or provide an appropriate replacement |
 | **Functionality** | A calculator or tool dependency fails | Repair and validate its behavior |
@@ -205,18 +195,13 @@ Recurring datasets and benchmarks may need a current overview plus stable editio
 
 ## Measure the Resource and the Citations
 
-Use an **asset-and-citation record** to preserve how the resource was discovered, referenced, and maintained.
+Use an **asset-and-citation record** to track discovery, references, and maintenance. For each meaningful placement, record:
 
-For each meaningful placement, record:
-
-- source URL and publisher
-- actual destination URL
-- cited unit, finding, or version
-- surrounding source context
-- relationship attributes
+- source URL, publisher, and actual destination URL
+- cited unit, finding, or version, with the surrounding source context
+- relationship attributes and type of use: linked, unlinked, embedded, quoted, or syndicated
 - first observation and most recent verification
 - known acquisition or discovery evidence
-- whether the use is linked, unlinked, embedded, quoted, or syndicated
 
 Separate four measurement layers:
 
@@ -231,13 +216,13 @@ Separate four measurement layers:
 
 Large observational content studies have found weak relationships between social shares and backlinks.[^buzzsumo-moz][^backlinko-content]
 
-That does not rule out a path where a publisher discovers a resource through social distribution and later cites it. It does mean shares and links should be measured separately.
+Social distribution may still help a publisher discover a resource and later cite it. Measure shares and links separately.
 
 ### Count editorial decisions as well as URLs
 
-One syndicated story can create many referring URLs from one underlying editorial decision. One publisher can also cite the same resource independently in several genuinely different contexts.
+One syndicated story can create many referring URLs from one underlying editorial decision. One publisher can also cite the same resource independently in several distinct contexts.
 
-Report raw pages and domains, then preserve publisher or story clusters when they materially change the interpretation.
+Report raw pages and domains. Group related placements by publisher or story when those clusters materially change the interpretation.
 
 ### Keep acquisition evidence separate from downstream effects
 
@@ -249,20 +234,17 @@ Record the baseline and concurrent changes. Cost per verified placement can desc
 
 Suppose an organization publishes an annual benchmark.
 
-The reference-need brief identifies analysts, journalists, and operators who regularly need a current comparison point. Existing articles show that they cite a specific median, segment table, and year-over-year change.
+**Reference need.** Analysts, journalists, and operators regularly need a current comparison point. Existing articles cite a specific median, segment table, and year-over-year change. The brief records those uses.
 
-SEO Content produces the benchmark with documented sampling, definitions, exclusions, and methodology. The public resource includes:
+**Resource.** SEO Content produces the benchmark and documents sampling, definitions, exclusions, and methodology. The published resource includes:
 
-- a current overview
-- a stable annual edition
-- clearly addressable tables and findings
-- downloadable supporting data where appropriate
-- reusable charts with attribution guidance
-- a correction and revision history
+- a current overview and stable annual edition
+- addressable tables and findings, with supporting data downloads where appropriate
+- reusable charts with attribution guidance, plus a correction and revision history
 
-Link Earning distributes the benchmark through the channels those publishers already use. Individual placement requests move to Prospecting & Outreach. A newsworthy launch campaign moves to Digital PR.
+**Distribution.** Link Earning distributes the benchmark through those publishers' usual channels. Individual placement requests move to Prospecting & Outreach. A newsworthy launch campaign moves to Digital PR.
 
-Measurement distinguishes direct outreach placements, media coverage, unattributed independent citations, syndication, unlinked reuse, retained historical citations, referral use, and downstream search performance.
+**Measurement.** Distinguish direct outreach placements, media coverage, independent citations with an unknown discovery route, syndication, unlinked reuse, retained historical citations, referral use, and downstream search performance.
 
 The benchmark succeeds as a linkable asset when publishers repeatedly find it useful enough to reference and the cited evidence remains dependable.
 
@@ -282,7 +264,7 @@ A single asset can support several workflows. Keep the resource explanation in i
 
 ## Avoid Link-Earning Formulas
 
-Current evidence provides no defensible publisher formula for:
+The available evidence establishes none of these as universal rules:
 
 - a word count that causes more backlinks
 - an asset format that reliably earns links
@@ -295,19 +277,6 @@ Current evidence provides no defensible publisher formula for:
 - a rule that a live backlink proves the original citation remains valid
 
 Observational content studies can identify associations. Practitioner campaigns can document what happened in one workflow. Use those findings to generate hypotheses and operating ideas, then evaluate the actual reference relationship.
-
-## A Practical Link Earning Process
-
-1. **Identify the publishing audience.** Find people who regularly create resources that could need the reference.
-2. **Observe real reference needs.** Inspect source passages, cited units, competing destinations, and uncited alternatives.
-3. **Write the reference-need brief.** Define the contribution, citation unit, discovery route, evaluation requirements, and maintenance obligation.
-4. **Create the resource with SEO Content.** Produce the evidence, tool, reference material, or asset required by the brief.
-5. **Make it citation-ready.** Expose provenance, methodology, addressable material, reuse conditions, and appropriate supporting files.
-6. **Distribute it through relevant channels.** Put the resource where the publishing audience already discovers material.
-7. **Route specialized acquisition work.** Use Prospecting & Outreach for individual placement requests and Digital PR for media campaigns.
-8. **Record independent references.** Capture what was cited, where it was cited, and what is known about discovery.
-9. **Preserve the cited material.** Maintain availability, functionality, evidence validity, and historical citation integrity.
-10. **Evaluate the full outcome.** Separate discovery, acquisition, persistence, referral, search, and business results.
 
 ## Evidence and Interpretation
 
