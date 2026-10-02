@@ -14,8 +14,8 @@ Four Level 2 workflows organize the cluster:
 | --- | --- |
 | **[Link Prospecting & Outreach](./link-prospecting-and-outreach/)** | Find plausible linking opportunities, qualify them, make relevant requests, and track placements. |
 | **[Link Earning & Linkable Assets](./link-earning-and-linkable-assets/)** | Create or expose resources that other publishers independently choose to reference. |
-| **Digital PR** | Turn newsworthy data, expertise, events, or stories into earned media coverage, mentions, and links. |
-| **Backlink Analysis & Monitoring** | Understand the existing backlink graph, measure acquisition, detect meaningful losses, reclaim value, and diagnose risk. |
+| **[Digital PR](./digital-pr/)** | Turn newsworthy data, expertise, events, or stories into earned media coverage, mentions, and links. |
+| **[Backlink Analysis & Monitoring](./backlink-analysis-and-monitoring/)** | Understand the existing backlink graph, measure acquisition, detect meaningful losses, reclaim value, and diagnose risk. |
 
 These workflows operate on the same underlying link systems. Prospecting and outreach asks individual publishers for a relationship. Link earning creates resources that attract references. Digital PR works through media and journalist workflows. Backlink analysis maintains and interprets the resulting external graph.
 
