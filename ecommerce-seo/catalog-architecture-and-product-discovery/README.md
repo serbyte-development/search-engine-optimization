@@ -45,6 +45,8 @@ Keep a family ID separate from variant IDs. Define which facts are shared and wh
 
 **Choose variant resources from the shopper's task and the distinctness of the variants.** Some families work well on one page with a reliable variant selector. Others have variants that warrant substantial individual resources. The current product-variant contract supports both single-page and multi-page designs.[^variants]
 
+Google's product-variant markup contract requires a distinct URL that directly preselects each variant, including in a single-page design.[^variants] That URL can represent a selected state; it does not by itself establish a separate indexable resource.
+
 When a link or merchant record identifies a variant, verify that the arriving shopper sees that intended selection and its current offer. Avoid sending a blue-medium offer to a page that silently displays a different color, size, or price.
 
 [Canonicalization](../../technical-seo/canonicalization/) and [Structured Data](../../technical-seo/structured-data/) own implementation. The catalog model must first make the intended relationships unambiguous.

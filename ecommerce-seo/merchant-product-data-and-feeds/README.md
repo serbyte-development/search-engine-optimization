@@ -24,6 +24,8 @@ Maintain an alignment record:
 
 The schemas can differ while the commerce facts remain aligned. [Catalog Architecture & Product Discovery](../catalog-architecture-and-product-discovery/) establishes the entity relationships, while [Structured Data](../../technical-seo/structured-data/) owns the website's machine-readable implementation.
 
+Merchant feeds and on-page product structured data are complementary representations. Google's Search and Shopping engineers explicitly describe variant markup as complementing Merchant Center feeds.[^variants] Keep their shared facts aligned and validate each representation for its own purpose.
+
 ## Preserve Data-Source Provenance
 
 Merchant API supports primary and supplemental product data sources alongside inventory and other commerce data.[^sources] **Preserve field provenance because the processed value can come from more than one input or rule.**
@@ -87,3 +89,4 @@ Keep those observations distinct from Search Console web-search metrics and site
 [^sunset]: Google, [Content API deprecation and sunset](https://developers.google.com/shopping-content/guides/deprecation-and-sunset), checked October 2, 2026. Sunset occurred August 18, 2026; phased failures began September 1; full shutdown is currently planned for early 2027 and remains subject to revision.
 [^design]: Google Merchant API, [API design](https://developers.google.com/merchant/api/design), checked October 2, 2026. Independent sub-API versioning and forward-compatible enum handling.
 [^reports]: Google Merchant API, [Reports overview](https://developers.google.com/merchant/api/guides/reports/overview), checked October 2, 2026. Reporting views have distinct scopes.
+[^variants]: Irina Tuduce, Ryan Levering, and Stanislav Dragiev, [Adding structured data support for Product Variants](https://developers.google.com/search/blog/2024/02/product-variants), February 20, 2024. Direct Search/Shopping-engineer explanation of complementary variant markup and merchant feeds.
