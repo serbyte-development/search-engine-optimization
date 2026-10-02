@@ -35,7 +35,7 @@ Research each market's queries and results. Preserve explicit user choice when l
 
 Give each content entity a stable identity and record its valid locale versions. Some versions will be full equivalents; others may be unavailable, planned, or intentionally absent.
 
-**Hreflang should describe real localized alternatives that already exist.** Missing translation, unavailable offers, and unrelated fallback pages belong in the resource model and stay outside the alternate set.
+**Hreflang should describe real localized alternatives that already exist.** Planned translations and unrelated substitute destinations stay outside the live alternate set. A published equivalent can still be useful when it truthfully explains a market-specific availability difference.
 
 An internal Google document schema independently represents webmaster-provided localized alternates used during serving according to regional and language preferences.[^alternate] This corroborates the relationship model while leaving current acceptance and selection behavior partly undisclosed.
 

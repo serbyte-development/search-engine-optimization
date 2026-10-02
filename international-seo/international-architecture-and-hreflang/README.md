@@ -52,6 +52,8 @@ Internal Content Warehouse documentation describes localized alternates used dur
 
 Gary Illyes describes `x-default` as a fallback for unsupported language or region combinations, including a selector or suitable default version.[^x-default]
 
+`x-default` is optional. Use it for a deliberate fallback; it does not inherently mean English or the homepage.[^protocol]
+
 Choose a destination that helps the user continue the task. A guide-specific selector can preserve context; a broad country selector may require the user to find the content again. Make that tradeoff deliberately.
 
 Illyes also says hreflang URLs may be used for discovery.[^x-default] Treat discovery as possible behavior; crawling, indexing, and inclusion remain separate outcomes.

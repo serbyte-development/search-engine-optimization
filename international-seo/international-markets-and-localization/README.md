@@ -16,7 +16,7 @@ Bring demand, expected value, operating capacity, and ongoing maintenance cost i
 
 **Research demand directly in the target market.** Use [Keyword Research](../../keyword-research/) to validate local terminology, searched phrasing, result types, competing resources, and intent before adapting any source-market keyword map.
 
-Aleyda Solis's older international planning materials illustrate the durable practice of coordinating keywords, pages, and market requirements by country and language.[^solis] Treat them as historical practitioner workflow evidence; use current project methods and current platform contracts for implementation.
+Aleyda Solis's international planning materials coordinate keywords, pages, and market requirements by country and language.[^solis] Use the workflow to organize market evidence, while verifying current platform behavior before implementation.
 
 Compare the source and target tasks. A familiar product category may have another name, a different buying process, or a different set of alternatives. Preserve the evidence behind those distinctions in the brief.
 
@@ -79,5 +79,5 @@ Investigate a weak outcome through the full chain: local demand, resource availa
 
 Use [SEO Analytics & Measurement](../../seo-analytics/) for metric definitions and evaluation design. Compare markets with attention to their different demand, launch dates, catalog coverage, and operating conditions.
 
-[^solis]: Aleyda Solis, [International SEO keyword and content optimization worksheet](https://www.aleydasolis.com/en/search-engine-optimization/international-seo-keyword-content-optimization-worksheet-free-template/) and [SEO flowcharts](https://www.aleydasolis.com/en/seo-flowcharts/), historical practitioner market/resource-planning materials checked October 2, 2026. Used only for durable workflow concepts; current implementation relies on current platform contracts.
+[^solis]: Aleyda Solis, [International SEO keyword and content optimization worksheet](https://www.aleydasolis.com/en/search-engine-optimization/international-seo-keyword-content-optimization-worksheet-free-template/) and [SEO flowcharts](https://www.aleydasolis.com/en/seo-flowcharts/), checked October 2, 2026. Practitioner market and resource-planning frameworks, not evidence of a ranking effect.
 [^multilingual]: Sunny Nahar, Ali Tawfiq, and Danny Sullivan, [How Google Search handles multilingual searches](https://developers.google.com/search/blog/2023/09/multilingual-searches), September 8, 2023. Search-team explanation of language preference and result-language complexity.
