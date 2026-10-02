@@ -278,6 +278,20 @@ The available evidence establishes none of these as universal rules:
 
 Observational content studies can identify associations. Practitioner campaigns can document what happened in one workflow. Use those findings to form hypotheses and operating ideas, then evaluate the actual reference relationship.
 
+## Myths
+
+### Great content earns links without promotion
+
+**A useful resource still needs a route to the people who might cite it.** Quality and discovery solve different problems. Some publishers will find an asset without direct outreach; that possibility does not make distribution unnecessary.
+
+The Ahrefs statistics-page campaign combined a reference resource with targeted promotion and recorded both contacted and uncontacted linking sites.[^ahrefs-stats] It demonstrates a workable acquisition process, not a guaranteed yield. Plan how the linking audience will encounter the resource, then leave the citation decision with each publisher.
+
+### Social shares reliably predict earned backlinks
+
+**Measure sharing and independent citations separately.** A share can expose an asset to a future linker, but a share count does not establish how many publishers cited it or why.
+
+BuzzSumo and Moz's 2015 study found almost no overall relationship between total shares and referring-domain links in its large mixed sample, while some content groups showed stronger relationships.[^buzzsumo-moz] That historical, observational result does not rule out useful social distribution. It rules out treating broad share counts as evidence that a particular link-earning campaign succeeded.
+
 ## Evidence and Interpretation
 
 The evidence for this workflow comes from several different populations. Journalism and software-reference studies help explain why publishers expose source relationships. Data-citation standards establish mature practices for making evidence identifiable and durable. Link-decay and content-drift research establish preservation risks. Practitioner campaigns and large content datasets provide field observations about distribution and acquisition.
