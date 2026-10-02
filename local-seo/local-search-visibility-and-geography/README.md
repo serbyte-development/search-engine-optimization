@@ -65,7 +65,7 @@ Do not invent locations or alter business facts to improve a grid. Improve the r
 
 ## Understand the Evidence Behind Local Prominence
 
-A historical Google patent describes combining distance with forms of location prominence, including authoritative documents, references, and reviews.[^prominence] This documents a design that relates geography to evidence about a business. Today's weights, exact radius, and production behavior remain undisclosed.
+A historical Google patent describes combining distance with forms of location prominence, including authoritative documents, references, and reviews.[^prominence] This documents a design that relates geography to evidence about a business. It does not establish a current ranking radius, production formula, or factor weights.
 
 Use the distinction when reading factor surveys and field tests. A practitioner may identify a useful diagnostic hypothesis without having access to the complete production system. Seek replication, record confounding changes, and preserve the sample limits.
 

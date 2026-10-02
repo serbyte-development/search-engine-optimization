@@ -25,7 +25,7 @@ Retain the date and evidence behind important facts. “The branch manager confi
 
 ## Describe What the Business Actually Is
 
-Use the real public name. Adding unrelated search phrases to that name corrupts the identity field. Describe services through the appropriate fields and the website.
+Use the real public name. Adding unrelated search phrases to that name corrupts the identity field. An apparent ranking benefit does not change the real-world-name requirement.[^location] Describe services through the appropriate fields and the website.
 
 Categories have identifiers and localized labels. **Select categories for what the business actually is.** Add other categories only when they represent a real offering or business type.[^categories] The data structure establishes category semantics; ideal counts and ranking weights remain undisclosed.
 
@@ -87,8 +87,15 @@ For a chain, assign field-level responsibility. Operations may own hours, the lo
 
 Measure preventable errors, time to correction, repeated data conflicts, and failed customer journeys. These are direct operational results. A profile completeness score alone cannot establish accuracy or explain a ranking change.
 
+## Common Myth
+
+### A Service Business Needs a Profile for Every Target City
+
+Serving another city does not create another eligible business location. Google's profile rules allow separate service-business profiles for genuinely separate locations with their own staff and service areas. Create profiles around eligible real entities, then describe their actual coverage. City-targeting ambitions alone do not satisfy that requirement.[^eligibility]
+
 [^location]: Google Business Profile, [Location resource](https://developers.google.com/my-business/reference/businessinformation/rest/v1/locations). Identity, store-code, name, and operating-model contracts. Used only for product behavior.
 [^categories]: Google Business Profile, [Categories resource](https://developers.google.com/my-business/reference/rest/v4/categories). Structured category identifiers and labels.
 [^attributes]: Google Business Profile, [Manage Attributes](https://developers.google.com/my-business/content/attributes), checked October 2, 2026. Available attributes are dynamic and category/country dependent.
 [^service-area]: Colan Nielsen, Sterling Sky, [Does the Service Area in Your Google Business Profile Impact Ranking?](https://www.sterlingsky.ca/does-the-service-area-in-google-my-business-impact-ranking/). Page dated September 22, 2026; includes earlier field observations. Limited practitioner evidence.
 [^updates]: Google Business Profile, [locations.getGoogleUpdated](https://developers.google.com/my-business/reference/businessinformation/rest/v1/locations/getGoogleUpdated). Product operation for inspecting Google-updated location information.
+[^eligibility]: Google Business Profile, [Guidelines for representing your business](https://support.google.com/business/answer/3038177?hl=en), service-area and storefront eligibility rules, checked October 2, 2026. Product participation requirements; separate provisions exist for eligible departments and practitioners.
