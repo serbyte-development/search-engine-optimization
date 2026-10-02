@@ -1,95 +1,64 @@
 # Local SEO
 
-Local SEO helps people find, evaluate, and use a real business in a relevant place. It connects accurate business information, useful location resources, customer reputation, local references, and geographically meaningful measurement.
+**Local SEO starts with finding out what limits this business for this query in this place.** A profile that ranks beside its office and disappears across town has a different problem from one that appears for its main category but misses a service it genuinely provides.
 
-**Use the business location as the operating unit.** Google Business Profile models each location separately, with identifiers and structured business information.[^location] A chain-wide traffic total cannot tell you whether one branch has the wrong hours, another has a broken booking link, and a third is invisible for an important service.
+Court-released Google testimony confirms that location-related intent can change with device and context.[^nayak] Practitioner tests add useful diagnostics: physical moves can change Local Pack visibility, relevant additional categories can improve matching service queries, and review gains can help some under-reviewed profiles.[^relocation][^category-test][^counts]
 
-## Three Local SEO Workflows
+**Let the visibility pattern choose the first investigation: geography, relevance, competitive evidence, or the customer's route to the business.** A service-specific loss and a distance-related decline need different first checks.
 
-| Area | Reader job |
+## Identify the Constraint Before Choosing the Work
+
+| Pattern | First useful investigation |
 | --- | --- |
-| [Business Profiles & Local Entities](./business-profiles-and-local-entities/) | Represent real locations accurately, reconcile conflicting information, and govern changes. |
-| [Reviews & Reputation](./reviews-and-reputation/) | Collect genuine customer feedback, respond responsibly, and route recurring problems to operations. |
-| [Local Search Visibility & Geography](./local-search-visibility-and-geography/) | Measure discovery in context and diagnose differences across queries, places, devices, and surfaces. |
+| Strong nearby, weak farther away | Compare stable rank-grid points with real business locations and competitors |
+| Visible for one service, absent for another | Inspect category fit, actual offerings, query intent, and the relevant website page |
+| Weak across the whole sampled area | Check profile status and identity, then compare relevance, reviews, and local references |
+| Profile visibility holds but leads fall | Check query mix, hours, phone/booking routes, offer, and lead quality |
+| Website visibility falls while Maps holds | Diagnose the website's indexing, pages, queries, and competition separately |
 
-These workflows share a location registry: a durable internal ID, the platform's location ID, the real business identity, an accountable owner, and a record of changes. Keep the registry small enough to maintain and detailed enough to resolve conflicting representations.
+[Local Search Visibility & Geography](./local-search-visibility-and-geography/) explains how to make the comparison meaningful. Keep the query, observation points, device, and result surface stable.
 
-## Local Intent Depends on Context
+## Make the Business Relevant to the Service Query
 
-The same words can imply different tasks. In court-released testimony, Google's Pandu Nayak used a bank query to explain that mobile users may be seeking a nearby branch or ATM while desktop users may be seeking online banking.[^nayak]
+Categories express business-type information. In one landscaper case, adding three relevant categories was followed by stronger rankings for matching niche-service queries.[^category-test] If a real service is missing from the profile's category representation, fix that gap before commissioning another generic city page.
 
-A local visibility observation therefore needs context. Preserve the query, observation location, device, date, and Search or Maps surface when those dimensions affect the decision. “We rank third” is incomplete without knowing where and for what.
+The website should then help the searcher complete the task: the actual service available at that location, relevant expertise, booking options, prices or restrictions where useful, and credible local evidence. A distinct branch or materially different local offering can justify its own page. Replacing the city name in interchangeable text contributes little new information.
 
-Local opportunity still depends on actual demand, language, and search behavior. [Keyword Research](../keyword-research/) establishes that need. A business that serves an area still needs a relevant offering and a useful destination for the searcher.
+[Business Profiles & Local Entities](./business-profiles-and-local-entities/) covers category choices, real locations, and accurate customer routes.
 
-## Keep the Real Business and Its Representations Aligned
+## Build Competitive Evidence Where It Is Thin
 
-Start with facts customers depend on: where the business operates, how to reach it, when it is available, what it offers, and whether the location is open.
+Review evidence is strongest as a reason to investigate sparse or stale profiles. Small practitioner cases show improvements after review growth, but do not establish a universal count or cadence.[^counts][^recency] Compare the businesses actually winning the same queries near the same locations, then make genuine customer feedback easy to provide.
 
-The same facts may appear on a Business Profile, the website, directories, booking systems, maps, and partner pages. Verify consequential representations independently and correct the responsible source when they diverge.
+External references deserve the same scrutiny. In a two-location citation case, only four of 15 new listings were initially indexed. Rankings rose as indexation increased, then returned toward baseline after all but one listing had dropped out six months later.[^citation-test] This uncontrolled case cannot isolate causality, but it exposes the weakness of buying citation volume without checking whether the references persist.
 
-Prioritize differences that change the customer experience. “Street” and “St.” can describe the same address. An old phone number, a closed branch shown as open, or a pin at the wrong entrance creates a real user problem.
+Prioritize accurate core listings and useful local references: relevant institutions, associations, partners, specialist directories, and editorial coverage. Internal local-web structures and a historical prominence patent represent relationships between business entities, web references, and prominence; they do not turn every directory listing into an equal ranking unit.[^local-web][^prominence]
 
-For multiple locations, define who can change each field and which system publishes it. [Business Profiles & Local Entities](./business-profiles-and-local-entities/) covers the registry and reconciliation workflow.
+## Keep Visibility Connected to Customers
 
-## Give Each Location a Useful Web Destination
+A call-button click is an action, not a completed conversation. Business Profile reports distinguish Search and Maps impressions and supported actions.[^performance] Website analytics and booking or sales records begin at different stages.
 
-Google's location API recommends an individual-location website URL where possible.[^location] The publishing decision still depends on whether there is a distinct resource worth maintaining.
+For each important location, check that the profile leads to the right phone route, website page, booking location, hours, and arrival instructions. A ranking gain is wasted when those routes fail.
 
-A useful location page helps a person complete a local task. Depending on the business, that may require:
+[Reviews & Reputation](./reviews-and-reputation/) connects feedback to both competitiveness and customer choice. Recurring complaints also tell you which operational problem to fix before generating more demand.
 
-- Services and products actually available at the location.
-- Address or service model, contact routes, and current hours.
-- Directions, access, parking, or accessibility information that affects a visit.
-- Location-specific booking, staff, facilities, or restrictions.
-- Credible local evidence and photos that represent the real business.
+## Choose the Next Local SEO Action
 
-**Create a location page when the location has a distinct identity and useful local information to maintain.** Separate locations can warrant separate resources. Replacing city names in otherwise interchangeable sales text does not establish a distinct reader need.
+For a hypothetical clinic:
 
-[Information Architecture](../seo-fundamentals/information-architecture/) owns resource identity and hierarchy. Local SEO supplies the facts and tasks the resource must serve. [On-Page SEO](../on-page-seo/) and [Technical SEO](../technical-seo/) cover its expression and implementation.
+- If the clinic disappears only far from its office, inspect the geography and nearby competitors.
+- If it appears for “dentist” but misses a genuine specialist service, inspect categories, intent, and the service page.
+- If it earns visits but few bookings, inspect availability, trust, and the booking journey.
+- If recent reviews repeatedly report closed doors during advertised hours, correct the operating information and the underlying problem.
 
-## Maintain Useful Local References
+Measure the same query and location population after the change. The local field studies above are bounded observations, not isolated production weights; their value is helping choose a plausible intervention instead of expanding an audit checklist.
 
-Local references help people discover and verify a business. Prioritize sources with a real purpose: relevant associations, local institutions, partners, industry directories, and editorial coverage.
-
-Google's internal local-web schema represents business details and confidence that a webpage is authoritative for an entity. The schema establishes a represented page-to-business relationship; current scoring remains undisclosed.[^local-web] A historical Google patent also describes local prominence using web references and reviews; current production use and weights remain undisclosed.[^prominence]
-
-For each important reference, check entity accuracy, source relevance, destination, and the ability to maintain changes. There is no defensible universal directory quota in this evidence. [Link Building](../link-building/) covers the broader evaluation and acquisition of external links.
-
-## Treat Reputation as an Operating System
-
-Reviews contain both public evidence and operational feedback. **Repeated complaints should trigger an operational fix as well as a response.**
-
-Build a location-level process for monitoring, responding, escalation, and follow-through. Requests should invite honest accounts of genuine experiences without directing the rating or wording. [Reviews & Reputation](./reviews-and-reputation/) explains the platform rules and workflow.
-
-Treat small practitioner tests as bounded evidence. They leave universal review-count and keyword formulas unestablished. A review program should produce trustworthy feedback and better customer experiences even when its precise ranking contribution cannot be isolated.
-
-## Measure Discovery, Actions, and Outcomes Separately
-
-Business Profile performance data separates Search and Maps impressions and reports actions such as website and call-button clicks.[^performance] Those actions answer different questions from completed bookings, qualified leads, or revenue.
-
-Use a simple chain:
-
-**Correct representation → relevant visibility → useful customer action → business outcome.**
-
-Investigate the first layer that fails. If visibility is stable but calls fall, check the phone route, hours, offering, and measurement before assuming a ranking loss. If one location loses visibility, inspect its profile and geographic pattern before changing every branch.
-
-[Local Search Visibility & Geography](./local-search-visibility-and-geography/) supplies the diagnostic process. [SEO Analytics & Measurement](../seo-analytics/) covers measurement design and causal limits.
-
-## Run Local SEO as a Maintained Process
-
-1. Identify the real locations and responsible owners.
-2. Validate the profile and website information customers rely on.
-3. Repair important conflicting references and broken customer routes.
-4. Operate the review and issue-resolution workflow.
-5. Measure relevant queries and geographic areas consistently.
-6. Govern openings, moves, closures, and other consequential changes.
-7. Recheck the affected representations and outcomes after each change.
-
-The goal is a business people can reliably find and use. Complete fields, citation counts, and rank-grid colors are useful only insofar as they help achieve that goal.
-
-[^location]: Google Business Profile, [Location resource](https://developers.google.com/my-business/reference/businessinformation/rest/v1/locations). Product data model and location-level website guidance only.
 [^nayak]: US DOJ, [UPXD104](https://www.justice.gov/d9/2023-10/417254.pdf), PDF p. 51, citing Pandu Nayak's April 7, 2022 deposition. Example of device-dependent local intent.
+[^relocation]: Joy Hawkins, [Does Moving Your Business Impact Rankings? Two Case Studies](https://www.sterlingsky.ca/moving-impact-ranking-local-seo/), November 15, 2023. Underlying case dates unspecified; two uncontrolled relocation cases with different mechanisms.
+[^category-test]: Joy Hawkins, [How Many Categories Does Your Google Business Profile Need?](https://www.sterlingsky.ca/google-business-profile-categories/), August 12, 2025. One landscaper added three relevant categories; no magnitude, control, or duration reported.
+[^counts]: Joy Hawkins, [2025 Update: Does the Number of Google Reviews Impact Ranking?](https://www.sterlingsky.ca/number-of-reviews-impact-ranking/), April 30, 2025. Three 9-to-10 and three 10-to-11 cases; no untreated controls or disclosed effect sizes.
+[^recency]: Joy Hawkins, [Does Review Recency Impact Ranking?](https://www.sterlingsky.ca/google-review-recency-ranking/), page dated July 28, 2025. Older case evidence, including a Vicinity-era example; no isolated cadence effect.
+[^citation-test]: Joy Hawkins, [Should an SEO Company Build Citations Every Month?](https://www.sterlingsky.ca/should-seo-company-build-citations-every-month/), September 11, 2024. Fifteen citations across two locations; uncontrolled indexation and ranking observations.
 [^local-web]: Google Content Warehouse, [LocalWWWInfoCluster](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.LocalWWWInfoCluster.html). Internal representation of business information and authority-page confidence; some fields are explicitly deprecated.
 [^prominence]: Google patent [US8046371B2, Scoring local search results based on location prominence](https://patents.google.com/patent/US8046371B2/en), 2011 grant with 2005 priority. Historical design evidence; current production use and weights remain unverified.
 [^performance]: Google Business Profile, [Performance API](https://developers.google.com/my-business/reference/performance/rpc/google.mybusiness.performance.v1), checked October 2, 2026. Metric definitions and reporting behavior.

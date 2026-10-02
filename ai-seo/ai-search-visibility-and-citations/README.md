@@ -1,92 +1,85 @@
 # AI Search Visibility & Citations
 
-AI search visibility describes how a source or entity appears in an AI-mediated answer experience. A useful analysis distinguishes retrieval, source use, rendered citations, and brand mentions.
+**A source must be useful to retrieve and useful to cite.** Those are related problems, but improving a paragraph's presentation cannot compensate for a source the product never reaches.
 
-**Treat a rendered source link as an attribution event.** Verify the actual source and the claim it supports before counting it as a successful citation; retrieval and generation remain partly unobserved.
+Google's disclosed AI Overviews architecture uses indexed web results and core Search quality and ranking systems.[^aov] AI Mode then adds query fan-out, breaking a question into supporting searches.[^fanout] The practical response is to build competitive resources for the actual information needs inside a task.
 
-## Name the Product and Information Need
+## Find the Missing Information the Answer Needs
 
-Identify the surface being studied: AI Overviews, AI Mode, ChatGPT Search, or another specific experience. Record whether web retrieval was active and which market, language, and user context applied.
+Take a representative question and identify its necessary subquestions. For a technical purchase, those might include compatibility, performance, limitations, price, and availability.
 
-Define the reader's underlying need. The useful source might be an original finding, a technical explanation, a current product offer, a location fact, or a comparison grounded in firsthand evidence.
+Inspect the cited pages and the claims they support:
 
-Use [Keyword Research](../../keyword-research/) and [SEO Content](../../seo-content/) to investigate the task and create the resource. Measure AI visibility as another discovery outcome.
+- Which part of the task does each source answer?
+- Is the source original evidence, an explanation, a current offer, or a third-party comparison?
+- What useful fact does the cited page contain that yours lacks?
+- Does your resource compete for the related query family in ordinary Search?
+- Is access or product participation blocking the intended route?
 
-## Understand Retrieval-Grounded Answers
+This does not reveal the product's hidden retrieval queries. It supplies a research method grounded in the disclosed fan-out behavior. ChatGPT Search also documents query rewriting into targeted provider searches, while its source selection differs from Google's.[^chatgpt]
 
-Google's court-released AI Overviews explainer describes combining Gemini with Search ranking and quality systems, indexed web results, and the Knowledge Graph.[^aov] That is direct evidence of Search integration at the document's 2024 date.
+**Improve the missing contribution before copying the cited page's format.** A listicle, FAQ, or short answer is valuable only when it resolves the information need.
 
-AI Mode's query fan-out can split a question into several searches.[^fanout] ChatGPT Search can also rewrite a question into targeted provider queries.[^chatgpt] The visible prompt therefore need not match a single query that retrieved every source.
+## Put Evidence Beside the Claim
 
-Ordinary search rankings and AI citations can inform the same investigation while measuring different outputs. The disclosed evidence establishes no universal top-ten prerequisite or citation guarantee.
+A source that says “our product is faster” leaves the comparison unresolved. A source that specifies the benchmark, competitors, versions, test setup, and result gives an answer something inspectable to use.
 
-Products can also use structured and provider data. Keep [product information](../../ecommerce-seo/) and [business/place information](../../local-seo/) accurate in their own systems because a web article is only one possible information route into an answer.
+For important claims, make the following clear:
 
-## Make the Source Useful to Inspect
-
-For consequential claims, make these elements easy to locate:
-
-| Element | Reader value |
+| Contribution | What makes it usable |
 | --- | --- |
-| Clear claim or answer | Identifies what the resource actually establishes |
-| Primary evidence | Lets the claim be checked |
-| Method and population | Defines how a result was obtained and where it applies |
-| Date and version | Identifies the period or product state |
-| Qualifications | Prevents a bounded result from becoming a universal assertion |
-| Author or organization | Establishes responsibility and relevant expertise |
-| Stable URL and structure | Preserves a usable reference target |
+| Original finding | Method, population, period, result, and material limitations |
+| Technical answer | Conditions, version, worked example, and primary references |
+| Product fact | Exact item or variant, current terms, and market |
+| Place or business fact | Real entity, location, current availability, and source |
+| Comparison | Consistent criteria, evidence for each option, and meaningful tradeoffs |
 
-**Optimize source usefulness before optimizing a speculative format.** The evidence supplies no known cross-engine weight for schema type, paragraph length, or citation count.
+Keep qualifications near the claim they constrain. Stable sections and identifiable versions help preserve attribution as the source changes.
 
-[Link Earning & Linkable Assets](../../link-building/link-earning-and-linkable-assets/) covers original evidence and reference usefulness. [Content Maintenance & Lifecycle](../../seo-content/content-maintenance-and-lifecycle/) owns updates when facts or evidence change.
+[Link Earning & Linkable Assets](../../link-building/link-earning-and-linkable-assets/) covers original reference material. [Content maintenance](../../seo-content/content-maintenance-and-lifecycle/) keeps it accurate.
 
-## Evaluate Whether the Citation Supports the Answer
+## Know What the GEO Experiment Actually Tested
 
-Research on attribution in language generation treats support by source evidence as a separate evaluation problem.[^attribution] A fluent answer and a visible source link can coexist with an unsupported claim.
+The KDD 2024 GEO study tested transformations such as adding quotations, citations, and statistics. Its main system generated answers from a fixed retrieved source set. Its Perplexity validation supplied source content as files and constrained answers to those sources.[^geo]
 
-For a sampled citation:
+![The GEO experiment's highlighted scope begins with supplied sources, after the separate live-retrieval problem](../../z-assets/images/geo-experiment-scope.svg)
 
-1. Open the actual linked URL and resolve any redirect.
-2. Confirm which source, author, date, and version it identifies.
-3. Find the passage that supports the generated claim.
-4. Check whether important scope, uncertainty, or conditions were dropped.
-5. Distinguish the original source from a syndicated or republished copy.
-6. Record broken, fabricated, unrelated, or misleading attribution separately.
+**The experiment supports a post-retrieval conclusion: changing supplied source material can change its representation in the generated answer.** It does not establish that the same edits cause a live page to be retrieved by today's production systems.
 
-Tow Center's February 2025 testing of eight generative search products found citation and source-identification failures in a news-excerpt task.[^tow] That study establishes real failure modes in the tested products; its one-run prompts and specialized task do not establish today's universal error rate.
+Use it to form a narrower experiment. For pages already eligible and sometimes cited, improve a real evidence or presentation weakness and observe the same task population over time. Keep the reported percentages within the studied setup.
 
-## Keep Brand Mentions Separate From Source Links
+## Verify the Citation's Meaning
 
-An answer can name a brand without linking its website, or link a website without naming its brand in the generated text. A 2026 Semrush and Kevin Indig study measured those outcomes separately and found that they diverged across its sampled products and prompts.[^mentions]
+A visible link can accompany an unsupported or misattributed statement. Attribution research treats support by source evidence as a distinct evaluation problem.[^attribution] Tow Center's 2025 news-excerpt tests also documented source-identification and citation failures across eight products.[^tow]
 
-Choose the desired outcome before selecting a metric. A citation target, a brand-awareness question, and a referral goal need different observations.
+For an important observed citation:
 
-Preserve the source identity behind each counted link. Several links to syndicated copies can represent one underlying piece of evidence, while a brand mention may concern a third party's account of the business.
+1. Open the actual destination and resolve redirects.
+2. Find the passage supporting the generated claim.
+3. Check the source date, version, population, and omitted qualifications.
+4. Distinguish the original source from a syndicated copy.
+5. Record broken, unrelated, or unsupported citations separately.
 
-## Read GEO Experiments Within Their Design
+Tow's specialized task and one-run prompts do not establish a current universal error rate. They establish why counting source links without checking support can overstate success.
 
-The KDD 2024 GEO study tested transformations such as adding citations, quotations, and statistics. Its main engine generated answers with GPT-3.5 using a fixed set of retrieved sources. **Its Perplexity validation supplied source content as files and constrained answers to those supplied sources.**[^geo]
+## Separate Source Visibility From Brand Visibility
 
-**The supported conclusion is post-retrieval: source presentation can change representation once the source is available to the tested system.** The experiment does not establish that those edits cause a current production system to retrieve a live page or select it for citation.
+A product can cite your website without naming the brand prominently, or recommend the brand while linking to someone else's evidence. A 2026 Semrush/Indig study measured these separately and found divergent results across its sample.[^mentions]
 
-![A conceptual web-answer path separates live retrieval from the fixed-source context and generated answer evaluated by the GEO experiment](../../z-assets/images/geo-experiment-scope.svg)
+Choose the desired outcome: accurate source use, brand mention, referral, or qualified demand. Each needs its own measurement.
 
-The highlighted scope begins with supplied sources. Treat a gain inside that scope as a hypothesis for a live-search test, with retrieval and citation outcomes measured separately.
+When a useful source gains citations but little traffic, inspect whether the answer satisfies the task without a click, whether the link reaches the right resource, and whether any visitors take valuable action. Citation growth alone does not answer the business question.
 
-Use those findings to form a testable hypothesis. Preserve the engine, source availability, prompt population, intervention, and outcome definition. Keep the study's percentage effects scoped to its tested setup.
+## Test Improvements on the Intended Product
 
-## Improve the Source and Observe the Relevant Outcome
+Confirm [access](../ai-crawlers-access-and-training-controls/), improve the diagnosed deficiency, and preserve a stable [measurement panel](../ai-search-measurement/). Record the product, market, prompts, source changes, and observation dates.
 
-Confirm [access eligibility](../ai-crawlers-access-and-training-controls/), improve the resource where evidence supports a real deficiency, and observe the target surface through [AI Search Measurement](../ai-search-measurement/).
-
-Record other changes that could affect the result: product versions, source updates, demand, competitor material, prompt-panel composition, and user context. A citation appearing after an edit establishes timing; causal attribution requires a credible design.
-
-Keep useful source improvements even when a short observation window is inconclusive, if their independent reader value justifies them. Evaluate the AI visibility hypothesis on its own evidence.
+Separate improved source quality from the claim that the edit caused more citations. Platform changes, answer variation, competitor updates, and prompt composition can all move the result. Retain an improvement when its independent reader value justifies it; judge the AI visibility hypothesis on its own evidence.
 
 [^aov]: Google, [How AI Overviews in Search Work](https://www.justice.gov/atr/media/1399396/dl?inline=), court-released PXR0038, 2024, p. 2. Direct system explanation; current source-selection weights are not provided.
 [^fanout]: Elizabeth Reid, [AI Mode and new Search capabilities](https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/), May 20, 2025. Query fan-out and multiple information systems.
 [^chatgpt]: OpenAI, [Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt), checked October 2, 2026. Query rewriting and Search-provider behavior.
+[^geo]: Aggarwal et al., [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735), KDD 2024, §3.1 and Appendix C.1. Controlled source availability limits claims about live retrieval and production citation causality.
 [^attribution]: Google Research, [Measuring Attribution in Natural Language Generation Models](https://research.google/pubs/measuring-attribution-in-natural-language-generation-models/), Computational Linguistics 49(4), 2023. Attribution evaluation research; production citation-ranking behavior falls outside its scope.
 [^tow]: Tow Center, [AI Search Has a Citation Problem](https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php), March 6, 2025. February 2025 tests: 1,600 queries across eight products in a bounded news-identification task.
 [^mentions]: Semrush and Kevin Indig, [The Ghost Citations Study](https://www.semrush.com/blog/the-ghost-citations-study/), June 9, 2026. Vendor study of 115 prompts across 14 countries and four AI products; sample-specific observations.
-[^geo]: Aggarwal et al., [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735), KDD 2024, §3.1 and Appendix C.1. Controlled source availability limits claims about live retrieval and production citation causality.

@@ -1,85 +1,51 @@
 # Ecommerce SEO
 
-Ecommerce SEO connects a changing catalog to useful search experiences. It decides how products and categories become web resources, keeps commerce data aligned across systems, and handles availability changes without losing the customer's task.
+**Ecommerce SEO depends on which shopping tasks your catalog gives Google a useful page to rank.** Categories serve product selection, product pages resolve purchase questions, and some variants or filtered sets deserve their own search destinations. Generating every possible URL can bury those useful resources in duplicates and empty combinations.
 
-**Product identity, web-page identity, and current availability are different things.** One product family can contain several variants. One page can let a customer select those variants. Each variant can have different inventory by market or store.
+Architecture choices can materially change organic traffic. In one controlled ecommerce test, changing main-product canonicals to point at a primary variant was estimated to increase organic traffic to variation pages by 22%; the main-page result was inconclusive.[^variant-test] The result is site-specific, but it makes variant identity a serious diagnostic when valuable variations are inconsistently visible.
 
-## Three Ecommerce Workflows
+## Match the Search to the Right Catalog Resource
 
-| Area | Reader job |
-| --- | --- |
-| [Catalog Architecture & Product Discovery](./catalog-architecture-and-product-discovery/) | Model categories, families, variants, and filters into useful browsing and search resources. |
-| [Merchant Product Data & Feeds](./merchant-product-data-and-feeds/) | Synchronize commerce facts with merchant systems and verify the processed result. |
-| [Product Lifecycle & Availability](./product-lifecycle-and-availability/) | Handle stock changes, successors, discontinuation, and resource retirement. |
+| Search task | Useful destination | Common failure |
+| --- | --- | --- |
+| Compare a product class | A category with a clear product set and meaningful filters | An article or product page cannot support selection |
+| Find a specific model | A product page with identifying facts, compatibility, and current offer | Generic copy omits the facts that distinguish the item |
+| Find a meaningful variant | A reliable selected state or distinct variant resource | The landing page displays the wrong size, color, price, or stock |
+| Find a constrained product set | A maintained category or facet with real demand and inventory | Every filter combination becomes an indexable page |
+| Research an unavailable item | A useful product record, support resource, or genuine successor | Automatic deletion or an irrelevant redirect abandons demand |
 
-[Information Architecture](../seo-fundamentals/information-architecture/) supplies the general resource-identity framework. Ecommerce applies it to the catalog. [Technical SEO](../technical-seo/) owns crawl, canonical, rendering, status-code, and structured-data implementation.
+[Catalog Architecture & Product Discovery](./catalog-architecture-and-product-discovery/) explains how to choose these resources and test their performance.
 
-## Model the Catalog Before Multiplying URLs
+## Control the URLs That Do Not Deserve to Compete
 
-Identify the real entities: category, collection, product family, variant, offer, and inventory record. Give each a stable identifier and define its relationships.
+Faceted navigation can create an effectively unbounded crawl space. Gary Illyes identifies it as a common source of overcrawling.[^facets] Sorting orders, contradictory filters, empty combinations, and repeated parameter permutations can consume requests without creating useful search destinations.
 
-Then decide which entities or states deserve a maintained web resource. A category can serve a durable browsing need while its exact stock changes. A temporary sort order may serve navigation without needing an independent search destination.
+Choose the categories and facets worth maintaining from demand, product-set distinctness, stock resilience, and the shopping task. Then align [crawl controls](../technical-seo/crawlability/), [indexing](../technical-seo/indexability/), [canonicalization](../technical-seo/canonicalization/), and internal navigation with that decision. Those controls solve different problems.
 
-Google-authored product-extraction research distinguishes single-product pages from multi-product browsing pages.[^product-pages] That supports treating their information structures differently. Optimal category depth and product counts remain outside the research claim.
+## Make the Advertised Offer Survive the Click
 
-Use [Keyword Research](../keyword-research/) to understand demand and language, then map that evidence to the actual catalog. Query volume is one input; distinct resource identity still requires a useful, maintainable catalog task.
+A product can be represented on the website, in structured data, in Merchant systems, and at checkout. The selected variant, price, currency, availability, and fulfillment terms must agree.
 
-## Make Product Discovery Work
+**A successful feed write does not establish a usable shopping listing.** Merchant API separates submitted `ProductInput` from the processed, read-only `Product`, which exposes resulting values, issues, and destination status.[^products] Inspect the processed state and the landing experience together.
 
-Categories, filters, sorting, and product lists should help shoppers find suitable products. **Use Baymard here as product-finding usability evidence.** Google ranking effects fall outside that research scope.[^baymard]
+[Merchant Product Data & Feeds](./merchant-product-data-and-feeds/) covers diagnosis of mismatches, stale data, and current API requirements. This affects commerce representation and eligibility; correcting a feed is not evidence of a generic web-ranking boost.
 
-Choose facets from attributes customers need to compare. Define which combinations remain interface states and which represent useful, stable product sets worthy of their own resources.
+## Keep Valuable Pages Through Stock Changes
 
-Uncontrolled combinations can create a very large URL space. Google's Gary Illyes identifies faceted navigation as a common source of overcrawling.[^facets] [Catalog Architecture & Product Discovery](./catalog-architecture-and-product-discovery/) covers the business decision; the technical implementation must follow that decision deliberately.
+Temporary stock loss changes the offer. It does not automatically end demand for the product's specifications, compatibility, support, restock, or replacement information.
 
-## Keep Product and Offer Representations Aligned
+Retain a useful page with truthful availability and a practical next step. Redirect when a genuine replacement fulfills the old resource's task. Remove a resource when its independent purpose has ended and no suitable successor exists.
 
-A customer may encounter a product on a category page, product page, shopping result, local inventory surface, or checkout. The price, variant, availability, and market must make sense across that journey.
+[Product Lifecycle & Availability](./product-lifecycle-and-availability/) gives the decision tree. A stock count alone cannot choose the URL's fate.
 
-**Treat submission and processing as separate states.** Merchant API uses `ProductInput` for merchant-submitted write data and a processed, read-only `Product` for the resulting product state, including status and data-quality issues.[^products]
+## Diagnose Performance by Page Class
 
-Reconcile the catalog source, rendered page, structured representation, submitted `ProductInput`, processed `Product`, and checkout. When they disagree, trace the field to its owning source or processing rule before changing another downstream copy.
+When ecommerce traffic falls, separate categories, products, variants, facets, and markets. Compare query demand, indexing and selected canonicals, stock, merchant issues, and fulfilled outcomes.
 
-**Current operational contract as of October 2, 2026:** new custom Google commerce integrations should use Merchant API. Content API for Shopping reached sunset on August 18, 2026; phased `410 Gone` failures began September 1; full decommissioning is currently planned for early 2027, with timing subject to revision.[^sunset] [Merchant Product Data & Feeds](./merchant-product-data-and-feeds/) records the transition and maintenance requirements.
+A category can gain visitors while revenue falls because the demanded sizes are unavailable. A variant can disappear because its intended identity was consolidated. A heavy product grid can need a template test rather than more descriptive copy.
 
-## Preserve Useful Identity Through Inventory Changes
+Use [Search performance measurement](../seo-analytics/search-performance-measurement/) to locate the affected population, and [controlled experiments](../seo-analytics/seo-experiments-and-causal-evaluation/) when the best catalog implementation remains uncertain.
 
-**Decide resource value separately from current sellability.** An unavailable product can still serve specifications, compatibility information, support, a restock path, or a genuine successor decision.
-
-Classify the state before changing the URL. Temporary stock loss, seasonal absence, discontinuation, and duplicate records need different responses. Keep availability truthful and offer a useful next step where one exists.
-
-[Product Lifecycle & Availability](./product-lifecycle-and-availability/) gives the decision workflow. Redirect a retired product when the destination genuinely preserves the original task.
-
-## Measure Commerce at the Right Level
-
-Connect search and merchant observations to the catalog IDs and business outcomes they represent:
-
-| Level | Useful evidence |
-| --- | --- |
-| Category or collection | Relevant search visits, product discovery, inventory breadth, and downstream outcomes |
-| Product family | Variant discovery, family-level demand, availability across variants, and sales |
-| Variant or SKU | Price, stock, selected state, purchases, returns, and fulfillment |
-| Merchant record | Processing state, issues, destination status, and merchant performance |
-
-Keep web-search reporting, merchant-surface reporting, and site analytics distinct. Merchant Reports exposes commerce-specific performance and issue views under a different measurement contract from Search Console web-search totals.[^reports]
-
-Use [SEO Analytics & Measurement](../seo-analytics/) for event definitions, attribution, and causal evaluation. A larger visit count can coexist with weaker value if the arriving demand cannot be fulfilled.
-
-## Operate a Catalog Change Loop
-
-1. Establish product, category, variant, and inventory identities.
-2. Choose useful web resources and navigational states.
-3. Publish accurate product-finding experiences.
-4. Synchronize merchant representations and inspect their processed state.
-5. Handle lifecycle changes with an explicit resource decision.
-6. Measure discovery through useful, fulfilled outcomes.
-7. Correct recurring sources of drift.
-
-Keep commercial facts and resource decisions under named ownership. Catalog growth should increase useful choice without creating an unmaintainable set of contradictory pages and feeds.
-
-[^product-pages]: Google Research, [Product Phrase Extraction from e-Commerce Pages](https://research.google/pubs/product-phrase-extraction-from-e-commerce-pages/), The Web Conference Companion, 2019. Product-page and multi-product-page extraction research; no publisher ranking formula.
-[^baymard]: Baymard Institute, [Product Lists & Filtering research](https://baymard.com/research/ecommerce-product-lists), checked October 2, 2026. Commerce usability evidence; SEO causality falls outside its scope.
+[^variant-test]: Sam Nemzer, [Does canonicalising to more specific product pages improve SEO performance?](https://www.searchpilot.com/resources/case-studies/canonicalising-to-product-variation-pages), January 18, 2024. One controlled ecommerce test; best-estimate 22% variation-page organic-traffic uplift, main-page result inconclusive. Page count and duration undisclosed.
 [^facets]: Gary Illyes, [Crawling December: Faceted navigation](https://developers.google.com/search/blog/2024/12/crawling-december-faceted-nav), December 17, 2024. Direct Search-engineer commentary on crawl-space growth.
 [^products]: Google Merchant API, [Manage your products](https://developers.google.com/merchant/api/guides/products/overview), checked October 2, 2026. Submitted-input and processed-product contract.
-[^sunset]: Google, [Content API deprecation and sunset](https://developers.google.com/shopping-content/guides/deprecation-and-sunset), checked October 2, 2026. Sunset August 18, 2026; phased failures began September 1; full decommissioning is currently planned for early 2027 and can change with migration progress.
-[^reports]: Google Merchant API, [Reports overview](https://developers.google.com/merchant/api/guides/reports/overview), checked October 2, 2026. Commerce reporting surfaces and their product contract.

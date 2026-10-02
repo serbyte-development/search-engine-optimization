@@ -1,104 +1,74 @@
 # Search Performance Measurement
 
-Search performance measurement describes when a site's resources appeared in search, how users responded, and where those observations changed. Google Search Console is a central first-party source, with explicit counting and coverage rules.
+**Start a Search decline with query × page, not a sitewide average.** Query totals hide which resource appeared. Page totals hide which searches changed. Their combination helps distinguish lost demand, ranking weakness, changed result response, and a different audience mix.
 
-**Search Console is an aggregated reporting system with defined coverage, privacy, and counting rules.** Its numbers are useful evidence when the analysis preserves those rules and the population being measured.
+Search Console supplies first-party observations with specific counting, aggregation, and privacy rules.[^metrics] Use those rules to interpret the pattern before rewriting titles or content.
 
-## Define the Four Core Metrics
+## Separate Exposure From Response
 
-| Metric | Interpretation |
+| Pattern within a defined population | Next evidence |
 | --- | --- |
-| Impressions | Recorded exposure under the result type's rules; some result types can count before a link enters the viewport |
-| Clicks | Recorded interaction with a result that leads to the site, subject to result-specific counting rules |
-| Click-through rate | Clicks divided by impressions for the selected population |
-| Average position | The topmost recorded position for the property or page, averaged over its impressions |
+| Impressions fall | Demand, index state, query relevance, competitors, and resource changes |
+| Position worsens for stable query/page pairs | Ranking changes and the affected pages' relevance, quality, and link context |
+| CTR falls while comparable positions hold | Actual displayed result, SERP features, competing offers, and device mix |
+| Clicks move from one URL to another | Canonical selection and old-to-new resource mapping |
+| Recent days collapse | Data freshness, extraction coverage, and reporting incidents |
 
-Result types differ in visibility and position rules. A position number is an approximate relative location whose visible meaning varies with result layout and searcher context.[^metrics]
+Search Console impressions follow result-specific visibility rules. Average position summarizes the topmost recorded position for the property or page over impressions; it is not one literal rank observed by every searcher.[^metrics]
 
-Interpret metrics together. A lower CTR can reflect a different query mix, more lower-position exposure, or a changed results page. It does not identify a weak title by itself.
+**A changing average can describe a changing population.** A page earning 100 clicks from 1,000 impressions has 10% CTR. Add another 100 clicks from 10,000 new-query impressions and it has twice the clicks but about 1.82% CTR. Inspect established and newly reached queries separately.
 
-In a hypothetical example, a page first receives 100 clicks from 1,000 impressions, a 10% CTR. It then adds 100 clicks from 10,000 impressions on new queries. The combined result is **200 clicks / 11,000 impressions = 1.82% CTR**. Clicks doubled while the ratio fell because the impression population changed.
+## Preserve Page and Canonical Identity
 
-## Preserve Property, Page, and Canonical Scope
+Most Search performance is credited to Google's selected canonical, with documented exceptions.[^metrics] The URL that receives a visitor can differ from the one receiving report credit.
 
-Property and page aggregation answer different questions. When several pages from one property appear, property-level counting can combine observations that page-level reporting separates. Ratios and average positions can consequently differ.[^aggregation]
+During migrations and consolidations, join old and new URLs to the resource they represent. A credited-URL change is not automatically a demand loss.
 
-Most performance data is assigned to Google's selected canonical URL, with documented exceptions.[^metrics] A URL that served a visitor can therefore differ from the URL receiving Search Console credit.
+Property aggregation can combine appearances that page rows count separately.[^aggregation] Choose the scope for the question and avoid expecting every page-row sum or average to equal the property chart.
 
-Maintain resource mappings during migrations and consolidations. Investigate a change in credited URL before concluding that demand or visits disappeared. [Canonicalization](../../technical-seo/canonicalization/) covers representative-resource selection and technical diagnosis.
+## Extract Enough of the Query Population
 
-## Extract the Intended Population
+Use the UI or API for focused diagnosis. Preserve property, search type, dates, dimensions, filters, aggregation, and data state.
 
-For every extraction, preserve the property, search type, date range, dimensions, filters, aggregation mode, and data state.
+The Search Analytics API returns at most 25,000 rows per request and does not guarantee all rows. **Pagination does not remove its internal top-row coverage limit.** Date boundaries use Pacific Time, and recent data can be incomplete.[^api]
 
-The Search Analytics API groups rows by requested dimensions, supports pagination, and limits a response to at most 25,000 rows. **Pagination does not remove the API's internal top-row coverage limit.** Complete row coverage is not guaranteed. Date ranges use Pacific Time, and recent data can be incomplete depending on the requested state.[^api]
+Query × page can expose the important pattern, but excessive dimensions make data sparse and extracts larger. Add country, device, and appearance only when they help distinguish the problem.
 
-Choose dimensions for the question. Query and page together can reveal a different pattern from either alone. Additional dimensions may be useful, but they also make the data sparser and the extraction larger.
+## Keep Missing Query Text Separate From Zero Demand
 
-A useful diagnostic grain might be date, query group, canonical resource, device, and country. Keep search appearance or other dimensions when they help distinguish a relevant change. Do not insist on every dimension in every report.
+Privacy filtering and row limits mean visible query rows can fail to reconcile to higher-level totals. Applying a query filter also changes the included population.[^dimensions]
 
-## Keep Hidden Queries and Missing Rows Visible as Limits
+A query absent from the extract may be withheld or omitted. It is not evidence that nobody searched it. Compare like extractions, and preserve the unexplained portion when the hidden tail could change a decision.
 
-Search Console omits some query text for privacy and limits the rows exposed in ordinary reporting. Hidden-query contributions can remain in higher-level totals, while applying a query filter changes what is included.[^dimensions]
+For repeated large-site analysis, Search Console's BigQuery export avoids the ordinary daily row limit.[^bulk-announcement] Anonymized rows can retain metrics while withholding query text.[^bulk] It still is not a raw log of every Google search.
 
-The sum of visible query rows may therefore differ from the property total. **Treat visible query rows as the observed query set.** Search Console withholds some query text, while its associated contribution can remain in higher-level totals.
+## Calculate Exported Metrics Correctly
 
-Compare like extractions. A filtered query report, an unfiltered property total, and a paginated API result can each be internally valid while covering different populations.
+For bulk data:
 
-## Use Bulk Export for Repeated Large Analyses
+- Compute CTR from total clicks divided by total impressions.
+- Use the documented impression-weighted position calculation and position-sum fields.
+- Aggregate repeated-key rows as required by the schema.
+- Retain anonymized-query flags and their metrics.
+- Check export completion and revisions before treating a missing partition as a zero day.
 
-Search Console's BigQuery export avoids the ordinary daily row limit, making it useful for large, reproducible analyses.[^bulk-announcement] It still follows Search Console's measurement and privacy rules. **Anonymized rows can retain clicks, impressions, and position metrics while their query text is withheld.**[^bulk]
+The bulk-export contract documents late revisions, export failures, and aggregation requirements.[^bulk] An unweighted average of row CTRs or positions can produce a misleading overall result.
 
-Monitor export completion and preserve the extraction logic. The table contract documents export failures, revisions to earlier data, and repeated-key rows that require aggregation.[^bulk]
+## Confirm That the Anomaly Is Real
 
-When calculating metrics from exported records, use the documented schema:
+Check the same finalized dates, source, filters, page grouping, and measurement state. Inspect Search Console's published reporting incidents when the pattern is unusual.[^anomalies]
 
-- Compute aggregate CTR from total clicks divided by total impressions.
-- Use impression-weighted position calculations and the documented position-sum fields; do not take an unweighted average of row averages.
-- Retain anonymized-query flags and their metrics; do not invent query text for them.
-- Check export logs and date coverage before treating an absent partition as a zero day.
+Then compare releases, migrations, demand changes, and competing results. If Search clicks hold but analytics sessions fall, investigate the [post-click measurement path](../site-analytics-outcomes-and-attribution/) before calling it a ranking loss.
 
-Keep warehouse cost, access, retention, and maintenance proportionate to the decision. A small one-off analysis may not require a new pipeline.
+A stable cohort can also hide new opportunity. Analyze it to diagnose existing performance, then review additions and losses separately.
 
-## Diagnose Changes Progressively
+## Use CTR as a Diagnostic
 
-Start with a validated total, then locate the change:
+Google's disclosed Navboost system uses richer query-document interaction history than the publisher-visible CTR ratio.[^navboost] The evidence does not provide a Search Console CTR threshold that a publisher can target to manipulate rankings.
 
-1. Resource groups or templates.
-2. Individual canonical resources.
-3. Query groups and available exact queries.
-4. Device, country, and relevant search appearances.
-5. Exposure, response, and downstream outcomes.
+Use CTR to identify weak result response within comparable contexts. Inspect the displayed title and snippet, the page's promise, competing results, and SERP features. Test repeatable presentation changes through [SEO experiments](../seo-experiments-and-causal-evaluation/) when the population supports it.
 
-Check the same cohort where possible. A changing mix of pages or queries can move an average even when each established segment remains stable.
-
-Use the findings to guide further investigation:
-
-| Observation | Next evidence to inspect |
-| --- | --- |
-| Impressions fall across a defined resource set | Demand, index state, relevance, result competition, and resource changes |
-| CTR falls within comparable query/page contexts | Position, result composition, displayed presentation, and competing results |
-| Credit moves between URLs | Canonical/resource changes and the old-to-new mapping |
-| Recent days look unusually weak | Freshness, extraction coverage, and reporting incidents |
-| Search clicks remain stable while site sessions fall | Tagging, consent, redirects, source classification, and site availability |
-
-**Treat metric patterns as diagnostic evidence.** They narrow the investigation. Causal assignment requires additional evidence and an appropriate design.
-
-## Check Data Quality Before Explaining an Anomaly
-
-Search Console maintains a public record of reporting incidents and corrections.[^anomalies] Compare that record with the affected date, property, report, and extraction method.
-
-Keep an internal change log too. Property changes, different filters, a revised page-class rule, or a new connector can create a discontinuity in your own series.
-
-Use finalized periods for settled comparisons. If fresh data is needed for rapid monitoring, label it and revisit the conclusion after the data settles.
-
-## Keep Publisher Metrics Separate From Internal Ranking Signals
-
-Court evidence describes Navboost as a richer query-document interaction system, while internal schemas represent several interaction types and contextual slices.[^navboost] That evidence does not establish Search Console CTR as a Navboost input or expose a publisher-usable CTR threshold.
-
-**Use Search Console CTR to diagnose search response.** The disclosed evidence provides no publisher-facing CTR threshold or formula for Navboost. Evaluate presentation changes through observed user and business outcomes.
-
-For a causal question about a title, template, or other intervention, use [SEO Experiments & Causal Evaluation](../seo-experiments-and-causal-evaluation/). For behavior after the click, use [Site Analytics, Outcomes & Attribution](../site-analytics-outcomes-and-attribution/).
+The useful conclusion is specific: which resources and searches changed, what the pattern supports, and what to inspect or change next.
 
 [^metrics]: Google Search Console, [Impressions, position, and clicks](https://support.google.com/webmasters/answer/7042828?hl=en), checked October 2, 2026. Metric and canonical-attribution contract; result-specific rules can change.
 [^aggregation]: Google Search Console, [Performance report data aggregation](https://support.google.com/webmasters/answer/17011364?hl=en), property-versus-page aggregation, checked October 2, 2026.

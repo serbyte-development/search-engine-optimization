@@ -1,104 +1,80 @@
 # SEO Migrations & Change Management
 
-A migration changes the systems or resources through which users and search engines reach a site. It can involve a domain, URL structure, platform, rendering approach, information architecture, content set, or several of these together.
+**A migration should preserve the resource relationships that make the existing site useful and discoverable.** Redirects matter, but so do content, internal links, canonical selection, rendering, locale relationships, commerce records, and measurement.
 
-**A migration needs one coordinated plan across the systems it changes.** Redirects are one part of that plan. Content identity, customer journeys, measurement, ownership, and recovery also determine whether the transition succeeds.
+The more of these change simultaneously, the harder a loss becomes to diagnose. Separate required migration work from optional optimization where practical. Practitioner migration frameworks consistently organize the work around preparation, launch, and post-launch validation.[^stox][^solis]
 
-Practitioner migration guidance from Patrick Stox and Aleyda Solis organizes the work across preparation, launch, and post-launch validation.[^stox][^solis] The workflow below applies that principle while leaving technical implementation with [Technical SEO](../../technical-seo/).
+## Before Launch: Know What Must Survive
 
-## Define What Changes
+Build an inventory from crawls, sitemaps, Search data, analytics, important backlinks, and business records. No one source necessarily includes every valuable resource.
 
-Write a scope statement that names the systems and resources changing, the business reason, the intended launch approach, and the accountable owner.
+Map each old resource to its intended state:
 
-**Keep the migration scope as diagnostically clean as the program allows.** Separate necessary migration changes from optional optimization. When changes must ship together, record their dependencies and expected effects.
-
-Inventory the affected dimensions:
-
-- Domains, protocols, hosts, paths, parameters, and resource identifiers.
-- Content, templates, navigation, and internal relationships.
-- Rendering, infrastructure, redirects, and access controls.
-- Analytics, consent, event names, and reporting properties.
-- Product feeds, local profiles, international variants, and other integrations.
-- Customer routes such as login, booking, purchase, and support.
-
-## Preserve a Baseline and Resource Map
-
-Use multiple sources to identify important existing URLs: crawls, sitemaps, search performance, analytics, known external links, and business records. No single source necessarily contains the whole useful inventory.
-
-Classify each resource by intended disposition:
-
-| Old resource | Intended state |
+| Resource decision | Required evidence |
 | --- | --- |
-| Continues unchanged | Preserve identity and verify equivalent behavior |
-| Moves to a new URL | Map to the corresponding destination |
-| Merges with other resources | Identify the genuine consolidated resource and preserve its purpose |
-| Is deliberately retired | Record why no replacement is appropriate |
-| Is new | Define how users and crawlers will discover it |
+| Continues | Equivalent content, behavior, and access remain |
+| Moves | The new URL fulfills the old task |
+| Merges | The consolidated page preserves the useful purposes being combined |
+| Retires | Continuing value and suitable successors have been considered |
+| New | Discovery and internal navigation are deliberate |
 
-**Map resource identity before implementing redirects.** Each moved or merged resource needs a destination that preserves its actual purpose.
+**Map the task before writing the redirect rule.** A report cited for a specific finding should not disappear into the homepage. A retired product with ongoing compatibility demand may need a maintained legacy page.
 
-Preserve dated search and business baselines by page class, market, and important resource. Keep source definitions and known gaps with the data. [SEO Analytics & Measurement](../../seo-analytics/) covers reproducibility and measurement changes.
+Preserve search and business baselines by page class, market, and important resource. Include old-to-new mappings in later reports so a URL change is not mistaken for lost demand.
 
-## Assign Owners and Dependencies
+## Set Launch Checks Around Concrete Failures
 
-The migration owner coordinates the program; specialist owners implement and validate their areas. **Give every launch-critical dependency an accountable owner and a completion condition.**
+| Check | Failure it prevents |
+| --- | --- |
+| Old URLs resolve to intended destinations | Broken arrivals and irrelevant mass redirects |
+| Important content and links render | A new platform hides what users and crawlers need |
+| Crawl and index controls match intent | Staging blocks or accidental exclusions reach production |
+| Canonicals, navigation, and sitemaps agree | Conflicting resource identity after the move |
+| Hreflang and locale choice remain coherent | Wrong-market or missing localized resources |
+| Product feeds and selected variants agree | Shopping results lead to stale or incorrect offers |
+| Analytics and business events work | A tracking break looks like lost demand |
+| Booking, checkout, login, and support work | Search traffic reaches a broken customer journey |
 
-Examples include infrastructure readiness, URL mapping, content acceptance, international relationships, commerce feeds, analytics validation, and support readiness.
+Check common templates and consequential edge cases: deep pages, old parameters, language variants, unavailable items, and consolidated resources. Broad checks find systematic failures; representative manual checks establish whether the destination still serves the task.
 
-Google's published reliability-launch practice uses cross-team coordination and explicit gates for complex launches.[^launches] That supports the governance principle here. Search fluctuations remain outside what the source can predict.
+Define launch-critical conditions before deadline pressure changes them. Google's reliability-launch work supports explicit cross-team gates for complex releases.[^launches]
 
-## Set Launch Gates Before the Deadline
+## Prepare Recovery Before Cutover
 
-**Define launch gates before deadline pressure can change them.** Agree on evidence required to proceed:
+Know which changes can be reversed and which cannot. Code rollback may be simple while changed databases, completed orders, domains, or external integrations make full reversal unsafe or incomplete.
 
-1. Important resources have an approved disposition and destination.
-2. Representative templates and high-value journeys pass validation.
-3. Access, rendering, redirects, and indexing controls match the intended state.
-4. Internal links, sitemaps, and applicable feeds point to the correct resources.
-5. Measurement works and can distinguish old from new populations.
-6. Monitoring, incident ownership, and a viable recovery path are ready.
+Identify the decision-maker, serious failure thresholds, and recovery procedure. Test the parts that must work during an incident. Inaccessible revenue pages and broken purchases warrant a different response from unexplained short-term rank movement.
 
-Use risk-based samples alongside broad automated checks. Include common templates and consequential edge cases: deep pages, redirected resources, language variants, filtered categories, unavailable products, and unusual customer routes.
+Keep the old-to-new map and release changes available to the people diagnosing the launch.
 
-A passing sample establishes only what the sample covered. Record that coverage and investigate systematic patterns across the affected resource classes.
+## At Launch: Inspect Production Behavior
 
-## Prepare Recovery With Its Limits
+Staging approval does not prove production configuration. Check the live old-to-new route, final content, response, rendered links, canonical, index state, and customer action for each important class.
 
-Specify what can be rolled back, who decides, and which signals justify doing so. Include application versions, configuration, data compatibility, redirects, and customer transactions where relevant.
+Broaden inspection when one defect suggests a shared template or rule failure. [Redirects & Status Codes](../../technical-seo/redirects-and-status-codes/), [Canonicalization](../../technical-seo/canonicalization/), and [Indexability](../../technical-seo/indexability/) cover the technical diagnosis.
 
-Some changes cannot be cleanly reversed after launch. **Treat rollback as a tested recovery path with explicit boundaries.** Restoring old code while breaking new data or orders can create more harm.
+Record the actual cutover time and significant follow-up releases so later comparisons use the right intervention date.
 
-Set operational guardrails for serious failures, such as inaccessible critical resources or broken purchases. Ordinary short-term search volatility alone may not identify a technical defect. The response should depend on evidence and business impact.
+## After Launch: Diagnose the Affected Population
 
-## Verify the Live Transition
+| Observation | First investigation |
+| --- | --- |
+| Old URLs lose clicks while mapped new URLs gain them | Combined resource performance and reporting attribution |
+| One template class loses visibility | Rendering, content, links, canonicals, and controls shared by that class |
+| Sessions drop but Search clicks hold | Tracking, redirects, consent, and landing behavior |
+| Index exclusion grows | Delivered directives, status codes, and resource changes |
+| All markets lose similar performance | Shared infrastructure, measurement, or broad site changes |
+| A localized set fails | Locale routing, canonical selection, alternate sets, and market content |
 
-**At launch, verify actual public behavior.** Production configuration, integrations, and data can differ from staging.
+Search Console often attributes performance to the selected canonical, so credit can move between URLs.[^canonical-reporting] Compare the mapped resource population before deciding that the move lost all the old page's traffic.
 
-Check old-to-new paths, destination content, important internal routes, rendering, access controls, and business events. Inspect representative resources from each migration class, then broaden checks where a defect suggests a shared cause.
+Distinguish confirmed defects from tracking discontinuities, processing still under observation, intentional content changes, and unexplained performance movement. Repair reproducible failures before layering on speculative rewrites.
 
-[Redirects & Status Codes](../../technical-seo/redirects-and-status-codes/), [Canonicalization](../../technical-seo/canonicalization/), and [Indexability](../../technical-seo/indexability/) cover the implementation-specific diagnosis.
+## Finish the Migration Without Abandoning Monitoring
 
-## Diagnose Post-Launch Changes by Population
+Deployment completion means the intended resources and critical journeys work, serious defects are resolved, and redirects and integrations have continuing maintenance. Search observation can continue afterward.
 
-Track old and new resource sets together. Aggregate traffic can hide a lost category while another category grows. Search Console credit can also move with canonical selection, so preserve resource mappings during analysis.[^canonical-reporting]
-
-Distinguish:
-
-- A confirmed implementation defect.
-- A reporting or tracking discontinuity.
-- Expected system processing that remains under observation.
-- A content or resource change that alters demand coverage.
-- An unexplained performance change requiring further investigation.
-
-Route defects to the responsible owner with reproducible evidence. Require corroborating evidence before broad reversals or speculative rewrites.
-
-## Close With Completion Evidence
-
-Operational completion requires verified launch gates, resolved critical defects, maintained mappings, and named owners for ongoing monitoring. Search observation can continue after the deployment itself is complete.
-
-Keep required redirects and supporting infrastructure under explicit ownership. Archive the baseline, resource map, decisions, incident record, and actual outcome so future changes can use them.
-
-Record what the migration achieved, what changed unexpectedly, and which effects remain uncertain. **Define completion from verified gates, critical journeys, and monitored resource populations.** Search recovery time remains site- and change-specific.
+Preserve the baseline, mappings, important incidents, and final results. There is no universal migration-loss percentage or recovery window in these sources. The useful outcome is an explained transition with verified behavior and a clear response to remaining problems.
 
 [^stox]: Patrick Stox, [Website Migration Guide](https://ahrefs.com/blog/website-migration/), updated January 17, 2025. Practitioner planning and validation guidance.
 [^solis]: Aleyda Solis, [SEO for Web Migrations](https://www.aleydasolis.com/en/search-engine-optimization/seo-for-web-migrations/), April 2, 2021. Migration types and before/during/after validation.

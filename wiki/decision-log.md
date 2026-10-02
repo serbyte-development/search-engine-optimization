@@ -51,3 +51,7 @@ Blank-slate root research defined Link Building as acquisition and stewardship o
 Applied the existing Public Google implementations source family to exact API, reporting, participation, and annotation contracts, including hreflang and ProductGroup syntax. Historical papers, internal schemas, and engineer disclosures cannot by themselves define today's supported controls or report fields; implementation guidance needs the current contract.
 
 Use those contracts only for their operational semantics. Ranking weights, causal effects, and deployment claims still require appropriate independent evidence. General Google SEO advice remains excluded under the research methodology. Record the check date and revisit the implementation claim when its contract changes.
+
+## 2026-10-02 — Reopened acceptance around reader utility
+
+Austin rejected the first completion pass despite its research and mechanical review: administrative workflows, policy-led framing, source-by-source summaries, and repeated caveats displaced useful SEO conclusions. The 28 affected public READMEs were substantively rewritten by the main author around mechanisms, practical ranking decisions, and diagnostic evidence. Researcher and editor reviews challenged the synthesis, with final factual and prose judgment retained by the main author. Preserve this acceptance standard for future pages; polished process documentation is insufficient for the public audience.

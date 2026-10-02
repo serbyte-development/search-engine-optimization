@@ -1,92 +1,72 @@
 # AI Search Measurement
 
-AI search measurement records where sources and brands appear, what people click, and which useful outcomes follow. Different instruments observe different stages of that journey.
+**AI impressions, citations, brand mentions, and referrals answer different optimization questions.** A cited source may receive no visit, and a mentioned brand may have no source link. Combining those events into one visibility score hides where performance changed.
 
-**Keep the measured population and event attached to every number.** Crawler fetches, platform impressions, sampled citations, referrals, and business outcomes measure different stages.
+Use the observation closest to the decision:
 
-## Define the Measurement Layers
+| Decision | Evidence |
+| --- | --- |
+| Fix access | Verified crawler responses and effective product controls |
+| Find pages gaining Google AI exposure | First-party AI impressions |
+| Improve source use for a task | Repeated sampled answers with verified citations |
+| Assess brand presence | Mentions separated from source links |
+| Evaluate commercial return | Referral journeys and validated outcomes |
 
-| Layer | Evidence | What it leaves unresolved |
-| --- | --- | --- |
-| Eligibility | Effective publisher controls and technical state | Whether a source is retrieved or cited |
-| Fetch activity | Verified crawler requests and responses | Which prompt, answer, or user outcome followed |
-| Platform visibility | First-party AI feature reporting | Events or dimensions outside that report's contract |
-| Sampled answers | Repeated prompts and captured outputs | The full population of real user prompts |
-| Referrals | Tagged or referrer-attributed human visits | Non-clicked citations and unlinked mentions |
-| Business outcomes | Validated leads, purchases, or other useful events | Incremental causality without an appropriate design |
+## Use Google's AI Report for Exposure
 
-Use [SEO Analytics & Measurement](../../seo-analytics/) to define event, scope, time, aggregation, source, and exclusions. Record the specific engine and experience so cross-product totals preserve their component populations.
+**Checked October 2, 2026:** Search Console's Generative AI performance report covers AI Overviews and AI Mode impressions. It provides page, country, date, and device dimensions, separates text-based and multimodal Web search types, and excludes Search Labs experiments.[^google]
 
-## Use Google's First-Party AI Report Within Its Contract
+It currently exposes **no query/prompt dimension, dedicated AI clicks, or CTR**. Its data is also included in the broader Web performance report, so adding the two totals double counts overlapping observations.
 
-**Currentness check: October 2, 2026.** Search Console's dedicated Generative AI performance report covers AI Overviews and AI Mode **impressions**, with page, country, date, and device dimensions. It separates text-based and multimodal Web search types and excludes Search Labs experiments.[^google]
+Use it to identify which resources gained covered AI exposure and where. It cannot reveal the complete prompt or fan-out query set.
 
-**The dedicated report currently has no query/prompt dimension, dedicated AI click metric, or CTR.** Its data overlaps the broader Web performance report, so adding the two double counts overlapping observations.
+Keep property and page aggregation distinct. Multiple links from one site can contribute differently to page rows and a property total; canonical attribution, row limits, and preliminary-data state also affect interpretation.[^google]
 
-Do not calculate AI CTR by dividing general Web Search clicks or analytics sessions by these AI impressions; those sources do not provide a matched click population.
+## Do Not Invent an AI Click-Through Rate
 
-Preserve property-versus-page aggregation, canonical URL credit, date zone, preliminary-data state, and row limits. A property impression can cover multiple links from that site, so page totals need not equal the property total.[^google]
+The numerator and denominator must describe the same event population. General Web Search clicks include traffic beyond the dedicated AI impression population. Analytics sessions start after arrivals and use different counting rules.
 
-Use the report to answer which resources gained covered AI exposure and in which countries or devices. Hidden fan-out queries and the complete prompt population remain unavailable.
+Dividing either by dedicated AI impressions does not create AI CTR.
 
-## Track ChatGPT Referrals After the Click
+If AI impressions rise while referrals stay flat, the observations may be correct: exposure and clicking are different stages. Investigate the source role and landing experience without assuming that the report is broken.
 
-**ChatGPT's documented UTM is a post-click measurement.** OpenAI states that ChatGPT Search referral URLs include `utm_source=chatgpt.com`.[^openai] Verify how the site's redirects, analytics, consent behavior, and channel rules preserve or classify those visits.
+## Track ChatGPT Visits After the Click
 
-Measure landing resources, useful journeys, and validated outcomes. Keep raw referral evidence available where practical so changes in channel rules can be explained.
+OpenAI documents `utm_source=chatgpt.com` on ChatGPT Search referral URLs.[^openai] Check whether redirects preserve it and how analytics, consent behavior, and channel rules classify the arrival.
 
-Referral data starts after a click. Zero recorded visits leaves citation exposure unresolved, and a citation leaves human visitation unresolved. The reviewed publisher documentation supplies no complete ChatGPT impression denominator.
+Measure landing resources, useful actions, and validated outcomes. Keep the count and period beside conversion rates, especially when traffic is small.
 
-For other products, validate their actual referral behavior from that product's current contract and observed traffic.
+No recorded visits does not establish no citations. The reviewed publisher contract provides no complete ChatGPT impression denominator.
 
-## Design a Reproducible Prompt Panel
+## Build a Prompt Panel Around Real Tasks
 
-Sampled answer monitoring is useful when its scope is explicit. Choose prompts from real audience tasks and group them by intent, market, topic, and relevant entity.
+Choose prompts from audience needs, grouped by intent, topic, market, and relevant entity. Keep the panel stable enough to compare observations.
 
-Preserve the observation conditions:
+Capture the exact prompt, product/surface, date, language/market, observable search mode, repeated run, answer, cited URLs, and brand mentions. Preserve failures and explain their treatment in the denominator.
 
-- Product and surface, with model/version where observable.
-- Web-search state, account or access mode, and relevant personalization conditions.
-- Language, country or locale, and time.
-- Exact prompt, run number, and answer capture.
-- Cited URLs, link placement, brand mentions, and attribution checks.
-- Failed runs and the rule for including them in the denominator.
+For example, 10 answers with a qualifying source link among 50 completed comparable runs produce a **20% sampled answer citation rate**. That is a result for the panel, not a 20% share of all real user answers.
 
-Repeat comparable prompts to observe variation. If the panel changes, distinguish changed prompt composition from changed product behavior.
+A vendor score is also a sampled construct. Its value depends on prompts, engines, markets, repetition, and scoring rules. A score can rise because the panel became easier.
 
-**Treat every vendor visibility score as a sampled construct.** Its meaning depends on the selected prompts, engines, markets, and scoring formula.
+## Check Citation Quality
 
-## Count Citation and Mention Outcomes Explicitly
+Count at least three distinct outcomes when they matter:
 
-Define whether a citation count refers to domains, distinct URLs, links, or answers containing at least one qualifying citation. Deduplicate according to the question.
+- The answer contains a source link.
+- The linked source actually supports the claim.
+- The answer names the brand.
 
-Keep brand mentions, linked citations, correctly supported citations, and human referrals as separate fields. The Semrush/Indig 2026 study illustrates why mention and citation rates can diverge in the same sample.[^mentions]
+The Semrush/Indig study illustrates that citation and mention rates can diverge within the same sample.[^mentions] [AI Search Visibility & Citations](../ai-search-visibility-and-citations/) explains how to inspect support, original-source identity, and broken or misleading attribution.
 
-For a hypothetical panel of 50 completed comparable runs, 10 answers containing a qualifying source link gives a **20% sampled answer citation rate**. It does not establish a 20% share of all real user answers. Report failed attempts and repeated runs so the denominator remains interpretable.
+A wrong-source citation should not count as successful evidence use merely because it points to a tracked domain.
 
-[AI Search Visibility & Citations](../ai-search-visibility-and-citations/) supplies the source-support review. Preserve wrong-source, broken-link, and unsupported-citation findings as separate outcomes from correctly supported citations.
+## Evaluate an Intervention at the Stage It Targets
 
-## Keep Crawler Activity in Its Own Report
+An access fix should first change successful fetching or participation state. A source rewrite should improve the information supplied and can be tested for sampled citation behavior. A landing-page change should be judged through the arriving audience and its outcomes.
 
-Use verified requests to diagnose access, response failures, and resource coverage. Label the product purpose through [AI Crawlers, Access & Training Controls](../ai-crawlers-access-and-training-controls/).
+Record platform updates, source changes, competitor material, demand shifts, and panel changes as competing explanations. A citation appearing after an edit establishes timing, not causality.
 
-A training crawler fetching more pages is evidence about that crawler's activity. Search impressions, citations, and qualified demand require their own observations.
-
-Combine stages only through an explicit analytical question. For example, investigate whether a recent access failure coincides with reduced observed visibility, while preserving the unresolved causal link.
-
-## Evaluate Changes Without Inventing Causality
-
-Use [SEO Experiments & Causal Evaluation](../../seo-analytics/seo-experiments-and-causal-evaluation/) when judging an intervention. Record platform changes, prompt-panel changes, source changes, and ordinary demand shifts as competing explanations.
-
-Separate the questions “Did observed citations increase?”, “Did referrals improve?”, and “Did this intervention cause incremental business value?” Each needs its own evidence.
-
-Small referral samples can produce unstable conversion rates. Report counts and the observation period alongside ratios. A high conversion rate in one site's short sample does not establish a universal AI-traffic multiplier.
-
-## Report the Decision, Coverage, and Unknowns
-
-A useful report states the product, measured stage, population, period, result, limitation, and action. Include first-party visibility where available, sampled output quality where needed, and verified business outcomes.
-
-Recheck reporting contracts before each consequential analysis. Product features, metrics, and dimensions change; preserve dated definitions so later reports remain interpretable.
+Use [SEO Experiments & Causal Evaluation](../../seo-analytics/seo-experiments-and-causal-evaluation/) when a credible comparison is possible. Report the observed stage and population clearly even when the broader causal question remains unresolved.
 
 [^google]: Google Search Console, [Generative AI performance report](https://support.google.com/webmasters/answer/16984139?hl=en), checked October 2, 2026. Covered Search AI features, impressions, dimensions, aggregation, and reporting limits; availability note states worldwide rollout by August 31, 2026.
 [^openai]: OpenAI, [Publishers and Developers FAQ](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq), checked October 2, 2026. ChatGPT Search referral tagging.

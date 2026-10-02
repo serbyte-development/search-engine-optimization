@@ -1,77 +1,80 @@
 # AI Crawlers, Access & Training Controls
 
-AI access governance identifies which product may fetch or use content and for what purpose. Search discovery, model training, and user-triggered actions require separate decisions.
+**Allowing a training bot is not the switch for AI Search visibility.** OpenAI uses OAI-SearchBot for Search discovery, GPTBot for potential foundation-model training, and ChatGPT-User for certain user-triggered fetches.[^openai]
 
-**Set policy by product purpose.** Search discovery, model training, and user-triggered fetches have different controls and different evidence.
+Choose the product use first, then configure and verify its control. If the goal is Search visibility while limiting training use, those are separate choices.
 
-## Maintain a Product-Purpose Registry
+## Match the Control to the Product
 
-Record the platform, product, purpose, desired policy, effective control, owner, and last verification. Include the relevant property, hostname, path, or other scope.
+Current contracts checked October 2, 2026:
 
-Current examples, checked October 2, 2026:
-
-| Control or agent | Documented purpose |
+| Control or agent | What it governs |
 | --- | --- |
-| Google Search generative AI control | Participation in covered Search AI features |
-| Googlebot | Google Search crawling |
-| Google-Extended | Specified Gemini training and grounding uses |
 | OAI-SearchBot | ChatGPT Search discovery |
 | GPTBot | Crawling for potential OpenAI foundation-model training |
 | ChatGPT-User | Certain user-triggered fetches and actions |
+| Googlebot | Google Search crawling |
+| Google Search generative AI control | Inclusion in covered Search AI experiences |
+| Google-Extended | Specified Gemini training and grounding uses |
 
-The table maps selected product purposes. Consult current vendor contracts before implementing a policy.[^google-control][^google-extended][^openai]
+These scopes come from the vendors' current contracts.[^openai][^google-control][^google-extended] A broad “allow AI” setting can obscure a decision about an entirely different product.
 
-## Separate OpenAI Search, Training, and User Requests
+## Configure OpenAI Search Separately From Training
 
-**OpenAI exposes three distinct access purposes.** `OAI-SearchBot` is the Search crawler, `GPTBot` is the foundation-model training crawler, and `ChatGPT-User` serves certain user-triggered fetches and actions. Search and training preferences are independent; user-triggered actions can fall outside ordinary bot assumptions.[^openai]
+An illustrative robots configuration for allowing Search crawling while disallowing GPTBot is:
 
-**Search opt-out has a navigational exception.** OpenAI says sites opted out of `OAI-SearchBot` are excluded from ChatGPT Search answers, while navigational links can still be possible. Its publisher FAQ also explains that links or titles obtained through other sources can still appear in applicable experiences, and that a crawler must fetch a page to read its `noindex` directive.[^openai][^publisher]
+```text
+User-agent: OAI-SearchBot
+Allow: /
 
-Choose the intended outcome precisely. Withholding content from one use is different from trying to remove every reference to its URL. [Indexability](../../technical-seo/indexability/) owns the indexing-directive mechanics.
+User-agent: GPTBot
+Disallow: /
+```
 
-## Check Google's Search AI Setting Separately
+An explicit crawler group does not inherit the wildcard group's restrictions. Repeat any exclusions that should also apply to OAI-SearchBot, then test representative allowed and blocked URLs.[^robots-protocol] These rules express crawler preferences; they are not access protection and do not control every user-triggered action.
 
-**Google's Search generative AI control governs covered Search AI participation; model training has a separate control path.** Google states that the setting rolled out worldwide by August 31, 2026 and covers AI Overviews, AI Mode, and named generative features in Discover. Exclusion affects covered links and grounding while leaving other Search features and training under separate controls.[^google-control]
+OpenAI documents a navigational exception to Search opt-out. Sites excluded through OAI-SearchBot can still have navigational links appear, and links or titles obtained from other sources can appear in applicable experiences.[^openai][^publisher] Blocking a crawler is therefore different from removing every reference to a URL.
 
-Inspect the effective property setting and inheritance. A child property can inherit a parent's choice or have an explicit override. Record which property governs the resources under review.
+A crawler must fetch a page to read a page-level `noindex`. [Indexability](../../technical-seo/indexability/) explains that prerequisite.
 
-The control does not override separate participation choices for services such as Merchant Center and Ads. Propagation can take days, with some cached content taking longer.[^google-control] Preserve the change time before interpreting an immediate observation.
+## Check Google's Search AI Setting
 
-## Understand Google-Extended's Scope
+Google's Search generative-AI control covers AI Overviews, AI Mode, and specified generative features in Discover. The documented worldwide rollout date is August 31, 2026.[^google-control]
 
-**Google-Extended is a use-control token with no standalone HTTP crawler identity.** It governs specified Gemini training and grounding uses. Google fetches through existing agents, and Google states that the token does not affect Search inclusion or ranking.[^google-extended]
+Exclusion affects covered links and use of crawled site content in the covered generated responses. It does not control model training or act as a ranking/inclusion signal for other Search features. Merchant Center and Ads participation choices also have separate scope.
 
-Verify the configured Google-Extended token against the current product contract. Server logs cannot confirm it through a distinct Google-Extended HTTP user-agent because no such standalone agent exists.
+Inspect the effective property and any inherited or overridden setting. Allow time for propagation before interpreting an immediate observation; changes generally take a few days, with longer caching tails possible.[^google-control]
 
-Keep the Search AI participation decision and the relevant model-use decision as separate records.
+## Understand Google-Extended
 
-## Implement Through Technical SEO
+**Google-Extended has no standalone HTTP crawler identity.** It is a robots use-control token for specified Gemini training and grounding uses. Google fetches through existing agents and states that the token does not affect Search inclusion or ranking.[^google-extended]
 
-Hand [Crawlability](../../technical-seo/crawlability/) and [Indexability](../../technical-seo/indexability/) the desired scope and purpose before choosing robots, server, or page-level controls.
+You cannot validate it by searching logs for a distinct Google-Extended crawler. Validate the token and its current scope separately from the Search participation setting.
 
-Test the effective response, including CDN or firewall behavior. A robots allowance cannot overcome a server denial. A page directive cannot be read when the relevant crawler cannot fetch the page.
+## Verify Access at the Server
 
-Use current vendor verification mechanisms, including published IP ranges where supplied, to distinguish verified crawler traffic from a request that merely claims a familiar user agent. Avoid freezing a full versioned user-agent string into a permanent policy.[^openai]
+An allowed robots rule cannot overcome a firewall denial, login requirement, failed response, or unusable delivery.
 
-For each change, record configuration, scope, deployment time, expected propagation, observed requests, and validation results. General release and rollback ownership stays with [SEO Migrations & Change Management](../../seo-strategy/seo-migrations-and-change-management/).
+For a representative resource:
 
-## Interpret Logs at the Fetch Stage
+1. Inspect the effective robots and relevant product setting.
+2. Check CDN/firewall behavior and the delivered response.
+3. Verify crawler identity using the vendor's published mechanisms, including current IP ranges where supplied.
+4. Inspect successful and failed requests to important resources.
+5. Recheck after the change has propagated.
 
-**A verified crawler request proves a fetch event.** Prompt selection, retrieval use, citation, answer influence, and human referral remain downstream unknowns unless measured separately.
+A request merely claiming a familiar user agent is not verified crawler traffic. Preserve the configuration and change time when diagnosing a later visibility shift.
 
-Label training-crawler requests separately from Search-crawler requests and user-triggered access. A rise in GPTBot requests measures training-crawler activity and leaves ChatGPT Search citation visibility unresolved.
+## Read Logs as Access Evidence
 
-Use [AI Search Measurement](../ai-search-measurement/) for downstream observations. Keep unknown stages explicit when bot volume is the only available evidence.
+**A verified request proves a fetch event.** It does not prove that a particular prompt retrieved the page, an answer used it, or a person clicked a citation.
 
-## Recheck Changing Product Contracts
+Keep Search-crawler, training-crawler, and user-triggered activity separate. A rise in GPTBot requests cannot establish ChatGPT Search growth. Use [AI Search Measurement](../ai-search-measurement/) for downstream observations.
 
-Review controls when vendors add products, rename agents, change scope, or introduce reporting. Preserve the contract URL and check date with the policy.
-
-The reviewed OpenAI and Google publisher contracts do not establish `llms.txt` as a Search ranking or citation control.[^openai][^google-control] A documentation index can be useful for a particular consumer without providing a guaranteed inclusion or citation mechanism.
-
-Decide optional formats from a documented consumer need and measurable outcome. Keep the standard access controls accurate regardless of experimental additions.
+The reviewed Google and OpenAI contracts do not establish `llms.txt` as a Search ranking or citation control.[^openai][^google-control] Add optional formats when a documented consumer needs them, while keeping the actual access controls correct.
 
 [^openai]: OpenAI, [Overview of OpenAI Crawlers](https://developers.openai.com/api/docs/bots), checked October 2, 2026. Search, training, user-triggered access, independent preferences, and crawler verification resources.
-[^publisher]: OpenAI, [Publishers and Developers FAQ](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq), checked October 2, 2026. Content inclusion, links obtained through other sources, and fetchable indexing directives.
 [^google-control]: Google Search Console, [Search generative AI control](https://support.google.com/webmasters/answer/16908024?hl=en), checked October 2, 2026. Covered products, inheritance, exclusion scope, and propagation.
 [^google-extended]: Google Crawling Infrastructure, [Google-Extended contract](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers#google-extended), checked October 2, 2026. Product-use token, distinct from Search participation and from a standalone HTTP crawler identity.
+[^publisher]: OpenAI, [Publishers and Developers FAQ](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq), checked October 2, 2026. Content inclusion, links obtained through other sources, and fetchable indexing directives.
+[^robots-protocol]: [RFC 9309, Robots Exclusion Protocol, §2.2.1](https://www.rfc-editor.org/rfc/rfc9309.html#section-2.2.1). Matching named groups and wildcard fallback.

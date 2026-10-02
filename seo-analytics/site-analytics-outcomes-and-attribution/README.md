@@ -1,103 +1,78 @@
 # Site Analytics, Outcomes & Attribution
 
-Site analytics measures the activity an implementation can observe after someone reaches a website. It connects search visits to useful actions and business outcomes while preserving collection, identity, and attribution limits.
+**More organic sessions do not establish more useful demand.** A page can attract more visitors while qualified leads fall, orders are canceled, or the wrong audience reaches an unavailable offer.
 
-**A conversion report is only as reliable as the event and outcome it represents.** A button click, successful form submission, qualified lead, paid order, and fulfilled order are different states. Choose the state that answers the business question.
+Follow the search arrival through the outcome the business actually values. A button click, successful submission, qualified inquiry, paid order, and fulfilled order are different events.
 
-## Define and Validate Important Events
+## Find the Stage Losing Value
 
-For each important event, specify:
-
-| Element | Required definition |
+| Observation | First investigation |
 | --- | --- |
-| Trigger | The exact condition that records the event |
-| Required data | Resource, location, product, value, currency, or other necessary context |
-| Identity | How the event joins to a session or permitted customer record |
-| Deduplication | How retries, reloads, and client/server overlap are handled |
-| Collection limits | Consent behavior, unsupported journeys, and known missing data |
-| Validation | How a successful and failed journey should appear |
-| Ownership | Who maintains the event when the product changes |
+| Search clicks hold, recorded sessions fall | Tagging, consent, redirects, page availability, and source classification |
+| Sessions grow, useful actions do not | Query/audience mix, landing relevance, offer, and interaction failures |
+| Form submissions grow, qualified leads fall | Lead quality, targeting, qualification, and form-event accuracy |
+| Purchases grow, net value falls | Refunds, cancellations, returns, margin, and fulfillment |
+| One device or market weakens | Its journey, availability, collection behavior, and audience mix |
 
-**Validate the event against the real journey.** A form event should distinguish an attempted submission from a confirmed success. A purchase event should not multiply when the confirmation page reloads. Refunds and cancellations need an explicit treatment if the reported objective is net business value.
+Stable traffic counts do not prove stable traffic quality. Keep audience mix in the diagnosis alongside downstream conversion and measurement.
 
-Use stable resource and transaction identifiers where appropriate, with access and retention suitable for the data. Keep unnecessary personal information out of analytics payloads.
+## Validate the Outcome Before Optimizing It
 
-## Understand the Collection Architecture
+Test the real journey and the event it creates. A failed form submission should not count as a successful lead. Reloading an order confirmation should not multiply purchases. Client/server overlap and retries need deduplication.
 
-Client-side tags, server-side events, and business-system records observe different parts of a journey. Reconcile their responsibilities before combining their data.
+For each important event, retain the trigger, required context, stable identifier where appropriate, and treatment of cancellations or refunds. Keep unnecessary personal information out of analytics payloads.
 
-Google Analytics' Measurement Protocol supports server-to-server and offline events, but its documented purpose is to supplement automatic tagging. A deployment that relies on it alone can have partial reporting.[^protocol]
+Client-side tags, server events, and business records observe different parts of the journey. GA4's Measurement Protocol is designed to supplement automatic tagging; using it alone can produce partial reporting.[^protocol] Verify the intended property, parameters, consent states, cross-domain routes, and failure paths.
 
-For each critical route, verify the event reaches the intended property with the expected parameters and timing. Check consent states, redirects, cross-domain journeys, and failure paths. **Diagnose missing instrumentation before treating missing events as declining demand.**
+## Reconcile Search Clicks and Sessions
 
-## Keep Users, Sessions, and Events Distinct
+Search Console counts defined search-result interactions. Analytics constructs sessions from observed site activity.[^search-clicks] Equality is not required, but a sudden change in their historical relationship deserves investigation.
 
-An event records an observed action. A session groups activity under the analytics system's rules. A user count depends on how identities are joined.
+Filter analytics to the relevant Google organic session population before comparing it with Search Console. Align the search surface where possible and retain inclusion differences that analytics cannot resolve. Then align dates, time zones, hosts, markets, and devices, and inspect tracking releases, consent changes, redirects, loading failures, channel rules, and reporting freshness.
 
-GA4 offers blended, observed, and device-based reporting identities. These use different combinations of User-ID, device identifiers, and modeling; changing the reporting identity changes the report without changing the underlying collection.[^identity]
+A persistent difference may be normal counting behavior. A sudden gap isolated to a new template may reveal a missing tag. Fix the observed collection defect before interpreting the series as changing demand.
 
-**State the reporting identity and scope with every user metric that matters.** A device-based user series and a blended series can represent different populations.
+## Use the Right Acquisition Scope
 
-## Choose the Right Traffic-Source Scope
+GA4 separates first-user, session, and event-attribution traffic-source dimensions.[^scopes]
 
-GA4 distinguishes first-user, session, and event-scoped traffic-source dimensions.[^scopes]
-
-| Scope | Question |
+| Scope | What it answers |
 | --- | --- |
 | First user | How was this reported user first acquired? |
 | Session | Which source is assigned to this session? |
-| Event attribution | How does the selected model assign credit for the relevant event? |
+| Event attribution | How does the model allocate credit for the relevant event? |
 
-A customer first acquired through search can return through another channel. Those visits can legitimately appear differently in acquisition and attribution reports.
+A person first acquired through Search can return through email and purchase. Different reports can legitimately assign those stages differently. Define “organic” and the scope before comparing credited outcomes.
 
-Define the source and medium or channel rule used for “organic search.” **Keep acquisition scope separate from attribution scope.** Preserve first-user, session, and event-attribution definitions when reporting credited outcomes. Google's traffic-source documentation defines attribution as allocating channel credit.[^attribution]
+User counts also depend on reporting identity. Blended, observed, and device-based identities use different combinations of identifiers and modeling.[^identity] A settings change can move the report without a corresponding collection change.
 
-## Measure Useful Outcomes Beyond the Landing Page
+## Connect Landing Resources to Useful Outcomes
 
-Connect the landing resource and search audience to the next meaningful steps. For commerce, that might include product selection, checkout, paid purchase, and fulfillment. For services, it might include inquiry, qualification, appointment, and attendance.
+For commerce, follow product selection through checkout, payment, and fulfillment. For services, follow inquiry through qualification, appointment, and attendance where the available data supports the join.
 
-Choose the join and reporting level that the available data legitimately supports. A landing page can be associated with a session and an outcome without revealing the person's exact search query. Do not manufacture user-level query attribution from aggregate Search Console rows.
+Keep the level of inference honest. A landing page can be associated with a session and outcome without exposing that person's exact search query. Aggregate Search Console rows cannot supply missing user-level query attribution.
 
-Separate quantity from quality. More leads with a falling qualification rate can have less value. More orders with more returns can produce weaker economics. Work with [SEO Strategy](../../seo-strategy/) to choose the outcome and guardrails that matter.
+Show count and quality together: qualified share of leads, fulfilled share of orders, and relevant value measures. A higher conversion rate from a tiny or changing sample can be unstable.
 
-## Preserve Privacy, Modeling, and Freshness States
+## Keep Processing Limits With the Report
 
-Some analytics reports apply privacy thresholds, and some report types can use sampling. Modeled key events can also appear alongside observed outcomes.[^quality][^modeling] Record these states when they materially affect interpretation.
+Some reports apply privacy thresholds or sampling, and modeled key events can coexist with observed outcomes.[^quality][^modeling] GA4 daily BigQuery tables can receive late events during the documented three-day update window.[^export]
 
-GA4's BigQuery export contains event-level timestamps, parameters, identity and privacy fields, traffic-source information, and ecommerce data. Daily tables can receive late events during the documented three-day update window.[^export]
+Record the observation period and extraction time. Preserve material identity, attribution, or collection changes. An interface report and warehouse query may legitimately differ if they use different processing assumptions.
 
-**Treat recent data as mutable where the source contract allows revision.** Preserve both the requested period and extraction time. A later report can legitimately differ from an earlier one because processing completed or settings changed.
+These details belong behind the decision unless they materially change the conclusion.
 
-A warehouse export and the Analytics interface may use different processing and identity assumptions. Reproduce the metric contract before expecting identical totals.
+## Do Not Call Attributed Revenue Incremental Revenue
 
-## Reconcile Search Clicks With Site Sessions
+**Channel credit describes a model; incrementality requires a counterfactual.** GA4's source dimensions allocate credit under defined attribution rules.[^attribution] An attributed purchase does not prove that purchase depended on the Search interaction.
 
-Search Console records search-result interactions. Site analytics records instrumented activity and constructs sessions from it.[^search-clicks] **Reconcile the relationship between the systems using their separate counting contracts.** Exact equality is unnecessary for a valid comparison.
-
-Investigate a material change in the relationship:
-
-1. Align dates, time zones, properties, hosts, countries, and devices as far as possible.
-2. Compare the intended Search surface with session-scoped organic acquisition.
-3. Inspect tagging coverage, consent changes, loading failures, and redirects.
-4. Check cross-domain and source-classification behavior.
-5. Check source freshness, reporting incidents, and settings changes.
-6. Document the explained difference and unresolved remainder.
-
-Use stable historical relationships to flag changes, and interpret any reference ratio within its population and counting rules. A broken tag can create a sudden gap; ordinary counting differences can create a persistent one.
-
-## Report Attributed Outcomes Without Inventing Incrementality
-
-**Channel credit describes a reporting model. Incremental value requires a counterfactual.** An attributed purchase does not establish that the purchase would vanish if the search interaction had not occurred.
-
-Report attributed revenue or leads with the model, scope, window, and collection limits. Use [SEO Experiments & Causal Evaluation](../seo-experiments-and-causal-evaluation/) when the decision requires an estimate of additional outcomes caused by the intervention.
-
-Keep the report actionable: identify the affected audience, resource, journey stage, and measurement uncertainty, then state what should be investigated or changed next.
+Use [SEO Experiments & Causal Evaluation](../seo-experiments-and-causal-evaluation/) when deciding how much additional business an intervention caused. Otherwise report the credited result, scope, and limitations, then identify the next useful action.
 
 [^protocol]: Google Analytics, [Measurement Protocol](https://developers.google.com/analytics/devguides/collection/protocol/ga4), checked October 2, 2026. Supported collection role and full server-to-server limitations.
-[^identity]: Google Analytics, [Reporting identity](https://support.google.com/analytics/answer/10976610?hl=en), checked October 2, 2026. Identity options and their reporting behavior.
+[^search-clicks]: Google Search Console, [Impressions, position, and clicks](https://support.google.com/webmasters/answer/7042828?hl=en), checked October 2, 2026. Search-side counting contract.
 [^scopes]: Google Analytics, [Scopes of traffic-source dimensions](https://support.google.com/analytics/answer/11080067?hl=en), checked October 2, 2026.
-[^attribution]: Google Analytics, [Traffic-source dimensions](https://support.google.com/analytics/answer/15567068?hl=en), checked October 2, 2026. Definition of channel credit and source dimensions.
+[^identity]: Google Analytics, [Reporting identity](https://support.google.com/analytics/answer/10976610?hl=en), checked October 2, 2026. Identity options and their reporting behavior.
 [^quality]: Google Analytics, [Data quality](https://support.google.com/analytics/answer/12856703?hl=en) and [Data thresholds](https://support.google.com/analytics/answer/9383630?hl=en), checked October 2, 2026. Report-specific sampling and privacy limitations.
 [^modeling]: Google Analytics, [Modeled key events](https://support.google.com/analytics/answer/10710245?hl=en), checked October 2, 2026. Observed and modeled reporting components.
 [^export]: Google Analytics, [BigQuery Export schema](https://support.google.com/analytics/answer/7029846?hl=en), checked October 2, 2026. Event fields and late-arrival processing window.
-[^search-clicks]: Google Search Console, [Impressions, position, and clicks](https://support.google.com/webmasters/answer/7042828?hl=en), checked October 2, 2026. Search-side counting contract.
+[^attribution]: Google Analytics, [Traffic-source dimensions](https://support.google.com/analytics/answer/15567068?hl=en), checked October 2, 2026. Definition of channel credit and source dimensions.

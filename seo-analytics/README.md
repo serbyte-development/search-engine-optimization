@@ -1,87 +1,57 @@
 # SEO Analytics & Measurement
 
-SEO Analytics & Measurement establishes what happened, how it was observed, which explanations fit the evidence, and whether an intervention caused a useful outcome.
+**Diagnose the stage that changed before changing the site.** Fewer Search clicks can come from less exposure, weaker rankings, a different query mix, or lower response to the result. Fewer recorded sessions can instead reflect a tracking or landing problem.
 
-**Define the measurement before interpreting the movement.** “Organic traffic” can mean Search Console clicks, analytics sessions, users, or a vendor estimate. Those numbers describe different events and populations. A percentage change is meaningful only when its definition remains stable and the compared populations are compatible.
+The useful starting unit is often **query × page**, narrowed by country, device, or result type when those dimensions explain the movement. Sitewide totals can conceal a loss of valuable demand offset by growth in less useful searches.
 
-## Three Measurement Workflows
+## Find the Break in the Journey
 
-| Area | Reader job |
+| Observation | Investigate first |
 | --- | --- |
-| [Search Performance Measurement](./search-performance-measurement/) | Extract and interpret impressions, clicks, queries, pages, and search visibility with their reporting limits. |
-| [Site Analytics, Outcomes & Attribution](./site-analytics-outcomes-and-attribution/) | Validate collection, measure useful site behavior, and interpret channel credit correctly. |
-| [SEO Experiments & Causal Evaluation](./seo-experiments-and-causal-evaluation/) | Estimate what changed because of an intervention using a defensible comparison. |
+| Impressions fall | Demand, indexation, resource changes, relevance, and competition |
+| Position worsens within a stable query/page population | Ranking competitiveness and changes affecting those resources |
+| CTR falls within comparable queries and positions | Displayed titles/snippets, result layout, competing offers, and device mix |
+| Search clicks hold while sessions fall | Tagging, consent, redirects, availability, and acquisition classification |
+| Sessions hold while qualified outcomes fall | Audience mix, offer, fulfillment, conversion path, and outcome tracking |
 
-[SEO Strategy](../seo-strategy/) decides which outcomes matter and what action to fund. Analytics defines the measurements, diagnoses changes, and supplies evidence for that decision.
+These patterns narrow the investigation. They do not identify cause on their own. [Search Performance Measurement](./search-performance-measurement/) explains exposure and response; [Site Analytics, Outcomes & Attribution](./site-analytics-outcomes-and-attribution/) follows the arrival through useful outcomes.
 
-## Write a Measurement Contract
+## Read Ratios With Their Populations
 
-Every consequential metric needs a compact definition:
+Suppose a page earns 100 clicks from 1,000 impressions. It then adds 100 clicks from 10,000 new-query impressions. Total clicks double while CTR falls from 10% to about 1.82%.
 
-| Field | Question |
-| --- | --- |
-| Event or state | What creates one counted unit? |
-| Population | Which searches, pages, people, sessions, or transactions can enter? |
-| Source and grain | Which system observes it, and what does one row represent? |
-| Aggregation | Is it a sum, ratio, average, unique count, or model estimate? |
-| Time | Which date boundary, period, and freshness state apply? |
-| Identity and attribution | How are people, sessions, and channel credit defined? |
-| Coverage | What is omitted, sampled, thresholded, truncated, or modeled? |
-| Decision | What will this number help someone decide? |
+That decline does not establish a worse title. The page reached a different impression population. Average position can also worsen as new lower-ranking queries enter the mix.[^metrics]
 
-For example, “finalized Google web-search clicks to product-category resources in the UK” is more useful than “traffic.” Add the property, extraction method, dates, and resource mapping to make the result reproducible.
+Compare established query/page cohorts before diagnosing a content or presentation failure. Then inspect the new population separately.
 
-## Respect Each Source's Limits
+## Use the Source That Observes the Event
 
-Search Console's API explicitly warns that it may return top rows without returning every row.[^search-api] GA4's server-side Measurement Protocol is designed to supplement tagging, and using it alone can produce partial reporting.[^measurement-protocol] Neither source is a complete account of every customer interaction.
+Search Console describes reported Search exposure and clicks. Analytics observes instrumented site activity. Business systems establish qualified leads, paid orders, fulfillment, and other outcomes.
 
-**Treat source limits as part of the dataset.** Keep unobserved states distinct from zero. Annotate collection failures and definition changes before interpreting them as changes in demand or behavior.
+The numbers need not match exactly. Search clicks and sessions have different counting rules; Search Console query rows have privacy and coverage limits; analytics can miss journeys or apply modeling.[^search-api][^measurement-protocol]
 
-Use the strongest available source for the question. Search reports describe search exposure and response; event analytics describes instrumented site activity; business systems establish outcomes such as fulfilled orders or qualified leads.
+For a consequential result, retain the event definition, population, dates, source, filters, and material coverage limits. This is enough to keep “organic traffic fell” from mixing incompatible observations.
 
-## Segment Before Explaining
+## Separate Credit From Cause
 
-**Segment before explaining.** A sitewide change is a starting signal. Decompose it by resource class, query group, device, country, and other dimensions relevant to the decision.
+**Attribution assigns credit; an experiment estimates what changed because of an intervention.** An attributed sale does not prove the sale would disappear without that touchpoint.
 
-Move from broad monitoring to narrow diagnosis:
+Large advertising field experiments have shown that rich observational data can still produce estimates different from randomized results.[^gordon] The methodological lesson applies to SEO evaluation, but the advertising effect sizes do not.
 
-1. Confirm the metric, dates, freshness, and collection state.
-2. Identify which pages, templates, or markets account for the movement.
-3. Separate exposure from response and downstream outcomes.
-4. Check releases, demand changes, competitors, result presentation, and measurement changes.
-5. State the strongest explanation the evidence supports and what remains unresolved.
+[SEO Experiments & Causal Evaluation](./seo-experiments-and-causal-evaluation/) covers randomized page tests and credible alternatives. Simple before/after comparisons remain useful descriptions when the causal question cannot be isolated.
 
-A stable total can conceal a loss of valuable queries offset by less useful traffic. A falling average position can accompany expansion into new searches. Preserve the population behind the average.
+## Turn the Analysis Into a Decision
 
-## Separate Observation, Attribution, and Causation
+A useful report identifies:
 
-**Observation** records what a system measured. **Attribution** assigns credit under a reporting model. **Causal evaluation** asks what would have happened without the intervention.
+- The affected pages, queries, audience, and period.
+- The stage responsible for the movement.
+- The strongest supported explanation and important alternatives.
+- The next action and what evidence would change it.
 
-Attribution alone leaves incrementality unresolved. Large advertising experiments have shown that observational estimates can disagree with randomized results, even with extensive user data.[^gordon] Those findings establish a methodological caution; organic-search effect sizes fall outside the study population.
+Keep extraction logic and supporting details available behind that short explanation. Analytics earns its place by helping choose the right intervention, including the decision to leave a healthy component alone.
 
-**Match the claim to the design.** Choose a causal design when the decision requires a causal answer. When the available evidence supports only a descriptive comparison, report that comparison clearly.
-
-## Preserve the Analysis
-
-Keep the property or account, extraction time, requested dates, dimensions, filters, aggregation, source version, and data-quality notes. For repeated work, preserve the query or transformation and a stable source snapshot or partition reference.
-
-Record changes that can break comparability: tracking releases, consent behavior, attribution settings, identity rules, URL migrations, resource classifications, and platform reporting incidents.
-
-**Make consequential analyses reconstructable.** Version the metric definition, extraction logic, and source state as carefully as the chart.
-
-## Report the Decision and Its Evidence
-
-A concise report should answer:
-
-- What changed, by how much, and for which population?
-- Which measurement definition and period were used?
-- Where was the change concentrated?
-- Which explanations are supported or still plausible?
-- What causal claim, if any, does the design support?
-- What action follows, and what would change that decision?
-
-Keep diagnostic detail and extraction evidence available behind the summary. The reader should be able to understand the decision quickly and inspect the evidence when needed.
-
+[^metrics]: Google Search Console, [Impressions, position, and clicks](https://support.google.com/webmasters/answer/7042828?hl=en), checked October 2, 2026. Metric and canonical-attribution contract; result-specific rules can change.
 [^search-api]: Google, [Search Analytics query API](https://developers.google.com/webmaster-tools/v1/searchanalytics/query), checked October 2, 2026. Reporting coverage and aggregation contract.
 [^measurement-protocol]: Google Analytics, [Measurement Protocol](https://developers.google.com/analytics/devguides/collection/protocol/ga4), checked October 2, 2026. Collection protocol and full server-to-server reporting limitations.
 [^gordon]: Brett R. Gordon et al., [A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook](https://pubsonline.informs.org/doi/abs/10.1287/mksc.2018.1135), Marketing Science 38(2), 2019. Advertising experiments; organic-search effect sizes are outside the study's scope.

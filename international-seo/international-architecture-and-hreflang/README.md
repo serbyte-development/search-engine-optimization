@@ -1,40 +1,24 @@
 # International Architecture & Hreflang
 
-International architecture maps content entities to their language and market versions. Hreflang expresses which published URLs are localized alternatives.
+**Hreflang describes which localized URL should serve an equivalent task. It does not supply the relevance the page lacks.** Google's internal document model represents localized alternate URLs used during serving according to regional and language preferences.[^alternate]
 
-**Build the locale-resource map before generating annotations.** Protocol validity matters only after the site has identified which published resources are true localized alternatives.
+When a regional page performs poorly, separate two questions: is the resource competitive for that market, and is Google selecting the intended version? Hreflang addresses the relationship between versions. [Market research and localization](../international-markets-and-localization/) address what each version needs to say and do.
 
-## Choose a Maintainable URL Structure
+## Connect Equivalent Resources
 
-Country domains, subdomains, and subdirectories impose different ownership, deployment, brand, measurement, and maintenance requirements. Choose from those constraints and the resource model. The evidence here establishes no universal ranking hierarchy among the formats.
+Map each content or product entity to its live localized versions. A guide and its French equivalent can share an alternate set. A general French category is not automatically the alternate of an unavailable English product.
 
-Keep each intended locale resource directly addressable. Define how a URL behaves when the visitor's location, saved preference, and selected market differ. A locale suggestion should not trap the user in a redirect loop or make another version unreachable.
+Country domains, subdomains, and subdirectories create different deployment, brand, and maintenance constraints. Choose a structure the business can operate reliably; the evidence here does not establish a universal ranking winner.
 
-[Information Architecture](../../seo-fundamentals/information-architecture/) owns the general hierarchy and resource graph. [Technical SEO](../../technical-seo/) owns routing, crawl access, redirects, canonicals, and delivered markup.
+Keep each intended resource directly addressable and preserve explicit language and market choice. Inferred location should not make another version unreachable.
 
-## Maintain a Locale-Resource Registry
+## Make the Relationship Reciprocal
 
-For each cross-market entity, record its localized URLs and lifecycle state:
+Google accepts hreflang through HTML links, HTTP `Link` headers, or XML sitemaps. Each participating page should declare itself and the relevant reciprocal alternatives using fully qualified URLs.[^protocol]
 
-| Entity | Generic English | UK English | French | State notes |
-| --- | --- | --- | --- | --- |
-| Product family A | Live URL | Live URL | Unavailable | Product not sold in the French market |
-| Installation guide A | Live URL | Shared English resource | Live URL | Equivalent instructions with localized units |
-| Returns policy | Live URL | Live URL | Live URL | Market-specific terms |
+![English and French guides declare themselves and each other through reciprocal hreflang relationships](../../z-assets/images/hreflang-reciprocal-alternates.svg)
 
-These URLs illustrate one possible arrangement of locale resources. Record language, script where relevant, market, canonical intent, alternate-set membership, fallback, owner, and validation date alongside the URLs.
-
-A related resource can serve a useful fallback task without being a localized equivalent. Leave a missing equivalent absent from the alternate set.
-
-## Generate the Supported Relationship
-
-Google accepts hreflang through HTML links, HTTP `Link` headers, or XML sitemaps and treats these as equivalent methods. **Each participating version should list itself and the relevant reciprocal alternates using fully qualified URLs.** A language is required; a region is optional. For example, `en-GB` identifies English for the UK, while `en` has no region restriction.[^protocol]
-
-![English and French guides each declare themselves and the other guide, creating reciprocal hreflang relationships with self-references](../../z-assets/images/hreflang-reciprocal-alternates.svg)
-
-Both pages declare the relationship. The two-language illustration keeps canonical preference separate; a deliberate `x-default` fallback can extend the set.
-
-For a hypothetical guide with generic English, French, and a selector fallback, each participating HTML page can include:
+For a hypothetical guide available in English and French, each participating version can include:
 
 ```html
 <link rel="alternate" hreflang="en" href="https://example.com/en/guide/">
@@ -42,63 +26,48 @@ For a hypothetical guide with generic English, French, and a selector fallback, 
 <link rel="alternate" hreflang="x-default" href="https://example.com/choose/guide/">
 ```
 
-Place HTML annotations in a valid `<head>`. Choose the delivery method your system can generate and validate reliably; parallel implementations create additional states to reconcile.
+The final line is optional and identifies a deliberate fallback. The participating selector should carry the corresponding annotations too. Place HTML annotations in a valid `<head>`; use one delivery method the system can generate and validate reliably.
 
-Check the exact supported codes and syntax when implementing. The contract was checked October 2, 2026.[^protocol]
+A language is required and a region is optional: `en` is language-wide, while `en-GB` specifies English for the UK. Check supported codes rather than deriving them from marketing labels.[^protocol]
 
-## Keep Language Detection and Localization Separate
+## Keep Language, Canonical, and Alternate Signals Distinct
 
-**Hreflang declares alternate relationships; page language is detected separately.** Google states that its algorithms detect page language independently of hreflang and HTML `lang`.[^protocol] The visible resource must fulfill its locale promise. [International Markets & Localization](../international-markets-and-localization/) covers that production decision.
+Google detects page language independently of hreflang and HTML `lang`.[^protocol] The visible content must therefore fulfill the locale promise.
 
-Internal Content Warehouse documentation describes localized alternates used during serving to select URLs according to language and regional preferences.[^alternate] It supports the existence of alternate relationships without proving that every submitted annotation is accepted or revealing a ranking multiplier.
+Canonicalization chooses a representative among duplicate or very similar resources. Hreflang expresses localized alternatives. Internal documentation places localized alternate serving within the broader document/duplicate model, but does not expose current selection weights.[^alternate]
 
-## Use a Useful Fallback
+If an intended regional page disappears, inspect Google's selected canonical alongside the declared relationships. Do not assume adding more tags will restore a page that has been consolidated unexpectedly. Align [canonical intent](../../technical-seo/canonicalization/), internal links, redirects, and the actual resource differences.
 
-Gary Illyes describes `x-default` as a fallback for unsupported language or region combinations, including a selector or suitable default version.[^x-default]
+Same-language regional duplicates may deliberately share a canonical. Preserve the separate resource identity of distinct language versions, choose a same-language representative where possible, and verify both canonical selection and the localized URL served.[^protocol]
 
-`x-default` is optional. Use it for a deliberate fallback; it does not inherently mean English or the homepage.[^protocol]
+## Handle Partial Localization and Fallbacks
 
-Choose a destination that helps the user continue the task. A guide-specific selector can preserve context; a broad country selector may require the user to find the content again. Make that tradeoff deliberately.
+You can maintain valid reciprocal relationships without every locale having every page. The protocol allows partial sets; a missing translation does not require an unrelated replacement in the set.[^protocol]
 
-Illyes also says hreflang URLs may be used for discovery.[^x-default] Treat discovery as possible behavior; crawling, indexing, and inclusion remain separate outcomes.
+Use `x-default` when a fallback is useful, such as a context-preserving selector or suitable default version. It does not inherently mean English or the homepage.[^x-default]
 
-## Handle Partial Localization Honestly
+For a guide, a selector that retains the guide context saves the user from searching again. If no equivalent exists, explain the available alternative through navigation without pretending it is the same resource.
 
-Sites can localize only part of their content. **Valid partial sets are allowed: maintained reciprocal relationships can be processed without forcing every locale into one complete all-to-all graph.**[^protocol]
+## Diagnose the Wrong Version
 
-Generate relationships from actual equivalent resources. Track planned and retired versions outside the live set. Update the selector separately when a useful related destination exists but no equivalent is available.
+| Check | Failure it can reveal |
+| --- | --- |
+| Intended page's response, crawl access, and index state | The desired alternative cannot be processed or compete |
+| Content, offer, and terminology | The target version does not fit the search task |
+| Declared and Google-selected canonical | The intended resource was consolidated |
+| Self and reciprocal hreflang links | The relationship is incomplete or points to the wrong entity |
+| Delivered HTML, headers, or sitemap | The generated annotations do not match the intended map |
+| Redirects and locale selector | Users or crawlers reach another resource |
+| Page/query/country observations | The selection problem affects a particular market or query class |
 
-Aleyda Solis's 2020 implementation workflow is useful historical evidence for mapping URLs, checking technical readiness, validating output, and monitoring changes.[^workflow] Its tooling references are historical; current implementation truth comes from the 2026 protocol contract.
+A valid tag in a fetched response shows what the site serves now. It does not prove when Google processed it or why a particular result appeared. Use [Search Performance Measurement](../../seo-analytics/search-performance-measurement/) to observe the affected population.
 
-## Align Canonical and Alternate Intent
+## Recheck Relationships When Resources Change
 
-Canonicalization identifies a representative within duplicate or very similar content. Hreflang identifies localized alternatives. **Google's internal document model represents localized alternate serving within duplicate clusters.**[^alternate]
+Include alternate sets and selectors in locale launches, migrations, product retirements, and consolidations. Remove stale members and update reciprocal references when a URL moves.
 
-Record whether each locale version is intended as a distinct resource or an equivalent regional variation. Hreflang supplies no all-self-canonical rule. Have [Canonicalization](../../technical-seo/canonicalization/) implement the representative relationship that matches the intended resource identities and inspect Google's selected canonical where needed.
+Keep the mapping compact: entity, live URL, language/market, intended canonical, alternates, and fallback. Its purpose is to generate and check the relationships accurately. The public page's usefulness still comes from the localized resource itself.
 
-Redirects, crawl access, canonicalization, and hreflang remain separate parts of the delivered resource state.
-
-## Validate the Graph and Delivered Pages
-
-Check representative sets and the entire generated relationship map where feasible:
-
-1. Each live URL reaches the intended locale resource.
-2. The content and offer match the declared audience.
-3. Codes, fully qualified URLs, self-references, and reciprocal links are valid.
-4. The selected implementation appears correctly in the delivered response or sitemap.
-5. Crawl, indexing, redirect, and canonical states match the resource decision.
-6. Missing, moved, and retired resources do not remain in stale sets.
-7. Locale selectors preserve useful context and explicit user choice.
-
-Separate implementation checks from Search observations. A valid fetched tag shows what the site serves now; it does not prove when Search processed it or how a particular result was selected.
-
-## Recheck Relationships After Changes
-
-Regenerate and validate the registry when a locale launches, a URL moves, a product leaves a market, or content is consolidated. Include alternate sets and selectors in [migration change control](../../seo-strategy/seo-migrations-and-change-management/).
-
-Use [Search Performance Measurement](../../seo-analytics/search-performance-measurement/) to inspect page, query, and country patterns. An unexpected regional URL is a diagnostic signal; it does not isolate hreflang as the cause without checking the wider resource and technical state.
-
-[^protocol]: Google, [Localized-version annotation contract](https://developers.google.com/search/docs/specialty/international/localized-versions), checked October 2, 2026. Used only for exact public hreflang syntax and processing rules.
 [^alternate]: Content Warehouse, [CompositeDoc](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompositeDoc.html), `localizedAlternateName`. Internal representation and serving relationship; current selection weights are not disclosed.
+[^protocol]: Google, [Localized-version annotation contract](https://developers.google.com/search/docs/specialty/international/localized-versions), checked October 2, 2026. Used only for exact public hreflang syntax and processing rules.
 [^x-default]: Gary Illyes, [How x-default can help you](https://developers.google.com/search/blog/2023/05/x-default), May 8, 2023. Fallback and possible URL discovery.
-[^workflow]: Aleyda Solis, [Avoiding hreflang issues through an implementation process](https://www.aleydasolis.com/en/search-engine-optimization/avoiding-hreflang-issues-by-following-a-6-steps-implementation-process/), August 20, 2020. Historical practitioner mapping and validation workflow; current implementation relies on the 2026 protocol contract.

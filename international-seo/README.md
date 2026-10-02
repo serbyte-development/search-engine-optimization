@@ -1,73 +1,60 @@
 # International SEO
 
-International SEO connects language and market needs to useful localized resources. It decides which versions should exist, what each must change, how equivalent versions relate, and how to maintain them as the business evolves.
+**A technically valid international site can still target the wrong vocabulary, offer, and search task.** Fix those mismatches before treating hreflang as the solution to weak performance.
 
-**Model language, region, commercial market, and URL as separate dimensions.** English can serve several markets, and one market can need several languages. The resource model should state which combination each published version actually serves.
+In one controlled ecommerce test, replacing UK clothing terms with US equivalents on US product pages produced an approximate 24% organic-traffic uplift.[^localization-test] The outcome could include ranking and click-through effects; it is not a benchmark for every market. Its useful lesson is direct: shared language does not guarantee shared search vocabulary.
 
-## Two International Workflows
+## Decide What Must Change for the Market
 
-| Area | Reader job |
+| Difference | SEO decision |
 | --- | --- |
-| [International Markets & Localization](./international-markets-and-localization/) | Decide which audiences to serve and what their resources must contain. |
-| [International Architecture & Hreflang](./international-architecture-and-hreflang/) | Map localized resources to URLs and maintain their alternate relationships. |
+| Searchers use different terminology | Research local queries and rewrite the relevant language |
+| The same words imply a different task | Adapt the resource to the target results and intent |
+| Products, prices, delivery, or support differ | Give the audience an accurate market-specific offer |
+| The need and offer are genuinely shared | Consider a language-wide resource |
+| Only part of the catalog or content is available | Publish the useful subset and map actual equivalents |
 
-[Keyword Research](../keyword-research/) supplies market-specific demand and intent research. [SEO Content](../seo-content/) owns production quality. [Technical SEO](../technical-seo/) implements crawl, canonical, redirect, and annotation behavior after the resource decisions are clear.
+Google's disclosed Topicality systems include document terms and semantic matching, making target-market relevance a substantive ranking issue.[^kim] The Search team also explains that result language can differ from device, browser, query, and display-language settings.[^multilingual] Country, language, and user need should therefore remain separate research dimensions.
 
-## Start With the Market's Actual Task
+[International Markets & Localization](./international-markets-and-localization/) covers the content and commercial decisions.
 
-Establish whether the organization can serve the target audience: products or services, fulfillment, support, prices, policies, and relevant expertise. Then research how that audience searches and what a useful resource must resolve.
+## Use Hreflang to Connect Real Alternatives
 
-Translation expresses meaning in another language. Localization adapts the resource to the audience's task and market conditions. **A localized resource must also make the offer, policies, support, and customer journey true for that audience.**
+**Hreflang cannot make an irrelevant translation useful.** It describes localized alternatives after the resources exist. Internal Google documentation represents localized alternate URLs used during serving according to language and regional preferences.[^alternate]
 
-Use a distinct locale resource when those differences justify one. A language-wide resource can be sufficient when the audience's needs and the offer remain shared across countries.
+Create the appropriate resource, make it accessible, and then connect its equivalents. A French product page and an English version of that product can be alternatives. A French category suggested because the product is unavailable may be useful while serving a different task.
 
-## Expect Multilingual Search Behavior
+[International Architecture & Hreflang](./international-architecture-and-hreflang/) explains reciprocal relationships, partial sets, fallback behavior, and canonical interactions.
 
-Google's Search team explains that result language can differ from a user's browser, device, Search display setting, or query language.[^multilingual] **Preserve explicit language and market choice because inferred context is imperfect.**
+## Diagnose the Wrong Regional URL
 
-The Search Quality Rater Guidelines also distinguish task locale and user location, recognizing that expectations can vary by language and region.[^raters] The guidelines supply evaluation concepts; algorithmic weighting requires separate evidence.
+When the wrong version appears, check more than the tags:
 
-Research in multilingual answer retrieval studies how relevant material can be retrieved across languages.[^lareqa] It supports a richer model than sealed language silos, without establishing how a current public Search feature ranks a particular page.
+1. Is the intended version accessible and indexed?
+2. Does its content and offer fit the target query and market?
+3. Has canonical selection consolidated it unexpectedly?
+4. Are the correct equivalents connected reciprocally?
+5. Do navigation and locale choice let users reach the intended version directly?
 
-Research each market's queries and results. Preserve explicit user choice when language or region is inferred.
+An unexpected URL is evidence of a selection problem, not proof that hreflang alone failed.
 
-## Map Resources Before Adding Hreflang
+## Keep Locale Choice and Fulfillment Working
 
-Give each content entity a stable identity and record its valid locale versions. Some versions will be full equivalents; others may be unavailable, planned, or intentionally absent.
+Preserve explicit user choice. A visitor's country does not establish their language or the market they are researching. Suggest an appropriate version without making the others unreachable.
 
-**Hreflang should describe real localized alternatives that already exist.** Planned translations and unrelated substitute destinations stay outside the live alternate set. A published equivalent can still be useful when it truthfully explains a market-specific availability difference.
+When switching locales, keep the same task where an equivalent exists. If it does not, explain the available alternative. `x-default` can identify a deliberate fallback, such as a selector; it is optional and does not inherently mean the homepage.[^x-default]
 
-An internal Google document schema independently represents webmaster-provided localized alternates used during serving according to regional and language preferences.[^alternate] This corroborates the relationship model while leaving current acceptance and selection behavior partly undisclosed.
+Test the whole journey, including forms, checkout, confirmation, and support. A localized landing page that hands the customer into the wrong market's purchase flow has not completed the work.
 
-[International Architecture & Hreflang](./international-architecture-and-hreflang/) covers the operational contract and validation process.
+## Measure the Market and the Resource Separately
 
-## Make Locale Choice Usable
+Join Search performance to each page's intended language and market, then inspect query, country, device, and business outcome. Search Console provides country and page dimensions, but no general user-language dimension.[^search-api]
 
-**Keep locale resources directly addressable and preserve explicit user choice.** When an equivalent version exists, switch the user into the same task. When it does not, explain the available alternative clearly.
+A French page receiving Canadian traffic may be correct. Decide from the query, offering, and task. Compare market launches against their actual demand, catalog coverage, and operating capacity rather than expecting each translation to repeat the source market's traffic.
 
-Gary Illyes describes `x-default` as a fallback for unsupported language or region combinations, including a selector page.[^x-default] A useful selector is a legitimate resource, but it does not replace the actual localized pages.
-
-Use inferred locale to make a helpful recommendation. Remember explicit selection where appropriate and keep every supported version reachable.
-
-## Govern Changes Across Locales
-
-Assign ownership for source changes, translation, market facts, URLs, and alternate sets. A source page can change while its localized versions remain stale; a product can leave one market while staying available elsewhere.
-
-Maintain a locale-resource registry with the entity, URL, language, market, lifecycle state, owner, alternate set, and last validation. Update user navigation and technical annotations when resources launch, move, merge, or retire.
-
-[SEO Migrations & Change Management](../seo-strategy/seo-migrations-and-change-management/) provides the broader release and recovery process.
-
-## Measure Locale Resources and Observed Markets Separately
-
-Join page-level search data to the locale registry, then inspect country, query, device, and outcomes. Search Console's API exposes country and page dimensions but no general user-language dimension.[^search-api]
-
-A French URL receiving visits from Canada may be serving its intended audience or exposing a market mismatch. Determine which by checking the query, offer, and customer's task.
-
-Use [SEO Analytics & Measurement](../seo-analytics/) for counting rules and causal claims. International reporting should show whether the right audience reaches an accurate resource and can complete a useful outcome.
-
+[^localization-test]: SearchPilot, [SEO impact of localization: swapping UK and US English](https://www.searchpilot.com/resources/case-studies/seo-split-test-lessons-localising-product-content-for-us-site), March 23, 2021. One controlled ecommerce product-page test; approximate 24% organic-traffic uplift. Traffic can reflect ranking and/or CTR; page count, duration, and estimate interval undisclosed.
+[^kim]: US DOJ, [PXR0356: Hyung-Jin Kim interview notes](https://www.justice.gov/atr/media/1398871/dl), February 18, 2025, p. 1. Anchors, Body, and Clicks in query-dependent Topicality, alongside learned semantic systems.
 [^multilingual]: Sunny Nahar, Ali Tawfiq, and Danny Sullivan, [How Google Search handles multilingual searches](https://developers.google.com/search/blog/2023/09/multilingual-searches), September 8, 2023. Direct Search-team explanation; no current ranking weights.
-[^raters]: Google, [Search Quality Rater Guidelines](https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf), 2025 edition, §12.3, checked October 2, 2026. Locale and user-location evaluation concepts.
-[^lareqa]: Google Research, [LAReQA: Language-Agnostic Answer Retrieval from a Multilingual Pool](https://research.google/pubs/lareqa-language-agnostic-answer-retrieval-from-a-multilingual-pool/), EMNLP, 2020. Research benchmark; this study does not establish deployment in web ranking.
 [^alternate]: Content Warehouse, [CompositeDoc](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompositeDoc.html), `localizedAlternateName`. Internal schema evidence of localized alternate serving; current selection weights are not provided.
 [^x-default]: Gary Illyes, [How x-default can help you](https://developers.google.com/search/blog/2023/05/x-default), May 8, 2023. Fallback and potential URL-discovery behavior.
 [^search-api]: Google Search Console API, [Search Analytics: query](https://developers.google.com/webmaster-tools/v1/searchanalytics/query), checked October 2, 2026. Reporting dimensions and extraction contract.

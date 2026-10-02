@@ -1,83 +1,72 @@
 # International Markets & Localization
 
-International market planning decides which audiences the business can serve and what their resources must contain. Localization makes those resources accurate and useful in the target setting.
+**Research the target market's queries before translating the source market's keyword list.** Localization can change organic performance even when both markets speak English.
 
-**A localized page is ready when its meaning, offer, and customer journey work for the intended audience.** Translation quality is one requirement alongside availability, purchase terms, support, policies, and fulfillment.
+SearchPilot tested replacing UK clothing terms with US equivalents on an ecommerce site's US product pages: trousers became pants, trainers became sneakers, and other product terminology changed throughout the page content. It reported an approximate 24% organic-traffic uplift.[^localization-test] This was one controlled site experiment, measuring traffic rather than an isolated ranking effect.
 
-## Define the Audience and Serviceable Market
+The mechanism is plausible and independently grounded: Google's disclosed query-dependent Topicality includes document terms alongside other relevance evidence.[^kim] The action is to make the resource express the target audience's actual concepts and task.
 
-Separate language, script, geography, and commercial reach. Record who needs the resource, what they are trying to accomplish, and whether the organization can fulfill that need.
+## Research What the Market Means
 
-One Spanish-language guide may serve readers across countries when its subject is shared. A purchase page may need separate market versions because availability, currency, delivery, or terms differ. Neither decision follows from language alone.
+Compare source and target markets using queries, results, competing resources, and the real offer.
 
-Bring demand, expected value, operating capacity, and ongoing maintenance cost into [SEO Planning & Prioritization](../../seo-strategy/seo-planning-and-prioritization/). A locale launch creates continuing obligations whenever the source material or market changes.
-
-## Research the Target Market Directly
-
-**Research demand directly in the target market.** Use [Keyword Research](../../keyword-research/) to validate local terminology, searched phrasing, result types, competing resources, and intent before adapting any source-market keyword map.
-
-Aleyda Solis's international planning materials coordinate keywords, pages, and market requirements by country and language.[^solis] Use the workflow to organize market evidence, while verifying current platform behavior before implementation.
-
-Compare the source and target tasks. A familiar product category may have another name, a different buying process, or a different set of alternatives. Preserve the evidence behind those distinctions in the brief.
-
-## Write the Localization Requirements
-
-For each resource, identify the meaningful differences:
-
-| Area | Questions |
+| Research question | What could change |
 | --- | --- |
-| Language and terminology | Does the wording match how this audience understands and searches for the subject? |
-| Product or service | Is the same offer available, with the same compatibility and specifications? |
-| Price and purchase | Are currency, charges, payment options, and purchase conditions accurate? |
-| Fulfillment | Can the promised delivery, appointment, or service be completed? |
-| Policies | Do the applicable warranty, return, and other terms match this market? |
-| Examples and formats | Are units, dates, addresses, references, and examples understandable? |
-| Evidence and support | Are claims supported and contact routes useful to this audience? |
-| Navigation and actions | Can the reader complete the intended task without being sent into another locale? |
+| What words do searchers use for the product or problem? | Titles, product labels, body terminology, navigation |
+| What result type satisfies the query? | Category, product, service page, comparison, or explanation |
+| Which attributes determine the decision? | Compatibility, units, standards, examples, comparisons |
+| What can the business actually provide? | Catalog, availability, delivery, appointments, support |
+| What terms govern the purchase? | Currency, charges, payment, returns, warranty |
 
-Preserve shared material where the task is genuinely shared, and localize the facts, terminology, offer, and journey that differ.
+A familiar product name can have different alternatives or buying expectations in another country. A literal translation may preserve wording while missing the task.
 
-[SEO Content](../../seo-content/) owns drafting, verification, and editorial quality. [Ecommerce SEO](../../ecommerce-seo/) owns the catalog and merchant-data relationships for localized offers.
+Aleyda Solis's market-planning framework usefully joins keywords, pages, country, and language.[^solis] Use that structure to preserve the evidence that changes a publishing decision, not to generate a separate URL for every country automatically.
 
-## Decide Which Resources Should Exist
+## Split Resources When the Need or Offer Differs
 
-For every source entity, classify the target-locale outcome:
+A language-wide explanation may serve readers across several countries. A purchase page may need distinct versions because inventory, terminology, delivery, prices, or terms differ.
 
-- A complete equivalent resource.
-- An equivalent adapted to market conditions.
-- A related resource serving a different task.
-- A planned resource that is not yet ready.
-- An intentionally unavailable resource.
+Choose among three outcomes:
 
-**Put only true localized equivalents in the same alternate set.** A target-market category may be a useful suggestion when the exact product is unavailable, while remaining a different resource with a different task.
+- **Shared resource:** the task and material facts remain the same.
+- **Localized equivalent:** the same underlying resource needs language or market adaptation.
+- **Different resource:** the target market needs another task, product set, or offer.
 
-Pass the decisions to [International Architecture & Hreflang](../international-architecture-and-hreflang/). Technical annotations should reflect the published resource model.
+Only true localized equivalents belong in the same hreflang set. A category offered as an alternative to an unavailable product remains a different resource.
 
-## Validate Meaning and the Real Journey
+For example, an installation guide may share one English version with localized units inside the text, while the corresponding product offer needs separate UK and US pages. Let the customer task determine that split.
 
-Have reviewers with the necessary language and market knowledge inspect meaning, factual claims, terminology, tone, and the customer journey. Include page titles, navigation, form validation, error states, checkout, confirmation, and support where relevant.
+## Localize the Parts That Change the Decision
 
-Test representative pages and difficult cases: unavailable products, mixed-language components, unsupported locations, old links, and partial translations. Define how incomplete work is withheld or clearly represented before launch.
+Prioritize terminology, offer facts, evidence, and actions. Then verify supporting details such as dates, units, address formats, examples, form errors, and confirmation messages.
 
-Google's multilingual Search explanation makes clear that language preferences can differ from location and device settings.[^multilingual] A user in one country may need another language or be researching an offer in another market.
+A useful localized product page must tell the truth about the item customers can buy in that market. A service page must lead to the correct appointment availability and support route. Polished prose cannot repair an unavailable offer.
 
-**Preserve direct access and explicit locale selection.** Suggest a more suitable version when useful, and explain what changes when switching markets.
+Have someone with the relevant language and market knowledge inspect the meaning and journey. Test difficult cases: unsupported regions, unavailable products, mixed-language components, and old links.
 
-## Maintain Localized Resources After Launch
+## Preserve Explicit Language and Market Choice
 
-Record a source version, locale owner, review date, and dependencies for important resources. Route source changes to every affected locale and revalidate the localized version.
+Google's Search team explains that result language need not match browser, device, display, or query language.[^multilingual] A traveler may want information in their own language, and a buyer may research another country's offer.
 
-Prioritize changes by consequence. A revised delivery promise or withdrawn product can need immediate correction; an optional example may tolerate a longer editorial cycle.
+Keep locale resources directly addressable. Use inferred location to suggest a version while preserving explicit choice. When switching markets changes price, availability, or terms, make that consequence clear.
 
-When a locale diverges enough to stop being equivalent, update the resource mapping and alternate relationships. When it closes, use the [migration and retirement process](../../seo-strategy/seo-migrations-and-change-management/) with an appropriate destination or removal decision.
+[International Architecture & Hreflang](../international-architecture-and-hreflang/) connects the equivalent resources after these decisions are made.
 
-## Evaluate Market Outcomes
+## Diagnose a Weak Locale Launch
 
-Measure search exposure, useful visits, qualified demand, and fulfilled outcomes by locale resource and observed market. Keep the page's intended locale separate from the visitor's country.
+| Observation | Investigation |
+| --- | --- |
+| Little relevant exposure | Local demand, terminology, indexation, resource coverage, and competition |
+| Wrong regional page appears | Canonical selection, relevance, alternate relationships, and routing |
+| Exposure grows but clicks lag | Result wording, query mix, competing offers, and result layout |
+| Visits grow but qualified outcomes lag | Offer suitability, local trust, availability, fulfillment, and conversion path |
+| Performance decays after launch | Stale source changes, withdrawn products, broken localization, or new competition |
 
-Investigate a weak outcome through the full chain: local demand, resource availability, language accuracy, offer suitability, routing, measurement, and fulfillment. A translated page's low traffic does not isolate which part failed.
+Maintain consequential source changes across locales. A delivery promise or product withdrawal can require immediate correction; an optional example can wait.
 
-Use [SEO Analytics & Measurement](../../seo-analytics/) for metric definitions and evaluation design. Compare markets with attention to their different demand, launch dates, catalog coverage, and operating conditions.
+For large enough populations, test terminology or template changes with comparable page groups. For smaller launches, report the observed outcome and competing explanations. The 24% case demonstrates that localization can matter materially; it does not forecast your market's return.
 
+[^localization-test]: SearchPilot, [SEO impact of localization: swapping UK and US English](https://www.searchpilot.com/resources/case-studies/seo-split-test-lessons-localising-product-content-for-us-site), March 23, 2021. One controlled ecommerce product-page test; approximate 24% organic-traffic uplift. Traffic can reflect ranking and/or CTR; page count, duration, and estimate interval undisclosed.
+[^kim]: US DOJ, [PXR0356: Hyung-Jin Kim interview notes](https://www.justice.gov/atr/media/1398871/dl), February 18, 2025, p. 1. Anchors, Body, and Clicks in query-dependent Topicality, alongside learned semantic systems.
 [^solis]: Aleyda Solis, [International SEO keyword and content optimization worksheet](https://www.aleydasolis.com/en/search-engine-optimization/international-seo-keyword-content-optimization-worksheet-free-template/) and [SEO flowcharts](https://www.aleydasolis.com/en/seo-flowcharts/), checked October 2, 2026. Practitioner frameworks for market and resource planning; they provide no causal estimate of ranking effects.
 [^multilingual]: Sunny Nahar, Ali Tawfiq, and Danny Sullivan, [How Google Search handles multilingual searches](https://developers.google.com/search/blog/2023/09/multilingual-searches), September 8, 2023. Search-team explanation of language preference and result-language complexity.

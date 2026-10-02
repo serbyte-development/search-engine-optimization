@@ -4,7 +4,7 @@
 
 - [Project Overview](./pages/project-overview.md) — Project purpose, the GitHub publishing experiment, and global rules for continuing the work.
 - [Content Authoring](./pages/content-authoring.md) — Public writing standards and a suggested loop for the main agent, deep researcher, editor, and myth scout.
-- [Current Plan](./pages/current-plan.md) — Completed local authoring, the publication dependency, and three intentional topic deferrals.
+- [Current Plan](./pages/current-plan.md) — Completed local prose revision and diagrams, private checkpoint state, review/publication queue, and three intentional deferrals.
 - [Deep Research Agent](./pages/research-agent.md) — Deep investigation of a chosen topic, supplying the main agent with evidence, mechanisms, contradictions, and open questions.
 - [Editorial Agent](./pages/editorial-agent.md) — Writing and presentation review, with editorial commits returned to the main agent for approval or revision.
 - [Myth Backlog](./pages/seo-myths.md) — Resolved myth dispositions from the October 2 review and the intentional Local EXIF deferral.

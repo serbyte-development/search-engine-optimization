@@ -1,87 +1,63 @@
 # SEO Strategy
 
-SEO Strategy decides which search opportunities and problems deserve resources, in what order, and under what conditions the work should continue, change, or stop.
+**Prioritize the obstacle preventing valuable pages from competing.** A confirmed indexing block on revenue pages deserves a different response from a low content-tool score. A page answering the wrong task may need a relevance fix before more links. A traffic gain that the business cannot fulfill may have little value.
 
-**An audit finding becomes a priority only when its consequence, proposed remedy, cost, and dependencies are understood.** A long issue list can describe a site thoroughly while leaving the next investment decision unanswered.
+Google's disclosed ranking systems combine distinct relevance and quality evidence, including document content, anchors, interaction history, and PageRank.[^kim][^nayak] Publisher performance also depends on access, indexing, result presentation, and the customer's next action. Strategy turns that mechanism diagnosis into a choice about effort.
 
-This framework is publisher-side synthesis built from specialist SEO evidence, planning, forecasting, and experimentation research. Google exposes no formula that converts an audit score into an investment plan.
+## Find the Failure Before Choosing the Discipline
 
-## Two Strategy Workflows
-
-| Area | Reader job |
+| Evidence | Candidate priority |
 | --- | --- |
-| [SEO Planning & Prioritization](./seo-planning-and-prioritization/) | Turn diagnoses and viable opportunities into a funded, sequenced plan with explicit assumptions and review rules. |
-| [SEO Migrations & Change Management](./seo-migrations-and-change-management/) | Govern coordinated site changes through inventories, ownership, launch gates, monitoring, and recovery plans. |
+| Valuable pages cannot be fetched or indexed | Repair the confirmed eligibility failure |
+| The intended page is missing or serves the wrong search task | Build, split, consolidate, or improve the resource |
+| Relevant pages compete weakly against better-supported sources | Improve evidence, quality, and useful internal/external relationships |
+| Visibility holds but click response weakens within comparable queries | Inspect result presentation and the changed results page |
+| Useful visits arrive but outcomes weaken | Inspect query mix, offer, availability, and the conversion path |
 
-Strategy consumes [Keyword Research](../keyword-research/), technical diagnoses, content evaluations, local opportunities, and measurement evidence. The specialist disciplines retain ownership of their implementation. Strategy decides what enters the plan and why.
+These are diagnostic branches, not a universal sequence in which technical work always comes first.
 
-## Begin With the Business Objective and the Constraint
+[SEO Planning & Prioritization](./seo-planning-and-prioritization/) compares the resulting initiatives. [SEO Analytics & Measurement](../seo-analytics/) establishes which population changed and how confidently the cause is known.
 
-Define the useful outcome: qualified enquiries, completed bookings, profitable orders, product adoption, support resolution, or another concrete organizational need. Then identify the current constraint.
+## Compare Incremental Value and Real Cost
 
-Examples include an important resource that cannot be indexed, an offering without a useful search destination, weak local information that prevents bookings, or a measurement gap that makes investment decisions unreliable.
+For each serious option, identify the affected pages and queries, plausible mechanism, expected additional outcome, implementation cost, continuing maintenance, and dependencies.
 
-Connect the objective to three levels of evidence:
+A hypothetical retailer could face three findings:
 
-1. **Business outcome:** What value should change?
-2. **Search outcome:** Which relevant audience or resource should gain useful visibility or visits?
-3. **Operational result:** What specific defect, capability, or resource will the team change?
+- An accidental `noindex` on proven category pages.
+- A proposed content expansion with uncertain demand.
+- A title-template change with plausible but untested benefit.
 
-Add guardrails for outcomes that must remain healthy, such as checkout reliability or lead quality. **Evaluate search gains against the business outcome and its guardrails.** A traffic increase paired with lower business value needs investigation.
+Repairing the confirmed block has a direct mechanism and known affected demand. The content program needs market evidence. The repeatable title change may suit a bounded test. Their labels as “technical,” “content,” or “on-page” do not decide the order.
 
-## Diagnose the Affected Population
+Use scores to sort comparable options, then inspect the assumptions. A high score cannot remove a prerequisite or create engineering capacity.
 
-Describe what was observed, where it happened, why it matters, and which explanation is plausible. Keep alternative explanations visible.
+## Forecast the Change Against a Baseline
 
-“Organic traffic fell” is a starting observation. “Mobile visits to one product category fell after its template changed, while comparable categories remained stable” gives the team a narrower investigation. It still requires technical and measurement checks before assigning cause.
+Separate expected performance without the initiative from the additional value it might create. Historical trends, seasonality, competitors, query mix, and click assumptions all affect an SEO forecast.[^forecast]
 
-[SEO Analytics & Measurement](../seo-analytics/) owns the measurement definitions and causal analysis. [Technical SEO](../technical-seo/), [SEO Content](../seo-content/), and other specialists establish the relevant intervention.
+Use outcomes from comparable past work when available. Show the assumptions that would change the decision and avoid adding overlapping project forecasts as if they reach different customers.
 
-## Compare Executable Initiatives
+A forecast is useful when it helps choose between actions and can later be compared with the result. A precise number built from uncertain search volume, generic CTR, and guessed conversion rates does not become a commitment.
 
-A useful initiative has a bounded scope, an owner, an intervention, a plausible benefit, a resource requirement, and a way to evaluate it.
+## Test Consequential Uncertainty
 
-Compare upside, confidence, cost, maintenance burden, timing, risk, and dependencies. **Use scores to organize discussion while keeping prerequisites and capacity explicit.** A high score cannot remove a missing prerequisite or create engineering capacity.
+Use an experiment when reasonable people could disagree about the effect, a suitable comparison exists, and the result can change a rollout decision.
 
-For a hypothetical team with limited engineering time, repairing a confirmed index block on existing revenue pages may precede a speculative new content program. A small template experiment could run alongside the repair if it uses separate capacity and does not compromise diagnosis. The evidence, constraints, and available capacity determine the order. This framework provides no universal ranking of SEO disciplines.
+Define the intervention, primary outcome, minimum useful effect, guardrails, and stopping rule before examining results. Repeatedly checking ordinary fixed-horizon significance and stopping on a favorable reading can inflate false positives.[^sequential]
 
-Keep deferred initiatives with a reason and a trigger for reconsideration. “Revisit when inventory data is reliable” is more useful than an indefinitely growing “later” list.
+[SEO Experiments & Causal Evaluation](../seo-analytics/seo-experiments-and-causal-evaluation/) explains page tests and sitewide comparisons. Google's experimentation research supports testing as a decision practice; it does not supply a publisher-side SEO test design automatically.[^experiments]
 
-## Forecast With Visible Assumptions
+## Protect Existing Value During Large Changes
 
-**Treat forecasts as conditional estimates with visible assumptions.** Distinguish the expected baseline from the additional value of a proposed intervention. A trend forecast can describe what may happen without establishing what an initiative will add.
+A migration can change URLs, content, internal links, rendering, and tracking together. Separate optional optimization from the required move where practical, preserve an old-to-new resource map, and validate real customer journeys.
 
-Patrick Stox's forecasting guidance shows how results depend on the history window, demand, click assumptions, competitors, and site changes.[^forecast] Use forecasts as conditional estimates. Preserve the assumptions and show scenarios that matter to the decision.
+[SEO Migrations & Change Management](./seo-migrations-and-change-management/) focuses on the failures each launch check prevents and how to diagnose losses afterward.
 
-Avoid adding initiative forecasts mechanically. Two projects can claim the same traffic or depend on the same release. [SEO Planning & Prioritization](./seo-planning-and-prioritization/) covers overlap, cost, and forecast review.
+Keep the active plan small enough to advance. Continue, revise, expand, or stop each initiative based on implementation evidence, observed value, cost, and remaining uncertainty.
 
-## Use Experiments to Resolve Consequential Uncertainty
-
-Google's published experimentation research describes testing as part of decision-making for ranking and product changes.[^experiments] This supports experimentation as a decision practice. Publisher-side SEO still requires a design suited to the site's population and question.
-
-Choose a test when the uncertainty matters, the intervention can be isolated, and the available data can support a useful decision. Agree on the primary outcome, guardrails, minimum useful effect, observation plan, and stop rules before watching results.
-
-Movement after a change is insufficient causal evidence on its own. Preserve competing explanations and use a credible comparison before attributing the movement to the intervention.
-
-Repeatedly checking an ordinary fixed-horizon significance test and stopping when it looks positive can inflate false positives. Use the planned horizon or a method designed for sequential decisions.[^sequential] [SEO Experiments & Causal Evaluation](../seo-analytics/seo-experiments-and-causal-evaluation/) owns the statistical details.
-
-## Govern Large Changes as Programs
-
-A migration can change URLs, resource identity, templates, tracking, infrastructure, and customer journeys at once. Give the program an accountable owner and explicit launch and recovery criteria.
-
-Google's reliability-launch research describes cross-team coordination and launch gates as part of managing complex releases.[^launches] The governance principle transfers to migration planning; search-performance preservation remains an uncertain outcome.
-
-[SEO Migrations & Change Management](./seo-migrations-and-change-management/) covers the plan. Technical implementation remains with the relevant specialists.
-
-## Review Results and Reallocate Resources
-
-Compare the expected outcome with the observed result, actual cost, delay, and confidence in attribution. Record what was learned and the next decision.
-
-Continue work when its rationale remains sound. Revise it when evidence changes the mechanism or economics. Stop when the remaining plausible value no longer justifies the cost. Treat previous spending as evidence for future estimates and decisions.
-
-Keep the active plan short enough to execute. Every active initiative should have a next action and owner; every completed initiative should have completion evidence; every deferral should have a reason to revisit it.
-
+[^kim]: US DOJ, [PXR0356: Hyung-Jin Kim interview notes](https://www.justice.gov/atr/media/1398871/dl), February 18, 2025. Disclosed Topicality and Quality components.
+[^nayak]: US DOJ, [PXR0357: Pandu Nayak interview notes](https://www.justice.gov/atr/media/1398866/dl), January 31, 2025. Quality/PageRank and interaction systems. Prioritization is publisher-side synthesis.
 [^forecast]: Patrick Stox, [SEO Forecasting](https://ahrefs.com/blog/seo-forecasting/), updated January 17, 2025. Practitioner forecasting methods and assumption limits.
-[^experiments]: Diane Tang et al., [Overlapping Experiment Infrastructure: More, Better, Faster Experimentation](https://research.google/pubs/overlapping-experiment-infrastructure-more-better-faster-experimentation/), KDD 2010. Google's internal experimentation practice; publisher testing requires a separate design.
 [^sequential]: Ramesh Johari, Leo Pekelis, and David J. Walsh, [Always Valid Inference: Bringing Sequential Analysis to A/B Testing](https://arxiv.org/abs/1512.04922), 2015. Statistical consequences of optional stopping and sequentially valid alternatives.
-[^launches]: Google, [Reliable Launches at Scale](https://research.google/pubs/reliable-launches-at-scale/), SRECon17 Asia, 2017. Launch-governance and reliability evidence; SEO migration ranking effects fall outside its scope.
+[^experiments]: Diane Tang et al., [Overlapping Experiment Infrastructure: More, Better, Faster Experimentation](https://research.google/pubs/overlapping-experiment-infrastructure-more-better-faster-experimentation/), KDD 2010. Google's internal experimentation practice; publisher testing requires a separate design.

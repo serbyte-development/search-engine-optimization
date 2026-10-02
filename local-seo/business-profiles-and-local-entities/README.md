@@ -1,101 +1,71 @@
 # Business Profiles & Local Entities
 
-A business profile is a maintained representation of a real location. Its job is to help a customer identify the business, understand what it offers, and take the correct next step.
+**A missing relevant category is worth checking before writing more city-targeted copy.** Categories describe the business type directly. In one Sterling Sky case, a landscaper added Landscape Designer, Landscape Architect, and Retaining Wall Supplier, then improved visibility for matching niche-service searches.[^category-test]
 
-**Manage the underlying business facts before optimizing their presentation.** An attractive profile with the wrong hours or booking destination sends people into a broken experience. For multiple locations, uncontrolled edits multiply that problem.
+The case is uncontrolled and gives no effect size. It nevertheless supplies a useful diagnosis: when a real service has weak Local Pack visibility, check whether the profile accurately represents that service.
 
-## Establish a Location Registry
+A profile also represents a real place. Categories cannot compensate for a false location, and a service-area field does not move the business closer to the searcher.
 
-Assign every real location a stable internal identifier and a responsible owner. Keep platform IDs and website URLs attached to that identifier so a name change does not break reporting or ownership.
+## Match Categories to Real Offerings
 
-Google's Business Profile API exposes a location ID and an account-unique store code for joining the profile to an organization's records. Its name field represents the real-world business name, and its address and service-area fields distinguish operating models.[^location]
+Map the important discovery queries to what the business actually does. Inspect the primary category and relevant additional categories, then compare them with consistently visible competitors.
 
-The registry is an operational control system. Organize it around decisions:
+Use the comparison to find omissions, not to copy every category a competitor uses. A category should describe a genuine business type or offering. Google's category resource supplies structured identifiers and labels; it does not establish an ideal number of categories.[^categories]
 
-| Record | Question it must answer |
-| --- | --- |
-| Identity and ownership | Which real business is this, and who can confirm its facts? |
-| Operating model | Do customers visit it, does it visit customers, or both? |
-| Customer routes | Where should a call, visit, booking, or website click lead? |
-| Availability | What is open now, and which planned exceptions apply? |
-| Representation map | Which profile, page, directory records, and systems refer to it? |
-| Change history | What changed, who approved it, and where was it verified? |
+Represent the real public business name. Put services and coverage in their appropriate fields and supporting pages rather than inserting search phrases into the identity field.[^location]
 
-Retain the date and evidence behind important facts. “The branch manager confirmed holiday hours yesterday” is a stronger record than an undated spreadsheet cell.
+After a meaningful category change, compare the same queries at the same geographic points. Keep other changes limited where practical. An improvement confined to newly represented services is more informative than a single aggregate grid score.
 
-## Describe What the Business Actually Is
+## Separate Physical Location From Service Coverage
 
-Use the real public name. Adding unrelated search phrases to that name corrupts the identity field. An apparent ranking benefit does not change the real-world-name requirement.[^location] Describe services through the appropriate fields and the website.
+A storefront receives customers. A service-area business travels to them. The profile's address and operating model should represent that distinction accurately.[^location]
 
-Categories have identifiers and localized labels. **Select categories for what the business actually is.** Add other categories only when they represent a real offering or business type.[^categories] The data structure establishes category semantics; ideal counts and ranking weights remain undisclosed.
+Physical location can materially change visibility. In two published relocation cases, a home-services business improved after moving closer to the scan point, and a lawyer improved after leaving a building with competing attorneys.[^relocation] The second case changes co-location as well as position, so neither establishes a universal distance effect.
 
-Supported attributes vary with category and country and can change. Confirm the available options before publishing or synchronizing them.[^attributes] An accessibility field is a factual claim about the location. Fill it from verified information from that location.
+By contrast, Sterling Sky's service-area observations did not show corresponding visibility expansion when distant service areas were added.[^service-area] Adding cities describes coverage; it does not establish that the business will rank throughout them.
 
-## Model Storefronts and Service Areas Correctly
+Use [geographic measurement](../local-search-visibility-and-geography/) to identify the area where the business competes and the queries for which it remains weak.
 
-Separate where customers may visit from where the business travels to serve them. The Location API treats customer-location-only businesses differently from storefronts.[^location]
+## Make the Website Destination Specific Enough to Help
 
-**Match the visible profile to the real operating model.** A location that cannot receive customers should not imply that it can. A declared service area should describe where work is genuinely available.
+A profile click should reach the resource that fulfills the local task. For a multi-location business, that is often a location page with the correct service, branch, contact route, and booking state.
 
-Sterling Sky's published field observations found no corresponding visibility expansion when the declared service area was enlarged in the cases it tracked. The article carries a September 2026 update date but includes older observations. Treat it as bounded practitioner evidence with limited generalizability.[^service-area]
+For example, a clinic's profile should not send a visitor into a booking flow that silently defaults to another office. A branch page should show services available there, useful arrival information, staff or facilities when relevant, and current operating details.
 
-Evaluate geographic visibility through [Local Search Visibility & Geography](../local-search-visibility-and-geography/), using consistent observation points and queries.
+The location API supports a location-specific website URL and stable location identifiers.[^location] Use those IDs to connect reporting across name changes and to avoid mixing branches.
 
-## Validate Customer Routes
+## Correct Consequential Conflicts
 
-For each important profile action, complete the same journey a customer would:
+Prioritize discrepancies by their effect on discovery and use:
 
-- Call the published route using an authorized test process.
-- Open the website destination and confirm that it represents the intended location.
-- Check whether booking links offer the correct branch and service.
-- Inspect directions and arrival information where access is ambiguous.
-- Confirm that regular and exceptional hours match actual availability.
+| Conflict | Why it matters | Fix |
+| --- | --- | --- |
+| Wrong category or omitted real business type | The profile may poorly represent relevant service queries | Correct the category representation and remeasure |
+| Wrong address or pin | The location and customer arrival route are wrong | Verify the real location and published position |
+| Old phone, hours, or booking destination | Interested customers cannot complete the task | Repair the route and test the live result |
+| Duplicate or confused location identity | Edits and reporting may refer to the wrong business record | Resolve which real entity each record represents |
+| Cosmetic address abbreviation | It may still describe the same place | Confirm equivalence before spending effort |
 
-Record the result and an owner for any failure. **Verify the live customer journey after every consequential profile change.**
+Google-updated profile data can diverge from an internal spreadsheet. The API exposes that state for comparison.[^updates] Verify the real-world fact before overwriting a change; the outside update may be correct.
 
-When tracking links or phone routes, preserve reliable customer access and maintain a consistent location join in analytics. [SEO Analytics & Measurement](../../seo-analytics/) covers measurement design; tracking convenience should not determine the business identity.
+## Coordinate Moves, Closures, and Rebrands
 
-## Reconcile Published Data
+A move can change both ranking geography and customer access. Record the effective date, real new location, profile treatment, website destination, and important references. Measure the spatial pattern before and after the move so it is not confused with a category or review effect.
 
-The source of truth and the live profile can diverge. Google's Business Information API exposes a method for reading Google-updated location data, which makes reconciliation an explicit part of the product's operating model.[^updates]
+A closure requires a truthful status and a useful explanation of any successor. An old branch page may still serve customers looking for records, support, or relocation information. Choose its fate from that continuing task; [redirects and status codes](../../technical-seo/redirects-and-status-codes/) implement the decision.
 
-Compare the live representation with verified business facts. Classify differences before acting:
-
-| Difference | Response |
-| --- | --- |
-| Internal registry is stale | Confirm the real change and update the registry first |
-| Profile is inaccurate | Correct the affected field and verify the public result |
-| Website or important citation is stale | Repair that representation with its owner |
-| Two records may describe the same place | Investigate identity and ownership before creating another profile or removing a record |
-| Change is still pending or disputed | Keep the state visible; do not mark it complete merely because it was submitted |
-
-Investigate external changes before overwriting them. A customer or platform update may reveal a real operational change your internal system missed.
-
-## Govern Location Changes
-
-Treat openings, relocations, closures, rebrands, and acquisitions as coordinated events. Prepare the changes, assign owners, apply them through the appropriate systems, and verify the result.
-
-A relocation checklist should identify the effective date, old and new customer routes, profile treatment, website changes, important references, and customer communications. A closure needs an accurate status and a useful explanation of any real alternative. Do not silently send every closed location's website visitors to the homepage.
-
-[Information Architecture](../../seo-fundamentals/information-architecture/) determines whether an old location resource has a genuine successor. [Redirects & Status Codes](../../technical-seo/redirects-and-status-codes/) covers the resulting URL behavior.
-
-For a chain, assign field-level responsibility. Operations may own hours, the location team may verify services, and a central team may publish changes. Whoever publishes must be able to trace the value back to its accountable source.
-
-## Verify Completion
-
-**A correction is complete when the intended representation is live and the customer route works.** Record the location, change, affected systems, verification date, and any unresolved differences.
-
-Measure preventable errors, time to correction, repeated data conflicts, and failed customer journeys. These are direct operational results. A profile completeness score alone cannot establish accuracy or explain a ranking change.
+For several locations, keep one small record per place: stable ID, real facts, profile/page URLs, responsible contact, and consequential change dates. The purpose is to prevent repeated errors and make performance changes interpretable.
 
 ## Common Myth
 
 ### A Service Business Needs a Profile for Every Target City
 
-Serving another city does not create another eligible business location. Google's profile rules allow separate service-business profiles for genuinely separate locations with their own staff and service areas. Create profiles around eligible real entities, then describe their actual coverage. City-targeting ambitions alone do not satisfy that requirement.[^eligibility]
+**A target city is not automatically a business location.** Separate profiles require genuinely eligible locations; serving customers in another city does not create one.[^eligibility] Represent the real service footprint and improve the relevant resources instead of manufacturing addresses.
 
-[^location]: Google Business Profile, [Location resource](https://developers.google.com/my-business/reference/businessinformation/rest/v1/locations). Identity, store-code, name, and operating-model contracts. Used only for product behavior.
+[^category-test]: Joy Hawkins, [How Many Categories Does Your Google Business Profile Need?](https://www.sterlingsky.ca/google-business-profile-categories/), August 12, 2025. One landscaper added three relevant categories; no magnitude, control, or duration reported.
 [^categories]: Google Business Profile, [Categories resource](https://developers.google.com/my-business/reference/rest/v4/categories). Structured category identifiers and labels.
-[^attributes]: Google Business Profile, [Manage Attributes](https://developers.google.com/my-business/content/attributes), checked October 2, 2026. Available attributes are dynamic and category/country dependent.
+[^location]: Google Business Profile, [Location resource](https://developers.google.com/my-business/reference/businessinformation/rest/v1/locations). Identity, store-code, name, and operating-model contracts. Used only for product behavior.
+[^relocation]: Joy Hawkins, [Does Moving Your Business Impact Rankings? Two Case Studies](https://www.sterlingsky.ca/moving-impact-ranking-local-seo/), November 15, 2023. Underlying case dates unspecified; two uncontrolled relocation cases with different mechanisms.
 [^service-area]: Colan Nielsen, Sterling Sky, [Does the Service Area in Your Google Business Profile Impact Ranking?](https://www.sterlingsky.ca/does-the-service-area-in-google-my-business-impact-ranking/). Page dated September 22, 2026; includes earlier field observations. Limited practitioner evidence.
 [^updates]: Google Business Profile, [locations.getGoogleUpdated](https://developers.google.com/my-business/reference/businessinformation/rest/v1/locations/getGoogleUpdated). Product operation for inspecting Google-updated location information.
 [^eligibility]: Google Business Profile, [Guidelines for representing your business](https://support.google.com/business/answer/3038177?hl=en), service-area and storefront eligibility rules, checked October 2, 2026. Product participation requirements; separate provisions exist for eligible departments and practitioners.

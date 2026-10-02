@@ -1,5 +1,5 @@
 ---
-summary: "Completed local authoring, the publication dependency, and three intentional topic deferrals."
+summary: "Completed local prose revision and diagrams, private checkpoint state, review/publication queue, and three intentional deferrals."
 paths:
   - seo-content/
   - link-building/
@@ -15,19 +15,21 @@ paths:
 
 # Current Plan
 
-Repository reviewed 2026-10-02. **The active authoring and review scope is complete locally.**
+Repository reviewed 2026-10-02. **The requested local revision is complete:** all 28 public READMEs changed in the completion pass have been substantively rewritten around ranking mechanisms, practical decisions, and diagnostic evidence.
 
 ## Completed scope
 
 [Link Building](../../link-building/) is complete through Link Earning & Linkable Assets, Digital PR, and Backlink Analysis & Monitoring. The six previously unfinished roots—[Local SEO](../../local-seo/), [SEO Strategy](../../seo-strategy/), [SEO Analytics & Measurement](../../seo-analytics/), [Ecommerce SEO](../../ecommerce-seo/), [International SEO](../../international-seo/), and [AI SEO](../../ai-seo/)—now have substantive root pages and 16 child guides.
 
-Research, editorial review using the installed copywriting skill, myth review, and main-agent acceptance are complete. The retained Technical and On-Page myth candidates have final dispositions in [Myth Backlog](./seo-myths.md). No additional content expansion is required by this accepted scope.
+The main author wrote and reviewed the revised prose, using fresh research synthesis, the actual installed copywriting skill, and editorial challenges. Body text is approximately 35% shorter, with stronger source-backed conclusions and fewer administrative instructions. Review preserved the retained Technical and On-Page corrections in [Myth Backlog](./seo-myths.md). The earlier completion pass is superseded by this revision.
 
-## Next action: publication decision
+Eight selective diagrams using the installed `diagram-design` skill were browser-rendered, visually inspected, and committed locally in `a21f03c`. Their fit was rechecked after the rewrite. HTML/SVG pairs remain in `z-assets/images/`; GitHub's Markdown renderer preserved all eight SVG embeds and alt text. Markdown links, anchors, and footnotes pass validation.
 
-The repository remains private, and completion commits are local. The [Search Visibility Experiment](./search-visibility-experiment.md) records the verified pre-publication baseline, proposed URL/query panel, and observation method. Indexing and ranking outcomes remain unmeasured.
+## Review and publication queue
 
-Publication needs authorization for its destination and visibility. After authorized publication, record the released commit and date, verify public access, and begin dated observations using the recorded method. Recheck time-sensitive product contracts if publication occurs materially after the October 2 source review.
+The repository remains private. Checkpoint `249fc2449bbe7c05222f8c9b768bff0f198b6d60` was explicitly authorized and pushed to `origin/main` on October 2. Subsequent diagram and prose work stays local until further authorization. The [Search Visibility Experiment](./search-visibility-experiment.md) records the pre-publication baseline, proposed URL/query panel, and observation method. Indexing and ranking outcomes remain unmeasured.
+
+Review the revised reader-facing prose from this local state; do not treat the old checkpoint as the latest copy. Any further push or publication needs its own authorization, including destination and visibility. After authorized public publication, record the released commit and date, verify public access, and begin dated observations. Recheck time-sensitive product contracts if publication occurs materially after the October 2 source review.
 
 ## Intentional deferrals
 

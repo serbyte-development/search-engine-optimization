@@ -1,103 +1,88 @@
 # SEO Experiments & Causal Evaluation
 
-Causal evaluation asks what changed because of an SEO intervention. It compares the observed outcome with a credible estimate of what would have happened without that intervention.
+**Test a plausible SEO change when the result could alter a meaningful rollout decision.** Template edits, internal-link modules, category layouts, and localization choices can be useful candidates when enough comparable pages exist.
 
-**A rise after a change establishes temporal association.** Demand, seasonality, competitors, search-system changes, tracking, and other releases can move the same series. A causal claim requires a design that addresses credible alternatives.
+A rise after deployment does not isolate the intervention. Demand, seasonality, competitors, algorithm changes, tracking, and concurrent releases can move the same series. The design must estimate what would have happened without the change.
 
-## Define the Effect You Want to Estimate
+## Choose the Comparison Before the Change
 
-State the intervention, affected population, outcome, comparison, and time horizon before examining the result.
-
-A useful question might be: “What effect did adding this internal-link module have on organic visits to eligible category pages during the test period?” It is narrower than asking whether internal links are a ranking factor in every setting.
-
-Agree with [SEO Planning & Prioritization](../../seo-strategy/seo-planning-and-prioritization/) on the minimum useful effect, acceptable harm, implementation cost, and decision rules. Analytics owns whether the design can estimate that effect credibly.
-
-## Choose a Design That Fits the Site
-
-| Design | Useful when | Main threat to interpretation |
+| Situation | Useful design | Main threat |
 | --- | --- | --- |
-| Randomized page experiment | Many comparable pages can receive a bounded intervention | Interference between pages, implementation failures, and insufficient power |
-| Randomized or staggered market rollout | Markets or locations can be separated operationally | Spillovers, unequal market shocks, and treatment timing |
-| Controlled time-series or difference design | Credible untreated comparisons exist | Unstable relationships, different trends, and contaminated controls |
-| Interrupted time series | A longer history can describe trend and seasonality | Concurrent events that also change the series |
-| Simple before/after comparison | Monitoring or initial investigation is the practical limit | Time-related confounding and regression to the mean |
+| Many comparable pages can receive a bounded change | Randomized page experiment | Spillovers, inconsistent treatment, insufficient traffic |
+| Markets or locations can be separated | Randomized or carefully designed staggered rollout | Unequal shocks, spillovers, treatment timing |
+| Randomization is unavailable but untreated comparisons exist | Controlled time series or difference design | Broken relationships, differing trends, contaminated controls |
+| No credible comparison exists | Descriptive before/after monitoring | Concurrent causes remain unresolved |
 
-**Use the strongest credible design the intervention and data can support.** A comparison group changed by the intervention remains contaminated regardless of model sophistication.
+A sophisticated model cannot repair a control group changed by the same intervention. Choose the strongest comparison the site and question genuinely support.
 
-## Randomize Pages for a Page-Level SEO Test
+## Randomize Pages for a Page-Level Search Test
 
-SearchPilot's practitioner methodology assigns comparable pages to control and variant groups, changes the variant pages, and observes their outcomes. It requires a suitable page population and enough stable traffic; site-specific eligibility and power still need evaluation.[^split-testing]
+Assign eligible comparable pages to control and variant groups, then keep each page's assigned state consistent. SearchPilot describes this publisher-side SEO testing approach.[^split-testing]
 
-Plan the test in order:
+![Comparable pages are randomly allocated to unchanged control or changed variant groups, then compared over the same observation window](../../z-assets/images/page-level-seo-experiment.svg)
 
-1. Define eligibility before allocation so favorable pages cannot be selected after results appear.
-2. Randomly assign the experimental units, using appropriate grouping or stratification where needed.
-3. Check pre-period behavior and the assignment implementation.
-4. Publish the intended treatment consistently on variant pages while preserving the control condition.
-5. Verify that crawlers and users can receive the intended page state.
-6. Monitor implementation and predeclared guardrails.
-7. Estimate the effect with uncertainty using the planned analysis.
+Before deployment:
 
-Keep one consistent assigned state per tested page during the experiment. Randomizing human visitors between page versions answers a different question from a page-level search test.
+1. Define the eligible population and allocation method.
+2. Check pre-period behavior and whether available traffic can support a useful decision.
+3. Choose the primary outcome, smallest worthwhile effect, and guardrails.
+4. Specify the intervention, analysis, observation window, and stopping rule.
 
-![Comparable pages are randomly assigned to an unchanged control or a changed variant, then compared over the same observation window](../../z-assets/images/page-level-seo-experiment.svg)
+After deployment, verify that the intended page state reaches crawlers and users. Record processing observations and concurrent changes.
 
-The allocation unit is the page or chosen page group. Keep the control condition intact and check whether the change also affects control pages before interpreting the difference.
+Randomizing human visitors between page versions answers a different question. A page-level SEO test studies search performance of consistently treated resources.
 
-## Account for Interference and Processing
+## Check Whether the Control Is Really Untreated
 
-Pages are connected. Changing internal links can affect destinations outside the variant group. Pages may compete for the same query. A sitewide template or navigation change can contaminate both groups.
+Internal links can affect destinations outside the variant group. Pages can compete for the same queries. A shared navigation or template release can change both groups.
 
-**Check interference before calling a group untreated.** Identify likely spillover paths before assignment. Choose a larger experimental unit, isolate the treatment, or narrow the claim when interference cannot be avoided.
+Map likely spillovers before allocation. Group connected pages when appropriate, isolate the intervention, or narrow the claim when separation is impossible.
 
-Crawling and processing also create a lag between deployment and observable exposure to the treatment. Record rollout and verification dates. Distinguish a correctly deployed treatment from one that the relevant systems have had little opportunity to process.
+Crawl and processing delays also separate deployment from effective exposure. A correctly shipped test may still have had little opportunity to affect Search. Choose the observation plan with that lag in mind instead of declaring failure after an arbitrary number of days.
 
-## Build a Credible Counterfactual When Randomization Is Unavailable
+## Use Counterfactual Models With Their Assumptions Intact
 
-Controlled time-series methods can estimate an untreated trajectory from pre-intervention behavior and comparison series. Brodersen and colleagues' Bayesian structural time-series work provides one such approach.[^bsts]
+When randomization is unavailable, controlled time-series methods can estimate an untreated path from pre-intervention behavior and comparison series. Brodersen and colleagues' Bayesian structural time-series method is one example.[^bsts]
 
-Its usefulness depends on assumptions: controls must remain unaffected by the intervention, and their predictive relationship with the treated series must remain credible after it. **A good pre-period fit supports model adequacy before treatment; post-treatment validity still depends on those assumptions holding.**
+Two assumptions matter directly to SEO:
 
-For an SEO application:
+- The controls remain unaffected by the intervention.
+- Their predictive relationship with the treated series remains credible afterward.
 
-- Select candidate comparisons using business context, search context, and statistical fit together.
-- Check the pre-period relationship and relevant seasonal behavior.
-- Inspect concurrent releases, demand shocks, and search changes.
-- Use holdout or placebo periods where appropriate to test the method's behavior.
-- Examine how the estimate changes under reasonable alternative controls and windows.
-- Report where the design remains vulnerable.
+Good pre-period fit supports the model before treatment; it does not prove those assumptions survived a migration or market shock.
 
-A migration that changes the whole site may leave no valid internal control. In that case, limit the conclusion or use a defensible external comparison. **Keep the causal claim within what the available counterfactual can identify.**
+Select controls using business context and statistical behavior together. Check holdout or placebo periods where suitable, inspect concurrent changes, and compare reasonable alternative controls and windows. A sitewide migration may leave no valid internal comparison.
 
-## Predeclare Outcomes and Stopping Rules
+## Predeclare the Decision Rules
 
-Choose one primary outcome and a small set of meaningful guardrails before the experiment. Keep exploratory metrics labeled as exploratory.
+Choose one primary outcome and a small set of meaningful guardrails. Keep exploratory metrics labeled as exploratory.
 
-Ordinary fixed-horizon significance tests can become misleading when repeatedly inspected and stopped at a favorable moment. Use the planned observation window or a sequentially valid method.[^sequential]
+Ordinary fixed-horizon significance tests can become misleading when repeatedly inspected and stopped at a favorable moment. Use the planned horizon or a method designed for sequential decisions.[^sequential]
 
-Harm monitoring still matters. A broken checkout or inaccessible page can justify intervention for operational reasons. Record the stop and its effect on what the experiment can establish.
+Operational harm can still justify stopping. A broken checkout should be repaired immediately; document the stop and what it changes about the experiment's interpretation.
 
-## Interpret Effect Size and Uncertainty Together
+Prepare the decisions before results arrive:
 
-**Report effect size and uncertainty together.** Include the estimated magnitude, population, period, interval, and assumptions. Statistical significance alone does not tell the business whether the effect is valuable.
+| Result | Decision |
+| --- | --- |
+| Useful supported gain, healthy guardrails | Consider rollout with implementation verification |
+| Material harm | Revert or repair according to the risk threshold |
+| Inconclusive estimate | Compare the remaining uncertainty with cost, reversibility, and the value of more evidence |
+| Broken treatment or measurement | Repair the design before interpreting business impact |
 
-For a hypothetical test with an estimated 3% lift and an interval spanning a 4% loss to a 10% gain, the data still permit materially different decisions and nonzero effects in either direction. Whether to test longer, simplify, deploy, or revert depends on the design, cost, reversibility, and harm tolerance.
+## Read Magnitude and Uncertainty Together
 
-Use the correct language for the interval produced by the chosen method. A confidence interval and a Bayesian credible interval have different interpretations. Do not attach an arbitrary confidence percentage to a judgment.
+A hypothetical 3% estimated lift with an interval spanning a 4% loss to a 10% gain still permits materially different business outcomes. “Not significant” does not mean zero effect.
 
-Generalize only as far as the tested population and mechanism justify. A successful retail-category template test does not establish the same effect for editorial articles, another country, or every site.
+Report the estimate, interval, tested population, period, and assumptions. Use the correct interpretation for a confidence interval or Bayesian credible interval. Statistical significance alone does not establish commercial value.
 
-## Keep Attribution Separate From the Causal Result
+Generalize through the tested mechanism and population. A retail-category result does not automatically transfer to editorial articles or another market.
 
-Analytics attribution assigns credit to observed touchpoints. Experiments ask what would change if the intervention were absent. Large advertising field experiments demonstrate why the distinction matters: observational estimates can fail to reproduce randomized effects.[^gordon]
+## Keep Attribution Separate From the Experiment
 
-Those advertising results establish a methodological caution. Organic SEO incrementality remains unquantified by that evidence, so incremental claims require an appropriate design.
+Attribution allocates credit to observed touchpoints. The experiment asks what changes without the intervention. Advertising field experiments show that observational estimates can diverge from randomized results even with extensive data.[^gordon] Their effect sizes do not quantify organic SEO.
 
-## Preserve the Result and Decision
-
-Archive eligibility, allocation, treatment version, implementation evidence, dates, metric definitions, source data, analysis, uncertainty, and concurrent changes.
-
-The final report should state what happened, what the design supports, what remains uncertain, and which decision follows. A negative or inconclusive result is useful when it prevents a costly rollout or narrows the next hypothesis.
+Preserve the allocation, treatment, implementation checks, data, analysis, and concurrent changes needed to reconstruct the decision. A negative or inconclusive result is useful when it prevents an expensive rollout or identifies a better next test.
 
 [^split-testing]: Craig Bradford, SearchPilot, [What is SEO A/B testing?](https://www.searchpilot.com/resources/blog/what-is-seo-split-testing), updated January 16, 2026. Practitioner methodology for randomized control and variant page groups on suitable site populations.
 [^bsts]: Kay H. Brodersen et al., [Inferring causal impact using Bayesian structural time-series models](https://research.google/pubs/inferring-causal-impact-using-bayesian-structural-time-series-models/), Annals of Applied Statistics 9, 2015, pp. 247–274. Counterfactual estimation with explicit control and stability assumptions.

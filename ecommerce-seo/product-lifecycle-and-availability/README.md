@@ -1,78 +1,67 @@
 # Product Lifecycle & Availability
 
-Product lifecycle management decides what customers should encounter when a product is unavailable, replaced, discontinued, or removed. Inventory changes and resource retirement require separate decisions.
+**Do not delete a useful product page just because stock reaches zero.** Demand for specifications, compatibility, support, restock information, and replacements can survive the current offer. Choose the URL's fate from the task it still serves.
 
-**Decide page disposition from continuing customer value as well as sellability.** An unavailable product can still serve specifications, compatibility information, support, a credible restock path, or a genuine successor decision. Keep the purchase state truthful while evaluating that continuing task.
+The opposite mistake is retaining every discontinued SKU indefinitely. A page with no continuing purpose, no useful successor, and no maintainable information does not become valuable merely because it once sold something.
 
-## Classify the Product State
+## Separate Temporary Stock Loss From Retirement
 
-| State | Decision to make |
+| Product state | Useful page behavior |
 | --- | --- |
-| Prerelease | What can customers learn or reserve, and what can the business promise? |
-| Available | Can the stated variant, price, and delivery conditions be fulfilled? |
-| Temporarily out of stock | Is replenishment expected, and what useful next step is available? |
-| Preorder or backorder | Can the business accept the order with clear, credible terms? |
-| Seasonally inactive | Does the resource remain useful between selling periods? |
-| Discontinued with successor | Does the old product still need its own information, or should its resource move? |
-| Discontinued without successor | Does an independent reference or support purpose remain? |
-| Duplicate or invalid record | Which resource is authoritative, or should the invalid resource be removed? |
+| Temporarily unavailable | Keep accurate product information and a credible restock, backorder, variant, or alternative route |
+| One variant unavailable | Preserve available variants and show the correct selected-state stock |
+| Seasonally inactive | Explain the actual return cycle and retain useful information |
+| Discontinued with continuing support demand | Keep the legacy specifications or support task and explain replacement options |
+| Replaced by a genuinely equivalent resource | Consider a redirect when the old page no longer needs its own purpose |
+| No continuing purpose or suitable successor | Remove with an appropriate unavailable response |
 
-Classify variants separately where their stock differs. One unavailable size leaves the other sizes to be evaluated independently, and availability can also vary by market.
+Baymard's product-page research identifies abandonment problems when unavailable items leave shoppers at a dead end.[^out-of-stock] That is evidence about shopping behavior; retaining a particular URL is an SEO decision informed by remaining demand and resource value.
 
-## Handle Temporary Stock Loss Without Creating a Dead End
+## Check What Would Be Lost Before Removing the Page
 
-Keep the product identity when replenishment or continued reference use is expected. State the actual availability and provide the next useful action: a restock notification, a supported backorder, another available variant, or a suitable alternative.
+Inspect the old resource's:
 
-Baymard's product-page usability research finds problems when out-of-stock experiences strand users without a useful path forward.[^out-of-stock] Use this as shopping-behavior evidence. Google ranking effects fall outside the study design.
+- Search queries, impressions, and clicks.
+- External links and the information those sources cite.
+- Support, compatibility, documentation, and direct-navigation use.
+- Expected restock or seasonal return.
+- Relationship to a genuine successor.
 
-Only offer preorder or backorder when fulfillment can support the promise. Explain timing and conditions from actual fulfillment capability.
+A discontinued printer may still answer valuable compatibility questions about ink or replacement parts. A legacy specification page can serve that demand and direct readers to current options. A duplicate, invalid, or otherwise purposeless product record needs a different decision.
 
-Keep the visible page, variant selector, structured product data, merchant record, and checkout aligned. [Merchant Product Data & Feeds](../merchant-product-data-and-feeds/) provides the reconciliation workflow.
+## Choose the URL's Fate
 
-## Distinguish a Successor From an Alternative
+![Retain a useful and maintainable product page; otherwise redirect to a genuinely equivalent replacement, or remove when no suitable replacement exists](../../z-assets/images/product-resource-retirement.svg)
 
-A successor replaces a product in its line. An alternative may meet a similar need while differing in compatibility, specifications, price, or intended use.
+This tree covers valid product records. Consolidate duplicate records separately when several URLs represent the same intended resource.
 
-Record the old product, new product, relationship, important differences, and user-facing explanation. **Call something a successor only when it genuinely replaces the old product's role.**
+**Redirect to a successor only when it preserves the old page's main task closely enough to replace that resource.** A useful alternative can still be worth recommending without being equivalent. A broad category or homepage often cannot answer a specific model's compatibility or support question.
 
-If customers still seek the original product's specifications or support information, keep that information accessible and identify the successor clearly. A useful legacy page can explain what changed and help the customer choose the correct replacement.
+If the old product still needs its own explanation, retain that resource and link to the successor with the important differences. If the resource has genuinely moved, implement a relevant redirect. If neither continuing value nor a suitable replacement exists, use a truthful removal response.
 
-The relationship is a catalog decision. The eventual redirect or retention decision should follow the continuing purpose of the resource.
+[Redirects & Status Codes](../../technical-seo/redirects-and-status-codes/) and [Canonicalization](../../technical-seo/canonicalization/) cover implementation after the resource decision.
 
-## Retire the Resource When Its Independent Purpose Ends
+## Make the Unavailable Page Useful
 
-Ask four questions:
+State the real availability clearly. Keep the model's identity and decision-relevant details. Offer only actions the business can fulfill: a working restock notification, a supported backorder with credible terms, an available variant, or a suitable alternative.
 
-1. Is the product expected to return?
-2. Does the old resource still serve reference, support, compatibility, or buying research?
-3. Is there a genuinely equivalent replacement destination?
-4. Can the business maintain the remaining information accurately?
+A replacement recommendation should explain compatibility and meaningful differences. Sending everyone to an arbitrary in-stock product may preserve a purchase path while failing the original need.
 
-Use the answers to choose the resource outcome:
+Keep the visible page, selected variant, structured data, Merchant record, and checkout aligned. [Merchant Product Data & Feeds](../merchant-product-data-and-feeds/) explains how to diagnose inconsistent offer states.
 
-![Retain a useful and maintainable product page; otherwise redirect to a genuinely equivalent replacement, or remove it when no suitable replacement exists](../../z-assets/images/product-resource-retirement.svg)
+## Repair the Routes Around the Product
 
-This decision tree covers valid product records. When several records represent the same intended resource, consolidate their duplicate identity separately.
+Update category membership, product lists, recommendations, internal links, and external commerce records when the product changes state. Keep useful support references intact.
 
-**Redirect a retired product only when the destination genuinely preserves its task.** A homepage or broad category can fail that task even when it returns a successful response. [Technical SEO](../../technical-seo/) owns redirect, canonical, and HTTP-status implementation; [Information Architecture](../../seo-fundamentals/information-architecture/) owns resource identity.
+Test arrivals from an old search result, external citation, bookmark, category, and variant link. A product hidden from the main catalog can still receive valuable traffic through those routes.
 
-Search traffic, links, demand, support use, and successor behavior help reveal continuing value. Use those signals to decide whether the resource still serves an independent task; inventory count alone is insufficient.
+For redirects, inspect the final destination and its actual availability. For retained pages, inspect the message and next step. For removals, check the HTTP response and surrounding navigation.
 
-## Preserve the Surrounding Customer Journey
+## Evaluate the Transition by Fulfilled Demand
 
-Update category membership, product lists, recommendations, internal links, merchant data, and customer-support references when the lifecycle state changes.
+Monitor search exposure alongside unavailable arrivals, restock requests, alternative selections, successor visits, and fulfilled orders where observable. Local and regional inventory can differ while remaining attached to the same product identity.[^inventory]
 
-A retired product that disappears from the main catalog can still be reached through bookmarks, external links, search results, or support documentation. Test those arrival paths explicitly.
-
-For a redirect, inspect the destination's relevance and availability. For a retained page, inspect the discontinuation message and next step. For removal, verify that the response and surrounding navigation reflect the decision.
-
-## Monitor Transitions at Product Grain
-
-Keep a lifecycle record with product and variant IDs, state, effective date, owner, expected return or successor, resource disposition, and verification result.
-
-Monitor unavailable arrivals, stale purchase promises, restock requests, alternative selections, successor visits, and fulfilled outcomes where instrumentation allows. Merchant inventory records can represent store- and region-specific state attached to stable product identities.[^inventory]
-
-Use [SEO Analytics & Measurement](../../seo-analytics/) to define the measures. **Judge the lifecycle decision by whether relevant demand reaches a useful and fulfillable outcome**, with visit changes interpreted in that context.
+A page can retain traffic and waste it through stale promises. It can also send fewer visits but serve them more successfully after a truthful lifecycle change. Read both search and commercial evidence before deciding whether to extend the approach to the rest of the catalog.
 
 [^out-of-stock]: Baymard Institute, [Handling Out-of-Stock Products](https://baymard.com/research-articles/handling-out-of-stock-products), published July 18, 2017, with data updated in 2025; checked October 2, 2026. Product-page usability evidence; SEO ranking and retention effects fall outside the study scope.
 [^inventory]: Google Merchant API, [Inventories overview](https://developers.google.com/merchant/api/guides/inventories/overview), checked October 2, 2026. Local and regional inventory supplement an existing product.
