@@ -1,6 +1,6 @@
 # Link Earning & Linkable Assets
 
-**Link earning** involves identifying recurring external reference needs, creating resources that satisfy them, helping relevant publishers discover them, and preserving what they cite. A **linkable asset** is a resource with a defensible reason for another publisher to reference it.
+**Link earning starts with a recurring reason for another publisher to cite you.** It involves identifying external reference needs, creating resources that satisfy them, helping relevant publishers discover them, and preserving what they cite. A **linkable asset** is a resource with a defensible reason for another publisher to reference it.
 
 Plan around the **reference relationship**: a publisher needs to support a claim, attribute a contribution, explain background, enable an action, or direct readers to a primary resource. The asset serves that need, and the publisher independently decides whether to cite it.
 
@@ -25,7 +25,7 @@ An exploratory study of journalism textbooks and educator interviews found links
 
 A separate large study of links in source-code comments found purposes including attribution, explanation, background information, licenses, and development issues.[^source-code-links]
 
-These findings describe specific publishing populations. Use them to inform the planning question:
+These findings are population-specific evidence. They support a useful planning question:
 
 > What job does the external reference perform for the publisher and its readers?
 
@@ -40,7 +40,7 @@ These findings describe specific publishing populations. Use them to inform the 
 
 The same format can serve several jobs. An original study may support a claim, provide a reusable chart, and supply a dataset. A calculator may be cited as a tool, an implementation example, or a methodology reference.
 
-Choose the contribution and format around the reference need. An infographic, survey, or guide still needs a clear reason to be cited.
+**Choose the contribution and format around the reference need.** An infographic, survey, or guide still needs a clear reason to be cited.
 
 ## Define the Linking Audience by What It Publishes
 
@@ -56,7 +56,7 @@ Examples include:
 - **Curators** maintaining directories, reference pages, or recommended-resource lists
 - **Subject-matter publishers** explaining the same problem from another angle
 
-This audience can differ from the commercial buyer or ordinary search audience.
+Your linking audience can differ from the commercial buyer or ordinary search audience.
 
 A software buyer may compare features. A developer writing an integration guide may need a stable specification. An industry analyst may need a reproducible benchmark. These audiences create different reference requirements around the same product or subject.
 
@@ -109,7 +109,7 @@ The brief can justify a resource with modest direct search demand when the refer
 
 ### Original research needs a defensible method
 
-Originality can create a reference opportunity. The method determines what the result can support.
+**Originality can create a reference opportunity. The method determines what the result can support.**
 
 For surveys, benchmarks, and experiments, preserve:
 
@@ -166,7 +166,7 @@ Google's Dataset Search research is a concrete example of a discovery system des
 
 ### Promotion and earned citation can coexist
 
-An earned link reflects the publisher's independent decision. Promotion can introduce the resource while leaving that decision with the publisher.
+Promotion can introduce the resource while the publisher independently decides whether to cite it.
 
 Ahrefs documented a 2020 statistics-page campaign that combined a curated resource with outreach to publishers already citing related statistics. The case reported 515 emails, 473 delivered messages, links from 27 contacted websites, and five additional websites that linked without recorded outreach.[^ahrefs-stats]
 
@@ -176,7 +176,7 @@ Use [Link Prospecting & Outreach](../link-prospecting-and-outreach/) when the wo
 
 ## Preserve What Other Publishers Cited
 
-A link can remain live while the evidence behind it stops supporting the source passage.
+**A live link does not prove the cited evidence is still valid.** The destination can remain reachable while its content stops supporting the source passage.
 
 Pew Research Center checked nearly one million sampled Common Crawl pages from 2013 through 2023 and found substantial disappearance among older web content.[^pew-decay] Separate scholarly research on web references describes **content drift**, where a reachable destination changes after it has been cited.[^content-drift]
 
@@ -276,13 +276,13 @@ The available evidence establishes none of these as universal rules:
 - a fixed refresh schedule for every linkable asset
 - a rule that a live backlink proves the original citation remains valid
 
-Observational content studies can identify associations. Practitioner campaigns can document what happened in one workflow. Use those findings to generate hypotheses and operating ideas, then evaluate the actual reference relationship.
+Observational content studies can identify associations. Practitioner campaigns can document what happened in one workflow. Use those findings to form hypotheses and operating ideas, then evaluate the actual reference relationship.
 
 ## Evidence and Interpretation
 
 The evidence for this workflow comes from several different populations. Journalism and software-reference studies help explain why publishers expose source relationships. Data-citation standards establish mature practices for making evidence identifiable and durable. Link-decay and content-drift research establish preservation risks. Practitioner campaigns and large content datasets provide field observations about distribution and acquisition.
 
-These sources do not establish a universal causal model for how a particular asset earns backlinks. Their strongest combined implication is operational: design around a real reference need, make the cited contribution inspectable, distribute it through the audience's actual publishing workflow, and preserve what the citation depends on.
+These sources do not establish a universal causal model for how a particular asset earns backlinks. **Their strongest combined implication is operational: design around a real reference need, make the cited contribution inspectable, distribute it through the audience's actual publishing workflow, and preserve what the citation depends on.**
 
 Google's disclosed link systems explain why external links can matter to Search, but they provide no publisher-facing asset score or guaranteed link-earning formula. [Link Building](../) owns that broader ranking-system context.
 
