@@ -61,6 +61,8 @@ Google's published experimentation research describes testing as part of decisio
 
 Choose a test when the uncertainty matters, the intervention can be isolated, and the available data can support a useful decision. Agree on the primary outcome, guardrails, minimum useful effect, observation plan, and stop rules before watching results.
 
+Movement after a change is insufficient causal evidence on its own. Preserve competing explanations and use a credible comparison before attributing the movement to the intervention.
+
 Repeatedly checking an ordinary fixed-horizon significance test and stopping when it looks positive can inflate false positives. Use the planned horizon or a method designed for sequential decisions.[^sequential] [SEO Experiments & Causal Evaluation](../seo-analytics/seo-experiments-and-causal-evaluation/) owns the statistical details.
 
 ## Govern Large Changes as Programs

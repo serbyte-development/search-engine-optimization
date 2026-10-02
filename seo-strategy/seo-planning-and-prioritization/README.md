@@ -31,6 +31,8 @@ For example, a crawler can confirm that important pages return a server error. R
 
 A low third-party content score supplies weaker evidence. Inspect the actual resource and reader need before treating the score as a defect. [Keyword Selection](../../keyword-research/keyword-selection/) and the relevant content or technical owner should establish a viable intervention.
 
+A vendor audit score also summarizes that tool's own rules. Ahrefs Health Score, for example, measures the share of crawled internal URLs without its error-class issues.[^audit-score] Inspect the affected resources and consequences before deciding which finding deserves investment.
+
 ## Compare Value, Cost, and Timing
 
 Estimate benefit using the business model that matters. Qualified leads, fulfilled orders, and retained customers may have very different value from raw visits.
@@ -104,3 +106,4 @@ A useful decision record might say: “The template shipped correctly, but the t
 [^forecast]: Patrick Stox, [SEO Forecasting](https://ahrefs.com/blog/seo-forecasting/), updated January 17, 2025. Practitioner discussion of assumptions, data, and model limits.
 [^bias]: Bent Flyvbjerg, [Top Ten Behavioral Biases in Project Management: An Overview](https://arxiv.org/abs/2202.00125), 2022. General project-planning research; numerical findings remain scoped to the studied project populations.
 [^sequential]: Johari, Pekelis, and Walsh, [Always Valid Inference](https://arxiv.org/abs/1512.04922), 2015. Optional-stopping risks and sequentially valid statistical methods.
+[^audit-score]: Ahrefs, [How Health Score is calculated](https://help.ahrefs.com/en/articles/1424673-what-is-health-score-and-how-is-it-calculated-in-ahrefs-site-audit), checked October 2, 2026. Provider definition of its own audit metric.

@@ -80,7 +80,7 @@ Check old-to-new paths, destination content, important internal routes, renderin
 
 ## Diagnose Post-Launch Changes by Population
 
-Track old and new resource sets together. Aggregate traffic can hide a lost category while another category grows. Search Console credit can also move with canonical selection, so preserve resource mappings during analysis.
+Track old and new resource sets together. Aggregate traffic can hide a lost category while another category grows. Search Console credit can also move with canonical selection, so preserve resource mappings during analysis.[^canonical-reporting]
 
 Distinguish:
 
@@ -103,3 +103,4 @@ Record what the migration achieved, what changed unexpectedly, and which effects
 [^stox]: Patrick Stox, [Website Migration Guide](https://ahrefs.com/blog/website-migration/), updated January 17, 2025. Practitioner planning and validation guidance.
 [^solis]: Aleyda Solis, [SEO for Web Migrations](https://www.aleydasolis.com/en/search-engine-optimization/seo-for-web-migrations/), April 2, 2021. Migration types and before/during/after validation.
 [^launches]: Google, [Reliable Launches at Scale](https://research.google/pubs/reliable-launches-at-scale/), SRECon17 Asia, 2017. Reliability governance for complex launches; no SEO outcome guarantee.
+[^canonical-reporting]: Google Search Console, [Dimensions and data groupings](https://support.google.com/webmasters/answer/17011259?hl=en), page attribution, checked October 2, 2026. Reporting contract for canonical URL credit.
