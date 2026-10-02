@@ -1,64 +1,87 @@
 # Local SEO
 
-**Local SEO starts with finding out what limits this business for this query in this place.** A profile that ranks beside its office and disappears across town has a different problem from one that appears for its main category but misses a service it genuinely provides.
+**Local rankings depend on the query, the searcher's location, and the conditions at the time of the search.** A business that disappears after closing needs a different first check from one that misses a service it genuinely offers.
 
-Court-released Google testimony confirms that location-related intent can change with device and context.[^nayak] Practitioner tests add useful diagnostics: physical moves can change Local Pack visibility, relevant additional categories can improve matching service queries, and review gains can help some under-reviewed profiles.[^relocation][^category-test][^counts]
+Find that pattern before choosing the work. More reviews, another city page, or a larger citation order can leave the actual constraint untouched.
 
-**Let the visibility pattern choose the first investigation: geography, relevance, competitive evidence, or the customer's route to the business.** A service-specific loss and a distance-related decline need different first checks.
+## Match the Work to the Visibility Loss
 
-## Identify the Constraint Before Choosing the Work
+Measure Local Pack and Maps visibility separately from the website's organic results, then judge changes against both.
 
 | Pattern | First useful investigation |
 | --- | --- |
-| Strong nearby, weak farther away | Compare stable rank-grid points with real business locations and competitors |
-| Visible for one service, absent for another | Inspect category fit, actual offerings, query intent, and the relevant website page |
-| Weak across the whole sampled area | Check profile status and identity, then compare relevance, reviews, and local references |
-| Profile visibility holds but leads fall | Check query mix, hours, phone/booking routes, offer, and lead quality |
-| Website visibility falls while Maps holds | Diagnose the website's indexing, pages, queries, and competition separately |
+| Strong near the business, weak farther away | Compare competitors' real locations, distance, and businesses sharing the same premises |
+| Strong while open, weak after closing | Compare scans at equivalent times and verify the displayed open/closed state |
+| Visible for one service, absent for another | Check category fit, offered predefined services, and the relevant website page |
+| Weak across the sampled area while open | Check profile status and identity, then compare relevance, reviews, and local references |
+| Maps improves while organic falls after a profile-URL change | Inspect both surfaces for the same queries and review the destination change |
+| Visibility holds but qualified inquiries fall | Check query mix, availability, reviews, phone routes, and booking completion |
 
-[Local Search Visibility & Geography](./local-search-visibility-and-geography/) explains how to make the comparison meaningful. Keep the query, observation points, device, and result surface stable.
+Repeat the same queries at the same geographic points, device settings, and observation times. Record the result surface and whether the business was open. [Local Search Visibility & Geography](./local-search-visibility-and-geography/) explains how to make the comparison meaningful.
 
-## Make the Business Relevant to the Service Query
+## Check Hours Before Diagnosing a Ranking Drop
 
-Categories express business-type information. In one landscaper case, adding three relevant categories was followed by stronger rankings for matching niche-service queries.[^category-test] When an available category accurately describes the business and is missing, correct that representation before commissioning another generic city page. Individual services also have their own supported fields; every service does not require another category.
+**Open status can change local discovery rankings.** In December 2023, Google's Search Liaison confirmed that openness had become a stronger signal for non-navigational queries, while noting that its treatment could change.[^openness] Sterling Sky's hourly observations showed different businesses appearing in afternoon and late-night results after the change.[^hours-observations]
 
-The website should then help the searcher complete the task: the actual service available at that location, relevant expertise, booking options, prices or restrictions where useful, and credible local evidence. A distinct branch or materially different local offering can justify its own page. Replacing the city name in interchangeable text contributes little new information.
+A scan taken after closing can therefore create a false alarm when compared with one taken during business hours. Check equivalent conditions before rewriting pages or attributing the difference to a competitor's reviews.
 
-[Business Profiles & Local Entities](./business-profiles-and-local-entities/) covers category choices, real locations, and accurate customer routes.
+Publish the hours customers can actually use the business. In a later uncontrolled test, removing hours from several profiles was followed by weaker daytime rankings.[^hours-removal] Neither that test nor the earlier disclosure establishes a universal after-hours penalty or a reason to advertise availability the business cannot provide.
 
-## Build Competitive Evidence Where It Is Thin
+Physical location remains a separate constraint. Relocation cases show visibility changing after real moves; service-area edits have not shown equivalent expansion in the published tests.[^relocation][^service-area] Adding a distant city to a coverage field does not move the business closer to its customers.
 
-Review evidence is strongest as a reason to investigate sparse or stale profiles. Small practitioner cases show improvements after review growth, but do not establish a universal count or cadence.[^counts][^recency] Compare the businesses actually winning the same queries near the same locations, then make genuine customer feedback easy to provide.
+## Fix Missing Service Relevance
 
-External references deserve the same scrutiny. In a two-location citation case, only four of 15 new listings were initially indexed. Rankings rose as indexation increased, then returned toward baseline after all but one listing had dropped out six months later.[^citation-test] This uncontrolled case cannot isolate causality, but it exposes the weakness of buying citation volume without checking whether the references persist.
+**Check categories and predefined services separately.** Categories identify the business type; available service fields describe its offerings.[^categories] A business can have a suitable primary category and still omit a relevant service.
 
-Prioritize accurate core listings and useful local references: relevant institutions, associations, partners, specialist directories, and editorial coverage. Internal local-web structures and a historical prominence patent represent relationships between business entities, web references, and prominence; they do not turn every directory listing into an equal ranking unit.[^local-web][^prominence]
+The evidence gives two useful starting points. A landscaper improved for matching niche queries after adding relevant business categories. Separately, Sterling Sky's 2022 retest reported ranking improvements after adding predefined services for a lawyer and a dermatologist, following a null result in its 2019 test.[^category-test][^services]
 
-## Keep Visibility Connected to Customers
+These are small field cases. They justify checking genuine omissions and testing the result, without promising a lift from every service entry or extending the finding to arbitrary custom keywords.
 
-A call-button click is an action, not a completed conversation. Business Profile reports distinguish Search and Maps impressions and supported actions.[^performance] Website analytics and booking or sales records begin at different stages.
+For a weak service query:
 
-For each important location, check that the profile leads to the right phone route, website page, booking location, hours, and arrival instructions. A ranking gain is wasted when those routes fail.
+1. Confirm the business provides that service at this location.
+2. Check the appropriate categories and offered predefined services.
+3. Make the linked website resource answer the service-specific questions and provide the correct contact or booking route.
+4. Remeasure the affected queries alongside services whose representation did not change.
 
-[Reviews & Reputation](./reviews-and-reputation/) connects feedback to both competitiveness and customer choice. Recurring complaints also tell you which operational problem to fix before generating more demand.
+A distinct branch or materially different offering can warrant its own page. Give that page useful local substance: actual services, relevant expertise, availability, restrictions, and arrival details. [Business Profiles & Local Entities](./business-profiles-and-local-entities/) covers the implementation.
 
-## Choose the Next Local SEO Action
+## Judge Profile Changes Across Maps and Organic Search
 
-For a hypothetical clinic:
+**A Map Pack gain can accompany an organic loss.** In one published profile-URL test, changing the linked destination coincided with a small pack improvement while the target page fell from first to around tenth organically. Reverting the change was followed by organic recovery.[^profile-url]
 
-- If the clinic disappears only far from its office, inspect the geography and nearby competitors.
-- If it appears for “dentist” but misses a genuine specialist service, inspect categories, intent, and the service page.
-- If it earns visits but few bookings, inspect availability, trust, and the booking journey.
-- If recent reviews repeatedly report closed doors during advertised hours, correct the operating information and the underlying problem.
+That reversal makes the destination worth investigating when the same pattern follows a URL change. It does not establish the author's proposed universal demotion.
 
-Measure the same query and location population after the change. The local field studies above are bounded observations, not isolated production weights; their value is helping choose a plausible intervention instead of expanding an audit checklist.
+Keep the profile linked to a relevant, useful destination. If a recent change coincides with a loss, compare the affected queries on both surfaces and consider a controlled reversal. Evaluate qualified inquiries and bookings as well as positions; the more valuable traffic source varies by business.
 
-[^nayak]: US DOJ, [UPXD104](https://www.justice.gov/d9/2023-10/417254.pdf), PDF p. 51, citing Pandu Nayak's April 7, 2022 deposition. Example of device-dependent local intent.
-[^relocation]: Joy Hawkins, [Does Moving Your Business Impact Rankings? Two Case Studies](https://www.sterlingsky.ca/moving-impact-ranking-local-seo/), November 15, 2023. Underlying case dates unspecified; two uncontrolled relocation cases with different mechanisms.
-[^category-test]: Joy Hawkins, [How Many Categories Does Your Google Business Profile Need?](https://www.sterlingsky.ca/google-business-profile-categories/), August 12, 2025. One landscaper added three relevant categories; no magnitude, control, or duration reported.
-[^counts]: Joy Hawkins, [2025 Update: Does the Number of Google Reviews Impact Ranking?](https://www.sterlingsky.ca/number-of-reviews-impact-ranking/), April 30, 2025. Three 9-to-10 and three 10-to-11 cases; no untreated controls or disclosed effect sizes.
-[^recency]: Joy Hawkins, [Does Review Recency Impact Ranking?](https://www.sterlingsky.ca/google-review-recency-ranking/), page dated July 28, 2025. Older case evidence, including a Vicinity-era example; no isolated cadence effect.
-[^citation-test]: Joy Hawkins, [Should an SEO Company Build Citations Every Month?](https://www.sterlingsky.ca/should-seo-company-build-citations-every-month/), September 11, 2024. Fifteen citations across two locations; uncontrolled indexation and ranking observations.
-[^local-web]: Google Content Warehouse, [LocalWWWInfoCluster](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.LocalWWWInfoCluster.html). Internal representation of business information and authority-page confidence; some fields are explicitly deprecated.
-[^prominence]: Google patent [US8046371B2, Scoring local search results based on location prominence](https://patents.google.com/patent/US8046371B2/en), 2011 grant with 2005 priority. Historical design evidence; current production use and weights remain unverified.
+## Build Reviews and References Where They Add Value
+
+Review work deserves attention when a business is markedly under-reviewed or stale beside the competitors winning the same searches. Small cases associate review growth with ranking improvements, but they do not establish a count that guarantees a lift or a required monthly cadence.[^counts][^recency]
+
+Make neutral review requests part of the real customer journey. Compare recent feedback and recurring complaints at the individual location. [Reviews & Reputation](./reviews-and-reputation/) covers acquisition, service improvements, and measurement.
+
+For external references, prioritize accurate core listings and relevant institutions, associations, partners, and editorial coverage. Verify that the listing remains live, correct, and useful to customers.
+
+One two-location case reported organic-ranking gains as more of 15 new citations became indexed, followed by a return toward baseline as most dropped out six months later.[^citation-test] This uncontrolled observation concerns organic results; it supplies no isolated Map Pack effect. Its practical lesson is to evaluate the references that persist instead of purchasing a recurring listing count.
+
+## Test the Change and Follow the Customer
+
+Choose an intervention that matches the diagnosed loss and keep other meaningful changes limited where possible. A service-field correction is more informative when the corresponding queries improve while unaffected services remain stable. A gain from shifting scan points toward the office changes the measurement, not the business's reach.
+
+Then follow the result through to a customer outcome. Business Profile reports distinguish Search and Maps impressions, while its call metric counts call-button clicks.[^performance] Confirm connected calls, qualified inquiries, bookings, or sales in the systems that record them.
+
+If visibility improves but customers reach the wrong branch, an unanswered phone, or unavailable appointments, repair that route before investing in more demand.
+
+[^openness]: Google Search Liaison, [original openness statement](https://x.com/searchliaison/status/1735759183688147066), December 15, 2023. Non-navigational local queries; current weight and future treatment unspecified.
+[^hours-observations]: Joy Hawkins, [Google Just Confirmed the Openness Algorithm Update](https://www.sterlingsky.ca/google-confirmed-openness-update/), December 20, 2023. Hourly observations around October 31–November 1, 2023; bounded field evidence.
+[^hours-removal]: Joy Hawkins, [Is Listing Your Business Hours Crucial for Google Rankings?](https://www.sterlingsky.ca/is-listing-business-hours-crucial-for-rankings/), March 3, 2025. Uncontrolled hours-removal cases; sample size and effect sizes undisclosed.
+[^relocation]: Joy Hawkins, [Does Moving Your Business Impact Rankings? Two Case Studies](https://www.sterlingsky.ca/moving-impact-ranking-local-seo/), November 15, 2023. Two uncontrolled moves; one also changed co-location.
+[^service-area]: Colan Nielsen, [Does the Service Area in Your Google Business Profile Impact Ranking?](https://www.sterlingsky.ca/does-the-service-area-in-google-my-business-impact-ranking/), page dated September 22, 2026. Includes older field observations; no universal geographic effect established.
+[^categories]: Google Business Profile, [Categories resource](https://developers.google.com/my-business/reference/rest/v4/categories) and [ServiceList contract](https://developers.google.com/my-business/reference/rest/v4/ServiceList), checked October 2, 2026. Category/service representation, not ranking weights.
+[^category-test]: Joy Hawkins, [How Many Categories Does Your Google Business Profile Need?](https://www.sterlingsky.ca/google-business-profile-categories/), August 12, 2025. One landscaper case; no control or effect size supplied.
+[^services]: Joy Hawkins, [Do Services in Google Business Profiles Impact Ranking?](https://www.sterlingsky.ca/services-in-google-business-profile-impact-ranking/), page updated September 22, 2026. Describes a 2019 null result and 2022 positive retest, with two detailed examples; no total sample, controls, or numerical effect sizes.
+[^profile-url]: Joy Hawkins, [Google's New “Diversity Update”](https://www.sterlingsky.ca/googles-new-diversity-update/), page updated September 22, 2026. Reports 2024–2025 observations and one detailed URL-change reversal; causal mechanism unverified.
+[^counts]: Joy Hawkins, [2025 Update: Does the Number of Google Reviews Impact Ranking?](https://www.sterlingsky.ca/number-of-reviews-impact-ranking/), April 30, 2025. Three 9-to-10 and three 10-to-11 cases; no untreated control or disclosed effect sizes.
+[^recency]: Joy Hawkins, [Does Review Recency Impact Ranking?](https://www.sterlingsky.ca/google-review-recency-ranking/), page dated July 28, 2025. Older case evidence; no isolated cadence effect.
+[^citation-test]: Joy Hawkins, [Should an SEO Company Build Citations Every Month?](https://www.sterlingsky.ca/should-seo-company-build-citations-every-month/), September 11, 2024. Fifteen citations across two locations; uncontrolled organic-ranking and indexation observations.
 [^performance]: Google Business Profile, [Performance API](https://developers.google.com/my-business/reference/performance/rpc/google.mybusiness.performance.v1), checked October 2, 2026. Metric definitions and reporting behavior.
