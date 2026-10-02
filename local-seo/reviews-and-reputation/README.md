@@ -20,7 +20,7 @@ Invite customers after a genuine experience, using the correct location's review
 
 A neutral request can be simple: “If you would like to share your experience with this location, you can leave a review here.”
 
-Avoid incentives, filtering requests by expected satisfaction, requested keywords, or prewritten endorsements. Those practices distort the evidence prospective customers rely on. The current Maps participation contract also prohibits these forms of manipulation.[^policy]
+Avoid incentives, selectively soliciting positive reviews, or asking customers to include specific content. Those practices distort the evidence prospective customers rely on. The current Maps participation contract also prohibits these forms of manipulation.[^policy]
 
 The process should work consistently enough that feedback does not disappear whenever one employee is absent. For a chain, check that each request reaches the correct branch and that edits to existing reviews are not counted as new experiences.[^reviews]
 

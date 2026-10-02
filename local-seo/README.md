@@ -20,7 +20,7 @@ Court-released Google testimony confirms that location-related intent can change
 
 ## Make the Business Relevant to the Service Query
 
-Categories express business-type information. In one landscaper case, adding three relevant categories was followed by stronger rankings for matching niche-service queries.[^category-test] If a real service is missing from the profile's category representation, fix that gap before commissioning another generic city page.
+Categories express business-type information. In one landscaper case, adding three relevant categories was followed by stronger rankings for matching niche-service queries.[^category-test] When an available category accurately describes the business and is missing, correct that representation before commissioning another generic city page. Individual services also have their own supported fields; every service does not require another category.
 
 The website should then help the searcher complete the task: the actual service available at that location, relevant expertise, booking options, prices or restrictions where useful, and credible local evidence. A distinct branch or materially different local offering can justify its own page. Replacing the city name in interchangeable text contributes little new information.
 

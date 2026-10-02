@@ -10,7 +10,7 @@ A profile also represents a real place. Categories cannot compensate for a false
 
 Map the important discovery queries to what the business actually does. Inspect the primary category and relevant additional categories, then compare them with consistently visible competitors.
 
-Use the comparison to find omissions, not to copy every category a competitor uses. A category should describe a genuine business type or offering. Google's category resource supplies structured identifiers and labels; it does not establish an ideal number of categories.[^categories]
+Use the comparison to find omissions, not to copy every category a competitor uses. Select categories for actual business types; represent individual services in their supported service fields. Google's category resource distinguishes categories from their available service types and supplies no ideal category count.[^categories]
 
 Represent the real public business name. Put services and coverage in their appropriate fields and supporting pages rather than inserting search phrases into the identity field.[^location]
 

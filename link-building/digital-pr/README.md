@@ -2,7 +2,7 @@
 
 **Digital PR earns links by giving journalists evidence worth reporting.** The strongest campaign starts with a finding their audience needs, a source they can inspect, and someone qualified to explain it.
 
-Irrelevant pitches waste journalist attention. In Muck Rack's 2026 survey of 897 retained respondents, 88% said irrelevant pitches could trigger immediate rejection; 70% selected clear relevance to their beat as an ideal pitch element.[^muckrack] A large media list cannot compensate for a weak connection to the reporter's work.
+Irrelevant pitches waste journalist attention. In Muck Rack's 2026 survey of 897 retained respondents, 70% selected clear beat relevance as something a PR pro should ideally offer, while 88% said a pitch irrelevant to their coverage would cause them to disregard or delete it immediately.[^muckrack] A large media list cannot compensate for a weak connection to the reporter's work.
 
 For SEO, the result is a set of actual source-to-target links. Google's disclosed systems place anchors in relevance evaluation and PageRank in quality evaluation.[^kim][^nayak] The label “Digital PR” adds no disclosed ranking multiplier. **Choose campaigns that can earn relevant references to resources your business can continue to use.**
 
@@ -33,7 +33,7 @@ The campaign page should answer the questions a journalist would otherwise email
 
 Place material limitations beside the finding. Hiding a sample limitation in a downloadable appendix makes the headline easier to misreport.
 
-A study of medical-journal press releases found that quantified results, harms, and limitations present in releases were more likely to appear in associated newspaper coverage.[^press-release] **Make those details easy for reporters to carry forward.** That is a practical application of the observed association; the study does not isolate a causal effect across all journalism.
+In a retrospective study of medical reporting, newspaper stories more often quantified the main result in absolute terms and included harms and important limitations when the journal press release contained those elements.[^press-release] **Make material evidence and limitations easy for reporters to carry forward.** That is a practical application of the observed association; the study does not isolate a causal effect across all journalism.
 
 Build a stable source page with addressable findings and usable visual assets. [Link Earning & Linkable Assets](../link-earning-and-linkable-assets/) explains how to preserve those references after the campaign.
 
