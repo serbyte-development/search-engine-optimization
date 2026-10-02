@@ -2,7 +2,7 @@
 
 International SEO connects language and market needs to useful localized resources. It decides which versions should exist, what each must change, how equivalent versions relate, and how to maintain them as the business evolves.
 
-**A language, a country, a commercial market, and a URL are different dimensions.** English can serve several markets; one market can need several languages. Treating those dimensions as interchangeable creates unsuitable pages and confusing targeting.
+**Model language, region, commercial market, and URL as separate dimensions.** English can serve several markets, and one market can need several languages. The resource model should state which combination each published version actually serves.
 
 ## Two International Workflows
 
@@ -17,13 +17,13 @@ International SEO connects language and market needs to useful localized resourc
 
 Establish whether the organization can serve the target audience: products or services, fulfillment, support, prices, policies, and relevant expertise. Then research how that audience searches and what a useful resource must resolve.
 
-Translation expresses meaning in another language. Localization adapts the resource to the audience's task and market conditions. A translated product page still fails if the product cannot be delivered or its purchase terms describe another market.
+Translation expresses meaning in another language. Localization adapts the resource to the audience's task and market conditions. **A localized resource must also make the offer, policies, support, and customer journey true for that audience.**
 
 Use a distinct locale resource when those differences justify one. A language-wide resource can be sufficient when the audience's needs and the offer remain shared across countries.
 
 ## Expect Multilingual Search Behavior
 
-Google's Search team explains that result language can differ from a user's browser, device, Search display setting, or query language.[^multilingual] Country alone therefore cannot identify the language a user needs.
+Google's Search team explains that result language can differ from a user's browser, device, Search display setting, or query language.[^multilingual] **Preserve explicit language and market choice because inferred context is imperfect.**
 
 The Search Quality Rater Guidelines also distinguish task locale and user location, recognizing that expectations can vary by language and region.[^raters] This is an evaluation framework, not an algorithmic weighting formula.
 
@@ -35,7 +35,7 @@ Research each market's queries and results. Preserve explicit user choice when l
 
 Give each content entity a stable identity and record its valid locale versions. Some versions will be full equivalents; others may be unavailable, planned, or intentionally absent.
 
-Hreflang describes localized alternatives. It cannot supply missing translation, market accuracy, or a useful destination. Do not map every missing page to a locale homepage just to fill the table.
+**Hreflang should describe real localized alternatives that already exist.** Missing translation, unavailable offers, and unrelated fallback pages belong in the resource model and stay outside the alternate set.
 
 An internal Google document schema independently represents webmaster-provided localized alternates used during serving according to regional and language preferences.[^alternate] This corroborates the relationship model while leaving current acceptance and selection behavior partly undisclosed.
 
@@ -43,11 +43,11 @@ An internal Google document schema independently represents webmaster-provided l
 
 ## Make Locale Choice Usable
 
-Let users reach and select the relevant resource directly. Preserve the current task when an equivalent locale version exists; explain the available alternatives when it does not.
+**Keep locale resources directly addressable and preserve explicit user choice.** When an equivalent version exists, switch the user into the same task. When it does not, explain the available alternative clearly.
 
 Gary Illyes describes `x-default` as a fallback for unsupported language or region combinations, including a selector page.[^x-default] A useful selector is a legitimate resource, but it does not replace the actual localized pages.
 
-Use inferred locale to make a helpful recommendation. Avoid a routing loop that repeatedly overrides the user's explicit choice or prevents access to another version.
+Use inferred locale to make a helpful recommendation. Remember explicit selection where appropriate and keep every supported version reachable.
 
 ## Govern Changes Across Locales
 

@@ -2,7 +2,7 @@
 
 International market planning decides which audiences the business can serve and what their resources must contain. Localization makes those resources accurate and useful in the target setting.
 
-**A translated page is ready only when its meaning, offer, and customer journey work for the intended audience.** Correct sentences cannot repair unavailable products, unsuitable purchase terms, or a support route that serves another country.
+**A localized page is ready when its meaning, offer, and customer journey work for the intended audience.** Translation quality is one requirement alongside availability, purchase terms, support, policies, and fulfillment.
 
 ## Define the Audience and Serviceable Market
 
@@ -14,9 +14,9 @@ Bring demand, expected value, operating capacity, and ongoing maintenance cost i
 
 ## Research the Target Market Directly
 
-Use [Keyword Research](../../keyword-research/) in the target market. Validate local terminology, searched phrasing, result types, competing resources, and intent before assigning a translated source-market keyword list.
+**Research demand directly in the target market.** Use [Keyword Research](../../keyword-research/) to validate local terminology, searched phrasing, result types, competing resources, and intent before adapting any source-market keyword map.
 
-Aleyda Solis's international planning workflows coordinate keywords, pages, and optimization needs by country and language.[^solis] They are practitioner methods for organizing evidence, not a claim that a particular worksheet produces a ranking gain.
+Aleyda Solis's older international planning materials illustrate the durable practice of coordinating keywords, pages, and market requirements by country and language.[^solis] Treat them as historical practitioner workflow evidence; use current project methods and current platform contracts for implementation.
 
 Compare the source and target tasks. A familiar product category may have another name, a different buying process, or a different set of alternatives. Preserve the evidence behind those distinctions in the brief.
 
@@ -35,7 +35,7 @@ For each resource, identify the meaningful differences:
 | Evidence and support | Are claims supported and contact routes useful to this audience? |
 | Navigation and actions | Can the reader complete the intended task without being sent into another locale? |
 
-Only change what the audience's task requires. Localization can preserve substantial shared material while adapting the facts that differ.
+Preserve shared material where the task is genuinely shared, and localize the facts, terminology, offer, and journey that differ.
 
 [SEO Content](../../seo-content/) owns drafting, verification, and editorial quality. [Ecommerce SEO](../../ecommerce-seo/) owns the catalog and merchant-data relationships for localized offers.
 
@@ -49,7 +49,7 @@ For every source entity, classify the target-locale outcome:
 - A planned resource that is not yet ready.
 - An intentionally unavailable resource.
 
-Only true localized equivalents should share the same alternate set. A target-market category may be a useful suggestion when the exact product is unavailable, but it should not be mislabeled as that product's equivalent page.
+**Put only true localized equivalents in the same alternate set.** A target-market category may be a useful suggestion when the exact product is unavailable, while remaining a different resource with a different task.
 
 Pass the decisions to [International Architecture & Hreflang](../international-architecture-and-hreflang/). Technical annotations should reflect the published resource model.
 
@@ -61,11 +61,11 @@ Test representative pages and difficult cases: unavailable products, mixed-langu
 
 Google's multilingual Search explanation makes clear that language preferences can differ from location and device settings.[^multilingual] A user in one country may need another language or be researching an offer in another market.
 
-Preserve direct access and explicit locale selection. Suggest a more suitable version when useful, and let the user understand what changes when switching markets.
+**Preserve direct access and explicit locale selection.** Suggest a more suitable version when useful, and explain what changes when switching markets.
 
 ## Maintain Localized Resources After Launch
 
-Record a source version, locale owner, review date, and dependencies for important resources. Route source changes to the affected locales instead of assuming an old translation remains valid indefinitely.
+Record a source version, locale owner, review date, and dependencies for important resources. Route source changes to every affected locale and revalidate the localized version.
 
 Prioritize changes by consequence. A revised delivery promise or withdrawn product can need immediate correction; an optional example may tolerate a longer editorial cycle.
 
@@ -79,5 +79,5 @@ Investigate a weak outcome through the full chain: local demand, resource availa
 
 Use [SEO Analytics & Measurement](../../seo-analytics/) for metric definitions and evaluation design. Compare markets with attention to their different demand, launch dates, catalog coverage, and operating conditions.
 
-[^solis]: Aleyda Solis, [International SEO keyword and content optimization worksheet](https://www.aleydasolis.com/en/search-engine-optimization/international-seo-keyword-content-optimization-worksheet-free-template/) and [SEO flowcharts](https://www.aleydasolis.com/en/seo-flowcharts/), checked October 2, 2026. Named-practitioner market and resource planning frameworks.
+[^solis]: Aleyda Solis, [International SEO keyword and content optimization worksheet](https://www.aleydasolis.com/en/search-engine-optimization/international-seo-keyword-content-optimization-worksheet-free-template/) and [SEO flowcharts](https://www.aleydasolis.com/en/seo-flowcharts/), historical practitioner market/resource-planning materials checked October 2, 2026. Used only for durable workflow concepts; current implementation relies on current platform contracts.
 [^multilingual]: Sunny Nahar, Ali Tawfiq, and Danny Sullivan, [How Google Search handles multilingual searches](https://developers.google.com/search/blog/2023/09/multilingual-searches), September 8, 2023. Search-team explanation of language preference and result-language complexity.
