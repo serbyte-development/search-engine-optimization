@@ -2,7 +2,7 @@
 
 Product lifecycle management decides what customers should encounter when a product is unavailable, replaced, discontinued, or removed. Inventory changes and resource retirement require separate decisions.
 
-**An unavailable product can still be a useful resource.** Customers may need specifications, compatibility information, support, a credible restock path, or a genuine successor. Keep the purchase state truthful and decide whether the page still serves a meaningful task.
+**Decide page disposition from continuing customer value as well as sellability.** An unavailable product can still serve specifications, compatibility information, support, a credible restock path, or a genuine successor decision. Keep the purchase state truthful while evaluating that continuing task.
 
 ## Classify the Product State
 
@@ -17,15 +17,15 @@ Product lifecycle management decides what customers should encounter when a prod
 | Discontinued without successor | Does an independent reference or support purpose remain? |
 | Duplicate or invalid record | Which resource is authoritative, or should the invalid resource be removed? |
 
-Classify variants separately where their stock differs. One unavailable size does not make every size unavailable, and a product available in one market may be unavailable in another.
+Classify variants separately where their stock differs. One unavailable size leaves the other sizes to be evaluated independently, and availability can also vary by market.
 
 ## Handle Temporary Stock Loss Without Creating a Dead End
 
 Keep the product identity when replenishment or continued reference use is expected. State the actual availability and provide the next useful action: a restock notification, a supported backorder, another available variant, or a suitable alternative.
 
-Baymard's product-page usability research finds problems when out-of-stock experiences strand users without a useful path forward.[^out-of-stock] This is evidence about shopping behavior, not a controlled test of Google ranking effects.
+Baymard's product-page usability research finds problems when out-of-stock experiences strand users without a useful path forward.[^out-of-stock] Use this as shopping-behavior evidence. Google ranking effects fall outside the study design.
 
-Only offer preorder or backorder when fulfillment can support the promise. Explain timing and conditions accurately; an invented delivery estimate does not solve an inventory problem.
+Only offer preorder or backorder when fulfillment can support the promise. Explain timing and conditions from actual fulfillment capability.
 
 Keep the visible page, variant selector, structured product data, merchant record, and checkout aligned. [Merchant Product Data & Feeds](../merchant-product-data-and-feeds/) provides the reconciliation workflow.
 
@@ -33,7 +33,7 @@ Keep the visible page, variant selector, structured product data, merchant recor
 
 A successor replaces a product in its line. An alternative may meet a similar need while differing in compatibility, specifications, price, or intended use.
 
-Record the old product, new product, relationship, important differences, and user-facing explanation. Do not label a loosely related item as an equivalent replacement merely because it is in stock.
+Record the old product, new product, relationship, important differences, and user-facing explanation. **Call something a successor only when it genuinely replaces the old product's role.**
 
 If customers still seek the original product's specifications or support information, keep that information accessible and identify the successor clearly. A useful legacy page can explain what changed and help the customer choose the correct replacement.
 
@@ -57,9 +57,9 @@ Use the answers to choose the resource outcome:
 | Consolidate duplicate identity | Several records represent the same intended resource |
 | Remove with an appropriate unavailable response | The resource has no continuing purpose or suitable replacement |
 
-**Do not send every retired product to the homepage.** A generic destination can fail the original task even when it returns a successful response. [Technical SEO](../../technical-seo/) owns redirect, canonical, and HTTP-status implementation; [Information Architecture](../../seo-fundamentals/information-architecture/) owns resource identity.
+**Redirect a retired product only when the destination genuinely preserves its task.** A homepage or broad category can fail that task even when it returns a successful response. [Technical SEO](../../technical-seo/) owns redirect, canonical, and HTTP-status implementation; [Information Architecture](../../seo-fundamentals/information-architecture/) owns resource identity.
 
-Search traffic, links, and demand help reveal continuing use. They do not create a universal rule to retain every historical SKU forever. Likewise, an empty inventory count does not prove the resource has become useless.
+Search traffic, links, demand, support use, and successor behavior help reveal continuing value. Use those signals to decide whether the resource still serves an independent task; inventory count alone is insufficient.
 
 ## Preserve the Surrounding Customer Journey
 
@@ -75,7 +75,7 @@ Keep a lifecycle record with product and variant IDs, state, effective date, own
 
 Monitor unavailable arrivals, stale purchase promises, restock requests, alternative selections, successor visits, and fulfilled outcomes where instrumentation allows. Merchant inventory records can represent store- and region-specific state attached to stable product identities.[^inventory]
 
-Use [SEO Analytics & Measurement](../../seo-analytics/) to define the measures. A fall in visits to a discontinued SKU is not enough to judge a lifecycle decision; examine whether relevant demand reaches a useful and fulfillable outcome.
+Use [SEO Analytics & Measurement](../../seo-analytics/) to define the measures. **Judge the lifecycle decision by whether relevant demand reaches a useful and fulfillable outcome**, with visit changes interpreted in that context.
 
-[^out-of-stock]: Baymard Institute, [Handling Out-of-Stock Products](https://baymard.com/research-articles/handling-out-of-stock-products), published July 18, 2017, with data updated in 2025; checked October 2, 2026. Product-page usability evidence, not a 2026 SEO experiment or ranking-retention formula.
+[^out-of-stock]: Baymard Institute, [Handling Out-of-Stock Products](https://baymard.com/research-articles/handling-out-of-stock-products), published July 18, 2017, with data updated in 2025; checked October 2, 2026. Product-page usability evidence; SEO ranking and retention effects fall outside the study scope.
 [^inventory]: Google Merchant API, [Inventories overview](https://developers.google.com/merchant/api/guides/inventories/overview), checked October 2, 2026. Local and regional inventory supplement an existing product.
