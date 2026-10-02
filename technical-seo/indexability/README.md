@@ -47,6 +47,10 @@ Google's default `all` rule places no indexing or serving restrictions. Explicit
 > [!IMPORTANT]
 > Google must fetch a resource before it can read a `noindex` rule. If `robots.txt` blocks the URL, Google may never see the directive. The blocked URL can still appear in Search based on information from elsewhere, such as links to the URL.[^noindex][^robots]
 
+![A blocked URL keeps its noindex directive unseen; allowing a fetch lets Google read and process the exclusion](../../z-assets/images/crawl-access-and-noindex.svg)
+
+The diagram follows a public page with `noindex`. Allowing access makes the directive readable when Google fetches the page; it does not schedule an immediate crawl.
+
 | Goal | Appropriate control |
 | --- | --- |
 | Reduce or prevent crawler requests to a URL path | `robots.txt` crawl rules |

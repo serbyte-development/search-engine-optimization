@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inspect the processed product</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #f5f5f5;   /* white-smoke */
+      --color-ink:     #2d3142;   /* jet-black */
+      --color-muted:   #4f5d75;   /* blue-slate */
+      --color-accent:  #eb6c36;   /* atomic-tangerine */
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .frame { max-width: 960px; width: 100%; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    svg { width: 100%; height: auto; display: block; }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    
+
+    <!-- Design: Architecture; doc-inline 960x600; mixed SEO audience; static. Meaning and limits are in title, desc, labels, and the linked article. -->
+    <svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="merchant-inputs-and-processed-product-title merchant-inputs-and-processed-product-desc">
+<title id="merchant-inputs-and-processed-product-title">Inspect the processed product</title>
+<desc id="merchant-inputs-and-processed-product-desc">Primary product input and any supplemental input contribute to Merchant processing together with applicable sources and rules. The processed Product is read-only and exposes resulting values, issues, and destination status. Inspect those results and reconcile them with the website and checkout.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#4f5d75"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#eb6c36"/></marker><marker id="arrow-link" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#2e5aa8"/></marker></defs>
+<rect width="960" height="600" fill="#f5f5f5"/>
+<text x="40" y="64" font-family="Instrument Serif, Georgia, serif" font-size="32" font-weight="400" fill="#2d3142" text-anchor="start">Inspect the processed product</text><text x="40" y="100" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="start">An accepted write and the final Merchant state are different checkpoints.</text><path data-connector="true" d="M 272 188 L 320 188 Q 328 188 328 196 L 328 264 Q 328 272 336 272 L 376 272" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path data-connector="true" d="M 272 404 L 340 404 Q 348 404 348 396 L 348 332 Q 348 324 356 324 L 376 324" fill="none" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="4,4" marker-end="url(#arrow)"/>
+<path data-connector="true" d="M 488 200 L 488 244" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path data-connector="true" d="M 600 300 L 688 300" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<g data-node="primary"><rect x="40" y="140" width="232" height="96" rx="8" fill="#f5f5f5"/><rect x="40" y="140" width="232" height="96" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/><text x="156.0" y="184" font-family="Geist, Arial, sans-serif" font-size="20" font-weight="600" fill="#2d3142" text-anchor="middle">Primary input</text><text x="156.0" y="208" font-family="Geist Mono, ui-monospace, monospace" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="middle">ProductInput · write</text></g>
+<g data-node="supplemental"><rect x="40" y="356" width="232" height="96" rx="8" fill="#f5f5f5"/><rect x="40" y="356" width="232" height="96" rx="8" fill="rgba(45,49,66,0.03)" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="4,4"/><text x="156.0" y="400" font-family="Geist, Arial, sans-serif" font-size="20" font-weight="600" fill="#2d3142" text-anchor="middle">Supplemental input</text><text x="156.0" y="424" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="middle">when configured</text></g>
+<g data-node="rules"><rect x="376" y="136" width="224" height="64" rx="8" fill="#f5f5f5"/><rect x="376" y="136" width="224" height="64" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/><text x="488.0" y="176" font-family="Geist, Arial, sans-serif" font-size="20" font-weight="600" fill="#2d3142" text-anchor="middle">Applicable rules</text></g>
+<g data-node="processing"><rect x="376" y="244" width="224" height="112" rx="8" fill="#f5f5f5"/><rect x="376" y="244" width="224" height="112" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/><text x="488.0" y="296" font-family="Geist, Arial, sans-serif" font-size="20" font-weight="600" fill="#2d3142" text-anchor="middle">Merchant</text><text x="488.0" y="320" font-family="Geist, Arial, sans-serif" font-size="20" font-weight="600" fill="#2d3142" text-anchor="middle">processing</text></g>
+<g data-node="product"><rect x="688" y="228" width="232" height="144" rx="8" fill="#f5f5f5"/><rect x="688" y="228" width="232" height="144" rx="8" fill="rgba(235,108,54,0.08)" stroke="#eb6c36" stroke-width="1.2"/><text x="804.0" y="272" font-family="Geist, Arial, sans-serif" font-size="20" font-weight="600" fill="#2d3142" text-anchor="middle">Processed Product</text><text x="804.0" y="296" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="middle">read-only values</text><text x="804.0" y="320" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="middle">issues and</text><text x="804.0" y="344" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="middle">destination status</text></g>
+<text x="480" y="492" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="middle">Reconcile processed facts with the visible offer and checkout.</text><line x1="40" y1="540" x2="920" y2="540" stroke="#bfc0c0" stroke-width="0.8"/><text x="40" y="568" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="start">Arrows: processing inputs and output. Dashed input: supplemental data when used.</text></svg>
+  </div>
+</body>
+</html>

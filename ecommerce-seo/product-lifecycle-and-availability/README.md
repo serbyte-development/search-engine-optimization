@@ -50,12 +50,9 @@ Ask four questions:
 
 Use the answers to choose the resource outcome:
 
-| Outcome | Appropriate situation |
-| --- | --- |
-| Retain and update | The resource still has a useful independent purpose |
-| Redirect to a real replacement | The resource has moved or a genuinely equivalent successor satisfies its task |
-| Consolidate duplicate identity | Several records represent the same intended resource |
-| Remove with an appropriate unavailable response | The resource has no continuing purpose or suitable replacement |
+![Retain a useful and maintainable product page; otherwise redirect to a genuinely equivalent replacement, or remove it when no suitable replacement exists](../../z-assets/images/product-resource-retirement.svg)
+
+This decision tree covers valid product records. When several records represent the same intended resource, consolidate their duplicate identity separately.
 
 **Redirect a retired product only when the destination genuinely preserves its task.** A homepage or broad category can fail that task even when it returns a successful response. [Technical SEO](../../technical-seo/) owns redirect, canonical, and HTTP-status implementation; [Information Architecture](../../seo-fundamentals/information-architecture/) owns resource identity.
 

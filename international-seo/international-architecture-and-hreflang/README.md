@@ -30,6 +30,10 @@ A related resource can serve a useful fallback task without being a localized eq
 
 Google accepts hreflang through HTML links, HTTP `Link` headers, or XML sitemaps and treats these as equivalent methods. **Each participating version should list itself and the relevant reciprocal alternates using fully qualified URLs.** A language is required; a region is optional. For example, `en-GB` identifies English for the UK, while `en` has no region restriction.[^protocol]
 
+![English and French guides each declare themselves and the other guide, creating reciprocal hreflang relationships with self-references](../../z-assets/images/hreflang-reciprocal-alternates.svg)
+
+Both pages declare the relationship. The two-language illustration keeps canonical preference separate; a deliberate `x-default` fallback can extend the set.
+
 For a hypothetical guide with generic English, French, and a selector fallback, each participating HTML page can include:
 
 ```html

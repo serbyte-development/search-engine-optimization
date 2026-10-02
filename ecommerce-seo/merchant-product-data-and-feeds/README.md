@@ -36,6 +36,10 @@ Repeated manual corrections usually signal an unresolved source conflict. Correc
 
 ## Verify the Processing Lifecycle
 
+![Primary product input, optional supplemental input, and applicable rules feed Merchant processing, which produces read-only Product values, issues, and destination status](../../z-assets/images/merchant-inputs-and-processed-product.svg)
+
+The processed product is the inspection point after submission. Compare its resulting values and status with the offer the customer reaches.
+
 Use an explicit loop:
 
 1. Read the current catalog and offer state.

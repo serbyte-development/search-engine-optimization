@@ -40,6 +40,10 @@ Plan the test in order:
 
 Keep one consistent assigned state per tested page during the experiment. Randomizing human visitors between page versions answers a different question from a page-level search test.
 
+![Comparable pages are randomly assigned to an unchanged control or a changed variant, then compared over the same observation window](../../z-assets/images/page-level-seo-experiment.svg)
+
+The allocation unit is the page or chosen page group. Keep the control condition intact and check whether the change also affects control pages before interpreting the difference.
+
 ## Account for Interference and Processing
 
 Pages are connected. Changing internal links can affect destinations outside the variant group. Pages may compete for the same query. A sitewide template or navigation change can contaminate both groups.

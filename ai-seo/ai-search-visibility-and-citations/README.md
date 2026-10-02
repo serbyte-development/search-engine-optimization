@@ -69,6 +69,10 @@ The KDD 2024 GEO study tested transformations such as adding citations, quotatio
 
 **The supported conclusion is post-retrieval: source presentation can change representation once the source is available to the tested system.** The experiment does not establish that those edits cause a current production system to retrieve a live page or select it for citation.
 
+![A conceptual web-answer path separates live retrieval from the fixed-source context and generated answer evaluated by the GEO experiment](../../z-assets/images/geo-experiment-scope.svg)
+
+The highlighted scope begins with supplied sources. Treat a gain inside that scope as a hypothesis for a live-search test, with retrieval and citation outcomes measured separately.
+
 Use those findings to form a testable hypothesis. Preserve the engine, source availability, prompt population, intervention, and outcome definition. Keep the study's percentage effects scoped to its tested setup.
 
 ## Improve the Source and Observe the Relevant Outcome

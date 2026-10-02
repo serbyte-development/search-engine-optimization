@@ -109,6 +109,10 @@ Provide factual help independently of link treatment. The publisher controls the
 
 Group wire copies and substantially repeated coverage under a shared origin while retaining every URL. Research on news corpora directly documents near-duplicate articles created through wirefeed updates and local adaptation.[^syndication] Follow-up reporting can be its own editorial event even when it discusses the same story.
 
+![Illustrative campaign with five coverage URLs grouped under two original reports, showing which URLs are syndicated copies](../../z-assets/images/pr-coverage-and-editorial-origins.svg)
+
+In this hypothetical record, five URLs represent two editorial origins. Count both; the reuse relationships do not assign Google ranking value to the links.
+
 Google-authored news research explicitly groups articles about an event into stories. That is evidence for story clustering as a studied news task. It does **not** establish that syndicated backlinks count exactly once, or that every copy receives equal ranking weight.[^news-research]
 
 Treat unlinked mentions as communications outcomes. A linked citation also creates a source-to-target hyperlink. Where attribution would be more useful with a link, use the relevant, selective request process in [Link Prospecting & Outreach](../link-prospecting-and-outreach/).
