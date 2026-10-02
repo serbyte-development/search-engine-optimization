@@ -1,5 +1,5 @@
 ---
-summary: "Where work stopped, unfinished roots, the next research cycle, and the outstanding search-visibility experiment."
+summary: "Completed local authoring, the publication dependency, and three intentional topic deferrals."
 paths:
   - seo-content/
   - link-building/
@@ -9,46 +9,30 @@ paths:
   - ecommerce-seo/
   - international-seo/
   - ai-seo/
+  - technical-seo/
+  - on-page-seo/
 ---
 
 # Current Plan
 
-Repository checked 2026-09-22.
+Repository reviewed 2026-10-02. **The active authoring and review scope is complete locally.**
 
-## Resume point
+## Completed scope
 
-Link Building root research, parent landing page, editorial review, and myth pass established the initial Level 2 architecture on 2026-09-21. Link Prospecting & Outreach completed focused research, its substantive landing page, and myth review on 2026-09-22. It remains one page with no deeper children.
+[Link Building](../../link-building/) is complete through Link Earning & Linkable Assets, Digital PR, and Backlink Analysis & Monitoring. The six previously unfinished roots—[Local SEO](../../local-seo/), [SEO Strategy](../../seo-strategy/), [SEO Analytics & Measurement](../../seo-analytics/), [Ecommerce SEO](../../ecommerce-seo/), [International SEO](../../international-seo/), and [AI SEO](../../ai-seo/)—now have substantive root pages and 16 child guides.
 
-1. **Link Prospecting & Outreach**
-2. **Link Earning & Linkable Assets**
-3. **Digital PR**
-4. **Backlink Analysis & Monitoring**
+Research, editorial review using the installed copywriting skill, myth review, and main-agent acceptance are complete. The retained Technical and On-Page myth candidates have final dispositions in [Myth Backlog](./seo-myths.md). No additional content expansion is required by this accepted scope.
 
-Continue with **Link Earning & Linkable Assets**. Research each remaining child from a blank slate before creating its directory. Root `MEMORY.md` holds the temporary Link Building cluster handoff.
+## Next action: publication decision
 
-After Link Building, the unfinished roots are:
+The repository remains private, and completion commits are local. The [Search Visibility Experiment](./search-visibility-experiment.md) records the verified pre-publication baseline, proposed URL/query panel, and observation method. Indexing and ranking outcomes remain unmeasured.
 
-- [Local SEO](../../local-seo/)
-- [SEO Strategy](../../seo-strategy/)
-- [SEO Analytics & Measurement](../../seo-analytics/)
-- [Ecommerce SEO](../../ecommerce-seo/)
-- [International SEO](../../international-seo/)
-- [AI SEO](../../ai-seo/)
+Publication needs authorization for its destination and visibility. After authorized publication, record the released commit and date, verify public access, and begin dated observations using the recorded method. Recheck time-sensitive product contracts if publication occurs materially after the October 2 source review.
 
-These roots currently contain brief introductions and await substantive research and child-structure decisions.
+## Intentional deferrals
 
-## Continue Link Building
+- **Video SEO:** resolve ownership across several roots and platform-specific workflows.
+- **Programmatic SEO:** resolve ownership across content production, strategy, information architecture, and technical implementation.
+- **Local image geotagging/EXIF:** the Local cluster is complete, but this narrow ranking claim remains unadjudicated. See [Myth Backlog](./seo-myths.md#intentional-local-seo-deferral).
 
-For each planned child, read the Link Building parent, relevant neighboring pages, root `MEMORY.md`, and [Project Memory](./project-memory.md). Assign the [Deep Research Agent](./research-agent.md) to investigate the child from a blank slate before creating its directory. [Content Authoring](./content-authoring.md) provides the writing and review loop.
-
-## Continue another root
-
-The main agent chooses an unfinished root and reads its public README, relevant neighboring pages, and [Project Memory](./project-memory.md). Assign the [Deep Research Agent](./research-agent.md) to investigate its structure from a blank slate. [Content Authoring](./content-authoring.md) provides the suggested writing and review loop.
-
-The main agent orchestrates [researcher](./research-agent.md) `seo-researcher`, [editor](./editorial-agent.md) `seo-web-editor`, and [myth scout](./myth-scout.md) `seo-myth-scout`. Reuse their conversations when available and initialize replacements from the role pages.
-
-## Open work
-
-- Establish an indexing/ranking baseline before the experiment's publication and observation phase. Record sampled directory/file URLs, query targets, dates, and observed visibility. This handoff has no recorded baseline or validated outcome.
-- Revisit Video SEO during specialization research; its ownership crosses several roots.
-- Local SEO owns the deferred geotagging/EXIF ranking question in [Myth Backlog](./seo-myths.md). Other retained candidates await publication judgment.
+For newly authorized authoring, use [Content Authoring](./content-authoring.md) and [Project Memory](./project-memory.md). Reuse the established research, editorial, and myth-scout conversations when available; their role pages provide replacement instructions.

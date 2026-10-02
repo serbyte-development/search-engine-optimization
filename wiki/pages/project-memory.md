@@ -13,3 +13,15 @@ Topic-specific investigation belongs with the topic being developed. [Current Pl
 Earlier split reviews favored expanding a parent when proposed children repeated its explanation or shared the same inputs, diagnostics, and reader workflow. This applied to named mechanisms, title/snippet inputs, link elements, and headings.
 
 For future topics, give a child its own page when research supports a distinct reader problem and substantial independent coverage. Search demand helps with naming and priority. Revisit boundaries when new evidence establishes independent scope.
+
+## Match claims to the source's actual scope
+
+An article's update date can be much later than the experiment it reports. Preserve the experiment date, population, intervention, and limits when using practitioner findings. An updated page does not turn an older case study into a current controlled test.
+
+Current product contracts can supersede historical disclosures about reporting or crawler controls. Record the check date and distinguish exact implementation semantics from ranking evidence. API fields, annotation syntax, and participation controls describe what a product accepts or exposes; causal ranking claims need separate evidence. The [Research Methodology](./research-methodology.md) governs source selection, with the narrow contract interpretation recorded in the [Decision Log](../decision-log.md#2026-10-02--use-exact-product-contracts-for-implementation-claims).
+
+## Apply copywriting guidance within evidence limits
+
+Read the actual requested copywriting skill and apply its clarity, specificity, active language, and paragraph focus to educational pages. Sales conversion devices belong only where the reader's task requires them.
+
+Keep evidence qualifications through the writing pass. The main agent must read the full editorial diff because a smoother sentence can accidentally broaden a claim beyond its source. Confident language should make the supported conclusion clear while preserving uncertainty about deployment, causality, population, and currentness.

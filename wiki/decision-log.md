@@ -45,3 +45,9 @@ Blank-slate root research defined SEO Content as the editorial lifecycle of an a
 ## 2026-09-21 - Split Link Building into four external-relationship workflows
 
 Blank-slate root research defined Link Building as acquisition and stewardship of external hyperlinks, separate from Authority's conceptual model of link-derived strength and Internal Linking's same-site implementation. The initial Level 2 model is Link Prospecting & Outreach, Link Earning & Linkable Assets, Digital PR, and Backlink Analysis & Monitoring. Individual tactics such as competitor backlink analysis, broken-link building, resource-page outreach, guest contributions, unlinked mentions, and reclamation stay subordinate because they share the workflows and evidence of those four systems.
+
+## 2026-10-02 — Use exact product contracts for implementation claims
+
+Applied the existing Public Google implementations source family to exact API, reporting, participation, and annotation contracts, including hreflang and ProductGroup syntax. Historical papers, internal schemas, and engineer disclosures cannot by themselves define today's supported controls or report fields; implementation guidance needs the current contract.
+
+Use those contracts only for their operational semantics. Ranking weights, causal effects, and deployment claims still require appropriate independent evidence. General Google SEO advice remains excluded under the research methodology. Record the check date and revisit the implementation claim when its contract changes.
