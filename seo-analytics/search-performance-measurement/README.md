@@ -31,7 +31,7 @@ Maintain resource mappings during migrations and consolidations. Investigate a c
 
 For every extraction, preserve the property, search type, date range, dimensions, filters, aggregation mode, and data state.
 
-The Search Analytics API groups rows by requested dimensions, supports pagination, and limits a response to at most 25,000 rows. **Pagination preserves the API's internal top-row coverage limit.** Full row enumeration remains unavailable through this endpoint. Date ranges use Pacific Time, and recent data can be incomplete depending on the requested state.[^api]
+The Search Analytics API groups rows by requested dimensions, supports pagination, and limits a response to at most 25,000 rows. **Pagination does not remove the API's internal top-row coverage limit.** Complete row coverage is not guaranteed. Date ranges use Pacific Time, and recent data can be incomplete depending on the requested state.[^api]
 
 Choose dimensions for the question. Query and page together can reveal a different pattern from either alone. Additional dimensions may be useful, but they also make the data sparser and the extraction larger.
 
@@ -47,7 +47,7 @@ Compare like extractions. A filtered query report, an unfiltered property total,
 
 ## Use Bulk Export for Repeated Large Analyses
 
-Search Console's BigQuery export avoids the ordinary daily row limit, making it useful for large, reproducible analyses.[^bulk-announcement] It still follows Search Console's measurement and privacy rules. **Anonymized query text is absent, while rows and metrics can still be represented with anonymized-query flags or empty query values.**[^bulk]
+Search Console's BigQuery export avoids the ordinary daily row limit, making it useful for large, reproducible analyses.[^bulk-announcement] It still follows Search Console's measurement and privacy rules. **Anonymized rows can retain clicks, impressions, and position metrics while their query text is withheld.**[^bulk]
 
 Monitor export completion and preserve the extraction logic. The table contract documents export failures, revisions to earlier data, and repeated-key rows that require aggregation.[^bulk]
 
