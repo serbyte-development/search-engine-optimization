@@ -21,11 +21,11 @@ Use a compact record that a person outside the immediate project can review:
 | Evaluation | Which observations will support a continue, revise, stop, or rollout decision? |
 | Owner and next action | Who is accountable, and what happens next? |
 
-Avoid adding fields that never affect a decision. The brief should expose uncertainty, not bury it under a complicated scoring sheet.
+Keep only fields that can change a decision. **The brief should expose uncertainty and the assumptions behind the recommendation.**
 
 ## Distinguish Diagnosis From Recommendation
 
-An observation is something the evidence shows. A mechanism hypothesis explains it. A recommendation proposes a change. Keep those layers separate.
+**Separate observation, mechanism hypothesis, and recommendation.** An observation is something the evidence shows. A mechanism hypothesis explains it. A recommendation proposes a change.
 
 For example, a crawler can confirm that important pages return a server error. Repairing that error has a direct technical rationale. The number of additional sales after repair remains an estimate because demand, competition, and conversion behavior still matter.
 
@@ -35,7 +35,7 @@ A low third-party content score supplies weaker evidence. Inspect the actual res
 
 Estimate benefit using the business model that matters. Qualified leads, fulfilled orders, and retained customers may have very different value from raw visits.
 
-An illustrative scenario might estimate additional qualified visits, the share that becomes a useful outcome, and the value of that outcome. State the assumptions separately. A spreadsheet multiplication cannot make uncertain inputs precise.
+An illustrative scenario might estimate additional qualified visits, the share that becomes a useful outcome, and the value of that outcome. State the assumptions separately. **Arithmetic combines the assumptions; it does not make uncertain inputs precise.**
 
 Include implementation effort, recurring maintenance, measurement work, and the opportunity cost of using scarce capacity. A page program with modest creation cost can become expensive if every page needs frequent expert review.
 
@@ -43,9 +43,9 @@ Timing matters too. Separate time to implement, time for systems to process the 
 
 ## Use Scores for Triage
 
-An impact-confidence-effort score can sort comparable ideas for discussion. Keep the component judgments visible and challenge large differences.
+An impact-confidence-effort score can sort comparable ideas for discussion. **Keep every component visible so the team can challenge the assumptions behind the order.**
 
-Scores cannot resolve hard dependencies, mutually exclusive options, asymmetric downside, or a team's inability to execute. A cheap reversible test and an irreversible migration need different treatment even if a formula gives them the same number.
+Scores cannot resolve hard dependencies, mutually exclusive options, asymmetric downside, or a team's inability to execute. Treat a cheap reversible test and an irreversible migration according to those underlying conditions even when a formula gives them the same number.
 
 Make the final choice from the underlying evidence and capacity. Record a short reason for the order so the next review can revisit the actual assumption.
 
@@ -57,11 +57,11 @@ Make the final choice from the underlying evidence and capacity. Record a short 
 
 Generic search-volume and click-through assumptions can miss a page's wider query mix and the site's actual result context. Practitioner forecasting work explicitly discusses these limitations.[^forecast]
 
-Keep a dated forecast record with the source data, affected population, model or calculation, scenarios, lag, and invalidation conditions. Call a low/base/high set of assumptions a scenario range. Reserve probability or confidence-interval language for a model that actually supports it.
+**Keep every material forecast auditable.** Record the source data, affected population, model or calculation, scenarios, lag, and invalidation conditions. Call a low/base/high set of assumptions a scenario range. Reserve probability or confidence-interval language for a model that actually supports it.
 
-Use actual results from comparable past work when available. Research on project forecasting identifies optimism and base-rate neglect as recurring planning problems.[^bias] Applying that lesson to SEO is a planning synthesis, not evidence for a specific SEO uplift.
+Use actual results from comparable past work when available. Research on project forecasting identifies optimism and base-rate neglect as recurring planning problems.[^bias] Applying that lesson to SEO is publisher planning synthesis; the research provides no SEO uplift estimate.
 
-For a new site with little history, acknowledge the thin evidence. Start with a bounded learning investment instead of presenting a precise revenue forecast as established fact.
+For a new site with little history, acknowledge the thin evidence. Start with a bounded learning investment and update the forecast as site-specific evidence accumulates.
 
 ## Sequence Dependencies and Capacity
 
@@ -73,11 +73,11 @@ Distinguish several kinds of constraint:
 - **Timing:** Inventory or localization may arrive after the intended launch window.
 - **Operational readiness:** A business must be able to fulfill the demand the initiative seeks.
 
-Set the order around those constraints. Work that is blocked should have an owner for the prerequisite and a clear state, rather than occupying the active plan as if it were progressing.
+**Sequence work around real dependencies and available capacity.** Blocked work should have an owner for the prerequisite and a clear state outside the active execution queue.
 
 ## Decide What Deserves an Experiment
 
-Test consequential uncertainty when the change can be isolated and the available population can support a meaningful result. A hypothesis should specify the intervention, expected mechanism, primary outcome, guardrails, and the smallest effect worth acting on.
+**Use experiments for uncertainty that can change an investment decision.** Test when the intervention can be isolated and the available population can support a meaningful result. A hypothesis should specify the intervention, expected mechanism, primary outcome, guardrails, and the smallest effect worth acting on.
 
 Use [SEO Experiments & Causal Evaluation](../../seo-analytics/seo-experiments-and-causal-evaluation/) to choose a valid design. Some template populations support randomized page tests; small or heterogeneous sites may require a more limited observational approach.
 
@@ -95,12 +95,12 @@ Avoid changing success criteria because the observed result is inconvenient. Sta
 
 ## Keep the Active Plan Small and Reviewable
 
-Separate active work from ready options and explicit deferrals. Each active initiative needs enough capacity to make progress. A long list of simultaneous priorities hides that capacity limit.
+**Limit active work to initiatives the organization can actually advance.** Keep ready options and explicit deferrals separate, with enough capacity assigned to each active initiative to make progress.
 
 At review, compare actual cost, timing, implementation, and outcomes with the brief. Preserve competing explanations and the strength of attribution. Close completed work with evidence and update the assumptions that failed.
 
 A useful decision record might say: “The template shipped correctly, but the test cannot rule out a small loss. Maintenance cost is material, so we are reverting and testing a narrower change.” That is a complete decision even without a positive headline.
 
 [^forecast]: Patrick Stox, [SEO Forecasting](https://ahrefs.com/blog/seo-forecasting/), updated January 17, 2025. Practitioner discussion of assumptions, data, and model limits.
-[^bias]: Bent Flyvbjerg, [Top Ten Behavioral Biases in Project Management: An Overview](https://arxiv.org/abs/2202.00125), 2022. General project-planning research; numerical findings are not transferred to SEO.
+[^bias]: Bent Flyvbjerg, [Top Ten Behavioral Biases in Project Management: An Overview](https://arxiv.org/abs/2202.00125), 2022. General project-planning research; numerical findings remain scoped to the studied project populations.
 [^sequential]: Johari, Pekelis, and Walsh, [Always Valid Inference](https://arxiv.org/abs/1512.04922), 2015. Optional-stopping risks and sequentially valid statistical methods.
