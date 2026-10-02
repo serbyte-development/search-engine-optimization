@@ -2,7 +2,7 @@
 
 AI search measurement records where sources and brands appear, what people click, and which useful outcomes follow. Different instruments observe different stages of that journey.
 
-**Keep the measured population and event attached to every number.** A crawler count, platform impression, sampled citation rate, and referral-session count cannot substitute for one another.
+**Keep the measured population and event attached to every number.** Crawler fetches, platform impressions, sampled citations, referrals, and business outcomes measure different stages.
 
 ## Define the Measurement Layers
 
@@ -15,27 +15,27 @@ AI search measurement records where sources and brands appear, what people click
 | Referrals | Tagged or referrer-attributed human visits | Non-clicked citations and unlinked mentions |
 | Business outcomes | Validated leads, purchases, or other useful events | Incremental causality without an appropriate design |
 
-Use [SEO Analytics & Measurement](../../seo-analytics/) to define event, scope, time, aggregation, source, and exclusions. Record the specific engine and experience instead of pooling everything into an undefined AI total.
+Use [SEO Analytics & Measurement](../../seo-analytics/) to define event, scope, time, aggregation, source, and exclusions. Record the specific engine and experience so cross-product totals preserve their component populations.
 
 ## Use Google's First-Party AI Report Within Its Contract
 
-**Currentness check: October 2, 2026.** Search Console's dedicated Generative AI performance report covers AI Overviews and AI Mode impressions, with page, country, date, and device dimensions. It separates text-based and multimodal Web search types and excludes Search Labs experiments.[^google]
+**Currentness check: October 2, 2026.** Search Console's dedicated Generative AI performance report covers AI Overviews and AI Mode **impressions**, with page, country, date, and device dimensions. It separates text-based and multimodal Web search types and excludes Search Labs experiments.[^google]
 
-The documented dedicated metric is impressions. The report does not currently expose a query/prompt dimension, AI-specific clicks, or CTR. Its data overlaps the broader Web performance report; adding the two produces double counting.
+**The dedicated report currently has no query/prompt dimension, dedicated AI click metric, or CTR.** Its data overlaps the broader Web performance report, so adding the two double counts overlapping observations.
 
 Preserve property-versus-page aggregation, canonical URL credit, date zone, preliminary-data state, and row limits. A property impression can cover multiple links from that site, so page totals need not equal the property total.[^google]
 
-Use the report to answer which resources gained covered AI exposure and in which countries or devices. It cannot reconstruct the hidden fan-out queries or complete prompt population.
+Use the report to answer which resources gained covered AI exposure and in which countries or devices. Hidden fan-out queries and the complete prompt population remain unavailable.
 
 ## Track ChatGPT Referrals After the Click
 
-OpenAI states that ChatGPT Search referral URLs include `utm_source=chatgpt.com`.[^openai] Verify how the site's redirects, analytics, consent behavior, and channel rules preserve or classify those visits.
+**ChatGPT's documented UTM is a post-click measurement.** OpenAI states that ChatGPT Search referral URLs include `utm_source=chatgpt.com`.[^openai] Verify how the site's redirects, analytics, consent behavior, and channel rules preserve or classify those visits.
 
 Measure landing resources, useful journeys, and validated outcomes. Keep raw referral evidence available where practical so changes in channel rules can be explained.
 
-Referral data starts after a click. Zero recorded visits does not prove zero citations, and a cited page does not imply that anyone visited it. The reviewed publisher documentation does not supply a complete ChatGPT impression denominator.
+Referral data starts after a click. Zero recorded visits leaves citation exposure unresolved, and a citation leaves human visitation unresolved. The reviewed publisher documentation supplies no complete ChatGPT impression denominator.
 
-For other products, validate their actual referral behavior instead of assuming the same tagging contract.
+For other products, validate their actual referral behavior from that product's current contract and observed traffic.
 
 ## Design a Reproducible Prompt Panel
 
@@ -52,7 +52,7 @@ Preserve the observation conditions:
 
 Repeat comparable prompts to observe variation. If the panel changes, distinguish changed prompt composition from changed product behavior.
 
-Treat a vendor score as a function of its selected prompts, engines, markets, and scoring formula. It is not a census of the AI search market.
+**Treat every vendor visibility score as a sampled construct.** Its meaning depends on the selected prompts, engines, markets, and scoring formula.
 
 ## Count Citation and Mention Outcomes Explicitly
 
@@ -62,13 +62,13 @@ Keep brand mentions, linked citations, correctly supported citations, and human 
 
 For a hypothetical panel of 50 completed comparable runs, 10 answers containing a qualifying source link gives a **20% sampled answer citation rate**. It does not establish a 20% share of all real user answers. Report failed attempts and repeated runs so the denominator remains interpretable.
 
-[AI Search Visibility & Citations](../ai-search-visibility-and-citations/) supplies the source-support review. Preserve wrong-source, broken-link, and unsupported-citation findings instead of counting every displayed URL as an equivalent success.
+[AI Search Visibility & Citations](../ai-search-visibility-and-citations/) supplies the source-support review. Preserve wrong-source, broken-link, and unsupported-citation findings as separate outcomes from correctly supported citations.
 
 ## Keep Crawler Activity in Its Own Report
 
 Use verified requests to diagnose access, response failures, and resource coverage. Label the product purpose through [AI Crawlers, Access & Training Controls](../ai-crawlers-access-and-training-controls/).
 
-A training crawler fetching more pages is evidence about that crawler's activity. It does not establish more Search impressions, citations, or qualified demand.
+A training crawler fetching more pages is evidence about that crawler's activity. Search impressions, citations, and qualified demand require their own observations.
 
 Combine stages only through an explicit analytical question. For example, investigate whether a recent access failure coincides with reduced observed visibility, while preserving the unresolved causal link.
 

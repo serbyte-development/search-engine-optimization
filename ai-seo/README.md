@@ -2,7 +2,7 @@
 
 AI SEO studies how external information becomes part of AI-mediated discovery. It covers source access, retrieval, citation, publisher controls, and the outcomes a site can actually measure.
 
-**A crawler visit, a citation, a brand mention, and a customer referral are different events.** Improving one stage does not prove improvement at the next. Name the product, stage, and observed outcome before making an optimization claim.
+**Measure access, citation, mention, referral, and business outcomes as separate events.** Movement at one stage leaves the later stages unresolved. Name the product, stage, and observed outcome before making an optimization claim.
 
 ## Three AI Search Workflows
 
@@ -33,7 +33,7 @@ This stage model is an analytical framework. Individual products can combine, re
 
 A court-released Google explainer describes AI Overviews using a customized Gemini model together with existing Search ranking and quality systems, the Knowledge Graph, indexed web results, and supporting links.[^aov]
 
-Elizabeth Reid's AI Mode explanation describes query fan-out: a question becomes several subtopics searched in parallel.[^fanout] One visible prompt can therefore represent several retrieval needs. A fixed keyword-rank analogy leaves part of that process unexplained.
+Elizabeth Reid's AI Mode explanation describes query fan-out: a question becomes several subtopics searched in parallel.[^fanout] **One visible prompt can represent several hidden retrieval queries and information needs.**
 
 OpenAI's current Search description also documents web retrieval and source links.[^chatgpt] These systems share broad retrieval-and-generation ideas, but their publisher controls, source selection, and reporting differ.
 
@@ -41,13 +41,13 @@ OpenAI's current Search description also documents web retrieval and source link
 
 Make the claim, evidence, method, date, population, and responsible author or organization clear. Keep primary resources stable and preserve important qualifications near the facts they constrain.
 
-This improves source usefulness and inspectability. It is not a promise that an AI product will retrieve or cite the page.
+This improves source usefulness and inspectability. Retrieval and citation remain separate outcomes to observe.
 
 Use the established owners for the underlying work: [Link Earning & Linkable Assets](../link-building/link-earning-and-linkable-assets/) for original reference material, [Ecommerce SEO](../ecommerce-seo/) for product facts, [Local SEO](../local-seo/) for business and place information, and [Technical SEO](../technical-seo/) for accessible delivery.
 
 ## Separate Search Participation From Training
 
-Publisher decisions differ by product purpose. Google's Search generative AI control and OpenAI's independent Search/training crawler controls make that separation explicit.[^google-control][^openai-bots]
+**Set access policy by product purpose.** Google's Search generative AI control is separate from Google-Extended model-use controls. OpenAI separately documents Search crawling, training crawling, and user-triggered fetches.[^google-control][^openai-bots]
 
 Maintain a product-purpose policy and verify its effective state. A broad “allow AI” or “block AI” label hides decisions that affect different experiences.
 
@@ -55,7 +55,7 @@ Maintain a product-purpose policy and verify its effective state. A broad “all
 
 ## Measure What Each Source Exposes
 
-As of October 2, 2026, Search Console offers a dedicated Generative AI performance report for AI Overviews and AI Mode impressions.[^ai-report] OpenAI documents referral tagging for clicked ChatGPT Search links.[^publishers] These sources describe different parts of the journey.
+**Currentness check: October 2, 2026.** Search Console's dedicated Generative AI report exposes AI Overviews and AI Mode **impressions**, with no query dimension, dedicated AI click metric, or CTR.[^ai-report] OpenAI documents `utm_source=chatgpt.com` on clicked ChatGPT Search referrals.[^publishers] These contracts observe different stages.
 
 Use first-party reporting where available and disclose the prompt set when measuring sampled answers. Keep mentions, citations, impressions, visits, and outcomes separate.
 
@@ -63,17 +63,17 @@ Use first-party reporting where available and disclose the prompt set when measu
 
 ## Judge Optimization Claims at the Tested Stage
 
-The KDD 2024 GEO paper found that content transformations affected source representation in a constrained generative setup.[^geo] It does not establish a universal production citation formula.
+The KDD 2024 GEO paper found that content transformations affected source representation in a constrained generative setup.[^geo] **Its fixed-source experiments and Perplexity file-supplied validation do not establish live retrieval causality in current production systems.**
 
 Ask whether a study changed live retrieval, source availability, answer generation, or only the measured presentation. Preserve its engine, date, source set, and outcome definition before applying the finding elsewhere.
 
-**Useful evidence can support a strong local conclusion without supporting a universal recipe.** Word-count targets, citation quotas, schema claims, and vendor visibility scores need evidence for the exact result being promised.
+**Keep every optimization claim inside the scope its evidence actually tested.** Word-count targets, citation quotas, schema claims, and vendor visibility scores need evidence for the exact result being promised.
 
 [^aov]: Google, [How AI Overviews in Search Work](https://www.justice.gov/atr/media/1399396/dl?inline=), court-released exhibit PXR0038, 2024, p. 2. Direct architecture explanation at that date; current selection weights are not disclosed.
 [^fanout]: Elizabeth Reid, [AI Mode and new Search capabilities](https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/), May 20, 2025. Search leadership explanation of query fan-out.
 [^chatgpt]: OpenAI, [Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt), checked October 2, 2026. Current Search product behavior.
 [^google-control]: Google Search Console, [Search generative AI control](https://support.google.com/webmasters/answer/16908024?hl=en), checked October 2, 2026. Separate inclusion and training decisions.
 [^openai-bots]: OpenAI, [Overview of OpenAI Crawlers](https://developers.openai.com/api/docs/bots), checked October 2, 2026. Independent product-purpose controls.
-[^ai-report]: Google Search Console, [Generative AI performance report](https://support.google.com/webmasters/answer/16984139?hl=en), checked October 2, 2026. Dedicated Search AI impressions report.
-[^publishers]: OpenAI, [Publishers and Developers FAQ](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq), checked October 2, 2026. ChatGPT referral measurement.
+[^ai-report]: Google Search Console, [Generative AI performance report](https://support.google.com/webmasters/answer/16984139?hl=en), checked October 2, 2026. Dedicated Search AI impressions report; no query dimension, dedicated AI clicks, or CTR in the current contract.
+[^publishers]: OpenAI, [Publishers and Developers FAQ](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq), checked October 2, 2026. ChatGPT referral tagging after a click.
 [^geo]: Aggarwal et al., [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735), KDD 2024, especially §3.1 and Appendix C.1. Source-availability and experimental-system limits matter for interpretation.

@@ -2,7 +2,7 @@
 
 AI access governance identifies which product may fetch or use content and for what purpose. Search discovery, model training, and user-triggered actions require separate decisions.
 
-**Set policy by product purpose.** An “AI bot” label is too broad to determine what a request means or which publisher control applies.
+**Set policy by product purpose.** Search discovery, model training, and user-triggered fetches have different controls and different evidence.
 
 ## Maintain a Product-Purpose Registry
 
@@ -23,15 +23,15 @@ The table is a purpose map, not an exhaustive bot inventory. Consult current ven
 
 ## Separate OpenAI Search, Training, and User Requests
 
-OpenAI documents independent `OAI-SearchBot` and `GPTBot` preferences: a publisher can permit Search while declining training. `ChatGPT-User` serves certain user-initiated actions and is not the Search-inclusion control; ordinary robots rules may not apply to those actions.[^openai]
+**OpenAI exposes three distinct access purposes.** `OAI-SearchBot` is the Search crawler, `GPTBot` is the foundation-model training crawler, and `ChatGPT-User` serves certain user-triggered fetches and actions. Search and training preferences are independent; user-triggered actions can fall outside ordinary bot assumptions.[^openai]
 
-OpenAI also distinguishes Search-answer inclusion from possible navigational links for opted-out sites.[^openai] Its publisher FAQ explains that links or titles obtained through other sources can still appear in applicable experiences, and that a crawler must be able to fetch a page to read its `noindex` directive.[^publisher]
+**Search opt-out has a navigational exception.** OpenAI says sites opted out of `OAI-SearchBot` are excluded from ChatGPT Search answers, while navigational links can still be possible. Its publisher FAQ also explains that links or titles obtained through other sources can still appear in applicable experiences, and that a crawler must fetch a page to read its `noindex` directive.[^openai][^publisher]
 
 Choose the intended outcome precisely. Withholding content from one use is different from trying to remove every reference to its URL. [Indexability](../../technical-seo/indexability/) owns the indexing-directive mechanics.
 
 ## Check Google's Search AI Setting Separately
 
-Google states that its Search generative AI control rolled out worldwide by August 31, 2026. It covers AI Overviews, AI Mode, and named generative features in Discover. Exclusion affects covered links and grounding, without acting as a ranking or inclusion signal for other Search features or controlling model training.[^google-control]
+**Google's Search generative AI control governs covered Search AI participation; model training has a separate control path.** Google states that the setting rolled out worldwide by August 31, 2026 and covers AI Overviews, AI Mode, and named generative features in Discover. Exclusion affects covered links and grounding while leaving other Search features and training under separate controls.[^google-control]
 
 Inspect the effective property setting and inheritance. A child property can inherit a parent's choice or have an explicit override. Record which property governs the resources under review.
 
@@ -39,9 +39,9 @@ The control does not override separate participation choices for services such a
 
 ## Understand Google-Extended's Scope
 
-Google-Extended is a robots product token for specified Gemini training and grounding uses. It has no separate HTTP request user-agent string; Google fetches through existing agents and applies the token as a use control. Google states that the token does not affect Search inclusion or ranking.[^google-extended]
+**Google-Extended is a use-control token with no standalone HTTP crawler identity.** It governs specified Gemini training and grounding uses. Google fetches through existing agents, and Google states that the token does not affect Search inclusion or ranking.[^google-extended]
 
-Do not search logs for a nonexistent distinct Google-Extended crawler and treat its absence as evidence that the policy failed. Verify the configured token and the current product contract instead.
+Verify the configured Google-Extended token against the current product contract. Server logs cannot confirm it through a distinct Google-Extended HTTP user-agent because no such standalone agent exists.
 
 Keep the Search AI participation decision and the relevant model-use decision as separate records.
 
@@ -57,11 +57,11 @@ For each change, record configuration, scope, deployment time, expected propagat
 
 ## Interpret Logs at the Fetch Stage
 
-A verified request establishes that an agent fetched a resource at a time and received a response. It does not establish a specific user's prompt, retrieval selection, citation, answer influence, or visit by a person.
+**A verified crawler request proves a fetch event.** Prompt selection, retrieval use, citation, answer influence, and human referral remain downstream unknowns unless measured separately.
 
-Label training-crawler requests separately from Search-crawler requests and user-triggered access. A rise in GPTBot requests is not evidence of improved ChatGPT Search citation visibility.
+Label training-crawler requests separately from Search-crawler requests and user-triggered access. A rise in GPTBot requests measures training-crawler activity and leaves ChatGPT Search citation visibility unresolved.
 
-Use [AI Search Measurement](../ai-search-measurement/) for downstream observations. Keep unknown stages unknown instead of inferring them from bot volume.
+Use [AI Search Measurement](../ai-search-measurement/) for downstream observations. Keep unknown stages explicit when bot volume is the only available evidence.
 
 ## Recheck Changing Product Contracts
 

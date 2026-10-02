@@ -2,7 +2,7 @@
 
 AI search visibility describes how a source or entity appears in an AI-mediated answer experience. A useful analysis distinguishes retrieval, source use, rendered citations, and brand mentions.
 
-**A link in an answer is an attribution event, not a complete explanation of how the answer was produced.** Verify the linked source and the claim it supports before counting it as a successful citation.
+**Treat a rendered source link as an attribution event.** Verify the actual source and the claim it supports before counting it as a successful citation; retrieval and generation remain partly unobserved.
 
 ## Name the Product and Information Need
 
@@ -18,9 +18,9 @@ Google's court-released AI Overviews explainer describes combining Gemini with S
 
 AI Mode's query fan-out can split a question into several searches.[^fanout] ChatGPT Search can also rewrite a question into targeted provider queries.[^chatgpt] The visible prompt therefore need not match a single query that retrieved every source.
 
-This explains why ordinary search rankings and AI citations should be examined together without treating them as the same output. The disclosed evidence does not establish a universal top-ten prerequisite or guarantee for AI citation.
+Ordinary search rankings and AI citations can inform the same investigation while measuring different outputs. The disclosed evidence establishes no universal top-ten prerequisite or citation guarantee.
 
-Products can also use structured and provider data. Keep [product information](../../ecommerce-seo/) and [business/place information](../../local-seo/) accurate in their own systems instead of assuming one article is the only route into an answer.
+Products can also use structured and provider data. Keep [product information](../../ecommerce-seo/) and [business/place information](../../local-seo/) accurate in their own systems because a web article is only one possible information route into an answer.
 
 ## Make the Source Useful to Inspect
 
@@ -36,7 +36,7 @@ For consequential claims, make these elements easy to locate:
 | Author or organization | Establishes responsibility and relevant expertise |
 | Stable URL and structure | Preserves a usable reference target |
 
-This is a source-quality workflow. It does not imply that a schema type, paragraph length, or citation count has a known cross-engine weight.
+**Optimize source usefulness before optimizing a speculative format.** The evidence supplies no known cross-engine weight for schema type, paragraph length, or citation count.
 
 [Link Earning & Linkable Assets](../../link-building/link-earning-and-linkable-assets/) covers original evidence and reference usefulness. [Content Maintenance & Lifecycle](../../seo-content/content-maintenance-and-lifecycle/) owns updates when facts or evidence change.
 
@@ -65,11 +65,11 @@ Preserve the source identity behind each counted link. Several links to syndicat
 
 ## Read GEO Experiments Within Their Design
 
-The KDD 2024 GEO study tested transformations such as adding citations, quotations, and statistics. Its main engine generated answers with GPT-3.5 using a fixed set of retrieved sources. Its Perplexity validation supplied source text as files and constrained answers to those supplied sources.[^geo]
+The KDD 2024 GEO study tested transformations such as adding citations, quotations, and statistics. Its main engine generated answers with GPT-3.5 using a fixed set of retrieved sources. **Its Perplexity validation supplied source content as files and constrained answers to those supplied sources.**[^geo]
 
-The supported conclusion is that source presentation can change representation once the source is available to the tested system. The experiment did not establish that the same edits cause current Google or ChatGPT to retrieve a live page or select it for citation.
+**The supported conclusion is post-retrieval: source presentation can change representation once the source is available to the tested system.** The experiment does not establish that those edits cause a current production system to retrieve a live page or select it for citation.
 
-Use those findings to form a testable hypothesis. Preserve the engine, source availability, prompt population, intervention, and outcome definition. Do not copy a study's percentage lift into a forecast for another system.
+Use those findings to form a testable hypothesis. Preserve the engine, source availability, prompt population, intervention, and outcome definition. Keep the study's percentage effects scoped to its tested setup.
 
 ## Improve the Source and Observe the Relevant Outcome
 
@@ -82,7 +82,7 @@ Keep useful source improvements even when a short observation window is inconclu
 [^aov]: Google, [How AI Overviews in Search Work](https://www.justice.gov/atr/media/1399396/dl?inline=), court-released PXR0038, 2024, p. 2. Direct system explanation; current source-selection weights are not provided.
 [^fanout]: Elizabeth Reid, [AI Mode and new Search capabilities](https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/), May 20, 2025. Query fan-out and multiple information systems.
 [^chatgpt]: OpenAI, [Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt), checked October 2, 2026. Query rewriting and Search-provider behavior.
-[^attribution]: Google Research, [Measuring Attribution in Natural Language Generation Models](https://research.google/pubs/measuring-attribution-in-natural-language-generation-models/), Computational Linguistics 49(4), 2023. Attribution evaluation research, not a production citation-ranking formula.
+[^attribution]: Google Research, [Measuring Attribution in Natural Language Generation Models](https://research.google/pubs/measuring-attribution-in-natural-language-generation-models/), Computational Linguistics 49(4), 2023. Attribution evaluation research; production citation-ranking behavior falls outside its scope.
 [^tow]: Tow Center, [AI Search Has a Citation Problem](https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php), March 6, 2025. February 2025 tests: 1,600 queries across eight products in a bounded news-identification task.
 [^mentions]: Semrush and Kevin Indig, [The Ghost Citations Study](https://www.semrush.com/blog/the-ghost-citations-study/), June 9, 2026. Vendor study of 115 prompts across 14 countries and four AI products; sample-specific observations.
 [^geo]: Aggarwal et al., [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735), KDD 2024, §3.1 and Appendix C.1. Controlled source availability limits claims about live retrieval and production citation causality.
