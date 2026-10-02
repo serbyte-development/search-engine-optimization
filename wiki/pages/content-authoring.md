@@ -20,7 +20,7 @@ Public pages contain reader-facing SEO guidance. Workflow instructions and durab
 
 The main agent is the root orchestrator. This is a useful starting pattern; adapt assignments and iterations to the topic.
 
-1. The main agent chooses a topic, assigns the [Deep Research Agent](./research-agent.md), and waits for its investigation to finish.
+1. The main agent chooses a topic, assigns the [Deep Research Agent](./research-agent.md) with the [research tools and evidence methodology](./research-methodology.md), and waits for its investigation to finish. The same methodology applies when the main agent researches directly.
 2. The main agent uses that research to write the first substantive page, validates its claims and scope, and commits the draft.
 3. The [Editorial Agent](./editorial-agent.md) and [Myth Scout](./myth-scout.md) work in parallel from that draft and research.
 4. The editor commits its improvements. The main agent reviews the commit, approves it, or sends another turn with revision instructions.

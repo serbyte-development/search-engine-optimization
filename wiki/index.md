@@ -10,5 +10,5 @@
 - [Myth Backlog](./pages/seo-myths.md) — Resolved myth dispositions from the October 2 review and the intentional Local EXIF deferral.
 - [Myth Scout](./pages/myth-scout.md) — Discover practitioner misconceptions alongside editorial review and recommend useful myths to the main agent.
 - [Project Memory](./pages/project-memory.md) — Durable lessons from building the project that help work across future pages and topic clusters.
-- [Research Methodology](./pages/research-methodology.md) — Required research breadth, evidence limits, corroboration, and claim-strength judgment for public SEO writing.
+- [Research Methodology](./pages/research-methodology.md) — Research tools, required source-family coverage, evidence limits, corroboration, and claim-strength judgment for public SEO writing.
 - [Search Visibility Experiment](./pages/search-visibility-experiment.md) — Verified pre-publication state, proposed URL/query sample, and the measurements needed to test GitHub search visibility.
