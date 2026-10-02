@@ -121,7 +121,7 @@ Review the actual source and relationship before rejecting a relevant publisher 
 
 ## Keep Disavowal Exceptional
 
-**Require provenance and manual-action evidence before considering disavow.** First inspect the acquisition history, actual placements, manual-action status, and whether the links form a meaningful manipulative pattern. A commercial “toxic” label by itself supplies insufficient evidence.
+**Require documented link-scheme evidence and an existing or credible manual-action risk before considering disavow.** Inspect the acquisition history, actual placements, and manual-action status. A commercial “toxic” label by itself supplies insufficient evidence.
 
 The disavow tool's current conditions combine a substantial problematic link set with an existing or likely manual action. Its documentation says use is unnecessary for most sites and warns that incorrect use can hurt search performance.[^disavow] In a May 2023 office-hours answer about ordinary spam backlinks, Gary Illyes advised ignoring them.[^gary]
 

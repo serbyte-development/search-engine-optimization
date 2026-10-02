@@ -107,7 +107,7 @@ Provide factual help independently of link treatment. The publisher controls the
 | Live status and verification date | Distinguishes current coverage from an old report |
 | Referral visits and meaningful downstream actions | Connects coverage to observed audience value |
 
-Group wire copies and substantially repeated coverage under a shared origin while retaining every URL. Follow-up reporting can be its own editorial event even when it discusses the same story.
+Group wire copies and substantially repeated coverage under a shared origin while retaining every URL. Research on news corpora directly documents near-duplicate articles created through wirefeed updates and local adaptation.[^syndication] Follow-up reporting can be its own editorial event even when it discusses the same story.
 
 Google-authored news research explicitly groups articles about an event into stories. That is evidence for story clustering as a studied news task. It does **not** establish that syndicated backlinks count exactly once, or that every copy receives equal ranking weight.[^news-research]
 
@@ -117,7 +117,7 @@ Treat unlinked mentions as communications outcomes. A linked citation also creat
 
 Court-released Google material describes anchors as evidence for Topicality and PageRank as one input to quality systems.[^kim][^nayak] Media placements participate in those broader mechanisms. Public evidence gives no basis for treating “Digital PR” as a disclosed ranking multiplier.
 
-Internal anchor documentation includes source context, quality-related information, timing, and news-specific anchor data. Those fields establish represented concepts. Current weights and any news-site bonus remain undisclosed.[^anchors]
+Internal anchor documentation includes source context, quality-related information, timing, and news-specific anchor data. Those fields establish represented concepts. They establish neither a current weight nor a guaranteed news-site bonus.[^anchors]
 
 Evaluate the source page, relevance, citation, destination, independence, and durability. A relevant article that sends interested readers can matter even when it carries a qualified link. Use third-party domain scores as supporting triage data, then inspect the individual placement.
 
@@ -136,9 +136,16 @@ For search analysis, keep a dated campaign record alongside content releases, in
 
 Track meaningful placements over time through [Backlink Analysis & Monitoring](../backlink-analysis-and-monitoring/). Use the results to improve the next story brief: which evidence earned independent attention, which audience responded, and which relationships remained useful.
 
+## Common Myth
+
+### Every Syndicated Pickup Is an Independent Earned Placement
+
+A distribution report can contain many URLs derived from one original article or release. Keep the verified URLs, then distinguish distribution copies from independent editorial decisions. [Page-level verification](#verify-coverage-at-the-page-level) supplies that record. Neither pickup count nor editorial-origin count is a Google ranking-value score.[^syndication]
+
 [^muckrack]: Muck Rack, [State of Journalism 2026](https://media.muckrack.com/documents/State_of_Journalism_2026_1.pdf), pitch preferences and methodology. Survey fielded January 30–March 2, 2026; 1,044 responses, 897 after cleaning. Vendor survey of journalists, with a substantial US share; self-reported preferences.
 [^cision]: Cision, [2026 State of the Media findings](https://www.cision.com/about/press-releases/2026-press-releases/pr-emerges-as-the-primary-source-for-journalists-in-high-pressure-newsrooms-302770936/), May 13, 2026. Survey of 1,899 journalists across regions; company summary of its own research.
 [^news-research]: Google Research, [Generating Representative Headlines for News Stories](https://research.google/pubs/generating-representative-headlines-for-news-stories/), 2020. Studies representative headlines for groups of related articles; backlink valuation falls outside the study scope.
+[^syndication]: Simon Rodier and Dave Carter, [Online Near-Duplicate Detection of News Articles](https://aclanthology.org/2020.lrec-1.156/), LREC 2020. Direct research on wirefeed adaptation and near-duplicate news articles; does not establish Google's backlink valuation.
 [^kim]: US DOJ, [PXR0356: interview notes for Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl), February 18, 2025, p. 1. Anchors, Body, and Clicks in Topicality; PageRank as a quality input.
 [^nayak]: US DOJ, [PXR0357: interview notes for Pandu Nayak](https://www.justice.gov/media/1398866/dl), January 31, 2025, p. 1. Continued PageRank role in page-quality signals.
 [^anchors]: Google Content Warehouse, [AnchorsAnchor](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.AnchorsAnchor.html), published internal schema documentation, including news-related anchor data. Historical representation evidence; deployment and weights are not disclosed.
