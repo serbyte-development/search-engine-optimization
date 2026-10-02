@@ -2,7 +2,7 @@
 
 SEO Analytics & Measurement establishes what happened, how it was observed, which explanations fit the evidence, and whether an intervention caused a useful outcome.
 
-**Define the measurement before interpreting the movement.** “Organic traffic” can mean Search Console clicks, analytics sessions, users, or a vendor estimate. Those numbers describe different events and populations. A percentage change is meaningful only when its definition remains clear and comparable.
+**Define the measurement before interpreting the movement.** “Organic traffic” can mean Search Console clicks, analytics sessions, users, or a vendor estimate. Those numbers describe different events and populations. A percentage change is meaningful only when its definition remains stable and the compared populations are compatible.
 
 ## Three Measurement Workflows
 
@@ -35,13 +35,13 @@ For example, “finalized Google web-search clicks to product-category resources
 
 Search Console's API explicitly warns that it may return top rows without returning every row.[^search-api] GA4's server-side Measurement Protocol is designed to supplement tagging, and using it alone can produce partial reporting.[^measurement-protocol] Neither source is a complete account of every customer interaction.
 
-Treat those limits as part of the dataset. Keep unobserved states distinct from zero. Annotate collection failures and definition changes before interpreting them as changes in demand or behavior.
+**Treat source limits as part of the dataset.** Keep unobserved states distinct from zero. Annotate collection failures and definition changes before interpreting them as changes in demand or behavior.
 
 Use the strongest available source for the question. Search reports describe search exposure and response; event analytics describes instrumented site activity; business systems establish outcomes such as fulfilled orders or qualified leads.
 
 ## Segment Before Explaining
 
-A sitewide change is a starting signal. Decompose it by resource class, query group, device, country, and other dimensions relevant to the decision.
+**Segment before explaining.** A sitewide change is a starting signal. Decompose it by resource class, query group, device, country, and other dimensions relevant to the decision.
 
 Move from broad monitoring to narrow diagnosis:
 
@@ -57,9 +57,9 @@ A stable total can conceal a loss of valuable queries offset by less useful traf
 
 **Observation** records what a system measured. **Attribution** assigns credit under a reporting model. **Causal evaluation** asks what would have happened without the intervention.
 
-A session attributed to organic search does not by itself establish that SEO caused an incremental sale. Large advertising experiments have shown that observational estimates can disagree with randomized results, even with extensive user data.[^gordon] Those findings establish a methodological caution; they do not estimate the effect of organic SEO.
+Attribution alone leaves incrementality unresolved. Large advertising experiments have shown that observational estimates can disagree with randomized results, even with extensive user data.[^gordon] Those findings establish a methodological caution; organic-search effect sizes fall outside the study population.
 
-Choose a causal design when the decision requires a causal answer. When the available evidence supports only a descriptive comparison, report that comparison clearly.
+**Match the claim to the design.** Choose a causal design when the decision requires a causal answer. When the available evidence supports only a descriptive comparison, report that comparison clearly.
 
 ## Preserve the Analysis
 
@@ -67,7 +67,7 @@ Keep the property or account, extraction time, requested dates, dimensions, filt
 
 Record changes that can break comparability: tracking releases, consent behavior, attribution settings, identity rules, URL migrations, resource classifications, and platform reporting incidents.
 
-An analysis that cannot be reconstructed is difficult to challenge or improve. Version the definition as carefully as the chart.
+**Make consequential analyses reconstructable.** Version the metric definition, extraction logic, and source state as carefully as the chart.
 
 ## Report the Decision and Its Evidence
 

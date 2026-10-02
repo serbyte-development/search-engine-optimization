@@ -18,7 +18,7 @@ For each important event, specify:
 | Validation | How a successful and failed journey should appear |
 | Ownership | Who maintains the event when the product changes |
 
-Test the real journey. A form event should distinguish an attempted submission from a confirmed success. A purchase event should not multiply when the confirmation page reloads. Refunds and cancellations need an explicit treatment if the reported objective is net business value.
+**Validate the event against the real journey.** A form event should distinguish an attempted submission from a confirmed success. A purchase event should not multiply when the confirmation page reloads. Refunds and cancellations need an explicit treatment if the reported objective is net business value.
 
 Use stable resource and transaction identifiers where appropriate, with access and retention suitable for the data. Keep unnecessary personal information out of analytics payloads.
 
@@ -28,7 +28,7 @@ Client-side tags, server-side events, and business-system records observe differ
 
 Google Analytics' Measurement Protocol supports server-to-server and offline events, but its documented purpose is to supplement automatic tagging. A deployment that relies on it alone can have partial reporting.[^protocol]
 
-For each critical route, verify the event reaches the intended property with the expected parameters and timing. Check consent states, redirects, cross-domain journeys, and failure paths. A missing event is a measurement defect before it becomes evidence of declining demand.
+For each critical route, verify the event reaches the intended property with the expected parameters and timing. Check consent states, redirects, cross-domain journeys, and failure paths. **Diagnose missing instrumentation before treating missing events as declining demand.**
 
 ## Keep Users, Sessions, and Events Distinct
 
@@ -36,7 +36,7 @@ An event records an observed action. A session groups activity under the analyti
 
 GA4 offers blended, observed, and device-based reporting identities. These use different combinations of User-ID, device identifiers, and modeling; changing the reporting identity changes the report without changing the underlying collection.[^identity]
 
-State which identity and scope a report uses. Do not compare a device-based user series with a blended series as though they necessarily count the same population.
+**State the reporting identity and scope with every user metric that matters.** A device-based user series and a blended series can represent different populations.
 
 ## Choose the Right Traffic-Source Scope
 
@@ -50,7 +50,7 @@ GA4 distinguishes first-user, session, and event-scoped traffic-source dimension
 
 A customer first acquired through search can return through another channel. Those visits can legitimately appear differently in acquisition and attribution reports.
 
-Define the source and medium or channel rule used for “organic search.” Keep first-user acquisition separate from session acquisition, and preserve attribution settings when reporting credited outcomes. Google's traffic-source documentation defines attribution as allocating channel credit.[^attribution]
+Define the source and medium or channel rule used for “organic search.” **Keep acquisition scope separate from attribution scope.** Preserve first-user, session, and event-attribution definitions when reporting credited outcomes. Google's traffic-source documentation defines attribution as allocating channel credit.[^attribution]
 
 ## Measure Useful Outcomes Beyond the Landing Page
 
@@ -66,13 +66,13 @@ Some analytics reports apply privacy thresholds, and some report types can use s
 
 GA4's BigQuery export contains event-level timestamps, parameters, identity and privacy fields, traffic-source information, and ecommerce data. Daily tables can receive late events during the documented three-day update window.[^export]
 
-Treat recent data as mutable where applicable. Preserve both the requested period and extraction time. A later report can legitimately differ from an earlier one because processing completed or settings changed.
+**Treat recent data as mutable where the source contract allows revision.** Preserve both the requested period and extraction time. A later report can legitimately differ from an earlier one because processing completed or settings changed.
 
 A warehouse export and the Analytics interface may use different processing and identity assumptions. Reproduce the metric contract before expecting identical totals.
 
 ## Reconcile Search Clicks With Site Sessions
 
-Search Console records search-result interactions. Site analytics records instrumented activity and constructs sessions from it.[^search-clicks] Exact equality is not a useful default requirement.
+Search Console records search-result interactions. Site analytics records instrumented activity and constructs sessions from it.[^search-clicks] **Reconcile the relationship between the systems using their separate counting contracts.** Exact equality is unnecessary for a valid comparison.
 
 Investigate a material change in the relationship:
 

@@ -2,7 +2,7 @@
 
 Causal evaluation asks what changed because of an SEO intervention. It compares the observed outcome with a credible estimate of what would have happened without that intervention.
 
-**A rise after a change establishes timing, not causation.** Demand, seasonality, competitors, search-system changes, tracking, and other releases can move the same series. The design must explain how those alternatives are addressed.
+**A rise after a change establishes temporal association.** Demand, seasonality, competitors, search-system changes, tracking, and other releases can move the same series. A causal claim requires a design that addresses credible alternatives.
 
 ## Define the Effect You Want to Estimate
 
@@ -22,11 +22,11 @@ Agree with [SEO Planning & Prioritization](../../seo-strategy/seo-planning-and-p
 | Interrupted time series | A longer history can describe trend and seasonality | Concurrent events that also change the series |
 | Simple before/after comparison | Monitoring or initial investigation is the practical limit | Time-related confounding and regression to the mean |
 
-The strongest feasible design depends on the intervention and data. A sophisticated model cannot repair a comparison group that the intervention also changed.
+**Use the strongest credible design the intervention and data can support.** A comparison group changed by the intervention remains contaminated regardless of model sophistication.
 
 ## Randomize Pages for a Page-Level SEO Test
 
-SearchPilot's practitioner methodology assigns comparable pages to control and variant groups, changes the variant pages, and observes their outcomes. It requires a suitable page population and enough stable traffic; its vendor-specific thresholds are not universal requirements.[^split-testing]
+SearchPilot's practitioner methodology assigns comparable pages to control and variant groups, changes the variant pages, and observes their outcomes. It requires a suitable page population and enough stable traffic; site-specific eligibility and power still need evaluation.[^split-testing]
 
 Plan the test in order:
 
@@ -44,7 +44,7 @@ Keep one consistent assigned state per tested page during the experiment. Random
 
 Pages are connected. Changing internal links can affect destinations outside the variant group. Pages may compete for the same query. A sitewide template or navigation change can contaminate both groups.
 
-Identify these paths before assignment. Choose a larger experimental unit, isolate the treatment, or narrow the claim when interference cannot be avoided. Do not describe nominally untouched pages as an unaffected control without checking the mechanism.
+**Check interference before calling a group untreated.** Identify likely spillover paths before assignment. Choose a larger experimental unit, isolate the treatment, or narrow the claim when interference cannot be avoided.
 
 Crawling and processing also create a lag between deployment and observable exposure to the treatment. Record rollout and verification dates. Distinguish a correctly deployed treatment from one that the relevant systems have had little opportunity to process.
 
@@ -52,18 +52,18 @@ Crawling and processing also create a lag between deployment and observable expo
 
 Controlled time-series methods can estimate an untreated trajectory from pre-intervention behavior and comparison series. Brodersen and colleagues' Bayesian structural time-series work provides one such approach.[^bsts]
 
-Its usefulness depends on assumptions: controls must remain unaffected by the intervention, and their predictive relationship with the treated series must remain credible after it. A good pre-period fit does not prove those assumptions will hold.
+Its usefulness depends on assumptions: controls must remain unaffected by the intervention, and their predictive relationship with the treated series must remain credible after it. **A good pre-period fit supports model adequacy before treatment; post-treatment validity still depends on those assumptions holding.**
 
 For an SEO application:
 
-- Select candidate comparisons based on business and search context, not only statistical fit.
+- Select candidate comparisons using business context, search context, and statistical fit together.
 - Check the pre-period relationship and relevant seasonal behavior.
 - Inspect concurrent releases, demand shocks, and search changes.
 - Use holdout or placebo periods where appropriate to test the method's behavior.
 - Examine how the estimate changes under reasonable alternative controls and windows.
 - Report where the design remains vulnerable.
 
-A migration that changes the whole site may leave no valid internal control. In that case, limit the conclusion or use a defensible external comparison; do not force a causal label onto an unidentifiable effect.
+A migration that changes the whole site may leave no valid internal control. In that case, limit the conclusion or use a defensible external comparison. **Keep the causal claim within what the available counterfactual can identify.**
 
 ## Predeclare Outcomes and Stopping Rules
 
@@ -75,9 +75,9 @@ Harm monitoring still matters. A broken checkout or inaccessible page can justif
 
 ## Interpret Effect Size and Uncertainty Together
 
-Report the estimated magnitude, population, period, uncertainty interval, and assumptions. Statistical significance alone does not tell the business whether the effect is valuable.
+**Report effect size and uncertainty together.** Include the estimated magnitude, population, period, interval, and assumptions. Statistical significance alone does not tell the business whether the effect is valuable.
 
-For a hypothetical test with an estimated 3% lift and an interval spanning a 4% loss to a 10% gain, the data still permit materially different decisions. It is not evidence that the change has exactly no effect. Whether to test longer, simplify, deploy, or revert depends on the design, cost, reversibility, and harm tolerance.
+For a hypothetical test with an estimated 3% lift and an interval spanning a 4% loss to a 10% gain, the data still permit materially different decisions and nonzero effects in either direction. Whether to test longer, simplify, deploy, or revert depends on the design, cost, reversibility, and harm tolerance.
 
 Use the correct language for the interval produced by the chosen method. A confidence interval and a Bayesian credible interval have different interpretations. Do not attach an arbitrary confidence percentage to a judgment.
 
@@ -87,7 +87,7 @@ Generalize only as far as the tested population and mechanism justify. A success
 
 Analytics attribution assigns credit to observed touchpoints. Experiments ask what would change if the intervention were absent. Large advertising field experiments demonstrate why the distinction matters: observational estimates can fail to reproduce randomized effects.[^gordon]
 
-Those advertising results do not quantify organic SEO incrementality. They support requiring an appropriate design before calling attributed outcomes incremental.
+Those advertising results establish a methodological caution. Organic SEO incrementality remains unquantified by that evidence, so incremental claims require an appropriate design.
 
 ## Preserve the Result and Decision
 
@@ -95,7 +95,7 @@ Archive eligibility, allocation, treatment version, implementation evidence, dat
 
 The final report should state what happened, what the design supports, what remains uncertain, and which decision follows. A negative or inconclusive result is useful when it prevents a costly rollout or narrows the next hypothesis.
 
-[^split-testing]: Craig Bradford, SearchPilot, [What is SEO A/B testing?](https://www.searchpilot.com/resources/blog/what-is-seo-split-testing), updated January 16, 2026. Practitioner page-randomization workflow and site suitability; vendor thresholds and unrelated rendering claims are not adopted here.
+[^split-testing]: Craig Bradford, SearchPilot, [What is SEO A/B testing?](https://www.searchpilot.com/resources/blog/what-is-seo-split-testing), updated January 16, 2026. Practitioner methodology for randomized control and variant page groups on suitable site populations.
 [^bsts]: Kay H. Brodersen et al., [Inferring causal impact using Bayesian structural time-series models](https://research.google/pubs/inferring-causal-impact-using-bayesian-structural-time-series-models/), Annals of Applied Statistics 9, 2015, pp. 247–274. Counterfactual estimation with explicit control and stability assumptions.
 [^sequential]: Ramesh Johari, Leo Pekelis, and David J. Walsh, [Always Valid Inference](https://arxiv.org/abs/1512.04922), 2015. Optional stopping and sequential inference.
 [^gordon]: Brett R. Gordon et al., [A Comparison of Approaches to Advertising Measurement](https://pubsonline.informs.org/doi/abs/10.1287/mksc.2018.1135), Marketing Science 38(2), 2019. Advertising experiment comparison; no organic SEO effect size is inferred.
