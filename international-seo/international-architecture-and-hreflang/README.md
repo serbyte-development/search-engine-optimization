@@ -1,6 +1,6 @@
 # International Architecture & Hreflang
 
-**Hreflang describes which localized URL should serve an equivalent task. It does not supply the relevance the page lacks.** Google's internal document model represents localized alternate URLs used during serving according to regional and language preferences.[^alternate]
+**Hreflang describes equivalent localized URLs and their intended language or region relationship. It does not supply the relevance the page lacks.** Google's internal document model represents localized alternate URLs used during serving according to regional and language preferences.[^alternate]
 
 When a regional page performs poorly, separate two questions: is the resource competitive for that market, and is Google selecting the intended version? Hreflang addresses the relationship between versions. [Market research and localization](../international-markets-and-localization/) address what each version needs to say and do.
 

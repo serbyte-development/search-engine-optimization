@@ -2,7 +2,7 @@
 
 **A technically valid international site can still target the wrong vocabulary, offer, and search task.** Fix those mismatches before treating hreflang as the solution to weak performance.
 
-In one controlled ecommerce test, replacing UK clothing terms with US equivalents on US product pages produced an approximate 24% organic-traffic uplift.[^localization-test] The outcome could include ranking and click-through effects; it is not a benchmark for every market. Its useful lesson is direct: shared language does not guarantee shared search vocabulary.
+In one controlled ecommerce test, SearchPilot reported an approximate 24% increase in organic traffic after replacing UK clothing terms with US equivalents on US product pages.[^localization-test] The outcome could include ranking and click-through effects; it is not a benchmark for every market. Its useful lesson is direct: shared language does not guarantee shared search vocabulary.
 
 ## Decide What Must Change for the Market
 

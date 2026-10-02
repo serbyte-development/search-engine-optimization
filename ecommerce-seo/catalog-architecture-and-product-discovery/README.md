@@ -33,7 +33,7 @@ When important variants are inconsistently visible, inspect:
 3. Internal links to the family and variants.
 4. The selected product, offer, and content a crawler or customer actually receives.
 
-In one SearchPilot test, self-canonical variation URLs were not indexed consistently. Pointing the main-product canonical to one primary variation produced a best-estimate 22% organic-traffic uplift on variation pages; main-product results were inconclusive.[^variant-test] Indexation was the hypothesis, while the measured outcome was traffic.
+In one SearchPilot test, self-canonical variation URLs were not indexed consistently. The experiment changed main-product canonicals to a primary variation and estimated a 22% organic-traffic uplift on variation pages; the main-product result was inconclusive.[^variant-test] Indexation was the hypothesis, while the measured outcome was traffic.
 
 The test supports investigating and testing the identity model. It does not establish that every parent product should canonicalize to a child. Implement the chosen relationships through [Canonicalization](../../technical-seo/canonicalization/) and [Structured Data](../../technical-seo/structured-data/).
 
