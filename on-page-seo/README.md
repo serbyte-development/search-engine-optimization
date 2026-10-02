@@ -140,6 +140,18 @@ Prioritize changes by the importance of the resource and the size of the mismatc
 
 ## Myths
 
+### Raising a content-optimization score will raise rankings
+
+**A third-party content score is not Google's score.** John Mueller directly distinguishes third-party SEO scoring from Google's Search systems.[^seo-scores] Ahrefs' comparison of five tools across 20 keywords found weak ranking correlations, with missing results excluded; that small observational study does not establish causal ranking value.[^score-study]
+
+Use Surfer, Clearscope, TF-IDF, or other content-tool recommendations to identify questions worth inspecting. Use the resource's actual information gaps and clarity problems to decide what to improve. [Page Content & Structure](./page-content-and-structure/#treat-optimization-scores-as-diagnostics) provides the diagnostic workflow.
+
+### Match or exceed competitors' word counts to rank better
+
+**Competitor word count is not a content brief or a ranking target.** Martin Splitt's discussion with Lily Ray directly rejects word count as a ranking factor.[^word-count] More words can add useful explanation or merely add repetition; length alone does not distinguish the two.
+
+Let the resource's task, necessary evidence, and useful detail determine its length. Inspect competitor coverage for unanswered questions, then [write to the resource's scope](./page-content-and-structure/#let-content-length-follow-the-resource).
+
 ### Keyword density should be kept around 1% to 2%
 
 Google publishes no ideal keyword-density percentage. Search Essentials recommends using the language people search with in prominent and descriptive page locations, while Google's spam policies identify unnatural repetition used to manipulate ranking as keyword stuffing.[^essentials][^spam]
@@ -234,3 +246,6 @@ The 2025 HTTP Archive SEO chapter independently measures titles, meta descriptio
 [^internal]: [Google Content Warehouse API reference](https://google-api-content-warehouse.hexdocs.pm/0.4.0/api-reference.html), including title, snippet, entity annotation, page-structure, section, and boilerplate models.
 [^patent]: [Google patent US7716216B1: Document ranking based on semantic distance between terms in a document](https://patents.google.com/patent/US7716216B1/en).
 [^http-archive]: [HTTP Archive: 2025 Web Almanac SEO chapter](https://almanac.httparchive.org/en/2025/seo).
+[^seo-scores]: John Mueller, [Does Google Search use SEO scores?](https://www.youtube.com/watch?v=AiAxHYcEDiM), August 15, 2023. Direct Search representative explanation of third-party scores.
+[^score-study]: Si Quan Ong, Ahrefs, [Do Higher Content Scores Mean Higher Google Rankings?](https://ahrefs.com/blog/seo-content-score-study/), updated May 21, 2025. Five tools, 20-keyword observational comparison, with unscored results excluded; no causal estimate.
+[^word-count]: Martin Splitt and Lily Ray, [Is more content better? SEO Mythbusting](https://www.youtube.com/watch?v=gKoriHae71w&t=487s), September 9, 2020, around 8:07. Direct word-count discussion; useful depth remains a separate editorial judgment.

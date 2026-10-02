@@ -83,7 +83,7 @@ Investigate a material change in the relationship:
 5. Check source freshness, reporting incidents, and settings changes.
 6. Document the explained difference and unresolved remainder.
 
-Use stable historical relationships as diagnostic context, not as a mandatory conversion ratio. A broken tag can create a sudden gap; ordinary counting differences can create a persistent one.
+Use stable historical relationships to flag changes, and interpret any reference ratio within its population and counting rules. A broken tag can create a sudden gap; ordinary counting differences can create a persistent one.
 
 ## Report Attributed Outcomes Without Inventing Incrementality
 

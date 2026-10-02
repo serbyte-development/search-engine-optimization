@@ -151,11 +151,19 @@ After deployment, check representative URLs, retest shared templates and importa
 
 ## Myths
 
+### Blocking a URL in robots.txt keeps it out of Google
+
+**Crawl blocking and index exclusion are separate controls.** A blocked URL can still be known through links and appear without its content being fetched. Google must be able to fetch a page to receive a page-level `noindex` directive.[^robots-engineer]
+
+Choose the intended indexing state first. [Crawlability](./crawlability/#keep-crawl-blocking-separate-from-indexing-controls) and [Indexability](./indexability/#keep-crawl-blocking-separate-from-index-exclusion) explain how to avoid blocking access to the very directive Google needs to process.
+
 ### Submitting a sitemap gets pages indexed
 
 A sitemap gives Google a source for discovering URLs. Submitting one does not guarantee that Google will crawl or index those URLs.[^sitemaps]
 
 When Search Console reports **Discovered - currently not indexed**, Google already knows the URL exists and has not crawled it yet. When it reports **Crawled - currently not indexed**, Google has fetched the URL and has not indexed it. Rebuilding or repeatedly resubmitting the sitemap does not force either URL into the index.[^page-indexing]
+
+Clicking **Request Indexing** also provides no inclusion guarantee, as John Mueller explained in Google's office hours.[^index-request] [Indexability](./indexability/#indexing-requests-do-not-override-eligibility-or-selection) separates a processing request from eligibility and selection.
 
 ### Structured data improves organic rankings
 
@@ -163,11 +171,15 @@ Google states that structured data by itself is not a generic ranking factor. It
 
 Those experiences can change result presentation and click behavior. Google treats structured-data eligibility separately from ordinary web ranking.[^structured-policies]
 
+**Valid markup also does not guarantee a rich result.** Martin Splitt's structured-data explanation distinguishes successful testing and previews from actual display.[^rich-result-engineer] Follow the [full eligibility and validation workflow](./structured-data/#meet-the-full-eligibility-requirements), then observe the result that Search actually serves.
+
 ### Improving Core Web Vitals is a reliable ranking-growth strategy
 
 Google uses Core Web Vitals in its ranking systems.[^page-experience] Google's public guidance supplies no expected ranking lift and says pursuing perfect scores solely for SEO can be a poor use of time. Relevance remains the stronger consideration when a page provides the best information for a query.[^page-experience]
 
 Treat ranking lift as a possible secondary outcome. Use [Web Performance](./web-performance/) work to improve real-user loading, responsiveness, stability, and business outcomes, then measure Search performance separately.
+
+**A perfect Lighthouse performance score, including the lab score shown in PageSpeed Insights, is a different measurement from real-user Core Web Vitals.** Google's Volt schema represents aggregated 75th-percentile field metrics.[^volt-field] Use [lab tests](./web-performance/#use-lab-data-to-reproduce-and-diagnose) to reproduce and diagnose performance problems; the schema supplies no perfect-score requirement or expected ranking lift.
 
 ## How Technical SEO Connects to Other Disciplines
 
@@ -209,3 +221,7 @@ This page's seven-part organization and audit workflow are a practical synthesis
 [^court]: [DOJ PXR0356: February 2025 interview with Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl), page 3, Search Index.
 [^internal]: [Content Warehouse: CompositeDoc](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompositeDoc.html) and [IndexingDocjoinerDataVersion](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.IndexingDocjoinerDataVersion.html).
 [^patent]: [Google patent US7769742B1: Web crawler scheduler that utilizes sitemaps from websites](https://patents.google.com/patent/US7769742B1/en).
+[^robots-engineer]: Gary Illyes, [A note on unsupported rules in robots.txt](https://developers.google.com/search/blog/2019/07/a-note-on-unsupported-rules-in-robotstxt), July 2, 2019. Direct Search-engineer explanation of crawler access, URL indexing, and supported exclusion controls.
+[^index-request]: John Mueller, [Google Webmaster Central office hours](https://www.youtube.com/watch?v=QPh3T7oemxM&t=358s), July 21, 2020, around 5:58. An indexing request does not make inclusion automatic.
+[^rich-result-engineer]: Martin Splitt, [Structured Data: SEO Mythbusting](https://www.youtube.com/watch?v=Je6G4IUYcGI&t=149s), May 29, 2019, around 2:29–2:52. Testing and preview are distinct from guaranteed Search display.
+[^volt-field]: Content Warehouse, [IndexingMobileVoltCoreWebVitals](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.IndexingMobileVoltCoreWebVitals.html). Field-data representation; no current ranking weight or publisher lab-score target is disclosed.

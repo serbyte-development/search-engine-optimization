@@ -10,7 +10,7 @@ Identify the surface being studied: AI Overviews, AI Mode, ChatGPT Search, or an
 
 Define the reader's underlying need. The useful source might be an original finding, a technical explanation, a current product offer, a location fact, or a comparison grounded in firsthand evidence.
 
-Use [Keyword Research](../../keyword-research/) and [SEO Content](../../seo-content/) to investigate the task and create the resource. AI visibility adds a new observation surface, not a reason to invent unsupported claims.
+Use [Keyword Research](../../keyword-research/) and [SEO Content](../../seo-content/) to investigate the task and create the resource. Measure AI visibility as another discovery outcome.
 
 ## Understand Retrieval-Grounded Answers
 

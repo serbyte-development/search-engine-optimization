@@ -22,7 +22,7 @@ For each cross-market entity, record its localized URLs and lifecycle state:
 | Installation guide A | Live URL | Shared English resource | Live URL | Equivalent instructions with localized units |
 | Returns policy | Live URL | Live URL | Live URL | Market-specific terms |
 
-These are illustrative resource decisions, not a required URL pattern. Record language, script where relevant, market, canonical intent, alternate-set membership, fallback, owner, and validation date alongside the URLs.
+These URLs illustrate one possible arrangement of locale resources. Record language, script where relevant, market, canonical intent, alternate-set membership, fallback, owner, and validation date alongside the URLs.
 
 A related resource can serve a useful fallback task without being a localized equivalent. Leave a missing equivalent absent from the alternate set.
 
@@ -68,11 +68,11 @@ Aleyda Solis's 2020 implementation workflow is useful historical evidence for ma
 
 ## Align Canonical and Alternate Intent
 
-Canonicalization identifies a representative within duplicate or very similar content. Hreflang identifies localized alternatives. **Same-language regional versions can participate in both canonical grouping and localized alternate serving when the underlying resource model supports that relationship.**
+Canonicalization identifies a representative within duplicate or very similar content. Hreflang identifies localized alternatives. **Google's internal document model represents localized alternate serving within duplicate clusters.**[^alternate]
 
 Record whether each locale version is intended as a distinct resource or an equivalent regional variation. Hreflang supplies no all-self-canonical rule. Have [Canonicalization](../../technical-seo/canonicalization/) implement the representative relationship that matches the intended resource identities and inspect Google's selected canonical where needed.
 
-Redirects, crawl access, canonicalization, and hreflang remain separate parts of the delivered resource state. The internal schema explicitly models localized alternates around duplicate clusters, so canonical grouping and localized serving can coexist.[^alternate]
+Redirects, crawl access, canonicalization, and hreflang remain separate parts of the delivered resource state.
 
 ## Validate the Graph and Delivered Pages
 

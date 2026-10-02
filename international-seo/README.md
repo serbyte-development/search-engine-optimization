@@ -25,7 +25,7 @@ Use a distinct locale resource when those differences justify one. A language-wi
 
 Google's Search team explains that result language can differ from a user's browser, device, Search display setting, or query language.[^multilingual] **Preserve explicit language and market choice because inferred context is imperfect.**
 
-The Search Quality Rater Guidelines also distinguish task locale and user location, recognizing that expectations can vary by language and region.[^raters] This is an evaluation framework, not an algorithmic weighting formula.
+The Search Quality Rater Guidelines also distinguish task locale and user location, recognizing that expectations can vary by language and region.[^raters] The guidelines supply evaluation concepts; algorithmic weighting requires separate evidence.
 
 Research in multilingual answer retrieval studies how relevant material can be retrieved across languages.[^lareqa] It supports a richer model than sealed language silos, without establishing how a current public Search feature ranks a particular page.
 
@@ -67,7 +67,7 @@ Use [SEO Analytics & Measurement](../seo-analytics/) for counting rules and caus
 
 [^multilingual]: Sunny Nahar, Ali Tawfiq, and Danny Sullivan, [How Google Search handles multilingual searches](https://developers.google.com/search/blog/2023/09/multilingual-searches), September 8, 2023. Direct Search-team explanation; no current ranking weights.
 [^raters]: Google, [Search Quality Rater Guidelines](https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf), 2025 edition, §12.3, checked October 2, 2026. Locale and user-location evaluation concepts.
-[^lareqa]: Google Research, [LAReQA: Language-Agnostic Answer Retrieval from a Multilingual Pool](https://research.google/pubs/lareqa-language-agnostic-answer-retrieval-from-a-multilingual-pool/), EMNLP, 2020. Research benchmark, not proof of a deployed web-ranking formula.
+[^lareqa]: Google Research, [LAReQA: Language-Agnostic Answer Retrieval from a Multilingual Pool](https://research.google/pubs/lareqa-language-agnostic-answer-retrieval-from-a-multilingual-pool/), EMNLP, 2020. Research benchmark; this study does not establish deployment in web ranking.
 [^alternate]: Content Warehouse, [CompositeDoc](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompositeDoc.html), `localizedAlternateName`. Internal schema evidence of localized alternate serving; current selection weights are not provided.
 [^x-default]: Gary Illyes, [How x-default can help you](https://developers.google.com/search/blog/2023/05/x-default), May 8, 2023. Fallback and potential URL-discovery behavior.
 [^search-api]: Google Search Console API, [Search Analytics: query](https://developers.google.com/webmaster-tools/v1/searchanalytics/query), checked October 2, 2026. Reporting dimensions and extraction contract.

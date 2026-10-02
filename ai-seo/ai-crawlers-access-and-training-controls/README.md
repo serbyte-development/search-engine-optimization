@@ -19,7 +19,7 @@ Current examples, checked October 2, 2026:
 | GPTBot | Crawling for potential OpenAI foundation-model training |
 | ChatGPT-User | Certain user-triggered fetches and actions |
 
-The table is a purpose map, not an exhaustive bot inventory. Consult current vendor contracts before implementing a policy.[^google-control][^google-extended][^openai]
+The table maps selected product purposes. Consult current vendor contracts before implementing a policy.[^google-control][^google-extended][^openai]
 
 ## Separate OpenAI Search, Training, and User Requests
 

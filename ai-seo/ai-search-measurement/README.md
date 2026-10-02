@@ -23,6 +23,8 @@ Use [SEO Analytics & Measurement](../../seo-analytics/) to define event, scope, 
 
 **The dedicated report currently has no query/prompt dimension, dedicated AI click metric, or CTR.** Its data overlaps the broader Web performance report, so adding the two double counts overlapping observations.
 
+Do not calculate AI CTR by dividing general Web Search clicks or analytics sessions by these AI impressions; those sources do not provide a matched click population.
+
 Preserve property-versus-page aggregation, canonical URL credit, date zone, preliminary-data state, and row limits. A property impression can cover multiple links from that site, so page totals need not equal the property total.[^google]
 
 Use the report to answer which resources gained covered AI exposure and in which countries or devices. Hidden fan-out queries and the complete prompt population remain unavailable.
