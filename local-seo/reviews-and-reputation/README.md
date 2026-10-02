@@ -2,7 +2,7 @@
 
 Reviews are public customer evidence and a continuing source of operational feedback. A useful review program makes genuine experiences easier to share, handles problems responsibly, and helps customers judge the business.
 
-**A better rating cannot substitute for a better service.** Repeated complaints about availability, billing, or missed appointments need an operational response. Replying to each complaint without fixing the cause leaves the underlying problem intact.
+**Repeated complaints should trigger corrective action.** Problems with availability, billing, or missed appointments need an operational owner as well as a public response.
 
 ## Keep Reviews Attached to the Correct Location
 
@@ -14,11 +14,11 @@ Limit access to any private case details needed for follow-up. Public reviews an
 
 ## Invite Honest Feedback
 
-Use a neutral request after a genuine customer experience. Make it easy to find the correct location and let the customer decide whether to participate and what to say.
+**Use a neutral review process that leaves participation, rating, and wording to the customer.** Make it easy to find the correct location after a genuine customer experience.
 
 Google Maps prohibits incentives for reviews, discouraging negative feedback, selective solicitation of positive reviews, and requests for specified review content. Its rules also address staff solicitation quotas and pressure on customers at the premises.[^policy]
 
-Apply those rules to the whole process, including agencies and automated follow-up. Routing unhappy customers away from the public review option while directing only happy customers to it creates a biased collection process.
+Apply those rules to the whole process, including agencies and automated follow-up. Use the same neutral participation path regardless of whether the customer seems satisfied or unhappy.
 
 A suitable request can be simple: “If you would like to share your experience with this location, you can leave a review here.” Do not add a desired star rating, service keyword, employee name, or prewritten endorsement.
 
@@ -34,13 +34,13 @@ Classify the issue and assign the person who can resolve it:
 | Suspected policy violation | Preserve evidence and use the platform's reporting process |
 | Unclear or possibly misattributed experience | Investigate without publicly accusing the reviewer |
 
-An unfavorable opinion is not automatically a policy violation. Do not promise removal or pressure someone to change a review in exchange for resolving a legitimate problem.
+Treat an unfavorable opinion as customer feedback unless a specific platform policy violation applies. Do not promise removal or pressure someone to change a review in exchange for resolving a legitimate problem.
 
 Public replies should be factual, proportionate, and useful to the reviewer and future readers. Avoid arguing about private records in public or adding promotional keywords to every response.
 
 ## Close the Operational Loop
 
-Track the underlying issue separately from the reply. A reply can be published while the customer's problem remains unresolved.
+**Track resolution separately from the public reply.** A reply can be published while the customer's problem remains unresolved.
 
 Group recurring themes by location, service, and time period. Compare them with operational evidence: staffing changes, appointment availability, product issues, or process changes. Assign a corrective action and check whether the problem recurs.
 
@@ -58,15 +58,15 @@ For chains, show location-level results alongside any total. A strong brand aver
 
 ## Avoid Ranking Formulas Disguised as Review Advice
 
-Reviews can be relevant to local discovery and customer choice, but the evidence does not establish a universal count, velocity, or wording formula that guarantees rankings.
+**Review count, velocity, and wording have no established universal ranking formula.** Reviews can still matter to local discovery and customer choice.
 
-Sterling Sky has published small review-count cases, including a change around ten reviews, while explicitly noting that additional reviews do not guarantee better rankings.[^counts] A separate field test did not produce the expected ranking improvement from keyword-rich review text.[^text] Neither study establishes current universal weights; the text experiment's use of artificial reviews is not a method to copy.
+Sterling Sky has published small review-count cases, including a change around ten reviews, while explicitly noting that additional reviews do not guarantee better rankings.[^counts] A separate field test did not produce the expected ranking improvement from keyword-rich review text.[^text] Neither study establishes current universal weights. The text experiment's use of artificial reviews is unsuitable for operational use.
 
-**Do not ask customers to write ranking signals. Ask them to describe their experience.** The current Maps rules independently prohibit directing review content.[^policy]
+**Ask customers to describe their experience in their own words.** The current Maps rules prohibit directing review content.[^policy]
 
 If visibility changes during a review campaign, preserve the dates and investigate other changes before attributing the movement to reviews. [Local Search Visibility & Geography](../local-search-visibility-and-geography/) supplies the observation context, and [SEO Analytics & Measurement](../../seo-analytics/) covers causal interpretation.
 
 [^reviews]: Google Business Profile, [accounts.locations.reviews.list](https://developers.google.com/my-business/reference/rest/v4/accounts.locations.reviews/list). Location-level review retrieval, aggregates, and ordering; product contract checked October 2, 2026.
-[^policy]: Google Maps, [Prohibited & restricted content](https://support.google.com/contributionpolicy/answer/7400114?hl=en), especially fake engagement and rating manipulation, checked October 2, 2026. Platform participation rules, not ranking guidance.
-[^counts]: Joy Hawkins, Sterling Sky, [Does the Number of Google Reviews Impact Local Rankings?](https://www.sterlingsky.ca/number-of-reviews-impact-ranking/), April 30, 2025. Small practitioner cases; not a universal threshold.
+[^policy]: Google Maps, [Prohibited & restricted content](https://support.google.com/contributionpolicy/answer/7400114?hl=en), especially fake engagement and rating manipulation, checked October 2, 2026. Used only for platform participation rules.
+[^counts]: Joy Hawkins, Sterling Sky, [Does the Number of Google Reviews Impact Local Rankings?](https://www.sterlingsky.ca/number-of-reviews-impact-ranking/), April 30, 2025. Small practitioner cases with no universal threshold established.
 [^text]: Joy Hawkins, Sterling Sky, [Does the Text of a Google Review Affect Map Pack Rankings?](https://www.sterlingsky.ca/does-the-text-of-a-google-review-affect-map-pack-rankings/), January 25, 2023. Bounded field test with material methodological limitations.

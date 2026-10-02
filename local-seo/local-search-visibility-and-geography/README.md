@@ -2,9 +2,9 @@
 
 Local visibility describes how a business appears for a particular search in a particular context. The context includes the query, observation location, device, time, and Search or Maps surface.
 
-**There is no single rank that describes an entire local market.** A measurement near the business answers a different question from one across town. A brand query answers a different question from a service query.
+**A local rank is meaningful only with its observation context.** A measurement near the business answers a different question from one across town. A brand query answers a different question from a service query.
 
-Court-released testimony from Google's Pandu Nayak illustrates the principle: the same bank query can carry stronger nearby-branch intent on mobile and stronger online-banking intent on desktop.[^nayak] The testimony establishes context-sensitive intent, not a local-pack ranking formula.
+Court-released testimony from Google's Pandu Nayak illustrates the principle: the same bank query can carry stronger nearby-branch intent on mobile and stronger online-banking intent on desktop.[^nayak] The testimony establishes context-sensitive intent; the local-pack ranking formula remains undisclosed.
 
 ## Define the Market You Need to Observe
 
@@ -18,7 +18,7 @@ Record the design:
 - Device, language, result surface, and observation method.
 - Date, time, result depth, and treatment of missing results.
 
-A rank grid can expose spatial variation. Its value depends on the sampling design. Expanding the grid into places the business cannot serve may lower an average without revealing a business problem. Shrinking it around favorable points may improve the average without improving visibility anywhere.
+A rank grid can expose spatial variation. Its value depends on the sampling design. Choose points that represent the real market and keep them stable enough for comparison. Expanding into places the business cannot serve or shrinking around favorable points changes the question the grid answers.
 
 Keep the design stable for comparisons. When it changes, annotate the change and avoid joining the series as though nothing happened.
 
@@ -34,11 +34,11 @@ Use the measurement system that answers the question:
 | Website analytics | Observable behavior after a visit reaches the site |
 | Booking, lead, or sales records | Downstream outcomes that the business can verify |
 
-These datasets are related but not interchangeable. A profile action may never create a website session. A site visit can reach a general service page rather than the location page.
+These datasets answer different questions and use different counting rules. A profile action may never create a website session. A site visit can reach a general service page or the location page.
 
-The Business Profile Performance API distinguishes Search/Maps and desktop/mobile impressions. Its definitions deduplicate multiple impressions by a unique user within a day for each listed impression metric. A call click counts use of the profile's call button, not a confirmed conversation. Monthly keyword reporting can return a threshold instead of an exact value.[^performance]
+The Business Profile Performance API distinguishes Search/Maps and desktop/mobile impressions. Its definitions deduplicate multiple impressions by a unique user within a day for each listed impression metric. A call click records use of the profile's call button; a confirmed conversation requires downstream evidence. Monthly keyword reporting can return a threshold when the exact value is suppressed.[^performance]
 
-Preserve those definitions in reporting. Do not sum unlike metrics into “customers” or replace a below-threshold observation with an exact zero.
+Preserve those definitions in reporting. Keep unlike metrics separate, and retain a below-threshold observation as thresholded.
 
 ## Read the Geographic Pattern Before Choosing a Fix
 
@@ -55,17 +55,17 @@ Begin with a dated observation, then test explanations:
 
 The table is a diagnostic starting point. It does not assign a known cause from a pattern alone.
 
-## Geography Is Not a Service-Area Setting
+## Treat Service Area as Operating Data
 
-A service area communicates where the business works. It is not evidence that the business will appear equally throughout that area.
+A service area communicates where the business works. Local visibility still varies with the search and observation context.
 
-Sterling Sky's published observations found that adding distant service areas did not move the tracked businesses' visibility into those areas. The article includes older observations despite a September 2026 update date.[^service-area] Treat it as a counterexample to the guaranteed-radius claim, with the limits of practitioner evidence.
+Sterling Sky's published observations found that adding distant service areas did not move the tracked businesses' visibility into those areas. The article includes older observations despite a September 2026 update date.[^service-area] Treat it as bounded practitioner evidence against using the service-area field as a guaranteed visibility radius.
 
 Do not invent locations or alter business facts to improve a grid. Improve the real offering, accurate representation, useful web resources, and relevant local relationships. Measure whether those changes help the customer and the business.
 
 ## Understand the Evidence Behind Local Prominence
 
-A historical Google patent describes combining distance with forms of location prominence, including authoritative documents, references, and reviews.[^prominence] This documents a design that relates geography to evidence about a business. It does not publish today's weights, an exact radius, or a checklist that guarantees a local result.
+A historical Google patent describes combining distance with forms of location prominence, including authoritative documents, references, and reviews.[^prominence] This documents a design that relates geography to evidence about a business. Today's weights, exact radius, and production behavior remain undisclosed.
 
 Use the distinction when reading factor surveys and field tests. A practitioner may identify a useful diagnostic hypothesis without having access to the complete production system. Seek replication, record confounding changes, and preserve the sample limits.
 
@@ -73,7 +73,7 @@ Use the distinction when reading factor surveys and field tests. A practitioner 
 
 Before a meaningful intervention, preserve the query set, locations, observation settings, profile state, website state, and business outcome baseline. Record the exact implementation date and what changed.
 
-Reobserve the same design after enough time for the relevant system and customer behavior to respond. The interval depends on the change; a fixed universal waiting period is not justified.
+Reobserve the same design after enough time for the relevant system and customer behavior to respond. The interval depends on the change, so record the chosen window and why it fits the intervention.
 
 For a hypothetical clinic, correcting a broken booking link should first improve the ability to book. That correction does not need a ranking increase to be useful. Conversely, better map visibility without completed appointments may indicate an offering, availability, or measurement problem.
 
@@ -81,5 +81,5 @@ Report what changed, which observations support it, and which causes remain unce
 
 [^nayak]: US DOJ, [UPXD104](https://www.justice.gov/d9/2023-10/417254.pdf), PDF p. 51, citing Pandu Nayak's April 7, 2022 deposition. Mobile/desktop differences in local intent.
 [^performance]: Google Business Profile, [Performance API metric definitions](https://developers.google.com/my-business/reference/performance/rpc/google.mybusiness.performance.v1), checked October 2, 2026. Distinct surfaces, counting semantics, actions, and thresholded keyword observations.
-[^service-area]: Colan Nielsen, Sterling Sky, [Does the Service Area in Your Google Business Profile Impact Ranking?](https://www.sterlingsky.ca/does-the-service-area-in-google-my-business-impact-ranking/). Page dated September 22, 2026, with historical field observations; not a universal causal model.
+[^service-area]: Colan Nielsen, Sterling Sky, [Does the Service Area in Your Google Business Profile Impact Ranking?](https://www.sterlingsky.ca/does-the-service-area-in-google-my-business-impact-ranking/). Page dated September 22, 2026, with historical field observations and limited causal generalizability.
 [^prominence]: Google patent [US8046371B2](https://patents.google.com/patent/US8046371B2/en), 2011 grant, 2005 priority. Historical local-prominence design; current deployment and weights unverified.

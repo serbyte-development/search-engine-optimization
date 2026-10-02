@@ -10,7 +10,7 @@ Assign every real location a stable internal identifier and a responsible owner.
 
 Google's Business Profile API exposes a location ID and an account-unique store code for joining the profile to an organization's records. Its name field represents the real-world business name, and its address and service-area fields distinguish operating models.[^location]
 
-The registry is an operational design, not a Google scoring model. Organize it around decisions:
+The registry is an operational control system. Organize it around decisions:
 
 | Record | Question it must answer |
 | --- | --- |
@@ -27,17 +27,17 @@ Retain the date and evidence behind important facts. “The branch manager confi
 
 Use the real public name. Adding unrelated search phrases to that name corrupts the identity field. Describe services through the appropriate fields and the website.
 
-Categories have identifiers and localized labels. Select the category that truthfully describes the business, then add other categories only when they represent a real offering or business type.[^categories] The data structure establishes category semantics; it does not reveal an ideal number or ranking weight.
+Categories have identifiers and localized labels. **Select categories for what the business actually is.** Add other categories only when they represent a real offering or business type.[^categories] The data structure establishes category semantics; ideal counts and ranking weights remain undisclosed.
 
-Supported attributes vary with category and country and can change. Confirm the available options before publishing or synchronizing them.[^attributes] An accessibility field is a factual claim about the location. Fill it from verified information rather than copying another branch's values.
+Supported attributes vary with category and country and can change. Confirm the available options before publishing or synchronizing them.[^attributes] An accessibility field is a factual claim about the location. Fill it from verified information from that location.
 
 ## Model Storefronts and Service Areas Correctly
 
 Separate where customers may visit from where the business travels to serve them. The Location API treats customer-location-only businesses differently from storefronts.[^location]
 
-Keep the visible representation consistent with the actual operating model. A location that cannot receive customers should not imply that it can. A declared service area should describe where work is genuinely available.
+**Match the visible profile to the real operating model.** A location that cannot receive customers should not imply that it can. A declared service area should describe where work is genuinely available.
 
-Expanding that area is not a demonstrated way to buy a larger ranking radius. Sterling Sky's published field observations found no corresponding expansion in the cases it tracked. The article carries a September 2026 update date but includes older observations; it is bounded practitioner evidence, not a fresh controlled test of every service-area business.[^service-area]
+Sterling Sky's published field observations found no corresponding visibility expansion when the declared service area was enlarged in the cases it tracked. The article carries a September 2026 update date but includes older observations. Treat it as bounded practitioner evidence with limited generalizability.[^service-area]
 
 Evaluate geographic visibility through [Local Search Visibility & Geography](../local-search-visibility-and-geography/), using consistent observation points and queries.
 
@@ -51,7 +51,7 @@ For each important profile action, complete the same journey a customer would:
 - Inspect directions and arrival information where access is ambiguous.
 - Confirm that regular and exceptional hours match actual availability.
 
-Record the result and an owner for any failure. A successful profile submission is not the same as a working customer journey.
+Record the result and an owner for any failure. **Verify the live customer journey after every consequential profile change.**
 
 When tracking links or phone routes, preserve reliable customer access and maintain a consistent location join in analytics. [SEO Analytics & Measurement](../../seo-analytics/) covers measurement design; tracking convenience should not determine the business identity.
 
@@ -69,7 +69,7 @@ Compare the live representation with verified business facts. Classify differenc
 | Two records may describe the same place | Investigate identity and ownership before creating another profile or removing a record |
 | Change is still pending or disputed | Keep the state visible; do not mark it complete merely because it was submitted |
 
-Avoid blindly overwriting every external change. A customer or platform update may reveal a real operational change your internal system missed.
+Investigate external changes before overwriting them. A customer or platform update may reveal a real operational change your internal system missed.
 
 ## Govern Location Changes
 
@@ -83,11 +83,11 @@ For a chain, assign field-level responsibility. Operations may own hours, the lo
 
 ## Verify Completion
 
-A correction is complete when the intended representation is live and the customer route works. Record the location, change, affected systems, verification date, and any unresolved differences.
+**A correction is complete when the intended representation is live and the customer route works.** Record the location, change, affected systems, verification date, and any unresolved differences.
 
 Measure preventable errors, time to correction, repeated data conflicts, and failed customer journeys. These are direct operational results. A profile completeness score alone cannot establish accuracy or explain a ranking change.
 
-[^location]: Google Business Profile, [Location resource](https://developers.google.com/my-business/reference/businessinformation/rest/v1/locations). Identity, store-code, name, and operating-model contracts. Used for product behavior, not ranking claims.
+[^location]: Google Business Profile, [Location resource](https://developers.google.com/my-business/reference/businessinformation/rest/v1/locations). Identity, store-code, name, and operating-model contracts. Used only for product behavior.
 [^categories]: Google Business Profile, [Categories resource](https://developers.google.com/my-business/reference/rest/v4/categories). Structured category identifiers and labels.
 [^attributes]: Google Business Profile, [Manage Attributes](https://developers.google.com/my-business/content/attributes), checked October 2, 2026. Available attributes are dynamic and category/country dependent.
 [^service-area]: Colan Nielsen, Sterling Sky, [Does the Service Area in Your Google Business Profile Impact Ranking?](https://www.sterlingsky.ca/does-the-service-area-in-google-my-business-impact-ranking/). Page dated September 22, 2026; includes earlier field observations. Limited practitioner evidence.
