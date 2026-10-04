@@ -70,10 +70,6 @@ A canonical element is one signal inside a larger implementation. Check that the
 
 Google explicitly warns against declaring different canonical URLs for the same page through different techniques. Its guidance also recommends linking internally to the URL you consider canonical.[^signals]
 
-![Two duplicate URLs declare the same preferred canonical, which is compared with Google's separately selected URL in URL Inspection](../../z-assets/images/canonical-preference-and-selection.svg)
-
-The solid arrows show publisher declarations. The dashed comparison separates that intended representative from the canonical Google actually selected.
-
 Signal consistency is especially important during migrations. Redirects, canonical annotations, internal links, and sitemaps should move together toward the new URL set.[^moves]
 
 ## Keep Canonicalization Separate from Crawl and Index Controls

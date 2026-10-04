@@ -4,11 +4,10 @@
 
 - [Project Overview](./pages/project-overview.md) — Project purpose, the GitHub publishing experiment, and global rules for continuing the work.
 - [Content Authoring](./pages/content-authoring.md) — Public writing standards and a suggested loop for the main agent, deep researcher, editor, and myth scout.
-- [Current Plan](./pages/current-plan.md) — Completed local prose revision and diagrams, private checkpoint state, review/publication queue, and three intentional deferrals.
+- [Current Plan](./pages/current-plan.md) — Where work stopped, unfinished roots, the next research cycle, and the outstanding search-visibility experiment.
 - [Deep Research Agent](./pages/research-agent.md) — Deep investigation of a chosen topic, supplying the main agent with evidence, mechanisms, contradictions, and open questions.
 - [Editorial Agent](./pages/editorial-agent.md) — Writing and presentation review, with editorial commits returned to the main agent for approval or revision.
-- [Myth Backlog](./pages/seo-myths.md) — Resolved myth dispositions from the October 2 review and the intentional Local EXIF deferral.
+- [Myth Backlog](./pages/seo-myths.md) — Unpublished myth candidates, the Local SEO research question, and concise dispositions that prevent repeated review.
 - [Myth Scout](./pages/myth-scout.md) — Discover practitioner misconceptions alongside editorial review and recommend useful myths to the main agent.
 - [Project Memory](./pages/project-memory.md) — Durable lessons from building the project that help work across future pages and topic clusters.
-- [Research Methodology](./pages/research-methodology.md) — Research tools, required source-family coverage, evidence limits, corroboration, and claim-strength judgment for public SEO writing.
-- [Search Visibility Experiment](./pages/search-visibility-experiment.md) — Verified pre-publication state, proposed URL/query sample, and the measurements needed to test GitHub search visibility.
+- [Research Methodology](./pages/research-methodology.md) — Required research breadth, evidence limits, corroboration, and claim-strength judgment for public SEO writing.

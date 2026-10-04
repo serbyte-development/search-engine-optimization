@@ -10,8 +10,6 @@ Investigate the topic assigned by the main agent in substantial depth. Build eno
 
 Follow [Research Methodology](./research-methodology.md) across every approved source family. Trace claims to original sources, investigate underlying mechanisms, seek independent corroboration, and test competing explanations.
 
-Use its [research tools workflow](./research-methodology.md#research-tools) for native `web.run`, live Google access, and MCP source fetching. Keep the tool configuration and access guidance in that canonical section.
-
 Follow promising leads beyond the initial search results. Examine production relevance, historical changes, limitations, and contradictions. Make remaining uncertainty explicit.
 
 ## Findings to return

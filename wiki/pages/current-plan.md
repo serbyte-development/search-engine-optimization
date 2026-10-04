@@ -1,5 +1,5 @@
 ---
-summary: "Completed local prose revision and diagrams, private checkpoint state, review/publication queue, and three intentional deferrals."
+summary: "Where work stopped, unfinished roots, the next research cycle, and the outstanding search-visibility experiment."
 paths:
   - seo-content/
   - link-building/
@@ -9,32 +9,46 @@ paths:
   - ecommerce-seo/
   - international-seo/
   - ai-seo/
-  - technical-seo/
-  - on-page-seo/
 ---
 
 # Current Plan
 
-Repository reviewed 2026-10-02. **The requested local revision is complete:** all 28 public READMEs changed in the completion pass have been substantively rewritten around ranking mechanisms, practical decisions, and diagnostic evidence.
+Repository checked 2026-09-22.
 
-## Completed scope
+## Resume point
 
-[Link Building](../../link-building/) is complete through Link Earning & Linkable Assets, Digital PR, and Backlink Analysis & Monitoring. The six previously unfinished roots—[Local SEO](../../local-seo/), [SEO Strategy](../../seo-strategy/), [SEO Analytics & Measurement](../../seo-analytics/), [Ecommerce SEO](../../ecommerce-seo/), [International SEO](../../international-seo/), and [AI SEO](../../ai-seo/)—now have substantive root pages and 16 child guides.
+Link Building root research, parent landing page, editorial review, and myth pass established the initial Level 2 architecture on 2026-09-21. Link Prospecting & Outreach completed focused research, its substantive landing page, and myth review on 2026-09-22. It remains one page with no deeper children.
 
-The main author wrote and reviewed the revised prose, using fresh research synthesis, the actual installed copywriting skill, and editorial challenges. Body text is approximately 35% shorter, with stronger source-backed conclusions and fewer administrative instructions. Review preserved the retained Technical and On-Page corrections in [Myth Backlog](./seo-myths.md). The earlier completion pass is superseded by this revision.
+1. **Link Prospecting & Outreach**
+2. **Link Earning & Linkable Assets**
+3. **Digital PR**
+4. **Backlink Analysis & Monitoring**
 
-Eight selective diagrams using the installed `diagram-design` skill were browser-rendered, visually inspected, and committed locally in `a21f03c`. Their fit was rechecked after the rewrite. HTML/SVG pairs remain in `z-assets/images/`; GitHub's Markdown renderer preserved all eight SVG embeds and alt text. Markdown links, anchors, and footnotes pass validation.
+Continue with **Link Earning & Linkable Assets**. Research each remaining child from a blank slate before creating its directory. Root `MEMORY.md` holds the temporary Link Building cluster handoff.
 
-## Review and publication queue
+After Link Building, the unfinished roots are:
 
-The repository remains private. Checkpoint `249fc2449bbe7c05222f8c9b768bff0f198b6d60` was explicitly authorized and pushed to `origin/main` on October 2. Subsequent diagram and prose work stays local until further authorization. The [Search Visibility Experiment](./search-visibility-experiment.md) records the pre-publication baseline, proposed URL/query panel, and observation method. Indexing and ranking outcomes remain unmeasured.
+- [Local SEO](../../local-seo/)
+- [SEO Strategy](../../seo-strategy/)
+- [SEO Analytics & Measurement](../../seo-analytics/)
+- [Ecommerce SEO](../../ecommerce-seo/)
+- [International SEO](../../international-seo/)
+- [AI SEO](../../ai-seo/)
 
-Review the revised reader-facing prose from this local state; do not treat the old checkpoint as the latest copy. Any further push or publication needs its own authorization, including destination and visibility. After authorized public publication, record the released commit and date, verify public access, and begin dated observations. Recheck time-sensitive product contracts if publication occurs materially after the October 2 source review.
+These roots currently contain brief introductions and await substantive research and child-structure decisions.
 
-## Intentional deferrals
+## Continue Link Building
 
-- **Video SEO:** resolve ownership across several roots and platform-specific workflows.
-- **Programmatic SEO:** resolve ownership across content production, strategy, information architecture, and technical implementation.
-- **Local image geotagging/EXIF:** the Local cluster is complete, but this narrow ranking claim remains unadjudicated. See [Myth Backlog](./seo-myths.md#intentional-local-seo-deferral).
+For each planned child, read the Link Building parent, relevant neighboring pages, root `MEMORY.md`, and [Project Memory](./project-memory.md). Assign the [Deep Research Agent](./research-agent.md) to investigate the child from a blank slate before creating its directory. [Content Authoring](./content-authoring.md) provides the writing and review loop.
 
-For newly authorized authoring, use [Content Authoring](./content-authoring.md) and [Project Memory](./project-memory.md). Reuse the established research, editorial, and myth-scout conversations when available; their role pages provide replacement instructions.
+## Continue another root
+
+The main agent chooses an unfinished root and reads its public README, relevant neighboring pages, and [Project Memory](./project-memory.md). Assign the [Deep Research Agent](./research-agent.md) to investigate its structure from a blank slate. [Content Authoring](./content-authoring.md) provides the suggested writing and review loop.
+
+The main agent orchestrates [researcher](./research-agent.md) `seo-researcher`, [editor](./editorial-agent.md) `seo-web-editor`, and [myth scout](./myth-scout.md) `seo-myth-scout`. Reuse their conversations when available and initialize replacements from the role pages.
+
+## Open work
+
+- Establish an indexing/ranking baseline before the experiment's publication and observation phase. Record sampled directory/file URLs, query targets, dates, and observed visibility. This handoff has no recorded baseline or validated outcome.
+- Revisit Video SEO during specialization research; its ownership crosses several roots.
+- Local SEO owns the deferred geotagging/EXIF ranking question in [Myth Backlog](./seo-myths.md). Other retained candidates await publication judgment.

@@ -4,7 +4,7 @@ summary: "Project purpose, the GitHub publishing experiment, and global rules fo
 
 # Project Overview
 
-This repository contains an SEO knowledge base intended for open-source publication, organized as a topical website cluster on GitHub. The root README serves as the homepage; topic directories and their READMEs serve as landing pages. Contextual links connect related resources. The [Search Visibility Experiment](./search-visibility-experiment.md) records the current publication state.
+This repository contains an open-source SEO knowledge base organized as a topical website cluster on GitHub. The root README serves as the homepage; topic directories and their READMEs serve as landing pages. Contextual links connect related resources.
 
 The experiment's goal is to determine whether directory and file URLs can independently index and earn meaningful visibility for SEO queries beyond developer-documentation searches.
 

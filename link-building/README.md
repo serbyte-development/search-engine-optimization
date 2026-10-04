@@ -1,92 +1,322 @@
 # Link Building
 
-**Links contribute relevance evidence as well as link-graph evidence.** Google's disclosed ranking systems place Anchors inside query-dependent Topicality and PageRank inside broader quality evaluation.[^pxr0356][^pxr0357] The useful question is what relationship a link creates for the target page.
+Link Building is the deliberate acquisition and stewardship of external hyperlinks pointing to a site's resources.
 
-That makes the useful acquisition unit a **source page linking to a particular resource in a meaningful context**. A referring-domain total hides most of that relationship. Build links to pages that deserve the reference, from publishers whose readers have a reason to follow it.
+External links can carry several kinds of evidence at once. Anchor text and source context can describe the destination. The web link graph contributes to PageRank and Google's broader quality systems. The source page, relationship, spam state, and other properties can also affect how Google represents the link.[^pxr0356][^pxr0357][^anchors][^anchor-source]
 
-## Evaluate the Page and the Reference
+[SEO Authority](../seo-fundamentals/authority/) explains link-derived and source-level authority. Link Building owns the publisher workflows for earning, requesting, evaluating, measuring, and maintaining external links.
 
-Google's internal anchor structures represent source quality, PageRank-related information, anchor words, surrounding text, outdegree, placement, timing, and spam information.[^anchors][^anchor-source] These are distinct properties; a domain score cannot summarize them for every link.
+## The Four Link Building Workflows
 
-Use four questions to qualify an opportunity:
+Four Level 2 workflows organize the cluster:
 
-| Question | What to inspect | Decision |
-| --- | --- | --- |
-| **Why this source?** | The actual article, publisher, audience, and editorial history | Prefer a real publication or functional resource over pages created to sell placements |
-| **Why this target?** | The claim, explanation, tool, or evidence the source needs | Link to the page that fulfills that reference |
-| **Why this passage?** | Anchor wording and surrounding context | Make the destination's relevance clear to the reader |
-| **Will the relationship last?** | Continued usefulness, maintenance, and referral activity | Favor references that belong in the source after promotion ends |
-
-A specialist's small reference site can be a better prospect than a high-metric domain selling unrelated articles. Domain metrics can help sort candidates; the source-to-target relationship should decide where effort goes.
-
-## Choose the Acquisition Method From the Reference Need
-
-| Situation | Useful approach |
+| Area | Reader job |
 | --- | --- |
-| A specific page would improve by citing your resource | [Link Prospecting & Outreach](./link-prospecting-and-outreach/): qualify the page and make a precise request |
-| Publishers repeatedly need a statistic, explanation, dataset, or tool | [Link Earning & Linkable Assets](./link-earning-and-linkable-assets/): supply the missing reference and help those publishers find it |
-| New evidence or expertise changes a story journalists cover | [Digital PR](./digital-pr/): make the finding reportable and verifiable |
-| Valuable references already exist but may be broken or disappearing | [Backlink Analysis & Monitoring](./backlink-analysis-and-monitoring/): verify and repair the relationship |
+| **[Link Prospecting & Outreach](./link-prospecting-and-outreach/)** | Find plausible linking opportunities, qualify them, make relevant requests, and track placements. |
+| **[Link Earning & Linkable Assets](./link-earning-and-linkable-assets/)** | Create or expose resources that other publishers independently choose to reference. |
+| **Digital PR** | Turn newsworthy data, expertise, events, or stories into earned media coverage, mentions, and links. |
+| **Backlink Analysis & Monitoring** | Understand the existing backlink graph, measure acquisition, detect meaningful losses, reclaim value, and diagnose risk. |
 
-Competitor backlinks help identify these situations. Inspect what was cited and why. Copying a competitor's domain list without matching the underlying reference need produces weak prospects.
+These workflows operate on the same underlying link systems. Prospecting and outreach asks individual publishers for a relationship. Link earning creates resources that attract references. Digital PR works through media and journalist workflows. Backlink analysis maintains and interprets the resulting external graph.
 
-## Earn Links to the Resource That Needs to Compete
+Tactics such as broken-link building, resource-page outreach, guest contributions, unlinked mentions, competitor backlink research, and link reclamation fit inside these workflows.
 
-A campaign can earn many links to a research asset while its commercial target barely changes. First establish which page receives the links and which queries that page should serve. Then connect related resources through useful [internal links](../on-page-seo/internal-linking/).
+## Links Carry Relevance and Graph Evidence
 
-For example, a parts retailer might publish original failure-rate data that mechanics cite. The study should explain the measurements and link relevant component categories where they help readers act on the findings. A campaign about an unrelated viral topic provides a less direct relationship to the retailer's commercial resources.
+Google engineer Hyung-Jin Kim described **Anchors, Body, and Clicks** as fundamental components of query-dependent Topicality. In that model, an anchor is evidence from a source page pointing to a target document.[^pxr0356] An earlier internal Google presentation summarized anchors as what the web says about a document.[^life-click]
 
-This is a practical inference from anchor relevance and link-graph mechanisms, not a promise that authority moves between pages at a fixed rate. PageRank remains a quality input, while the published internal structures and patents do not reveal a transferable amount per link.[^pxr0357][^pagerank][^nearest-seeds]
+PageRank represents a separate graph mechanism. Kim described PageRank as one input to Google's Quality system, and Pandu Nayak independently said PageRank remains a factor in page-quality signals.[^pxr0356][^pxr0357]
 
-## Read Anchors in Context
+Google's internal `GDocumentBase` documentation identifies `PagerankNS`, PageRank-NearestSeeds, as the production PageRank value.[^pagerank] A Google patent separately documents a compatible link-graph system based on distance from high-quality seed pages.[^nearest-seeds] The exact production formula, seed set, refresh cadence, and weight remain undisclosed.
 
-Anchor wording helps describe a destination. The surrounding passage also matters to the represented relationship.[^pxr0356][^anchors] Seek an accurate description that fits the publisher's sentence.
+This gives external links two important conceptual roles:
 
-Google also represents anchor spam, phrase patterns, and trusted-anchor comparisons.[^spam][^anchor-stats][^trusted] A campaign built around prescribed exact-match percentages mistakes a detectable pattern for a ranking recipe.
+| Role | What the link can contribute |
+| --- | --- |
+| **Descriptive relationship** | Anchor wording and surrounding source context can help describe the target in relation to a query. |
+| **Graph relationship** | The source-to-target edge participates in link-graph evidence such as PageRank. |
 
-Link attributes express another part of the relationship. Google treats `nofollow`, `sponsored`, and `ugc` as hints; its 2019 announcement does not promise ranking credit for an individual qualified link.[^nofollow]
+A backlink count measures observed relationships. The ranking value of those relationships varies.
 
-Compensation changes the relationship. Qualify paid placements appropriately and evaluate sponsorship through its business return. Google's SpamBrain announcement describes neutralizing unnatural links, so buying placements to manufacture ranking credit introduces a different risk from earning independent editorial references.[^spambrain]
+## Link Value Is Multi-Dimensional
 
-## Measure What the Campaign Actually Changed
+Google's internal anchor structures preserve many dimensions of a link relationship.
 
-Start with the target pages and their query populations. Record the campaign dates alongside content edits, internal-link changes, and other promotion.
+`AnchorsAnchor` and `AnchorsAnchorSource` represent concepts including:[^anchors][^anchor-source]
 
-Measure three distinct results:
+- anchor words and surrounding context
+- source page and source site information
+- source PageRank and related quality information
+- source outdegree
+- high-, medium-, and low-quality source classifications
+- spam-related information
+- same-domain or locality relationships
+- PageRank-related link weight
+- first-seen and update timing
+- link order and source-document position
+- repeated or parallel links
 
-- **Acquisition:** verified source pages, independent publishers, linked targets, context, attributes, and retention.
-- **Search:** impressions, clicks, and visibility for the affected resources and query families.
-- **Business:** useful referral visits, qualified leads, sales, and relationships.
+For publisher analysis, evaluate a link opportunity across several dimensions:
 
-A placement is directly observable. Its isolated contribution to a ranking change usually is not. Use a credible comparison when making a causal claim; [SEO experiments](../seo-analytics/seo-experiments-and-causal-evaluation/) explain the available designs.
+1. **Source page:** Is this a real and useful resource that can reasonably cite the target?
+2. **Relationship:** Why would a reader benefit from following this source-to-target connection?
+3. **Relevance:** Does the source passage and anchor make the destination relationship clear?
+4. **Target quality:** Is the destination genuinely useful for the reference being made?
+5. **Editorial independence:** Is the publisher making a genuine editorial or functional decision?
+6. **Source quality:** Does the linking resource show credible editorial, informational, or functional value?
+7. **Spam state:** Does the placement show manufactured, automated, network, or anchor-manipulation patterns?
+8. **Referral value:** Can the relationship produce useful visits, customers, citations, recognition, or partnerships?
+9. **Durability:** Is the link likely to remain because it belongs in the source resource?
 
-The fastest repair opportunity is often an existing valuable reference pointing to a broken resource. Restore the resource or an equivalent successor before paying to acquire more links.
+This is a publisher evaluation framework. Google exposes no equivalent public link-quality score.
+
+## Use Domain Metrics as Triage Proxies
+
+Commercial metrics such as Ahrefs Domain Rating, Moz Domain Authority, and Semrush Authority Score can help sort large prospect sets and compare backlink profiles within the same tool.
+
+They represent each provider's own crawl data and scoring model. [SEO Authority](../seo-fundamentals/authority/) covers their conceptual boundary in more depth.
+
+Google's disclosed systems separately represent PageRank, source-page quality, link context, spam, site-level authority information, and other dimensions.[^pagerank][^anchors][^quality]
+
+Use third-party authority metrics for triage, then review the source page, relationship, and target before accepting or rejecting an opportunity.
+
+Estimated organic traffic on a linking page can indicate referral potential and help prioritize investigation. Current evidence establishes no Google link-weight multiplier based on third-party traffic estimates.
+
+## Anchor Text Describes the Target
+
+Google stores anchor words and nearby context, and court-released evidence places Anchors inside Topicality.[^pxr0356][^anchors]
+
+External anchor text is usually controlled by the linking publisher. The defensible acquisition goal is an accurate, natural description of the destination that fits the source context.
+
+Internal Google structures also expose anchor-spam, trusted-anchor, phrase-pattern, and changing-anchor information.[^spam][^anchor-stats][^trusted]
+
+Those systems establish that Google can evaluate link and anchor patterns. They expose no safe exact-match percentage, branded-anchor quota, or publisher-reproducible spam threshold.
+
+## Link Placement and Context Can Matter Without a Public Multiplier
+
+Google's historical Reasonable Surfer patent models link features including placement, anchor wording, surrounding words, visual prominence, source-page context, and same-domain relationships.[^reasonable-surfer] Current internal anchor data independently preserves source context and position information.[^anchors]
+
+These sources support evaluating a link in its actual page context. They establish no fixed body-versus-footer multiplier or single placement rule.
+
+A useful external link belongs where it makes sense for the source resource and its readers.
+
+## Relationship Attributes Describe the Link
+
+Google introduced `sponsored` and `ugc` in 2019 and changed `nofollow` so these attributes act as hints about how links should be considered for Search.[^nofollow]
+
+This creates several relationship states:
+
+| Relationship | Appropriate interpretation |
+| --- | --- |
+| **Ordinary editorial link** | A publisher independently chooses to reference the destination. |
+| **Sponsored or paid relationship** | Compensation influenced the placement; qualify the relationship appropriately. |
+| **User-generated link** | The link comes from user-submitted content where `ugc` can describe the relationship. |
+| **Other qualified relationship** | `nofollow` can identify a link whose relationship the publisher wants to qualify. |
+
+A followed link carries no guaranteed ranking credit. Qualified links can still have discovery, referral, reputation, and business value.
+
+## Separate Legitimate Relationships From Manufactured Ranking Credit
+
+Google's internal systems expose anchor-spam classification, penalties, trusted-anchor comparison, redundant-anchor handling, and backlink-related spam information.[^spam][^anchor-stats][^trusted] Google has also publicly described SpamBrain systems that can neutralize unnatural links.[^spambrain]
+
+Google's link-spam policy identifies manipulative patterns including buying or selling links for ranking purposes, excessive exchanges, automated link creation, low-quality directory or bookmark links, optimized links in distributed content, and other schemes intended to manipulate rankings.[^link-spam]
+
+Business relationships can create legitimate links. Sponsorships, partnerships, advertising, associations, contributions, and events can have real value. Describe compensated relationships accurately and keep the business objective separate from attempts to manufacture ranking credit.
+
+## Choose the Workflow That Matches the Opportunity
+
+### Link Prospecting & Outreach
+
+Use direct acquisition when a specific publisher has a defensible reason to reference the target.
+
+Common prospect sources include:
+
+- pages linking to comparable or competing resources
+- broken references where the target is a legitimate replacement
+- resource pages and curated references
+- unlinked mentions where a link improves attribution or navigation
+- publishers covering related research or topics
+- partners, associations, and existing relationships
+- legitimate industry directories
+- guest or expert contributions with a real editorial purpose
+
+Competitor backlink analysis generates leads. A competitor link shows that a relationship has existed; the current source page and target fit still require review.
+
+### [Link Earning & Linkable Assets](./link-earning-and-linkable-assets/)
+
+Some resources attract links because they satisfy a recurring reference need.
+
+Examples can include:
+
+- proprietary datasets and original studies
+- experiments and surveys
+- calculators, tools, and templates
+- reference databases and statistics resources
+- technical documentation
+- original maps, imagery, and visualizations
+- useful interactive resources
+- primary research and public evidence
+
+[SEO Content](../seo-content/) owns planning, production, and maintenance of the resource itself. Link Building owns understanding the linking audience, distribution, external acquisition, and backlink response.
+
+### Digital PR
+
+Digital PR uses media relationships and newsworthiness to earn coverage. Data-led campaigns, expert commentary, reactive responses, events, and original stories can generate linked and unlinked media mentions.
+
+Digital PR uses a distinct workflow built around journalist research, story validation, timing, methodology, pitching, and coverage measurement.
+
+Track links and mentions separately. A brand mention has no established PageRank or anchor relationship unless it includes a hyperlink.
+
+### Backlink Analysis & Monitoring
+
+Backlink stewardship examines what already exists.
+
+Typical work includes:
+
+- auditing referring pages and domains
+- measuring campaign acquisition
+- identifying meaningful lost links
+- reclaiming links after URL changes or broken targets
+- monitoring important placements
+- finding linked pages that now redirect or fail
+- reviewing suspicious acquisition histories
+- using competitor profiles to understand external relationship patterns
+
+Technical fixes for redirects, canonicals, status codes, and indexing belong to [Technical SEO](../technical-seo/). Link Building detects external relationship problems and routes implementation to the appropriate owner.
+
+## Measure Acquisition and Outcomes Separately
+
+Link Building produces observable campaign outputs. Search and business outcomes occur downstream.
+
+### Acquisition output
+
+Track:
+
+- qualified prospects
+- outreach and responses
+- earned placements
+- live links
+- unique referring pages and domains
+- target URLs
+- anchor and surrounding context
+- relationship qualification
+- campaign source
+- retained and lost placements
+
+Backlinks and referring domains are inventory measurements. Google's disclosed link systems provide no basis for treating each as an equal authority unit.
+
+### Search outcome
+
+For targeted resources and query sets, measure:
+
+- impressions and clicks
+- ranking distributions
+- organic traffic
+- query breadth
+- conversions
+
+Link attribution is difficult because content, competitors, internal links, demand, algorithms, and other external links change concurrently.
+
+### Referral and business outcome
+
+Also measure:
+
+- referral visits
+- assisted conversions
+- leads or revenue
+- subscriber growth
+- partnerships and relationships
+- brand or media outcomes where relevant
+
+A link can create useful business value even when its isolated ranking contribution remains unmeasurable.
+
+## Keep Link Building in Its External-Relationship Domain
+
+| Topic | Primary home |
+| --- | --- |
+| Meaning of authority, PageRank concepts, and third-party authority metric boundaries | [SEO Authority](../seo-fundamentals/authority/) |
+| Internal links between resources on the same site | [Internal Linking](../on-page-seo/internal-linking/) |
+| Resource identity, hierarchy, relationships, split/merge decisions | [Information Architecture](../seo-fundamentals/information-architecture/) |
+| Creation and maintenance of linkable resources | [SEO Content](../seo-content/) |
+| PageRank, Topicality, Quality/Q*, anchor processing, spam systems | [How Google Search Works](../how-google-search-works/) |
+| Portfolio priorities, budgets, staffing, vendors, and channel risk | [SEO Strategy](../seo-strategy/) |
+| Redirects, canonicals, crawl/index state, and broken-target implementation | [Technical SEO](../technical-seo/) |
+| Local citations, NAP consistency, and local-specific relationships | [Local SEO](../local-seo/) |
+| AI citations and generative-answer visibility | [AI SEO](../ai-seo/) |
+
+Broader public relations can pursue reputation, awareness, journalist relationships, brand coverage, and business goals beyond SEO. The Digital PR child focuses on the SEO-facing acquisition and measurement workflow while preserving those broader outcomes.
+
+## Avoid Link-Building Formulas
+
+Google's disclosed systems support a multi-dimensional view of external links. They provide no publisher formula for:
+
+- a minimum DR or DA threshold
+- an exact PageRank amount transferred by one link
+- a referring-domain count needed to outrank a competitor
+- an organic-traffic threshold for linking pages
+- an exact-match anchor percentage
+- a branded-anchor percentage
+- a body-link placement multiplier
+- a fixed number of links to build each month
+- a safe link-velocity curve
+- a universal freshness bonus for new backlinks
+- a rule that only the first link from a domain matters
+- a rule that every link must come from an exact topical niche
+
+Use metrics and formulas to guide investigation. Make acquisition decisions from the actual relationship.
+
+## A Practical Link Building Workflow
+
+1. **Choose the target resource and objective.** Establish what deserves external references and why.
+2. **Record the baseline.** Capture backlink, search, referral, and business evidence before the campaign.
+3. **Choose an acquisition mode.** Use direct outreach, link earning, Digital PR, or a combination suited to the opportunity.
+4. **Qualify the relationship.** Evaluate the source page, context, target fit, editorial independence, spam risk, referral value, and durability.
+5. **Execute the workflow.** Use the relevant child process for prospecting, asset promotion, media relations, or stewardship.
+6. **Verify the outcome.** Record linked and unlinked placements, attributes, targets, anchors, context, and campaign source.
+7. **Measure downstream response.** Compare search, referral, conversion, and relationship outcomes with the baseline.
+8. **Monitor meaningful changes.** Detect important link losses, broken targets, and acquisition-quality problems.
+9. **Reclaim or iterate when worthwhile.** Repair valuable relationships and improve the next campaign from observed evidence.
 
 ## Myths
 
 ### Domain Authority or Domain Rating is Google's authority score
 
-**DR, DA, and similar scores describe a vendor's model.** Google separately represents PageRank, source quality, site-level signals, anchor context, and spam.[^pagerank][^quality][^anchors] Use commercial scores to sort a large list, then inspect the actual page.
+Moz Domain Authority, Ahrefs Domain Rating, Semrush Authority Score, and similar metrics are third-party models. They can help compare and filter large datasets inside the tool that created them.
+
+Google's disclosed systems separately represent production PageRank, site-level authority information, source-page quality, anchor context, spam information, and other link properties.[^pagerank][^quality][^anchors]
+
+Use commercial authority metrics as workflow proxies. Google's PageRank, Q*, `siteAuthority`, and the ranking value of a specific link remain separate and undisclosed by those metrics.
 
 ### Nofollow links never count for anything
 
-A qualified link can send relevant visitors and introduce your work to other publishers. Google's hint treatment also rules out treating the attribute as a complete explanation of Search behavior.[^nofollow] Value the observed relationship without inventing guaranteed ranking credit.
+Google changed `nofollow` in 2019 so `nofollow`, `sponsored`, and `ugc` act as hints about which links Search should consider or exclude.[^nofollow]
+
+The attribute describes the relationship. A qualified link can still create referral traffic, discovery, reputation, and business value. Google exposes no publisher formula for when a particular qualified link contributes to ranking systems.
 
 ### There is a safe anchor-text percentage for backlinks
 
-No disclosed system provides a safe quota. Anchor relevance and anchor-spam analysis coexist.[^pxr0356][^spam][^trusted] Accurate external descriptions are a better acquisition objective than manufactured ratios.
+Google uses anchor text as relevance evidence and internally represents surrounding context, phrase patterns, spam information, trusted anchors, and changing-anchor statistics.[^pxr0356][^anchors][^spam][^anchor-stats][^trusted]
 
-For the underlying systems, see [Topicality](../how-google-search-works/ranking/topicality/), [Quality](../how-google-search-works/ranking/quality/), and [SEO Authority](../seo-fundamentals/authority/).
+Those systems provide no publisher-facing percentage for exact-match, branded, partial-match, naked-URL, or generic anchors. Treat externally controlled anchor wording as part of the real source-to-target relationship and evaluate it in context.
+
+## Evidence and Interpretation
+
+Court-released Google engineer interviews directly establish Anchors as query-dependent relevance evidence and PageRank as a current input to Google's Quality systems. Content Warehouse artifacts provide deeper structural evidence for anchor text, source context, source quality, PageRank-related weighting, timing, redundancy, and spam processing. Exact current weights and publisher-facing formulas remain undisclosed.
+
+Google patents provide compatible historical mechanisms for link placement and seed-distance graph ranking with normal patent limits. Google's public nofollow and SpamBrain announcements describe relationship qualification and link-spam neutralization without exposing ranking weights. The acquisition taxonomy and opportunity-evaluation framework are project synthesis informed by these mechanisms and practitioner workflows.
 
 [^pxr0356]: [DOJ PXR0356: interview with Google engineer Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl), February 18, 2025.
 [^pxr0357]: [DOJ PXR0357: interview with Google engineer Pandu Nayak](https://www.justice.gov/atr/media/1398866/dl), January 31, 2025.
+[^life-click]: [DOJ UPX0004: Life of a Click](https://www.justice.gov/atr/media/1322476/dl).
 [^anchors]: [Google Content Warehouse: AnchorsAnchor](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.AnchorsAnchor.html).
 [^anchor-source]: [Google Content Warehouse: AnchorsAnchorSource](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.AnchorsAnchorSource.html).
 [^pagerank]: [Google Content Warehouse: GDocumentBase](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.GDocumentBase.html).
-[^nearest-seeds]: [Google patent US9165040B1: Producing a ranking for pages using distances in a web-link graph](https://patents.google.com/patent/US9165040B1/en).
+[^quality]: [Google Content Warehouse: CompressedQualitySignals](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompressedQualitySignals.html).
 [^spam]: [Google Content Warehouse: IndexingDocjoinerAnchorSpamInfo](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.IndexingDocjoinerAnchorSpamInfo.html).
 [^anchor-stats]: [Google Content Warehouse: IndexingDocjoinerAnchorStatistics](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.IndexingDocjoinerAnchorStatistics.html).
 [^trusted]: [Google Content Warehouse: IndexingDocjoinerAnchorTrustedInfo](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.IndexingDocjoinerAnchorTrustedInfo.html).
+[^reasonable-surfer]: [Google patent US8117209B1: Ranking documents based on user behavior and/or feature data](https://patents.google.com/patent/US8117209B1/en).
+[^nearest-seeds]: [Google patent US9165040B1: Producing a ranking for pages using distances in a web-link graph](https://patents.google.com/patent/US9165040B1/en).
 [^nofollow]: [Google: Evolving nofollow, new ways to identify the nature of links](https://developers.google.com/search/blog/2019/09/evolving-nofollow-new-ways-to-identify), September 10, 2019.
-[^spambrain]: [Google: December 2022 link spam update](https://developers.google.com/search/blog/2022/12/december-22-link-spam-update). Direct Search announcement of unnatural-link neutralization.
-[^quality]: [Google Content Warehouse: CompressedQualitySignals](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompressedQualitySignals.html).
+[^spambrain]: [Google: December 2022 link spam update](https://developers.google.com/search/blog/2022/12/december-22-link-spam-update).
+[^link-spam]: [Google Search spam policies: link spam](https://developers.google.com/search/docs/essentials/spam-policies#link-spam).
