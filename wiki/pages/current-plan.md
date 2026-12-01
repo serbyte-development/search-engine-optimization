@@ -17,14 +17,14 @@ Repository checked 2026-12-01.
 
 ## Resume point
 
-SEO Content is complete at Level 2. Link Building has a substantive root and three completed children. The December 1 editorial cleanup tightened all seven existing SEO Content and Link Building pages in `3f053dd`. Digital PR completed fresh ten-family research, the substantive draft (`14012f4`), editorial review (`8917436`), and myth adjudication. No deeper children are currently justified.
+SEO Content and Link Building are complete at Level 2. The December 1 editorial cleanup tightened seven existing SEO Content and Link Building pages in `3f053dd`. Digital PR and Backlink Analysis & Monitoring completed their research, drafting, editorial review, and myth passes. No deeper children are currently justified. Backlink Analysis & Monitoring was the first page to use the updated SERP writing workflow (`f6ba57f`).
 
 1. **[Link Prospecting & Outreach](../../link-building/link-prospecting-and-outreach/)** (complete)
 2. **[Link Earning & Linkable Assets](../../link-building/link-earning-and-linkable-assets/)** (complete)
 3. **[Digital PR](../../link-building/digital-pr/)** (complete)
-4. **Backlink Analysis & Monitoring**
+4. **[Backlink Analysis & Monitoring](../../link-building/backlink-analysis-and-monitoring/)** (complete)
 
-Continue with **Backlink Analysis & Monitoring**. Research it from a blank slate before creating its directory. Root `MEMORY.md` holds the temporary Link Building cluster handoff. Use the revised SEO Content and Link Building pages as the writing standard: concise explanations, practical examples, contextual links, and minimal repetition.
+Continue with **Local SEO**. Research the root and its child boundaries from a blank slate. Use the revised SEO Content and Link Building pages as the writing standard: plain, confident explanations, practical examples, contextual links, and minimal repetition.
 
 After Link Building, the unfinished roots are:
 
@@ -36,10 +36,6 @@ After Link Building, the unfinished roots are:
 - [AI SEO](../../ai-seo/)
 
 These roots currently contain brief introductions and await substantive research and child-structure decisions.
-
-## Continue Link Building
-
-For each planned child, read the Link Building parent, relevant neighboring pages, root `MEMORY.md`, and [Project Memory](./project-memory.md). Assign the [Deep Research Agent](./research-agent.md) to investigate the child from a blank slate before creating its directory. [Content Authoring](./content-authoring.md) provides the writing and review loop.
 
 ## Continue another root
 

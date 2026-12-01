@@ -144,6 +144,16 @@ Record a baseline before each campaign and track these measurements over time:
 
 Group acquisitions by campaign, target, and editorial origin. Record other changes to the same resources when measuring SEO outcomes, including content revisions, internal linking, migrations, and shifts in demand.
 
+## Myths
+
+### Toxic backlinks require regular disavowal
+
+Leave unsolicited spam links alone. Google has systems for neutralizing manipulative links, and vendor toxicity scores cannot establish a Google penalty. Reserve disavowal for substantial manipulative link activity associated with a manual action or a credible risk of one.[^penguin][^spambrain][^toxic-test][^disavow-tool]
+
+### Search Console shows every backlink Google counts
+
+Search Console reports a sample of known links, including some historical links. A link's inclusion or absence in that report cannot establish its ranking contribution.[^gsc-links]
+
 [^kim]: [DOJ PXR0356: interview with Google engineer Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl), February 18, 2025.
 [^nayak]: [DOJ PXR0357: interview with Google engineer Pandu Nayak](https://www.justice.gov/atr/media/1398866/dl), January 31, 2025.
 [^anchors]: [Google Content Warehouse: AnchorsAnchor](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.AnchorsAnchor.html).
