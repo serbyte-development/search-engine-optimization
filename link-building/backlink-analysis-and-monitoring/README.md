@@ -1,16 +1,14 @@
 # Backlink Analysis & Monitoring
 
-Backlink analysis examines which websites link to your site, where those links point, and how they contribute to your SEO and business goals. Backlink monitoring tracks changes to those relationships over time.
-
-The goal is to understand your backlink profile, identify valuable acquisition opportunities, recover lost links, and address manipulative link schemes.
+Backlink analysis examines where your backlinks come from, where they point, and how they contribute to SEO and business goals. Backlink monitoring tracks changes over time. Use both to find new link opportunities, recover lost links, and address manipulative link schemes.
 
 Google uses links as relevance and authority evidence. Court-released interviews with Google engineers Hyung-Jin Kim and Pandu Nayak identify Anchors as a fundamental input to Topicality and PageRank as an input to Quality/Q*.[^kim][^nayak] Google's internal anchor structures also represent source quality, surrounding context, spam information, link history, and PageRank-related weights.[^anchors][^anchor-source]
 
-A backlink audit starts with the relationships themselves. [SEO Authority](../../seo-fundamentals/authority/) explains the underlying authority mechanisms.
+[SEO Authority](../../seo-fundamentals/authority/) explains how links contribute to authority.
 
 ## Where to find backlink data
 
-Backlink tools maintain their own views of the web. Each provider discovers, revisits, groups, and retains links differently. Two tools can report different backlink totals for the same website.
+Backlink tools report different totals because each provider discovers, revisits, groups, and retains links differently.
 
 | Data source | What it helps you analyze |
 | --- | --- |
@@ -19,15 +17,15 @@ Backlink tools maintain their own views of the web. Each provider discovers, rev
 | **Direct page inspection** | The actual link, its surrounding content, relationship attributes, and destination. |
 | **Website analytics** | Referral traffic, engagement, leads, and conversions associated with linking sources. |
 
-Search Console groups links by canonical URL, deduplicates relationships, and reports a sample. Its individual link tables contain up to 1,000 rows, with larger downloadable samples available. Historical links can remain in the report.[^gsc-links]
+Search Console groups links by canonical URL, removes duplicates, and reports a sample that can include historical links. Each link table contains up to 1,000 rows. Larger samples are available for download.[^gsc-links]
 
-Commercial indexes also have different time windows. Semrush's fresh backlink index uses observations from the previous six months. Majestic maintains separate Fresh and Historic indexes.[^semrush][^majestic]
+Semrush's fresh backlink index uses observations from the previous six months. Majestic maintains separate Fresh and Historic indexes.[^semrush][^majestic]
 
-Choose one consistent data source, scope, and filter set for recurring reports. Use other providers to discover links or investigate discrepancies. Preserve the original URLs and observation dates when combining exports.
+Use the same data source, scope, and filters for recurring reports. Use other providers to discover links or investigate discrepancies. Keep the original URLs and observation dates when combining exports.
 
 ## How to analyze a backlink profile
 
-Start with an inventory of source pages and target pages. Evaluate the source passage, the reason for the link, and the value of the relationship.
+Start with total backlinks, unique referring domains, and the pages that receive the most links. Then inspect individual links to understand why each publisher chose the destination.
 
 | Dimension | What to inspect |
 | --- | --- |
@@ -43,28 +41,28 @@ Start with an inventory of source pages and target pages. Evaluate the source pa
 
 A sitewide footer link can appear on thousands of URLs. A syndicated article can appear on dozens of domains. Preserve raw backlink counts, unique referring domains, and distinct editorial placements separately.
 
-Google's internal `AnchorsAnchor` structure represents parallel links and PageRank-related weights. Its `IndexingDocjoinerAnchorStatistics` structure also includes counters for dropped redundant anchors and forwarded anchors.[^anchors][^anchor-stats] These structures support a more useful audit model than treating every observed link as an equal unit.
+Google's internal `AnchorsAnchor` structure represents parallel links and PageRank-related weights. Its `IndexingDocjoinerAnchorStatistics` structure counts dropped redundant anchors and forwarded anchors.[^anchors][^anchor-stats] Raw backlink counts alone cannot measure the ranking value of those links.
 
 Domain Rating, Domain Authority, and other commercial scores help prioritize large inventories. Review the individual source page before deciding a relationship is valuable or harmful. A niche publication with a modest domain score can provide a highly relevant reference and qualified referral traffic.
 
 ### Compare your profile with competitors
 
-Select competing pages that rank for the queries you want to target. Compare the resources and references supporting those pages:
+Choose competing pages that rank for your target queries. Compare their resources and backlinks:
 
 - Which pages attract the most relevant external citations?
 - Which publishers, communities, and organizations refer to several competitors?
 - What assets, studies, tools, or expertise have earned those references?
-- Where does your site lack comparable resources or genuine relationships?
+- Which comparable resources or relationships does your site lack?
 
 Compare similar page types and search opportunities. A national publisher's total referring-domain count offers little practical direction for a local service page.
 
-Use the resulting opportunities in [Link Prospecting & Outreach](../link-prospecting-and-outreach/) and [Link Earning & Linkable Assets](../link-earning-and-linkable-assets/).
+Use [Link Prospecting & Outreach](../link-prospecting-and-outreach/) to contact relevant publishers and [Link Earning & Linkable Assets](../link-earning-and-linkable-assets/) to develop resources worth citing.
 
 ## Monitor new and lost backlinks
 
-Record the date a provider first discovered a link separately from the actual publication or placement date. A newly reported link may have existed for months. Google itself represents this distinction through `firstseenDate` and `firstseenNearCreation` in its internal anchor data.[^anchors]
+Record the provider's discovery date separately from the actual placement date. A newly reported link may have existed for months. Google's internal anchor data represents this distinction through `firstseenDate` and `firstseenNearCreation`.[^anchors]
 
-Web resources also disappear. Pew Research Center's 2024 study of approximately one million sampled webpages from 2013 through 2023 found that about one quarter were inaccessible by October 2023.[^web-decay] Monitoring helps preserve the valuable relationships affected by these changes.
+Pew Research Center's 2024 study of approximately one million sampled webpages from 2013 through 2023 found that about one quarter were inaccessible by October 2023.[^web-decay]
 
 When a tool reports a lost link, inspect the live source and the target. Ahrefs documents several lost-link reasons, including link removal, source-page errors, redirects, canonical changes, and exclusion from its index.[^lost-reasons]
 
@@ -77,15 +75,13 @@ When a tool reports a lost link, inspect the live source and the target. Ahrefs 
 | The linked destination is broken | Restore the resource or redirect to its relevant replacement. |
 | The link's wording or relationship attributes changed | Record the change and review its context. |
 
-Monitor important placements after site migrations, major content updates, and campaign launches. Set a regular review cadence according to the value of the resources and the volume of new links.
-
-Prioritize links that refer to important landing pages, original research, useful assets, or established business relationships. Large changes in backlink totals can also result from repeated sitewide links, syndication, or changes in a provider's index.
+Regularly review links to important landing pages, original research, and useful assets, along with links from established business relationships. Check them after migrations, major content updates, and campaign launches. Adjust review frequency to the value of the linked resources and the volume of new links. Investigate large changes in totals for sitewide links, syndication, or changes in the provider's index.
 
 ## Reclaim valuable links
 
 Link reclamation restores a useful external relationship that has been lost, broken, or displaced.
 
-Start with backlinks that point to unavailable pages on your own website. These are often the easiest problems to fix because you control the destination.
+Start with broken destinations on your own site, where you control the fix.
 
 1. Identify linked URLs returning errors or redirecting incorrectly.
 2. Inspect the original source page and the material it cited.
@@ -111,32 +107,32 @@ The broken guide deserves immediate attention because 30 existing links point to
 
 ## How to handle spam and toxic backlinks
 
-Most sites accumulate unsolicited links from scrapers, spam sites, automated pages, and low-quality directories. Their appearance in a backlink report alone is insufficient reason to remove or disavow them.
+Most sites accumulate unsolicited links from scrapers, spam sites, automated pages, and low-quality directories. Leave unsolicited spam links alone unless an investigation establishes a reason to act.
 
 Google has systems that detect and neutralize manipulative links. Gary Illyes described Penguin's shift toward granular link devaluation in 2016. Google's December 2022 link-spam update also described SpamBrain's ability to detect sites buying links and sites used to pass outgoing links.[^penguin][^spambrain]
 
 Internal anchor-spam structures represent phrase frequencies, spam classifications, discovery patterns, and trusted-anchor comparisons.[^anchor-spam] A third-party toxicity score is a vendor's assessment of risk. It cannot identify a Google penalty.
 
-Investigate suspicious links when the acquisition history indicates a real problem:
+Investigate suspicious links when there is evidence of:
 
 - Purchased ranking-credit placements or large-scale link schemes.
 - A former agency's documented manipulative campaigns.
 - Networks created to manufacture references.
 - An unnatural-links manual action in Search Console.
 
-Inspect the acquisition history and source relationships before taking action. Check the Search Console Manual Actions report when diagnosing a suspected manual penalty.[^manual-actions]
+Review the acquisition history and source pages before taking action. Check the Search Console Manual Actions report for suspected manual penalties.[^manual-actions]
 
 ### When to disavow backlinks
 
-Reserve Google's disavow tool for substantial manipulative link histories associated with an existing or credible risk of a link-related manual action. Attempt to remove or appropriately qualify links you control or commissioned.
+Reserve Google's disavow tool for substantial manipulative link activity associated with a manual action or a credible risk of one. Try to remove or appropriately qualify links you control or commissioned.
 
-Experiments illustrate the risk of indiscriminate disavowal. In 2021, Ahrefs disavowed 3,476 links to three articles and observed visibility declines followed by partial recovery after reversal. A 2024 Ahrefs test disavowed 129 URLs classified as toxic by a commercial tool and observed a 7.1% decline in clicks, with little overall change in estimated visibility.[^disavow-test][^toxic-test] Both tests lacked untreated controls. Routine toxicity-based cleanup has no demonstrated benefit in these experiments.
+In 2021, Ahrefs disavowed 3,476 links to three articles and observed visibility declines followed by partial recovery after reversal. A 2024 Ahrefs test disavowed 129 URLs classified as toxic by a commercial tool and observed a 7.1% decline in clicks, with little overall change in estimated visibility.[^disavow-test][^toxic-test] Both tests lacked untreated controls and demonstrated no benefit from routine toxicity-based cleanup.
 
-If disavowal is warranted, review the existing file before uploading changes. The tool replaces the previous list on upload, accepts URL or domain entries, and processes the changes as Google recrawls affected pages.[^disavow-tool] Keep a record of the evidence, prior file, revised entries, and reason for the change.
+Review any existing disavow file before uploading changes. The tool replaces the previous list, accepts URL or domain entries, and processes changes as Google recrawls affected pages.[^disavow-tool] Keep the evidence, prior file, revised entries, and reason for each change.
 
 ## Measure backlink performance
 
-Backlink monitoring should inform acquisition and maintenance decisions. Keep a baseline and record material changes over time.
+Record a baseline before each campaign and track these measurements over time:
 
 | Measurement | What it tells you |
 | --- | --- |
@@ -147,8 +143,6 @@ Backlink monitoring should inform acquisition and maintenance decisions. Keep a 
 | Referral visits and conversions | Direct business value from linking sources. |
 
 Group acquisitions by campaign, target, and editorial origin. Record other changes to the same resources when measuring SEO outcomes, including content revisions, internal linking, migrations, and shifts in demand.
-
-Judge acquisition campaigns by the relevant relationships they build and the outcomes those relationships support. Use backlink analysis to decide where to acquire, preserve, recover, or stop investing.
 
 [^kim]: [DOJ PXR0356: interview with Google engineer Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl), February 18, 2025.
 [^nayak]: [DOJ PXR0357: interview with Google engineer Pandu Nayak](https://www.justice.gov/atr/media/1398866/dl), January 31, 2025.
