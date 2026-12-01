@@ -51,7 +51,7 @@ Include four elements in the pitch:
 
 Pitch ahead of known deadlines or events when appropriate. For reactive commentary, make the source available while the story develops. Agree on embargoes in advance, honor exclusivity arrangements, and follow up selectively. Respect requests for no further contact.
 
-Paying a PR professional for research and outreach is a legitimate service relationship. Preserve the journalist's freedom to decide whether to cover the story, how to report it, and whether to cite a URL. The [SPJ Code of Ethics](https://www.spj.org/spj-code-of-ethics/) provides relevant principles for editorial independence and disclosure.
+Paying a PR professional for research and outreach is a legitimate service relationship. Preserve the journalist's freedom to decide whether to cover the story, how to report it, and whether to cite a URL.
 
 ## Press releases, newswires, and editorial coverage
 
