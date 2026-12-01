@@ -113,6 +113,16 @@ An original news story appearing on 100 websites can represent one reporting ori
 
 Record baselines before the campaign. After coverage, evaluate target pages, query sets, referral activity, and business outcomes. Account for concurrent content changes, other links, demand shifts, and seasonality when interpreting search performance.
 
+## Myths
+
+### Press release distribution earns hundreds of editorial backlinks
+
+Syndication distributes the issuer's announcement. Independent reporting requires a separate editorial decision. Count verified links, distribution placements, and original stories separately when evaluating a campaign.[^ap][^release-links]
+
+### Unlinked brand mentions function as backlinks
+
+Mentions can generate awareness and subsequent searches. Ordinary link signals depend on a hyperlink relationship. Track unlinked mentions and acquired backlinks separately.[^mentions][^kim][^nayak]
+
 [^kim]: [DOJ PXR0356: interview with Google engineer Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl), February 18, 2025.
 [^nayak]: [DOJ PXR0357: interview with Google engineer Pandu Nayak](https://www.justice.gov/atr/media/1398866/dl), January 31, 2025.
 [^anchors]: [Google Content Warehouse: AnchorsAnchor](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.AnchorsAnchor.html) and [AnchorsAnchorSource](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.AnchorsAnchorSource.html).

@@ -10,7 +10,7 @@ paths:
 
 # Myth Backlog
 
-Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths), [On-Page SEO Myths](../../on-page-seo/README.md#myths), [SEO Content Myths](../../seo-content/README.md#myths), [Content Planning Myths](../../seo-content/content-planning/README.md#myths), [Content Creation & Quality Myths](../../seo-content/content-creation-and-quality/README.md#myths), [Content Maintenance & Lifecycle Myths](../../seo-content/content-maintenance-and-lifecycle/README.md#myths), [Link Building Myths](../../link-building/README.md#myths), and [Link Prospecting & Outreach Myths](../../link-building/link-prospecting-and-outreach/README.md#myths).
+Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths), [On-Page SEO Myths](../../on-page-seo/README.md#myths), [SEO Content Myths](../../seo-content/README.md#myths), [Content Planning Myths](../../seo-content/content-planning/README.md#myths), [Content Creation & Quality Myths](../../seo-content/content-creation-and-quality/README.md#myths), [Content Maintenance & Lifecycle Myths](../../seo-content/content-maintenance-and-lifecycle/README.md#myths), [Link Building Myths](../../link-building/README.md#myths), [Link Prospecting & Outreach Myths](../../link-building/link-prospecting-and-outreach/README.md#myths), and [Digital PR Myths](../../link-building/digital-pr/README.md#myths).
 
 [Myth Scout](./myth-scout.md) owns discovery instructions.
 
@@ -50,6 +50,8 @@ Reopen these only when new evidence or a distinct reader need changes the public
 | One H1; LSI keywords | Rejected as standalone myths because incremental practical value was low or overlapped content-score guidance. |
 | First-link priority; orphan pages are invisible | Rejected as standalone myths because recurrence was weak or fragmented and existing coverage overlapped. |
 | Reused-image penalties; fixed image dimensions for general rankings | Rejected as standalone myths because recurrence was too weak. |
+| Press release syndication counts as editorial backlink acquisition; unlinked mentions function as backlinks | Published in [Digital PR](../../link-building/digital-pr/README.md#myths), December 1, 2026. Scout community leads: [wire distribution](https://www.reddit.com/r/SEO/comments/1qhcsx0/), [pickup counts](https://www.reddit.com/r/SEO/comments/1ef6nvv/), [mention equivalence](https://www.reddit.com/r/Backlinks/comments/1ucmabj/). |
+| News-domain ranking bonus; Digital PR is inherently safer or stronger | Bonus claim deferred because distinct community recurrence was insufficient; inherent superiority rejected as a separate myth because Digital PR and Link Building already explain editorial independence, link quality, and ranking uncertainty. |
 
 The first-100-words rule is covered by the public exact-match placement myth. Entity-quota and semantic-keyword formulas overlap the pending content-score candidate.
 

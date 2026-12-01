@@ -13,18 +13,18 @@ paths:
 
 # Current Plan
 
-Repository checked 2026-09-22.
+Repository checked 2026-12-01.
 
 ## Resume point
 
-Link Building root research, parent landing page, editorial review, and myth pass established the initial Level 2 architecture on 2026-09-21. Link Prospecting & Outreach completed focused research, its substantive landing page, and myth review on 2026-09-22. It remains one page with no deeper children.
+SEO Content is complete at Level 2. Link Building has a substantive root and three completed children. The December 1 editorial cleanup tightened all seven existing SEO Content and Link Building pages in `3f053dd`. Digital PR completed fresh ten-family research, the substantive draft (`14012f4`), editorial review (`8917436`), and myth adjudication. No deeper children are currently justified.
 
-1. **Link Prospecting & Outreach**
-2. **Link Earning & Linkable Assets**
-3. **Digital PR**
+1. **[Link Prospecting & Outreach](../../link-building/link-prospecting-and-outreach/)** (complete)
+2. **[Link Earning & Linkable Assets](../../link-building/link-earning-and-linkable-assets/)** (complete)
+3. **[Digital PR](../../link-building/digital-pr/)** (complete)
 4. **Backlink Analysis & Monitoring**
 
-Continue with **Link Earning & Linkable Assets**. Research each remaining child from a blank slate before creating its directory. Root `MEMORY.md` holds the temporary Link Building cluster handoff.
+Continue with **Backlink Analysis & Monitoring**. Research it from a blank slate before creating its directory. Root `MEMORY.md` holds the temporary Link Building cluster handoff. Use the revised SEO Content and Link Building pages as the writing standard: concise explanations, practical examples, contextual links, and minimal repetition.
 
 After Link Building, the unfinished roots are:
 
@@ -45,7 +45,7 @@ For each planned child, read the Link Building parent, relevant neighboring page
 
 The main agent chooses an unfinished root and reads its public README, relevant neighboring pages, and [Project Memory](./project-memory.md). Assign the [Deep Research Agent](./research-agent.md) to investigate its structure from a blank slate. [Content Authoring](./content-authoring.md) provides the suggested writing and review loop.
 
-The main agent orchestrates [researcher](./research-agent.md) `seo-researcher`, [editor](./editorial-agent.md) `seo-web-editor`, and [myth scout](./myth-scout.md) `seo-myth-scout`. Reuse their conversations when available and initialize replacements from the role pages.
+The main agent orchestrates the [researcher](./research-agent.md), [editor](./editorial-agent.md), and [myth scout](./myth-scout.md). The latest roles were `seo-researcher-digital-pr-20261201`, `seo-polish-link-building-20261201`, and `seo-pr-journalism-specialist-20261201`. Reuse their conversations when available and initialize replacements from the role pages.
 
 ## Open work
 
