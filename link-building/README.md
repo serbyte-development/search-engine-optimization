@@ -13,7 +13,7 @@ External links can carry several kinds of evidence at once. Anchor text and sour
 | **[Link Prospecting & Outreach](./link-prospecting-and-outreach/)** | Find plausible linking opportunities, qualify them, make relevant requests, and track placements. |
 | **[Link Earning & Linkable Assets](./link-earning-and-linkable-assets/)** | Create or expose resources that other publishers independently choose to reference. |
 | **[Digital PR](./digital-pr/)** | Turn newsworthy data, expertise, events, or stories into earned media coverage, mentions, and links. |
-| **Backlink Analysis & Monitoring** | Understand the existing backlink graph, measure acquisition, detect meaningful losses, reclaim value, and diagnose risk. |
+| **[Backlink Analysis & Monitoring](./backlink-analysis-and-monitoring/)** | Understand the existing backlink graph, measure acquisition, detect meaningful losses, reclaim value, and diagnose risk. |
 
 ## Links Carry Relevance and Graph Evidence
 
@@ -143,7 +143,7 @@ Digital PR uses media relationships and newsworthiness to earn coverage. Data-le
 
 Track links and mentions separately. A brand mention has no established PageRank or anchor relationship unless it includes a hyperlink.
 
-### Backlink Analysis & Monitoring
+### [Backlink Analysis & Monitoring](./backlink-analysis-and-monitoring/)
 
 Typical work includes:
 
