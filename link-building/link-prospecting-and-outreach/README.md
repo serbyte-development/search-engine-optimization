@@ -247,7 +247,7 @@ For target resources, separately monitor:
 - leads or revenue
 - relationship or partnership outcomes
 
-For interpreting acquired links, see [Link Building](../). Use backlink analysis for lost-link monitoring, reclamation, profile audits, and disavow decisions. Use [Technical SEO](../../technical-seo/) to repair broken destinations. Journalist campaigns built around newsworthiness call for Digital PR.
+For interpreting acquired links, see [Link Building](../). Use backlink analysis for lost-link monitoring, reclamation, profile audits, and disavow decisions. Use [Technical SEO](../../technical-seo/) to repair broken destinations. Journalist campaigns built around newsworthiness call for [Digital PR](../digital-pr/).
 
 For affiliate, vendor, marketplace, influencer, and product-seeding campaigns, see [Ecommerce SEO](../../ecommerce-seo/). Plan campaign budget, staffing, vendors, channel mix, and risk tolerance in your [SEO Strategy](../../seo-strategy/).
 

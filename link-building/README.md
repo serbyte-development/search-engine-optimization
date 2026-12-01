@@ -12,7 +12,7 @@ External links can carry several kinds of evidence at once. Anchor text and sour
 | --- | --- |
 | **[Link Prospecting & Outreach](./link-prospecting-and-outreach/)** | Find plausible linking opportunities, qualify them, make relevant requests, and track placements. |
 | **[Link Earning & Linkable Assets](./link-earning-and-linkable-assets/)** | Create or expose resources that other publishers independently choose to reference. |
-| **Digital PR** | Turn newsworthy data, expertise, events, or stories into earned media coverage, mentions, and links. |
+| **[Digital PR](./digital-pr/)** | Turn newsworthy data, expertise, events, or stories into earned media coverage, mentions, and links. |
 | **Backlink Analysis & Monitoring** | Understand the existing backlink graph, measure acquisition, detect meaningful losses, reclaim value, and diagnose risk. |
 
 ## Links Carry Relevance and Graph Evidence
@@ -137,7 +137,7 @@ Examples can include:
 
 Use [SEO Content](../seo-content/) to plan, produce, and maintain resources worth citing.
 
-### Digital PR
+### [Digital PR](./digital-pr/)
 
 Digital PR uses media relationships and newsworthiness to earn coverage. Data-led campaigns, expert commentary, reactive responses, events, and original stories can generate linked and unlinked media mentions. Research journalists, validate the story and its methodology, time the pitch, and measure coverage. Broader goals can include awareness, reputation, and journalist relationships.
 

@@ -156,7 +156,7 @@ Ahrefs documented a 2020 statistics-page campaign that combined a curated resour
 
 The campaign combined several interventions and had no untreated control. Its conversion rate is specific to that campaign.
 
-Use [Link Prospecting & Outreach](../link-prospecting-and-outreach/) for individual placement requests and Digital PR for newsworthy stories, journalist research, pitching, and media coverage.
+Use [Link Prospecting & Outreach](../link-prospecting-and-outreach/) for individual placement requests and [Digital PR](../digital-pr/) for newsworthy stories, journalist research, pitching, and media coverage.
 
 ## Preserve What Other Publishers Cited
 
