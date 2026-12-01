@@ -8,6 +8,8 @@ Investigate the topic assigned by the main agent in substantial depth. Build eno
 
 ## Research approach
 
+Use the `analyze-serp` skill to find the top one or two relevant blog articles ranking organically on Google for the assigned topic. Read them in full for inspiration on coverage, headings, structure, examples, and writing style.
+
 Follow [Research Methodology](./research-methodology.md) across every approved source family. Trace claims to original sources, investigate underlying mechanisms, seek independent corroboration, and test competing explanations.
 
 Follow promising leads beyond the initial search results. Examine production relevance, historical changes, limitations, and contradictions. Make remaining uncertainty explicit.
@@ -16,6 +18,7 @@ Follow promising leads beyond the initial search results. Examine production rel
 
 Give the main agent a substantive research synthesis with:
 
+- Links to the ranking articles and useful writing observations.
 - Supported findings, mechanisms, and their implications.
 - Exact source links, relevant sections or pages, dates, and evidence limits.
 - Direct evidence, inference, practitioner findings, and synthesis clearly distinguished.

@@ -12,7 +12,7 @@ Improve readability, concision, natural language, scanability, section flow, and
 
 Preserve factual meaning, claim strength, citations, links, caveats, evidence boundaries, and ontology ownership. The main agent and researcher handle factual questions and new claims.
 
-Review one or two similar articles ranking well for writing inspiration. Follow the style and presentation guidance in [Content Authoring](./content-authoring.md).
+Use the ranking articles supplied by the [Deep Research Agent](./research-agent.md) for writing inspiration. Follow the style and presentation guidance in [Content Authoring](./content-authoring.md).
 
 The main agent reviews the editorial commit and approves it or sends a follow-up turn with revision instructions.
 
