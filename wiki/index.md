@@ -7,7 +7,7 @@
 - [Current Plan](./pages/current-plan.md) — Where work stopped, unfinished roots, the next research cycle, and the outstanding search-visibility experiment.
 - [Deep Research Agent](./pages/research-agent.md) — Deep investigation of a chosen topic, supplying the main agent with evidence, mechanisms, contradictions, and open questions.
 - [Editorial Agent](./pages/editorial-agent.md) — Writing and presentation review, with editorial commits returned to the main agent for approval or revision.
-- [Myth Backlog](./pages/seo-myths.md) — Unpublished myth candidates, the Local SEO research question, and concise dispositions that prevent repeated review.
+- [Myth Backlog](./pages/seo-myths.md) — Unpublished myth candidates and concise dispositions that prevent repeated review.
 - [Myth Scout](./pages/myth-scout.md) — Discover practitioner misconceptions alongside editorial review and recommend useful myths to the main agent.
 - [Project Memory](./pages/project-memory.md) — Durable lessons from building the project that help work across future pages and topic clusters.
 - [Research Methodology](./pages/research-methodology.md) — Required research breadth, evidence limits, corroboration, and claim-strength judgment for public SEO writing.

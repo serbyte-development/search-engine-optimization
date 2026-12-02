@@ -182,6 +182,20 @@ Next, verify business information, inspect competing businesses in the weaker ar
 
 Recheck the same query grids and track leads by service and location. If the company has stronger organic visibility than Maps visibility in distant towns, use that information to prioritize the channels that can reach customers there.
 
+## Myths
+
+### Expanding your service area expands your ranking radius
+
+Service areas describe where you serve customers. Google evaluates geographic relevance, distance, and the business itself. Adding distant cities to a profile failed to extend ranking coverage in Sterling Sky's observations.[^ranking][^service-area-test]
+
+### Local SEO requires hundreds of directory citations
+
+Prioritize accurate listings on platforms your customers use. SOCi's randomized study found no measurable incremental benefit from five months of additional directory syndication across 451 locations with existing major-platform listings.[^citation-test]
+
+### Geotagging photos reliably improves local rankings
+
+Spend your time on useful, authentic photographs. Sterling Sky found no measurable ranking improvement after geotagging images for five Business Profiles and three websites. A later study of 27 lawn-care businesses found an improvement in one of seven metrics, covering specific nearby searches, with no consistent broader benefit. Routine EXIF optimization is a poor use of local SEO resources.[^geotag-test][^geotag-study]
+
 [^location]: Danny Sullivan, [How location helps provide more relevant search results](https://blog.google/products-and-platforms/products/search/location-relevant-search-results/), December 16, 2020.
 [^nayak]: [DOJ Exhibit UPXD104: Michael Whinston testimony](https://www.justice.gov/usdoj-media/atr/media/1320746/dl), p. 51, quoting Pandu Nayak's April 2022 deposition.
 [^result-types]: Google, [How Google organizes information to find what you're looking for](https://blog.google/products-and-platforms/products/search/how-google-organizes-information/), 2020.
@@ -204,3 +218,5 @@ Recheck the same query grids and track leads by service and location. If the com
 [^geo-topics]: [Google Content Warehouse: RepositoryAnnotationsGeoTopicality](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.RepositoryAnnotationsGeoTopicality.html).
 [^landing-page-test]: Elizabeth Rule, [The Ultimate Cheat Sheet to Google Business Profile Landing Pages](https://www.sterlingsky.ca/google-business-profile-landing-pages/), February 13, 2023.
 [^performance-api]: [Business Profile Performance API: DailyMetric](https://developers.google.com/my-business/reference/performance/rest/v1/DailyMetric).
+[^geotag-test]: Joy Hawkins, [Does Geotagging Photos Influence Ranking?](https://www.sterlingsky.ca/geotagging-photos-impact-ranking/), January 15, 2024.
+[^geotag-study]: Jake Hundley, [How geotagging photos affects Google Business Profile rank: Study](https://searchengineland.com/geotagging-photos-google-business-profile-rank-453525), March 25, 2025. Sequential five-week control and intervention periods.

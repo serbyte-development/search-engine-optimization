@@ -1,5 +1,5 @@
 ---
-summary: "Unpublished myth candidates, the Local SEO research question, and concise dispositions that prevent repeated review."
+summary: "Unpublished myth candidates and concise dispositions that prevent repeated review."
 paths:
   - technical-seo/
   - on-page-seo/
@@ -10,7 +10,7 @@ paths:
 
 # Myth Backlog
 
-Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths), [On-Page SEO Myths](../../on-page-seo/README.md#myths), [SEO Content Myths](../../seo-content/README.md#myths), [Content Planning Myths](../../seo-content/content-planning/README.md#myths), [Content Creation & Quality Myths](../../seo-content/content-creation-and-quality/README.md#myths), [Content Maintenance & Lifecycle Myths](../../seo-content/content-maintenance-and-lifecycle/README.md#myths), [Link Building Myths](../../link-building/README.md#myths), [Link Prospecting & Outreach Myths](../../link-building/link-prospecting-and-outreach/README.md#myths), [Digital PR Myths](../../link-building/digital-pr/README.md#myths), and [Backlink Analysis & Monitoring Myths](../../link-building/backlink-analysis-and-monitoring/README.md#myths).
+Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths), [On-Page SEO Myths](../../on-page-seo/README.md#myths), [SEO Content Myths](../../seo-content/README.md#myths), [Content Planning Myths](../../seo-content/content-planning/README.md#myths), [Content Creation & Quality Myths](../../seo-content/content-creation-and-quality/README.md#myths), [Content Maintenance & Lifecycle Myths](../../seo-content/content-maintenance-and-lifecycle/README.md#myths), [Link Building Myths](../../link-building/README.md#myths), [Link Prospecting & Outreach Myths](../../link-building/link-prospecting-and-outreach/README.md#myths), [Digital PR Myths](../../link-building/digital-pr/README.md#myths), [Backlink Analysis & Monitoring Myths](../../link-building/backlink-analysis-and-monitoring/README.md#myths), and [Local SEO Myths](../../local-seo/README.md#myths).
 
 [Myth Scout](./myth-scout.md) owns discovery instructions.
 
@@ -33,9 +33,8 @@ Each candidate needs primary-agent review against its linked public research bef
 
 ## Pending Local SEO research
 
-**Geotagging or EXIF metadata improves image/local rankings.** Complete [Local SEO](../../local-seo/) research before adjudication. Preserve the distinction between local ranking claims and the rights/provenance uses covered by [Image SEO](../../on-page-seo/image-seo/).
-
-Community leads: [business-photo geotagging](https://www.reddit.com/r/SEO/comments/1jjlbi8/how_geotagging_photos_affects_google_business/), [EXIF and local rankings](https://www.reddit.com/r/SEO/comments/1nvk2op/does_image_exif_data_affect_local_rankings/), [local geotagging advice](https://www.reddit.com/r/localseo/comments/1s7w36h/how_important_are_geotagging_images_to_improve/).
+- Exact NAP formatting requirements: Local Citations & Business Data. [Suite formatting discussion](https://localsearchforum.com/threads/nap-consistency-suites.62658/).
+- Single city-wide rank as representative of local visibility: Local Rank Tracking & Measurement. The root explains geographic variation; reconsider publication during focused research.
 
 ## Prior dispositions
 
@@ -55,6 +54,8 @@ Reopen these only when new evidence or a distinct reader need changes the public
 | Toxic backlinks require regular disavowal; Search Console shows every backlink Google counts | Published in [Backlink Analysis & Monitoring](../../link-building/backlink-analysis-and-monitoring/README.md#myths), December 1, 2026. Community evidence: [toxicity threshold](https://www.reddit.com/r/SEO/comments/1cj5kdi/), [routine disavowal](https://www.reddit.com/r/SEO/comments/1olsb0z/), [backlink report mismatch](https://www.reddit.com/r/SEO/comments/15408pb/), [missing links](https://www.reddit.com/r/SEO/comments/1xgtysm/). |
 | Every reported lost link has disappeared | Retained privately; the [monitoring workflow](../../link-building/backlink-analysis-and-monitoring/README.md#monitor-new-and-lost-backlinks) addresses the reporting distinction. [Community example](https://www.reddit.com/r/SEMrush/comments/1546nb7/). |
 | Fixed link velocity limits; competitor referring-domain quotas | Rejected as separate myths because Link Building already addresses these formulas. [Velocity discussion](https://www.reddit.com/r/SEO/comments/1n0hwee/). |
+| Expanding service areas expands ranking coverage; hundreds of directory citations are required | Published in [Local SEO](../../local-seo/README.md#myths), December 1, 2026. Community evidence: [service-area assumption](https://www.reddit.com/r/SEO/comments/1h5pgs7/), [removing service areas](https://www.reddit.com/r/localseo/comments/1n4zi46/), [recurring citation purchases](https://www.reddit.com/r/localseo/comments/1jjz0cz/), [citation questions](https://www.reddit.com/r/localseo/comments/1urw7sz/citation_questions/). |
+| Geotagging photos reliably improves local rankings | Published in [Local SEO](../../local-seo/README.md#myths). The 2024 and 2025 experiments support dropping routine EXIF optimization. Preserve separate rights and provenance uses in [Image SEO](../../on-page-seo/image-seo/). Community evidence: [business-photo geotagging](https://www.reddit.com/r/SEO/comments/1jjlbi8/how_geotagging_photos_affects_google_business/), [EXIF and local rankings](https://www.reddit.com/r/SEO/comments/1nvk2op/does_image_exif_data_affect_local_rankings/), [local geotagging advice](https://www.reddit.com/r/localseo/comments/1s7w36h/how_important_are_geotagging_images_to_improve/), [geotagging software](https://www.reddit.com/r/SEO/comments/15nd6tm/). |
 
 The first-100-words rule is covered by the public exact-match placement myth. Entity-quota and semantic-keyword formulas overlap the pending content-score candidate.
 

@@ -17,18 +17,20 @@ Repository checked 2026-12-01.
 
 ## Resume point
 
-SEO Content and Link Building are complete at Level 2. The December 1 editorial cleanup tightened seven existing SEO Content and Link Building pages in `3f053dd`. Digital PR and Backlink Analysis & Monitoring completed their research, drafting, editorial review, and myth passes. No deeper children are currently justified. Backlink Analysis & Monitoring was the first page to use the updated SERP writing workflow (`f6ba57f`).
+SEO Content and [Link Building](../../link-building/) are complete at Level 2. The [Local SEO](../../local-seo/) root completed fresh research, drafting (`2da2383`), editorial review (`bcfb678`), and myth review on December 1, 2026. It explains geographic intent, business entities, local rankings, and five distinct workflows.
 
-1. **[Link Prospecting & Outreach](../../link-building/link-prospecting-and-outreach/)** (complete)
-2. **[Link Earning & Linkable Assets](../../link-building/link-earning-and-linkable-assets/)** (complete)
-3. **[Digital PR](../../link-building/digital-pr/)** (complete)
-4. **[Backlink Analysis & Monitoring](../../link-building/backlink-analysis-and-monitoring/)** (complete)
+Planned Local SEO children, in research order:
 
-Continue with **Local SEO**. Research the root and its child boundaries from a blank slate. Use the revised SEO Content and Link Building pages as the writing standard: plain, confident explanations, practical examples, contextual links, and minimal repetition.
+1. **Google Business Profile & Maps** (`google-business-profile-and-maps/`)
+2. **Local Citations & Business Data** (`local-citations-and-business-data/`)
+3. **Reviews & Reputation** (`reviews-and-reputation/`)
+4. **Local Website SEO** (`local-website-seo/`)
+5. **Local Rank Tracking & Measurement** (`local-rank-tracking-and-measurement/`)
 
-After Link Building, the unfinished roots are:
+Continue with **Google Business Profile & Maps**. Research it independently before creating its directory. Root `MEMORY.md` holds the temporary Local SEO cluster context. Keep service-area and multi-location workflows within the relevant children until research establishes an independent scope. Use the established plain, confident writing standard and SERP writing references.
 
-- [Local SEO](../../local-seo/)
+After Local SEO, the unfinished roots are:
+
 - [SEO Strategy](../../seo-strategy/)
 - [SEO Analytics & Measurement](../../seo-analytics/)
 - [Ecommerce SEO](../../ecommerce-seo/)
@@ -47,4 +49,4 @@ The main agent orchestrates the [researcher](./research-agent.md), [editor](./ed
 
 - Establish an indexing/ranking baseline before the experiment's publication and observation phase. Record sampled directory/file URLs, query targets, dates, and observed visibility. This handoff has no recorded baseline or validated outcome.
 - Revisit Video SEO during specialization research; its ownership crosses several roots.
-- Local SEO owns the deferred geotagging/EXIF ranking question in [Myth Backlog](./seo-myths.md). Other retained candidates await publication judgment.
+- The Local SEO geotagging/EXIF question has been resolved in the root myth section. Retained exact NAP formatting and geographic rank reporting questions await their focused child research in [Myth Backlog](./seo-myths.md).
