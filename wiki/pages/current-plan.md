@@ -26,6 +26,7 @@ Planned Local SEO children, in research order:
 3. **[Reviews & Reputation](../../local-seo/reviews-and-reputation/)** (complete)
 4. **Local Website SEO** (`local-website-seo/`)
 5. **Local Rank Tracking & Measurement** (`local-rank-tracking-and-measurement/`)
+6. **[Oyster Rank](../../local-seo/oyster-rank/)** (complete, dedicated technical reference)
 
 Continue with **Local Website SEO**. Research it independently before creating its directory. Root `MEMORY.md` holds the temporary Local SEO cluster context. Keep service-area and multi-location workflows within the relevant children until research establishes an independent scope. Use the established plain, confident writing standard and SERP writing references.
 
