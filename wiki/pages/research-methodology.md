@@ -23,6 +23,8 @@ Build SEO explanations from the source families below. General Google SEO docume
 | Public Google commentary | Public statements from Google Search engineers and representatives can clarify how Search behaves. Check speaker, date, role, and context. |
 | Named practitioners | Field observations from Austin Serb, WebLinkr, 0_2_hero, Joey Hopkins for local search, and other relevant experts. Label field evidence appropriately. |
 
+For the Search Quality Rater Guidelines (if needed), search the [local Markdown extract](../raw/searchqualityevaluatorguidelines.md) using `rg -n -i -C 3` with terms relevant to the topic. Read only the matching PDF-numbered sections. Consult the [original PDF](../raw/searchqualityevaluatorguidelines.pdf) for visual examples when needed.
+
 ## Claim judgment
 
 Seek independent evidence types for important claims. Assess directness, independence, production relevance, age, and credible contradictory evidence. Several sources repeating one underlying account count as one evidence stream.
