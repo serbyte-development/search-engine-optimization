@@ -1,14 +1,14 @@
 # Local SEO
 
-Local SEO improves a business's visibility when people search for products, services, or information in a particular geographic area. It connects local search demand with the businesses, locations, and web pages that can satisfy that demand.
+Local SEO improves a business's visibility when people search for products, services, or information in a particular geographic area.
 
-A local SEO campaign develops two complementary assets: the business's presence in Maps and local business results, and its website's visibility in organic search. Both should help nearby customers discover the business, understand what it offers, and take action.
+Local SEO covers two areas: business listings in Maps and local results, and website pages in organic search. Both help customers discover the business and take action.
 
 ## How local search works
 
-A search like `dentist near me` depends on where the search originates. A search like `dentist in Chicago` names a destination market. Even a query like `dentist` can have local intent.
+The search `dentist near me` depends on the searcher's location. The search `dentist in Chicago` specifies a city. Even `dentist` can have local intent.
 
-In his December 2020 explanation of location in Search, Google Search liaison Danny Sullivan described how location helps Google retrieve relevant businesses and web pages. Court-released testimony from Google engineer Pandu Nayak also illustrates how device context changes intent: a banking query on mobile may seek a branch or ATM, while the same query on desktop may seek online banking.[^location][^nayak]
+In December 2020, Google Search liaison Danny Sullivan explained how location helps Google retrieve relevant businesses and web pages. Court-released testimony from Google engineer Pandu Nayak illustrates how intent can vary by device: a banking query on mobile may seek a branch or ATM, while the same query on desktop may seek online banking.[^location][^nayak]
 
 Two important kinds of results appear in local searches:
 
@@ -25,7 +25,7 @@ Optimize both surfaces when the search demand supports them. A business can have
 
 Google Maps product manager Jeremy Sussman identified three primary local ranking considerations in 2010: **relevance, distance, and prominence**.[^ranking]
 
-These provide a useful starting model for local search. The systems supporting them include business data consolidation, semantic understanding, geographic candidate selection, ranking, and presentation.
+Local search systems combine business data, interpret queries, select geographically relevant businesses, and rank and display results.
 
 ### Relevance: Match what the customer needs
 
@@ -33,31 +33,31 @@ Relevance is the relationship between the search and what the business offers. A
 
 A business's categories, services, products, attributes, hours, website content, and customer feedback help describe that relationship.
 
-Google's 2022 research on class-level knowledge describes a deployed approach that helps Maps associate places with likely offerings. For example, Google can connect a grocery store category with milk even when individual product data is missing.[^categories-research] Correct business classification helps Google understand the business and identify suitable searches.
+Google's 2022 research on class-level knowledge describes a deployed approach that helps Maps associate places with likely offerings. For example, Google can associate grocery stores with milk even when individual product data is missing.[^categories-research]
 
 Choose the most accurate primary Business Profile category and relevant additional categories. Describe the services you actually provide. Sterling Sky's repeated practitioner tests found that adding relevant predefined services can improve visibility for related queries.[^services-test]
 
 ### Distance: Understand the geographic market
 
-Local rankings depend on the search location, the geographic meaning of the query, and the distribution of suitable businesses.
+Local rankings depend on where the search occurs, the location implied by the query, and the distribution of suitable businesses.
 
 Google's Search Quality Rater Guidelines distinguish explicit query locations from searcher locations and explain how appropriate travel distance depends on the type of business. People may travel farther for a specialist than for a routine purchase.[^raters]
 
-A 2026 RESONEO technical investigation observed substantially different geographic footprints for different queries and markets. Its tests found that removing geographic weighting changed which places the investigated Maps engine returned.[^resoneo]
+A 2026 RESONEO technical investigation found that geographic coverage varied substantially across queries and markets. Removing geographic weighting in its tests changed which places the investigated Maps engine returned.[^resoneo]
 
-The closest business does not always rank first. Relevance and prominence can help a business compete across a larger area, while a dense market may contain many suitable alternatives within a short distance.
+A more relevant or prominent business can outrank a closer alternative. Relevance and prominence can help a business compete across a larger area. In dense markets, customers may have many suitable alternatives within a short distance.
 
-Map the areas where customers can realistically use your services. Track visibility throughout that market instead of treating a single city-wide rank as representative.
+Map the areas where customers can realistically use your services and track visibility throughout that market.
 
 ### Prominence: Build a recognized business
 
-Prominence describes the importance and recognition of a business. Customers encounter evidence of prominence through reviews, recommendations, news coverage, industry listings, and other references.
+Prominence describes how important and well known a business is. Reviews, recommendations, news coverage, and industry listings provide evidence of recognition.
 
 Google's historical location-prominence patent describes combining evidence from documents associated with a business, including authoritative pages, references, and reviews, with geographic relevance.[^prominence-patent]
 
-Internal Geostore documentation also describes Oyster Rank, a system for estimating the importance of a geographic feature. RESONEO's 2026 reverse-engineering study recovered signal names representing reviews, popularity, search demand, and interactions with listings, among other concepts. This is one layer of the local search system; the recovered signal names do not disclose their current weights.[^oyster][^resoneo]
+Internal Geostore documentation describes Oyster Rank, a system for estimating the importance of a geographic feature. RESONEO's 2026 reverse-engineering study recovered signal names for reviews, popularity, search demand, and listing interactions, among others. These signals represent one layer of local search; their current weights remain unknown.[^oyster][^resoneo]
 
-Build prominence through a useful website, genuine customer feedback, credible local references, and a business that people seek out.
+Build prominence through a useful website, genuine customer feedback, and credible local references.
 
 ## The business is the central entity
 
@@ -67,7 +67,7 @@ Google's internal `GeostoreFeatureProto` represents geographic entities with ide
 
 Google has also described gathering business information directly from merchants and users, and extracting business names from Street View imagery.[^information-sources][^streetview]
 
-This explains why an edit to a Business Profile may conflict with existing data. The listing is one way to manage the business's information. Search systems can draw on evidence from elsewhere.
+Google also draws on these sources for business information, so a Business Profile edit can conflict with existing data.
 
 Establish accurate, consistent information about each location:
 
@@ -76,8 +76,6 @@ Establish accurate, consistent information about each location:
 - Contact information and opening hours
 - Categories and services
 - Official website and relevant location page
-
-The objective is to make the business easy to identify and accurately describe wherever customers discover it.
 
 ## The local SEO workflows
 
@@ -93,7 +91,7 @@ The objective is to make the business easy to identify and accurately describe w
 
 Google Business Profile (GBP) lets eligible businesses manage how their information appears in Search and Maps.
 
-The Business Information API exposes separate fields for business name, categories, contact information, storefront address, service area, website, hours, and services.[^business-api] Use those fields to accurately describe the business.
+The Business Information API exposes fields for business name, categories, contact information, storefront address, service area, website, hours, and services.[^business-api]
 
 - Verify and maintain ownership of the profile.
 - Select relevant categories and services.
@@ -104,7 +102,7 @@ The Business Information API exposes separate fields for business name, categori
 
 Physical stores, service-area businesses, and businesses operating both ways require different address and service-area settings. A service-area business without customer-facing premises should hide its address.[^service-area-policy]
 
-A declared service area tells customers where the business operates. It does not establish a ranking radius. Sterling Sky's service-area observations found that adding a distant city failed to extend Maps rankings into that city.[^service-area-test]
+A declared service area tells customers where the business operates. It does not define a ranking radius. Sterling Sky's service-area observations found that adding a distant city failed to extend Maps rankings into that city.[^service-area-test]
 
 ### Local Citations & Business Data
 
@@ -112,15 +110,15 @@ A local citation is a reference to a business on another website or platform. It
 
 Start with platforms relevant to the business and its customers, such as major maps, industry directories, local associations, and trusted regional resources. Correct outdated phone numbers, incorrect addresses, duplicate listings, and conflicting business identities. Legitimate differences in formatting are less consequential than differences in the underlying facts.
 
-Prioritize meaningful coverage. In a randomized 2024 study of 451 locations across three retail and healthcare brands, SOCi added listings on smaller directories for one group while keeping existing major-platform listings in both groups. Five months of added syndication produced no measurable improvement in rankings, impressions, or actions.[^citation-test]
+In a randomized 2024 study of 451 locations across three retail and healthcare brands, SOCi added listings on smaller directories for one group while keeping existing major-platform listings in both groups. Five months of added syndication produced no measurable improvement in rankings, impressions, or actions.[^citation-test]
 
-Build and maintain citations to establish accurate information and reach relevant audiences. Choose directory investments according to their usefulness and distribution.
+Choose directory investments according to their usefulness and audience reach.
 
 ### Reviews & Reputation
 
-Reviews provide evidence about the quality and experience customers associate with a business. They also help potential customers decide between nearby alternatives.
+Reviews describe customer experiences and help potential customers compare nearby businesses.
 
-Sterling Sky's field tests have observed ranking improvements as some businesses acquired additional reviews.[^review-test] Review acquisition is a continuing part of managing the business's reputation.
+Sterling Sky's field tests have observed ranking improvements as some businesses acquired additional reviews.[^review-test]
 
 Ask customers for honest reviews after actual experiences, make it easy to leave feedback, and respond constructively. Address recurring complaints through operational improvements. Track rating, review volume, recency, recurring themes, and customer response.
 
@@ -128,7 +126,7 @@ Google Maps product manager Ian Leader describes systems that examine review con
 
 ### Local Website SEO
 
-Your website serves local searches and provides evidence about the business, its services, and its locations. Google's internal `RepositoryAnnotationsGeoTopicality` structure represents geographic topics associated with documents. Sterling Sky also observed Maps ranking improvements after changing a law firm's profile link to its location-specific page.[^geo-topics][^landing-page-test]
+Your website serves local searches and provides information about the business, its services, and its locations. Google's internal `RepositoryAnnotationsGeoTopicality` structure represents geographic topics associated with documents. Sterling Sky observed Maps ranking improvements after changing a law firm's profile link to its location-specific page.[^geo-topics][^landing-page-test]
 
 Use [Keyword Research](../keyword-research/) to identify the services customers seek, how they describe their needs, and which searches return local results. Evaluate competitors in the actual markets you serve.
 
@@ -139,7 +137,7 @@ Build pages around useful differences in search intent and business operations:
 - Location pages for genuine business locations.
 - Service-area pages for meaningful local markets where customers need distinct information.
 
-Each page should provide useful details about its subject: availability, local expertise, relevant work examples, customer needs, directions where appropriate, and a clear next step. Publish additional city pages when they serve a real local need and contain meaningful information.
+Include relevant details on each page: availability, local expertise, work examples, customer needs, directions where appropriate, and a clear next step. Publish additional city pages when customers need distinct local information.
 
 Connect related pages with [Internal Linking](../on-page-seo/internal-linking/). Apply [Structured Data](../technical-seo/structured-data/) to describe visible business information, and keep relevant pages accessible through [Technical SEO](../technical-seo/).
 
@@ -147,11 +145,11 @@ Earn references from local organizations, relevant businesses, trade publication
 
 ### Local Rank Tracking & Measurement
 
-Measure the geographic distribution of Maps visibility. A local rank grid samples the same search at multiple coordinates to reveal where a business appears and how its position changes across the market.
+A local rank grid samples the same search at multiple coordinates to show where a business appears and how its position changes across the market.
 
-Set a baseline using representative service queries, fixed coordinates, a consistent grid, and comparable observation times. Track the proportion of points where the business appears in the top three, rank distributions, and competing businesses.
+Set a baseline using representative service queries, fixed coordinates, and comparable observation times. Track the percentage of grid points where the business appears in the top three, the distribution of its rankings, and competing businesses.
 
-A single position at the business address can conceal weak visibility in nearby neighborhoods. A grid makes those gaps visible and helps prioritize geographic opportunities.
+A rank grid can reveal weak visibility in nearby neighborhoods even when the business ranks well at its own address.
 
 Track customer outcomes alongside rankings:
 
