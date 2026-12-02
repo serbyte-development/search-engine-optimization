@@ -140,6 +140,16 @@ Assign review management responsibility at each location and evaluate branches i
 
 Measure local rankings and customer outcomes alongside review changes. See [Local Rank Tracking & Measurement](../#local-rank-tracking--measurement) for geographic visibility and acquisition measurement.
 
+## Myths
+
+### Customers should include target keywords or staff names in reviews
+
+Invite customers to describe their own experiences. Google prohibits requests for specific review content, including prescribed keywords and staff names. Naturally occurring descriptions can help customers discover relevant businesses.[^google-policy][^ask-maps]
+
+### Responding to every review directly improves rankings
+
+Respond to reviews to strengthen customer relationships and reputation. A hotel study found improvements in ratings and review volume following management responses. Direct Maps ranking gains from response frequency remain unestablished.[^responses]
+
 [^geo-ugc]: [Google internal presentation: Geo UGC Overview, DOJ exhibit DX0208](https://www.justice.gov/atr/media/1398881/dl), July 9, 2020, pp. 1 and 4.
 [^resoneo]: RESONEO, [Google Map dissected](https://think.resoneo.com/google-map-dissected/), August 2026, sections 10, 23 and 24.
 [^prominence-patent]: Google patent [US20110022604A1: Scoring local search results based on location prominence](https://patents.google.com/patent/US20110022604A1/en), historical mechanism.
