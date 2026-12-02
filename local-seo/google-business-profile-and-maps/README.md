@@ -162,6 +162,16 @@ Audit eligibility, ownership, verification, duplicates, and restrictions first. 
 
 Compare visibility and customer acquisition before and after meaningful changes. Measure rankings for specific searches across representative locations and at comparable times. Track actual leads and sales alongside profile interactions. See [Local Rank Tracking & Measurement](../#local-rank-tracking--measurement).
 
+## Myths
+
+### Frequent posts and photo uploads directly improve rankings
+
+Sterling Sky found no measurable ranking improvements after adding photos to four profiles or publishing weekly posts across three profiles for nine weeks. Use photos and posts to inform customers and support their decisions.[^photos-test][^posts-test]
+
+### Additional relevant categories dilute your primary category rankings
+
+Adding relevant categories can improve visibility for the services they represent. Sterling Sky observed these improvements without losses for the primary category. Choose categories according to the business's actual activities and avoid arbitrary limits on relevant additional categories.[^category-test][^category-study]
+
 [^feature]: [Google Content Warehouse: GeostoreFeatureProto](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.GeostoreFeatureProto.html).
 [^resoneo]: RESONEO, [Google Map dissected: 72 ranking signals, 395 methods and the architecture linking the Web, places and AI](https://think.resoneo.com/google-map-dissected/), August 2026, sections 3 to 7.
 [^eligibility]: [Google Business Profile: Business eligibility and ownership guidelines](https://support.google.com/business/answer/13763036), product policy.

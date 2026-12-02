@@ -21,13 +21,13 @@ SEO Content and [Link Building](../../link-building/) are complete at Level 2. T
 
 Planned Local SEO children, in research order:
 
-1. **Google Business Profile & Maps** (`google-business-profile-and-maps/`)
+1. **[Google Business Profile & Maps](../../local-seo/google-business-profile-and-maps/)** (complete)
 2. **Local Citations & Business Data** (`local-citations-and-business-data/`)
 3. **Reviews & Reputation** (`reviews-and-reputation/`)
 4. **Local Website SEO** (`local-website-seo/`)
 5. **Local Rank Tracking & Measurement** (`local-rank-tracking-and-measurement/`)
 
-Continue with **Google Business Profile & Maps**. Research it independently before creating its directory. Root `MEMORY.md` holds the temporary Local SEO cluster context. Keep service-area and multi-location workflows within the relevant children until research establishes an independent scope. Use the established plain, confident writing standard and SERP writing references.
+Continue with **Local Citations & Business Data**. Research it independently before creating its directory. Root `MEMORY.md` holds the temporary Local SEO cluster context. Keep service-area and multi-location workflows within the relevant children until research establishes an independent scope. Use the established plain, confident writing standard and SERP writing references.
 
 After Local SEO, the unfinished roots are:
 
