@@ -22,12 +22,12 @@ SEO Content and [Link Building](../../link-building/) are complete at Level 2. T
 Planned Local SEO children, in research order:
 
 1. **[Google Business Profile & Maps](../../local-seo/google-business-profile-and-maps/)** (complete)
-2. **Local Citations & Business Data** (`local-citations-and-business-data/`)
+2. **[Local Citations & Business Data](../../local-seo/local-citations-and-business-data/)** (complete)
 3. **Reviews & Reputation** (`reviews-and-reputation/`)
 4. **Local Website SEO** (`local-website-seo/`)
 5. **Local Rank Tracking & Measurement** (`local-rank-tracking-and-measurement/`)
 
-Continue with **Local Citations & Business Data**. Research it independently before creating its directory. Root `MEMORY.md` holds the temporary Local SEO cluster context. Keep service-area and multi-location workflows within the relevant children until research establishes an independent scope. Use the established plain, confident writing standard and SERP writing references.
+Continue with **Reviews & Reputation**. Research it independently before creating its directory. The owner prefers one substantive page without deeper children. Root `MEMORY.md` holds the temporary Local SEO cluster context. Keep service-area and multi-location workflows within the relevant children until research establishes an independent scope. Use the established plain, confident writing standard and SERP writing references.
 
 After Local SEO, the unfinished roots are:
 
@@ -49,4 +49,4 @@ The main agent orchestrates the [researcher](./research-agent.md), [editor](./ed
 
 - Establish an indexing/ranking baseline before the experiment's publication and observation phase. Record sampled directory/file URLs, query targets, dates, and observed visibility. This handoff has no recorded baseline or validated outcome.
 - Revisit Video SEO during specialization research; its ownership crosses several roots.
-- The Local SEO geotagging/EXIF question has been resolved in the root myth section. Retained exact NAP formatting and geographic rank reporting questions await their focused child research in [Myth Backlog](./seo-myths.md).
+- Local SEO geotagging/EXIF and exact NAP formatting questions have been resolved. Geographic rank reporting awaits focused child research in [Myth Backlog](./seo-myths.md).

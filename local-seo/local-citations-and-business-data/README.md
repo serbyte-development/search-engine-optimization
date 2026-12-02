@@ -142,6 +142,16 @@ Service-area businesses should use platforms that support hidden-address configu
 
 Check priority listings for accuracy and recurring data conflicts, especially after business changes. Track referral visits and customer acquisition. Use [Local Rank Tracking & Measurement](../#local-rank-tracking--measurement) to evaluate visibility alongside business outcomes.
 
+## Myths
+
+### NAP must match character-for-character across every directory
+
+Focus on factual consistency. Google's address and telephone normalization tools recognize equivalent representations. Correct wrong addresses, missing location details, and disconnected numbers. Routine cleanup of equivalent abbreviations and punctuation is a low-priority SEO task.[^address-validation][^phone-library]
+
+### Call tracking numbers inherently harm local SEO
+
+Business Profiles support multiple phone numbers. A dedicated tracking number can serve as the primary number while the established business number remains an additional contact. Keep both numbers accurate and connected to the correct business location.[^business-api][^call-tracking]
+
 [^poi-matching]: [Google Actions Center: POI entity matching](https://developers.google.com/actions-center/verticals/local_vss/partner-portal/inventory/poi-entity-matching), partner-feed entity matching.
 [^geostore]: [Google Content Warehouse: GeostoreFeatureProto](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.GeostoreFeatureProto.html).
 [^resoneo]: RESONEO, [Google Map dissected](https://think.resoneo.com/google-map-dissected/), August 2026, sections 4 to 6.
