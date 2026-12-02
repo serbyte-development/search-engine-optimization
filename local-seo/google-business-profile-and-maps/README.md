@@ -160,7 +160,7 @@ Avoid creating a replacement profile for the same business during an appeal.[^ap
 
 Audit eligibility, ownership, verification, duplicates, and restrictions first. Correct the core business information, then improve categories, services, and the linked website. Complete the customer-facing features, manage [reviews and reputation](../reviews-and-reputation/), and keep the profile current.
 
-Compare visibility and customer acquisition before and after meaningful changes. Measure rankings for specific searches across representative locations and at comparable times. Track actual leads and sales alongside profile interactions. See [Local Rank Tracking & Measurement](../#local-rank-tracking--measurement).
+Compare visibility and customer acquisition before and after meaningful changes. Measure rankings for specific searches across representative locations and at comparable times. Track actual leads and sales alongside profile interactions. See [Local Rank Tracking & Measurement](../local-rank-tracking-and-measurement/).
 
 ## Myths
 

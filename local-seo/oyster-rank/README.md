@@ -162,7 +162,7 @@ The 2024 documentation instructs developers to treat the original `FeatureProto.
 
 Current coefficients, signal transformations, and production integration remain undisclosed. No public local SEO metric directly measures Oyster Rank.
 
-Monitor local search visibility across a fixed set of queries, geographic points, and observation times. Track review trends, business references, search demand, and customer outcomes. These measurements help identify where to improve the business's representation and competitive position.
+Use [Local Rank Tracking & Measurement](../local-rank-tracking-and-measurement/) to monitor local search visibility across a fixed set of queries, geographic points, and observation times. Track review trends, business references, search demand, and customer outcomes. These measurements help identify where to improve the business's representation and competitive position.
 
 [^rank-details]: [Google Content Warehouse: GeostoreRankDetailsProto](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.GeostoreRankDetailsProto.html), Oyster Rank reference, signal extraction, and mixer selection.
 [^rank-signal]: [Google Content Warehouse: GeostoreRankSignalProto](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.GeostoreRankSignalProto.html), normalization and provider-specific signals.

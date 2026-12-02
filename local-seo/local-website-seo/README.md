@@ -172,7 +172,7 @@ Compare performance before and after meaningful changes. Check weak pages for ga
 
 Expand coverage where demand supports it, improve pages in valuable markets, and consolidate pages with overlapping purposes.
 
-See [Local Rank Tracking & Measurement](../#local-rank-tracking--measurement) for geographic monitoring.
+See [Local Rank Tracking & Measurement](../local-rank-tracking-and-measurement/) for geographic monitoring.
 
 ## Myths
 

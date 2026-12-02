@@ -85,7 +85,7 @@ Establish accurate, consistent information about each location:
 | **[Local Citations & Business Data](./local-citations-and-business-data/)** | Establish accurate business information across relevant directories and platforms, and resolve conflicting or duplicate records. |
 | **[Reviews & Reputation](./reviews-and-reputation/)** | Earn genuine customer feedback, respond to reviews, and develop a credible public reputation. |
 | **[Local Website SEO](./local-website-seo/)** | Research local demand, build useful service and location pages, and earn relevant local references and links. |
-| **Local Rank Tracking & Measurement** | Measure geographic visibility, profile interactions, website traffic, and customer acquisition. |
+| **[Local Rank Tracking & Measurement](./local-rank-tracking-and-measurement/)** | Measure geographic visibility, profile interactions, website traffic, and customer acquisition. |
 
 ### [Google Business Profile & Maps](./google-business-profile-and-maps/)
 
@@ -143,7 +143,7 @@ Connect related pages with [Internal Linking](../on-page-seo/internal-linking/).
 
 Earn references from local organizations, relevant businesses, trade publications, community resources, and credible regional media. These relationships can supply geographic context, authority evidence, referral traffic, and recognition. Use [Link Building](../link-building/) to develop and maintain them.
 
-### Local Rank Tracking & Measurement
+### [Local Rank Tracking & Measurement](./local-rank-tracking-and-measurement/)
 
 A local rank grid samples the same search at multiple coordinates to show where a business appears and how its position changes across the market.
 

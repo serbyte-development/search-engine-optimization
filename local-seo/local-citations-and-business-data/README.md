@@ -140,7 +140,7 @@ For multi-location businesses, keep separate location records alongside shared b
 
 Service-area businesses should use platforms that support hidden-address configurations when their operating address is private. Check a provider's publication settings and downstream distribution before supplying a residential address. Follow each platform's eligibility and privacy requirements.[^data-axle-policy][^yelp-policy]
 
-Check priority listings for accuracy and recurring data conflicts, especially after business changes. Track referral visits and customer acquisition. Use [Local Rank Tracking & Measurement](../#local-rank-tracking--measurement) to evaluate visibility alongside business outcomes.
+Check priority listings for accuracy and recurring data conflicts, especially after business changes. Track referral visits and customer acquisition. Use [Local Rank Tracking & Measurement](../local-rank-tracking-and-measurement/) to evaluate visibility alongside business outcomes.
 
 ## Myths
 

@@ -138,7 +138,7 @@ Google's Business Profile Reviews API exposes individual reviews, average rating
 
 Assign review management responsibility at each location and evaluate branches individually to identify recurring problems.
 
-Measure local rankings and customer outcomes alongside review changes. See [Local Rank Tracking & Measurement](../#local-rank-tracking--measurement) for geographic visibility and acquisition measurement.
+Measure local rankings and customer outcomes alongside review changes. See [Local Rank Tracking & Measurement](../local-rank-tracking-and-measurement/) for geographic visibility and acquisition measurement.
 
 ## Myths
 
