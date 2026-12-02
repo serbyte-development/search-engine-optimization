@@ -17,18 +17,18 @@ Repository checked 2026-12-02.
 
 ## Resume point
 
-SEO Content and [Link Building](../../link-building/) are complete at Level 2. The [Local SEO](../../local-seo/) root completed fresh research, drafting (`2da2383`), editorial review (`bcfb678`), and myth review on December 1, 2026. It explains geographic intent, business entities, local rankings, and five distinct workflows.
+SEO Content, [Link Building](../../link-building/), and [Local SEO](../../local-seo/) are complete at Level 2. Local SEO explains geographic intent, business entities, local rankings, and five distinct workflows, with Oyster Rank as a dedicated technical reference.
 
-Planned Local SEO children, in research order:
+Completed Local SEO children:
 
 1. **[Google Business Profile & Maps](../../local-seo/google-business-profile-and-maps/)** (complete)
 2. **[Local Citations & Business Data](../../local-seo/local-citations-and-business-data/)** (complete)
 3. **[Reviews & Reputation](../../local-seo/reviews-and-reputation/)** (complete)
 4. **[Local Website SEO](../../local-seo/local-website-seo/)** (complete)
-5. **Local Rank Tracking & Measurement** (`local-rank-tracking-and-measurement/`)
+5. **[Local Rank Tracking & Measurement](../../local-seo/local-rank-tracking-and-measurement/)** (complete)
 6. **[Oyster Rank](../../local-seo/oyster-rank/)** (complete, dedicated technical reference)
 
-Continue with **Local Rank Tracking & Measurement**. Research it independently before creating its directory. Root `MEMORY.md` holds the temporary Local SEO cluster context. Keep service-area and multi-location workflows within the relevant children until research establishes an independent scope. Use the established plain, confident writing standard and SERP writing references.
+Continue with **SEO Strategy**. Research its root and child boundaries independently. Root `MEMORY.md` holds the temporary Local SEO cluster context; clear it when beginning the next cluster. Use the established plain, confident writing standard and SERP writing references.
 
 After Local SEO, the unfinished roots are:
 
@@ -50,4 +50,4 @@ The main agent orchestrates the [researcher](./research-agent.md), [editor](./ed
 
 - Establish an indexing/ranking baseline before the experiment's publication and observation phase. Record sampled directory/file URLs, query targets, dates, and observed visibility. This handoff has no recorded baseline or validated outcome.
 - Revisit Video SEO during specialization research; its ownership crosses several roots.
-- Local SEO geotagging/EXIF and exact NAP formatting questions have been resolved. Geographic rank reporting awaits focused child research in [Myth Backlog](./seo-myths.md).
+- Local SEO geotagging/EXIF, exact NAP formatting, and geographic rank reporting questions have been addressed. See [Myth Backlog](./seo-myths.md) for dispositions.

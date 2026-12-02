@@ -203,6 +203,16 @@ Attribution assigns observed acquisition outcomes to a source under a defined me
 
 Use geographic rankings to identify opportunities, profile and website reports to understand discovery, and qualified customer outcomes to prioritize investment. See [SEO Analytics & Measurement](../../seo-analytics/) for broader performance analysis.
 
+## Myths
+
+### A single city-wide ranking represents local visibility
+
+A ranking observed at one location describes that search context. Measure a distribution of rankings across relevant geographic points. A declared grid average can summarize a market, but its meaning depends on the sampled points, query, search surface, and calculation method.[^distance-study][^organic-proximity]
+
+### Business Profile call clicks represent completed calls or leads
+
+Google counts clicks on the profile's call button. Use call records and qualification data to measure actual calls and qualified opportunities.[^daily-metrics][^call-tracking][^lead-events]
+
 [^distance-study]: Rank Local, [How Google Map Rankings Change With Distance](https://go.ranklocal.ai/data/map-rankings-distance-study), November 2026, methodology and distance-band results.
 [^organic-proximity]: Sterling Sky, [2025 Update: How Proximity Impacts Google Organic Results](https://www.sterlingsky.ca/2025-update-how-proximity-impacts-google-organic-results/), August 2025.
 [^surfaces]: Miriam Ellis, [Google Maps vs. Local Search](https://searchengineland.com/guide/google-maps-vs-local-search), November 2025, comparison of local search surfaces.

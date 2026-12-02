@@ -31,10 +31,6 @@ Each candidate needs primary-agent review against its linked public research bef
 | Match or exceed competitors' word counts to rank better. | [Page Content & Structure](../../on-page-seo/page-content-and-structure/) | Retained candidate; capture exact community links before publication. |
 | Repeated boilerplate causes a duplicate-content penalty. | [Page Content & Structure](../../on-page-seo/page-content-and-structure/) | Retained candidate requiring narrow wording; capture exact community links before publication. |
 
-## Pending Local SEO research
-
-- Single city-wide rank as representative of local visibility: Local Rank Tracking & Measurement. The root explains geographic variation; reconsider publication during focused research.
-
 ## Prior dispositions
 
 Reopen these only when new evidence or a distinct reader need changes the publication decision.
@@ -61,6 +57,7 @@ Reopen these only when new evidence or a distinct reader need changes the public
 | Universal review-count ranking thresholds | Retained privately; the [review count and rating section](../../local-seo/reviews-and-reputation/README.md#review-count-and-rating) distinguishes observed threshold effects from a universal rule. |
 | Oyster Rank signal counts imply active factors; deprecated identifiers establish the absence of equivalent signals; public score calculation or artificial engagement guarantees | The [Oyster Rank guide](../../local-seo/oyster-rank/) addresses these distinctions in its main explanation. No separate myths published because independent recurrence and incremental value were insufficient. |
 | Local landing pages require a fixed uniqueness percentage; every service and city combination requires its own page | Published in [Local Website SEO Myths](../../local-seo/local-website-seo/README.md#myths). Community examples: [uniqueness advice](https://www.reddit.com/r/localseo/comments/1sqovoc/), [duplicate-content percentage](https://localsearchforum.com/threads/percentage-of-duplicate-content-for-service-area-pages-and-location-landing-pages.59495/), [service and city combinations](https://www.reddit.com/r/localseo/comments/1pfx2iu/), [location-specific service pages](https://www.reddit.com/r/localseo/comments/1plmwnb/). |
+| A single city-wide ranking represents local visibility; Business Profile call clicks represent completed calls or leads | Published in [Local Rank Tracking & Measurement](../../local-seo/local-rank-tracking-and-measurement/README.md#myths). Community discussions: [single-number reporting](https://www.reddit.com/r/localseo/comments/1lwaon8/local_rank_tracker_reporting_questions/), [geographic variation example](https://www.reddit.com/r/SideProject/comments/1t1rheb/a_local_business_ranked_great_near_one_address/), [GBP inquiry-count clarification](https://www.reddit.com/r/localseo/comments/1wdgo8z/4_months_of_seo_work_for_a_new_local_business/), [reported calls versus outcomes](https://www.reddit.com/r/localseo/comments/1w7ahce/how_can_a_50dayold_business_get_17_calls_per_month/). |
 
 The first-100-words rule is covered by the public exact-match placement myth. Entity-quota and semantic-keyword formulas overlap the pending content-score candidate.
 
