@@ -140,7 +140,7 @@ Resolve duplicate listings that represent the same business. When separate eligi
 
 Generally, preserve the existing profile when the same business relocates or changes ownership. Google requires a new profile for relocated businesses whose physical location defines the customer experience, such as certain dining, lodging, and entertainment venues. A substantially different business also requires a new profile.[^business-changes]
 
-Keep ownership access, website information, and supporting documents current. See [Local Citations & Business Data](../#local-citations--business-data) for correcting information across external platforms.
+Keep ownership access, website information, and supporting documents current. See [Local Citations & Business Data](../local-citations-and-business-data/) for correcting information across external platforms.
 
 ### Suspensions and verification problems
 

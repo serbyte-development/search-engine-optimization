@@ -82,7 +82,7 @@ Establish accurate, consistent information about each location:
 | Area | What to do |
 | --- | --- |
 | **[Google Business Profile & Maps](./google-business-profile-and-maps/)** | Establish eligibility, verify and maintain listings, and improve their relevance to customer searches. |
-| **Local Citations & Business Data** | Establish accurate business information across relevant directories and platforms, and resolve conflicting or duplicate records. |
+| **[Local Citations & Business Data](./local-citations-and-business-data/)** | Establish accurate business information across relevant directories and platforms, and resolve conflicting or duplicate records. |
 | **Reviews & Reputation** | Earn genuine customer feedback, respond to reviews, and develop a credible public reputation. |
 | **Local Website SEO** | Research local demand, build useful service and location pages, and earn relevant local references and links. |
 | **Local Rank Tracking & Measurement** | Measure geographic visibility, profile interactions, website traffic, and customer acquisition. |
@@ -104,7 +104,7 @@ Physical stores, service-area businesses, and businesses operating both ways req
 
 A declared service area tells customers where the business operates. It does not define a ranking radius. Sterling Sky's service-area observations found that adding a distant city failed to extend Maps rankings into that city.[^service-area-test]
 
-### Local Citations & Business Data
+### [Local Citations & Business Data](./local-citations-and-business-data/)
 
 A local citation is a reference to a business on another website or platform. It may include the business's name, address, phone number (NAP), website, or other identifying information.
 
