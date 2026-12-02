@@ -1,39 +1,37 @@
 # Reviews & Reputation
 
-Customer reviews influence how people discover, evaluate, and choose local businesses. They contribute information about a business's services, customer experiences, and reputation.
-
-Build a reputation through consistent service quality and genuine customer feedback. A strong review profile can improve local visibility and help turn that visibility into customers.
+Customer reviews describe a business's services and customer experiences. Genuine feedback and consistent service quality build a reputation that can improve local visibility and help customers choose the business.
 
 ## How reviews affect local search
 
-Google treats reviews as user-contributed information about places. Its July 2020 internal presentation on geographic user contributions identifies reviews as a source of geographic knowledge and information for customer decisions.[^geo-ugc]
+Google's July 2020 internal presentation on geographic user contributions identifies reviews as a source of geographic knowledge and information for customer decisions.[^geo-ugc]
 
 RESONEO's 2026 investigation of Google's geographic systems identified a Google reviews signal within Oyster Rank, alongside review sentiment, themes, and relevance data.[^resoneo] Google's historical location-prominence patent also describes review documents and their characteristics as potential inputs to local ranking.[^prominence-patent]
 
-Reviews serve several distinct purposes:
+Reviews contribute to:
 
 - **Business visibility:** Review information contributes to local ranking and geographic importance.
 - **Discovery:** Review content helps describe the services, products, and experiences associated with a business.
 - **Customer decisions:** Ratings, review history, and specific experiences help people compare businesses.
 - **Reputation:** Reviews provide independent evidence of customer experiences.
 
-Local business reviews and ordinary website rankings are separate considerations. In August 2021, Google Search advocate John Mueller explained that customer review counts are not a ranking signal for ordinary web search.[^web-ranking] Use [Local SEO](../) to understand the relationship between Maps, the local pack, and organic search.
+In August 2021, Google Search advocate John Mueller explained that ordinary web search does not use customer review counts as a ranking signal.[^web-ranking] See [Local SEO](../) for the relationship between Maps, the local pack, and organic search.
 
 ### Review count and rating
 
-Earn genuine reviews continuously. Their value depends on the existing review profile, customer expectations, and the competitive market.
+Earn genuine reviews continuously and evaluate the business's review profile against customer expectations and local competitors.
 
-In April 2025, Sterling Sky observed small ranking improvements for three businesses after they moved from nine to ten reviews. Three businesses moving from ten to eleven reviews showed no comparable improvement.[^review-count] The experiment suggests that additional reviews can matter more at low counts. It does not establish a universal review threshold.
+In April 2025, Sterling Sky observed small ranking improvements for three businesses after they gained a tenth review. Three businesses gaining an eleventh review showed no comparable improvement.[^review-count] Additional reviews may matter more at low counts. A universal ranking threshold remains unestablished.
 
-Google's Places Text Search API supports a minimum rating filter.[^places-rating] Customers can also evaluate ratings when comparing listings. Monitor both review volume and rating distribution to understand the business's competitive position.
+Google's Places Text Search API supports a minimum rating filter.[^places-rating] Monitor review volume and rating distribution to understand the business's competitive position.
 
 ### Review recency and content
 
 Recent reviews help customers assess current service quality. BrightLocal's 2026 survey of 1,002 US adults found that 74% sought reviews from the preceding three months.[^consumer-survey]
 
-Sterling Sky observed recovering local visibility in cases where businesses resumed acquiring reviews after a gap.[^recency] These businesses gained both recent reviews and additional reviews, so the effects cannot be separated.
+Sterling Sky observed recovering local visibility when businesses resumed acquiring reviews after a gap.[^recency] These businesses gained both fresher reviews and higher review counts, leaving their individual effects unclear.
 
-Review content also supports discovery. Google describes Ask Maps using reviews, photos, and menus to answer detailed restaurant questions.[^ask-maps] A customer's description of a particular service or experience can help people find relevant businesses.
+Google describes Ask Maps using reviews, photos, and menus to answer detailed restaurant questions.[^ask-maps] Descriptions of specific services and experiences can help people find relevant businesses.
 
 Encourage honest, voluntary feedback. Google prohibits requesting specific content in reviews, including prescribed keywords or staff names.[^google-policy]
 
@@ -41,17 +39,17 @@ Encourage honest, voluntary feedback. Google prohibits requesting specific conte
 
 Google can display individual reviews, excerpts, themes, and summaries on a business's listing. Sterling Sky's observations found that longer reviews and reviews with photos or helpful votes tended to remain prominent in default review ordering.[^review-order]
 
-The ordering of reviews on a profile is distinct from the position of the business in local search results. Avoid treating a highly visible review as evidence of a ranking boost.
+Review prominence describes the ordering of reviews within the listing. Its relationship to the business's local search rankings remains unestablished.
 
 ## Why reputation matters to customers
 
-Reviews reduce uncertainty when someone chooses an unfamiliar business. Detailed reviews describe what a customer experienced, what the business provided, and whether it met expectations.
+Detailed reviews help customers decide whether an unfamiliar business can meet their expectations.
 
 Michael Luca's study of Seattle restaurant revenue and Yelp reviews estimated that an additional displayed rating star increased revenue by 5% to 9% for independent restaurants. Chain restaurants showed no comparable statistically significant effect.[^restaurant-revenue] The estimate applies to that market and period.
 
 Google's research on restaurant review credibility found that detail, balanced sentiment, and perceived reviewer expertise influenced how readers assessed reviews.[^credibility]
 
-A useful review profile gives prospective customers a clear understanding of the business. Pursue improvements in the experience customers describe alongside improvements in rating and review volume.
+Improve the customer experience alongside rating and review volume.
 
 ## Acquire genuine reviews
 
@@ -67,8 +65,6 @@ For example, a home-service business can include an optional Google review link 
 
 ### Follow platform policies
 
-Review acquisition rules differ between platforms.
-
 | Platform | Review acquisition policy |
 | --- | --- |
 | Google Maps | Allows requests for genuine reviews. Prohibits incentives, selective solicitation of positive reviews, pressure, and requests for specific review content. |
@@ -78,13 +74,11 @@ Follow [Google's contribution policies](https://support.google.com/contributionp
 
 In the United States, the FTC's Consumer Reviews and Testimonials Rule took effect on October 21, 2024. It prohibits fake reviews, incentives conditioned on positive or negative sentiment, certain undisclosed insider reviews, and specified deceptive review suppression practices.[^ftc-rule] Platform policies can impose additional restrictions, including Google's prohibition on review incentives.
 
-Avoid review gating, where a business directs satisfied customers toward public reviews while withholding that invitation from dissatisfied customers. Give customers an opportunity to express their actual experiences.
+Avoid review gating: directing satisfied customers toward public reviews while withholding the invitation from dissatisfied customers.
 
 ## Respond to reviews
 
-Responding to reviews demonstrates that a business pays attention to its customers. It also creates an opportunity to correct problems and improve future experiences.
-
-Proserpio and Zervas's 2017 study of hotel review platforms estimated that management responses increased ratings by 0.12 stars and review volume by 12%.[^responses] This supports responding as a reputation management practice.
+Proserpio and Zervas's 2017 study of hotel review platforms estimated that management responses increased ratings by 0.12 stars and review volume by 12%.[^responses] Responses show customers that the business takes feedback seriously.
 
 For positive reviews, acknowledge the customer's experience and thank them. Respond to genuine complaints by identifying the issue, investigating what happened, and offering an appropriate resolution.
 
@@ -96,9 +90,9 @@ A useful response to a negative review:
 - Protects customer privacy and sensitive information.
 - Moves detailed account or service discussions into a private channel.
 
-Recurring complaints provide valuable information about service quality. If several customers describe missed appointments, investigate scheduling and communication. Assign responsibility for correcting the underlying problem.
+Use recurring complaints to identify service problems. If several customers describe missed appointments, investigate scheduling and communication. Assign responsibility for correcting the underlying problem.
 
-Responding regularly is valuable for customer relationships. The available intervention evidence does not establish a direct Maps ranking benefit from response frequency.
+Intervention studies have yet to demonstrate a direct Maps ranking benefit from response frequency.
 
 ## Handle fake, abusive, and missing reviews
 
@@ -108,7 +102,7 @@ Google reported blocking or removing more than 292 million policy-violating revi
 
 ### Reporting violations
 
-A negative review is grounds for investigation and a customer response. Report reviews when there is a specific violation, such as a fabricated experience, harassment, spam, or a prohibited conflict of interest.
+Investigate and respond to customer complaints. Report reviews for specific policy violations, such as a fabricated experience, harassment, spam, or a prohibited conflict of interest.
 
 Use Google's review management process:
 
@@ -121,9 +115,13 @@ Keep records of abusive reviews, threats, and relevant communications. Google pr
 
 ### Investigating missing reviews
 
-Review totals can change as Google removes contributions or updates the listing. Check for recent profile changes, duplicate profiles, contribution restrictions, and reported policy violations.
+Review totals can change as Google removes contributions or updates the listing. When reviews disappear:
 
-Investigate legitimate missing reviews through the appropriate support process. Avoid encouraging customers to repeatedly resubmit reviews or creating replacement reviews.
+1. Check for recent profile changes and duplicate listings.
+2. Check for contribution restrictions and reported policy violations.
+3. Investigate legitimate missing reviews through the appropriate support process.
+
+Avoid asking customers to repeatedly resubmit missing reviews or create replacement reviews.
 
 ## Monitor reputation by location
 
@@ -138,7 +136,7 @@ Google's Business Profile Reviews API exposes individual reviews, average rating
 | Response coverage and time | Whether the business addresses feedback consistently. |
 | Calls, appointments, sales, and search visibility | How reputation relates to customer acquisition and local SEO performance. |
 
-For multi-location businesses, assign review management responsibility at each location. Compare locations individually so strong performance at one branch does not conceal recurring issues elsewhere.
+Assign review management responsibility at each location and evaluate branches individually to identify recurring problems.
 
 Measure local rankings and customer outcomes alongside review changes. See [Local Rank Tracking & Measurement](../#local-rank-tracking--measurement) for geographic visibility and acquisition measurement.
 
