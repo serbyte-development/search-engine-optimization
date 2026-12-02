@@ -55,7 +55,7 @@ Prominence describes how important and well known a business is. Reviews, recomm
 
 Google's historical location-prominence patent describes combining evidence from documents associated with a business, including authoritative pages, references, and reviews, with geographic relevance.[^prominence-patent]
 
-Internal Geostore documentation describes Oyster Rank, a system for estimating the importance of a geographic feature. RESONEO's 2026 reverse-engineering study recovered signal names for reviews, popularity, search demand, and listing interactions, among others. These signals represent one layer of local search; their current weights remain unknown.[^oyster][^resoneo]
+[Oyster Rank](./oyster-rank/) is Google's documented system for estimating geographic importance. Its signal vocabulary includes reviews, popularity, search demand, and listing interactions. Geographic importance is one component of local search; current signal weights remain undisclosed.[^oyster][^resoneo]
 
 Build prominence through a useful website, genuine customer feedback, and credible local references.
 

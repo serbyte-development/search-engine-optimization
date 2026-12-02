@@ -10,7 +10,7 @@ RESONEO's 2026 technical investigation describes separate identifiers for geogra
 
 When investigating inaccurate details, duplicate listings, or rejected updates, compare the public listing with the information in your profile settings.
 
-[Local SEO](../) explains the broader relationship between relevance, distance, prominence, and geographic search demand.
+[Local SEO](../) explains the broader relationship between relevance, distance, prominence, and geographic search demand. [Oyster Rank](../oyster-rank/) covers the geographic importance system.
 
 ## Establish eligibility and ownership
 

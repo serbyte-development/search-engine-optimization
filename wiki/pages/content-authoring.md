@@ -8,7 +8,7 @@ summary: "Public writing standards and a suggested loop for the main agent, deep
 
 Each public README is a standalone landing page for its directory topic. Explain the topic directly; link children where deeper coverage helps. Existing public READMEs provide examples.
 
-Write concise, authoritative, direct sentences. Explain mechanisms before tactics. State research-backed conclusions confidently. Include qualifications only when they materially affect the conclusion. Distinguish direct evidence, inference, practitioner findings, and project synthesis. Avoid filler, em dashes, contrastive framing, and repeated explanations. Write in plain, simple direct language.
+Write concise, authoritative, direct sentences. Explain mechanisms before tactics. Synthesize research into confident claims, explanations, and practical conclusions supported by inline citations. Avoid organizing the explanation around what individual sources said. Attribute specific studies or testimony when their scope matters. Include qualifications only when they materially affect the conclusion. Distinguish direct evidence, inference, practitioner findings, and project synthesis. Avoid filler, em dashes, contrastive framing, and repeated explanations. Write in plain, simple direct language.
 
 Use GitHub Markdown when it improves comprehension: short paragraphs, headings, tables, examples, alerts, details, code blocks, or Mermaid. Use relative contextual links; GitHub supplies breadcrumbs and directory listings.
 

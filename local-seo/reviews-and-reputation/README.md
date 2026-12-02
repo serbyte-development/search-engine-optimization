@@ -6,7 +6,7 @@ Customer reviews describe a business's services and customer experiences. Genuin
 
 Google's July 2020 internal presentation on geographic user contributions identifies reviews as a source of geographic knowledge and information for customer decisions.[^geo-ugc]
 
-RESONEO's 2026 investigation of Google's geographic systems identified a Google reviews signal within Oyster Rank, alongside review sentiment, themes, and relevance data.[^resoneo] Google's historical location-prominence patent also describes review documents and their characteristics as potential inputs to local ranking.[^prominence-patent]
+Google's geographic systems represent review evidence within [Oyster Rank](../oyster-rank/) and use review sentiment, themes, and relevance data in place representations.[^resoneo] Google's historical location-prominence patent also describes review documents and their characteristics as potential inputs to local ranking.[^prominence-patent]
 
 Reviews contribute to:
 
