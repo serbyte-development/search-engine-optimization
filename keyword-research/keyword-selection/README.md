@@ -4,7 +4,7 @@ Keyword selection is the process of deciding which researched search opportuniti
 
 It uses evidence from **[Keyword Discovery](../keyword-discovery/)**, **[Search Demand](../search-demand/)**, **[Search Intent](../search-intent/)**, and **[Keyword Clustering](../keyword-clustering/)**. Its output is a **selection record**: pursue, reject, or defer an opportunity, with the evidence and assumptions behind that decision.
 
-Keyword Selection stops at that decision. **[Information Architecture](../../seo-fundamentals/information-architecture/)** decides what resource should satisfy the opportunity, while **[SEO Strategy](../../seo-strategy/)** decides when and how it should be resourced.
+Keyword Selection stops at that decision. **[Information Architecture](../../seo-fundamentals/information-architecture/)** decides what resource should satisfy the opportunity, and **[SEO Strategy](../../seo-strategy/)** determines how to pursue it as part of a wider ranking plan.
 
 ## Selection Is a Multi-Dimensional Decision
 
@@ -245,7 +245,7 @@ The selected object might ultimately be satisfied by:
 
 Keeping selection separate from mapping prevents a research metric from silently becoming a rule about how many pages a site should create.
 
-## Keep Selection Separate From Portfolio Prioritization
+## Connect Selection to SEO Strategy
 
 Keyword Selection and SEO Strategy answer different questions.
 
@@ -255,9 +255,9 @@ Keyword Selection asks:
 
 SEO Strategy asks:
 
-> Of all viable SEO initiatives, what should the organization do first, with which resources, on what timeline, and against which goals?
+> How should the website pursue these opportunities and build the relevance, quality, and authority needed to compete?
 
-Selection can rank opportunities inside a keyword-research set to make the handoff useful. Portfolio sequencing, budgets, staffing, dependencies, forecasting, experimentation, and roadmap decisions remain with **[SEO Strategy](../../seo-strategy/)**.
+Selection can rank opportunities inside a keyword-research set to make the handoff useful. **[SEO Strategy](../../seo-strategy/)** connects selected opportunities with the website's current competitive position and determines the next work to improve rankings.
 
 ## A Practical Keyword Selection Workflow
 
@@ -270,7 +270,7 @@ Selection can rank opportunities inside a keyword-research set to make the hando
 7. **Estimate business value.** Use first-party commercial evidence whenever possible.
 8. **Assign evidence confidence.** Separate direct observations from estimates and assumptions.
 9. **Choose pursue, reject, or defer.** Record the rationale and any revisit trigger.
-10. **Hand viable opportunities downstream.** Information Architecture decides resource identity; SEO Strategy decides sequencing and investment.
+10. **Hand viable opportunities downstream.** Information Architecture decides resource identity; SEO Strategy connects them to the ranking plan.
 
 ## Common Keyword Selection Errors
 

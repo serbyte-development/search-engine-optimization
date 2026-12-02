@@ -32,7 +32,7 @@ Confirm the inputs to the brief:
 | [Search Intent](../../keyword-research/search-intent/) | Likely task, secondary or mixed intents, context, search result observations, uncertainty |
 | [Information Architecture](../../seo-fundamentals/information-architecture/) | The resource's purpose, why it merits a separate page, and related resources |
 
-[SEO Strategy](../../seo-strategy/) sets the portfolio priorities, calendar, budget, and resources available for production.
+[SEO Strategy](../../seo-strategy/) determines which topics and resources should take priority based on search competition and the website's current strengths.
 
 Revisit the site architecture before writing the brief if research reveals the need for separate resources, integration into an existing page, or a different resource type such as a tool or category page.
 

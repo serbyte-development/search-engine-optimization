@@ -11,7 +11,7 @@ A useful way to reason about SEO is as a system connecting **search demand, docu
 
 - **[How Google Search Works](./how-google-search-works/)** — understand crawling, indexing, retrieval, relevance, quality, interactions, scoring, and re-ranking.
 - **[SEO Fundamentals](./seo-fundamentals/)** — build the core mental model for relevance, authority, links, technical enablement, and search response.
-- **[SEO Strategy](./seo-strategy/)** — connect research, execution, measurement, prioritization, and iteration into an operating system.
+- **[SEO Strategy](./seo-strategy/)**: build a practical plan for ranking on Google, strengthen your website, and expand into increasingly competitive searches.
 
 ## The SEO System
 
@@ -42,7 +42,7 @@ SEO spans foundational concepts, core optimization disciplines, measurement and 
 | **[On-Page SEO](./on-page-seo/)** | Page-level relevance, titles, headings, URLs, internal links, images, semantics, and presentation |
 | **[SEO Content](./seo-content/)** | Content strategy, creation, optimization, topical coverage, maintenance, and lifecycle decisions |
 | **[Link Building](./link-building/)** | Backlinks, anchor context, link quality, authority transfer, acquisition, outreach, and digital PR |
-| **[SEO Strategy](./seo-strategy/)** | Audits, prioritization, planning, testing, forecasting, migrations, and resource allocation |
+| **[SEO Strategy](./seo-strategy/)** | Attainable ranking opportunities, topical coverage, competitive resources, authority development, and ranking improvement |
 | **[SEO Analytics & Measurement](./seo-analytics/)** | Search performance, attribution, KPIs, reporting, rank tracking, visibility, and measurement systems |
 | **[Local SEO](./local-seo/)** | Local intent, business profiles, Maps, reviews, citations, local links, and location-specific visibility |
 | **[Ecommerce SEO](./ecommerce-seo/)** | Categories, products, feeds, merchant systems, marketplaces, ecommerce architecture, and product discovery |

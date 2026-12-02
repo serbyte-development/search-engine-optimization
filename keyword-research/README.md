@@ -174,7 +174,7 @@ Third-party keyword-difficulty scores can help with triage. They are proprietary
 | **[Information Architecture](../seo-fundamentals/information-architecture/)** | Decide what resources should exist, how they relate, and when overlapping resources should be split or consolidated. |
 | **[On-Page SEO](../on-page-seo/)** | Express the selected target through page-level titles, headings, body content, links, semantics, and presentation. |
 | **[SEO Content](../seo-content/)** | Plan, create, maintain, and improve the content used to satisfy selected opportunities. |
-| **[SEO Strategy](../seo-strategy/)** | Prioritize initiatives, sequence work, allocate resources, forecast, and decide what gets executed. |
+| **[SEO Strategy](../seo-strategy/)** | Choose a practical ranking strategy, prioritize opportunities, and strengthen the website's competitive position. |
 | **[SEO Analytics & Measurement](../seo-analytics/)** | Measure rankings, impressions, clicks, traffic, conversions, attribution, and longitudinal performance. |
 | **[Google Query Understanding](../how-google-search-works/query-understanding/)** | Google's internal query expansion, rewriting, decomposition, and query representations. |
 

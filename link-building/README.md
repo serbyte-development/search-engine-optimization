@@ -208,7 +208,7 @@ A link can create useful business value even when its isolated ranking contribut
 
 Use [Information Architecture](../seo-fundamentals/information-architecture/) to decide which resources should exist and [Internal Linking](../on-page-seo/internal-linking/) to connect them. For deeper ranking-system context, see [How Google Search Works](../how-google-search-works/).
 
-Consider budgets, staffing, vendors, and channel risk in your [SEO Strategy](../seo-strategy/). [Local SEO](../local-seo/) covers local citations, NAP consistency, and local relationships; [AI SEO](../ai-seo/) covers citations in generative answers.
+Connect link acquisition to your broader [SEO Strategy](../seo-strategy/), focusing on the topics and resources you want to strengthen. [Local SEO](../local-seo/) covers local citations, NAP consistency, and local relationships; [AI SEO](../ai-seo/) covers citations in generative answers.
 
 ## Avoid Link-Building Formulas
 

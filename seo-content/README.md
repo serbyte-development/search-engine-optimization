@@ -106,7 +106,7 @@ When an audit reveals overlapping resources, resolve the [information architectu
 
 ## Content Across an SEO Program
 
-Use [SEO Strategy](../seo-strategy/) to prioritize investment, forecast demand, allocate production resources, and plan tests across a content portfolio. Programmatic content and AI-assisted production still require editorial review and introduce further requirements for templates, site architecture, rendering, and quality controls at scale.
+Use [SEO Strategy](../seo-strategy/) to prioritize content opportunities, build focused coverage, and improve the resources that limit ranking growth. Programmatic content and AI-assisted production still require editorial review and introduce further requirements for templates, site architecture, rendering, and quality controls at scale.
 
 See [Link Building](../link-building/) for external link acquisition, outreach, and digital PR. [AI SEO](../ai-seo/) covers AI Overviews, AI Mode, LLM citations, AI crawlers, and generative-search visibility.
 
