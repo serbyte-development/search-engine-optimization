@@ -83,7 +83,7 @@ Establish accurate, consistent information about each location:
 | --- | --- |
 | **[Google Business Profile & Maps](./google-business-profile-and-maps/)** | Establish eligibility, verify and maintain listings, and improve their relevance to customer searches. |
 | **[Local Citations & Business Data](./local-citations-and-business-data/)** | Establish accurate business information across relevant directories and platforms, and resolve conflicting or duplicate records. |
-| **Reviews & Reputation** | Earn genuine customer feedback, respond to reviews, and develop a credible public reputation. |
+| **[Reviews & Reputation](./reviews-and-reputation/)** | Earn genuine customer feedback, respond to reviews, and develop a credible public reputation. |
 | **Local Website SEO** | Research local demand, build useful service and location pages, and earn relevant local references and links. |
 | **Local Rank Tracking & Measurement** | Measure geographic visibility, profile interactions, website traffic, and customer acquisition. |
 
@@ -114,7 +114,7 @@ In a randomized 2024 study of 451 locations across three retail and healthcare b
 
 Choose directory investments according to their usefulness and audience reach.
 
-### Reviews & Reputation
+### [Reviews & Reputation](./reviews-and-reputation/)
 
 Reviews describe customer experiences and help potential customers compare nearby businesses.
 
