@@ -1,26 +1,24 @@
 # Local Website SEO
 
-Local website SEO improves a business's visibility for geographically relevant searches by connecting its services, locations, and website pages to actual customer demand.
+Local website SEO improves a business's visibility for searches related to its services and geographic markets.
 
-A website has two roles in local search. Its pages can rank in organic results, and their content helps Google understand the associated business and the services it provides. Both roles matter when customers search for a local service.
+Your website can rank in organic results and supply Google with information about the business and its services for Maps and local-pack results.
 
 ## How websites influence local rankings
 
-Google represents geographic relevance at the document level. Its internal `RepositoryAnnotationsGeoTopic` structure associates a document with geographic features through fields including `locationName`, `oysterId`, coordinates, `confidence`, and `normalizedScore`. A document can have several geographic topics, ordered by scores estimating how closely each location relates to the document.[^geo-topic]
+Google associates web documents with geographic features through its internal `RepositoryAnnotationsGeoTopic` structure. Its fields include `locationName`, `oysterId`, coordinates, `confidence`, and `normalizedScore`. A document can have several geographic topics, ranked by scores estimating how closely each location relates to its content.[^geo-topic]
 
-Google also extracts information about the services offered by individual businesses directly from their websites.
-
-The deployed extraction system documented in the 2023 paper *Job Type Extraction for Service Businesses* identifies service types from business websites and associates them with business profiles. At publication, Google was running the system over billions of pages every few days. The extracted information contributes to service displays, explanations of why businesses match searches, and business-place ranking.[^service-extraction]
+Google also extracts service information directly from business websites and associates it with business profiles. The 2023 paper *Job Type Extraction for Service Businesses* documents a deployed system that processed billions of pages every few days at publication. Google used the extracted services to display offerings, explain why businesses match searches, and rank business places.[^service-extraction]
 
 The system identifies candidate pages using the homepage associated with the business profile, pages one click away, and pages on the same domain. Structured lists and tables help identify service terms for extraction from other content.[^service-extraction]
 
-Describe the services your business actually provides in accessible, clearly organized website content. Connect those services to the relevant business locations and service areas.
+Describe your actual services in accessible, clearly organized content and connect them to the locations and areas you serve.
 
 See [Google Business Profile & Maps](../google-business-profile-and-maps/) for profile-specific optimization and [Oyster Rank](../oyster-rank/) for geographic importance.
 
 ## Research geographic search demand
 
-Local intent can be expressed in several ways. A customer looking for a plumber might search for a service and city, request nearby providers, or enter only the service name.
+A customer looking for a plumber can express local intent in several ways:
 
 | Query | Geographic intent |
 | --- | --- |
@@ -29,7 +27,7 @@ Local intent can be expressed in several ways. A customer looking for a plumber 
 | `plumber` | A service query whose geographic context may be inferred. |
 | `water heater repair Bellevue` | A specific service within a specified market. |
 
-These queries can return different organic results and local business listings. A 2025 study of 549 searches across 61 geographic points found that explicit city queries produced relatively stable organic results, while implicit and near-me queries often returned different websites.[^proximity-study] Google's distance-based ranking patent describes a compatible mechanism for adjusting results according to geographic context.[^distance-patent]
+The searcher's location can change organic results as well as local business listings. A 2025 study of 549 searches across 61 geographic points found relatively stable organic results for explicit city queries and greater variation for implicit and near-me queries.[^proximity-study] Google's distance-based ranking patent describes a compatible mechanism for adjusting results to geographic context.[^distance-patent]
 
 Research each meaningful service and market:
 
@@ -39,13 +37,13 @@ Research each meaningful service and market:
 - Compare results for explicit city, implicit, and near-me queries.
 - Group queries that share the same customer need and suitable landing page.
 
-Use geographically targeted keyword data to assess demand. Google Ads' keyword planning interface supports geographic targeting when generating keyword ideas.[^keyword-planning] Combine those estimates with Search Console data, customer inquiries, and actual business capacity.
+Google Ads' keyword planning interface supports geographic targeting when generating keyword ideas.[^keyword-planning] Combine local search estimates with Search Console data, customer inquiries, and business capacity.
 
-Use [Keyword Research](../../keyword-research/) to discover and group opportunities. A page should serve a recognizable search intent and a real business opportunity.
+Use [Keyword Research](../../keyword-research/) to identify and group opportunities that match customer needs and the business's offerings.
 
-## Choose the website architecture
+## Local website architecture
 
-Local websites need clear relationships between the business, its services, and the geographic markets it serves. Choose page types according to those relationships.
+Organize the website around the business, its services, and the markets it serves.
 
 | Page type | Purpose | Example URL |
 | --- | --- | --- |
@@ -55,23 +53,21 @@ Local websites need clear relationships between the business, its services, and 
 | City or service-area hub | Explain the services available within a geographic market. | `/areas/bellevue/` |
 | Service and city page | Satisfy a specific service need within a specific market. | `/areas/bellevue/water-heater-repair/` |
 
-The URLs are illustrative. Choose a consistent structure that reflects the site's actual hierarchy and supports navigation.
+These example URLs illustrate one possible hierarchy. Use a consistent structure that supports navigation.
 
 ### Single-location businesses
 
-A business operating from one location can use its homepage to represent the main market and link to dedicated service pages. Give individual services their own pages when customers search for them separately and need a detailed explanation.
+Use the homepage to represent the primary market and link to dedicated service pages. Give services their own pages when customers search for them separately and need a detailed explanation.
 
 ### Multi-location businesses
 
-Create a location directory and an accessible page for each genuine location. Each branch page should identify that location's offerings, staff, contact details, and operating information.
+Create a location directory and an accessible page for each genuine branch, with its offerings, staff, contact details, and operating information.
 
-Connect branch pages to the services available there. A shared service page can explain an offering across the company, while a location-specific service page can address a distinct local need when justified.
+Connect branch pages to the services available there. Use shared service pages for company-wide offerings and location-specific service pages for distinct local needs.
 
 ### Service-area businesses
 
-A business can compete organically for searches in places it serves without operating a storefront in every city. Service-area pages describe actual coverage, local experience, and the available services.
-
-A page for a service area represents the business's ability to serve that market. Keep the distinction between operating locations and service areas clear throughout the website.
+A business can rank organically in cities it serves without having a storefront in each city. Service-area pages describe actual coverage, local experience, and available services. Identify operating locations and service areas accurately throughout the site.
 
 ### When to create a service and city page
 
@@ -79,13 +75,13 @@ A dedicated page makes sense when a service has meaningful local search demand a
 
 Suppose a plumbing company operates in Kirkland and serves Bellevue and Redmond. Its general water heater repair page explains the service. A Bellevue hub describes its coverage and available services in Bellevue. A dedicated Bellevue water heater repair page can address specific local demand when the business has enough relevant information, experience, and evidence to support it.
 
-Build the priority pages first. Expand into additional service and city combinations when customer needs, competitive results, or business outcomes justify them. An automatically generated matrix of every service and every city creates many pages with overlapping purposes.
+Build priority pages first. Expand into additional service and city combinations when customer needs, competitive results, or business outcomes justify them. Automatically generating every combination creates pages with overlapping purposes.
 
 See [Information Architecture](../../seo-fundamentals/information-architecture/) for organizing related resources and [Keyword Clustering](../../keyword-research/keyword-clustering/) for deciding which queries belong together.
 
 ## Build useful local landing pages
 
-A strong local page should let a customer determine whether the business can meet their specific need in that market. Present the service and geographic coverage clearly in its title, main heading, and content.
+Present the service and geographic coverage clearly in the page title, main heading, and content. Help customers determine whether the business can meet their needs in that market.
 
 Include information that helps customers make decisions:
 
@@ -95,45 +91,45 @@ Include information that helps customers make decisions:
 - For physical locations, address, hours, staff, parking, and accessibility.
 - Accurate contact information and a clear path to request a quote, call, book, or visit.
 
-Show real local evidence where it exists. A project completed in the area can demonstrate experience with the requested service and establish a meaningful geographic relationship. Include photographs, details, and customer feedback with appropriate permissions.
+A completed local project demonstrates service experience and establishes a geographic relationship. Include photographs, project details, and customer feedback with appropriate permissions.
 
 Useful location-specific details can improve organic performance. In a controlled 2023 experiment, adding store-specific amenities to location pages produced an estimated 8% increase in organic traffic. Two other experiments that added localized prose and FAQs produced inconclusive results.[^amenities-test][^localized-content-test]
 
-Prioritize information that changes what a customer can learn or do on the page. Use [SEO Content](../../seo-content/) to plan and maintain the underlying service content.
+Prioritize details that help customers make decisions. Use [SEO Content](../../seo-content/) to plan and maintain service content.
 
 ### Titles and headings
 
-A descriptive title identifies the service and market so searchers can recognize the relevance of the result. For example, `Water Heater Repair in Bellevue | Example Plumbing`.
+Identify the service and market in the title so searchers can recognize a relevant result. For example, `Water Heater Repair in Bellevue | Example Plumbing`.
 
 A controlled healthcare-site experiment in 2025 moved the clinic location to the beginning of titles and estimated an 8.5% organic traffic improvement. The authors attributed the result primarily to improved click-through rate.[^title-test]
 
-Choose title wording and ordering according to the information most important to the searcher. See [Titles & Snippets](../../on-page-seo/titles-and-snippets/).
+Put the information most important to the searcher first. See [Titles & Snippets](../../on-page-seo/titles-and-snippets/).
 
 ### Shared content and doorway pages
 
-Common service descriptions, business policies, and page templates can be reused across legitimate local pages. The important question is whether each page provides useful coverage of its own service or market.
+Reuse common service descriptions, business policies, and templates where appropriate. Give each local page a distinct purpose and useful information about its service or market.
 
-In a 2023 case study, a group of 35 service-area pages with approximately 84% average content similarity generated organic traffic and conversions.[^similarity-study] Substantial content overlap can coexist with successful local pages. The case study establishes no target similarity percentage.
+Substantial content overlap can coexist with successful local pages. In a 2023 case study, 35 service-area pages with approximately 84% average content similarity generated organic traffic and conversions.[^similarity-study] A universal target similarity percentage remains unsupported.
 
 Pages created only to capture city-name variations can become interchangeable doorway pages. Google Search advocate John Mueller discussed this problem in a June 2020 interview and suggested consolidating coverage where a regional page would serve customers adequately.[^doorway-interview]
 
-Evaluate pages according to their distinct purpose, local accuracy, search performance, and customer outcomes. Merge unnecessary overlapping pages where a shared resource can satisfy their searches and preserve the useful information.
+Evaluate pages by purpose, local accuracy, search performance, and customer outcomes. Consolidate overlapping pages when a shared resource can satisfy the same searches. Preserve useful information during consolidation.
 
-## Connect website pages to business profiles
+## Business Profile landing pages
 
-The website URL attached to a Google Business Profile creates a relationship between the business and a particular web resource.
+The website URL on a Google Business Profile connects the business to a specific web page.
 
 For many single-location businesses, the homepage is appropriate. Individual branch profiles often benefit from their corresponding location pages. A specialized practitioner profile may benefit from a relevant service or practitioner page that accurately represents it.
 
-The destination can affect local relevance. In a Sterling Sky experiment, two attorney profiles gained visibility for specific accident-related searches after their website URLs were changed from the homepage to the corresponding service pages.[^destination-test]
+The destination can affect Maps visibility for specific queries. In a Sterling Sky experiment, two attorney profiles gained visibility for specific accident-related searches after switching their website links from the homepage to the corresponding service pages.[^destination-test]
 
 Changing the destination can also affect organic performance. A subsequent reversible field experiment found a substantial organic ranking decline and a small Maps improvement after linking a profile to the previously strongest-ranking organic URL. Restoring the former destination reversed the organic decline.[^diversity-test]
 
-Evaluate the destination across both search surfaces. Choose an accurate page that supports the business's offerings and its customers. When testing a different URL, monitor the affected organic pages, Maps visibility, and total customer acquisition.
+Choose a destination that accurately represents the business and serves its customers. When testing a different URL, monitor organic rankings, Maps visibility, and total customer acquisition.
 
 Tag profile website links for attribution and keep the underlying landing pages accessible.
 
-## Connect and strengthen local pages
+## Links and structured data
 
 ### Internal linking
 
@@ -141,7 +137,7 @@ Give every important local page a crawlable path from the website's relevant nav
 
 A controlled 2021 experiment on a site with roughly 8,000 regional pages added links between relevant nearby regions. The recipient pages gained an estimated 7% in organic traffic.[^internal-links-test]
 
-This supports connecting geographically related pages when the relationship is useful to customers. Use clear anchor text and avoid linking every page indiscriminately to every possible city and service.
+Connect geographically related pages when the links help customers. Use clear anchor text and limit city and service links to relevant destinations.
 
 See [Internal Linking](../../on-page-seo/internal-linking/) and [Crawlability](../../technical-seo/crawlability/).
 
@@ -149,23 +145,21 @@ See [Internal Linking](../../on-page-seo/internal-linking/) and [Crawlability](.
 
 Earn links and references from relevant local publications, industry organizations, community partners, and other credible sources. They help customers discover the business and contribute relevance and authority evidence to web search.
 
-Court-released interviews with Google engineers identify anchor evidence and PageRank as components of Google's general web ranking systems.[^anchors][^pagerank] Local link acquisition should therefore support the actual website resources and their subjects.
+Anchor evidence and PageRank contribute to Google's general web ranking systems.[^anchors][^pagerank] Direct local links to pages relevant to the reference.
 
 Use [Link Building](../../link-building/) for acquisition workflows and [Local Citations & Business Data](../local-citations-and-business-data/) for accurate business identity across sources.
 
 ### Structured business information
 
-Use relevant structured data to describe the business, its operating locations, and the services or geographic areas it covers. The Schema.org vocabulary includes `LocalBusiness`, `Service`, and `areaServed`.[^schema]
+Describe the business, operating locations, services, and service areas using relevant structured data. The Schema.org vocabulary includes `LocalBusiness`, `Service`, and `areaServed`.[^schema]
 
-Keep these descriptions aligned with the visible content and actual business operations. Represent real branches as their corresponding entities, and service areas as areas served. A direct ranking multiplier for adding LocalBusiness markup remains unsupported.
+Keep markup consistent with visible content and actual business operations. Represent branches as distinct business entities and service areas as areas served. A direct ranking multiplier for LocalBusiness markup remains unsupported.
 
 See [Structured Data](../../technical-seo/structured-data/) for implementation.
 
 ## Measure and improve local website performance
 
-Track each geographic page and service group against its intended search demand and customer outcomes. Separate organic website traffic from Business Profile website visits.
-
-Use the following measurements to guide decisions:
+Measure each geographic page and service group against its intended search demand and customer outcomes. Separate organic website traffic from Business Profile website visits.
 
 | Measurement | Decision |
 | --- | --- |
@@ -174,9 +168,9 @@ Use the following measurements to guide decisions:
 | Indexed and canonical URLs | Confirm that important pages are accessible and represented correctly. |
 | Qualified calls, forms, bookings, and sales | Evaluate the actual business value of each service and market. |
 
-Compare performance before and after meaningful changes. Investigate whether weak pages lack relevant service information, meaningful geographic context, internal links, external authority, or technical accessibility.
+Compare performance before and after meaningful changes. Check weak pages for gaps in service information, geographic context, internal links, external authority, and technical accessibility.
 
-A useful local website grows with the business. Expand coverage where real demand and customer needs support it, improve pages that serve valuable markets, and consolidate pages that no longer justify independent coverage.
+Expand coverage where demand supports it, improve pages in valuable markets, and consolidate pages with overlapping purposes.
 
 See [Local Rank Tracking & Measurement](../#local-rank-tracking--measurement) for geographic monitoring.
 
