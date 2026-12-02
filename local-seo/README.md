@@ -81,13 +81,13 @@ Establish accurate, consistent information about each location:
 
 | Area | What to do |
 | --- | --- |
-| **Google Business Profile & Maps** | Establish eligibility, verify and maintain listings, and improve their relevance to customer searches. |
+| **[Google Business Profile & Maps](./google-business-profile-and-maps/)** | Establish eligibility, verify and maintain listings, and improve their relevance to customer searches. |
 | **Local Citations & Business Data** | Establish accurate business information across relevant directories and platforms, and resolve conflicting or duplicate records. |
 | **Reviews & Reputation** | Earn genuine customer feedback, respond to reviews, and develop a credible public reputation. |
 | **Local Website SEO** | Research local demand, build useful service and location pages, and earn relevant local references and links. |
 | **Local Rank Tracking & Measurement** | Measure geographic visibility, profile interactions, website traffic, and customer acquisition. |
 
-### Google Business Profile & Maps
+### [Google Business Profile & Maps](./google-business-profile-and-maps/)
 
 Google Business Profile (GBP) lets eligible businesses manage how their information appears in Search and Maps.
 
