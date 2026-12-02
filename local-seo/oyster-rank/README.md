@@ -1,16 +1,14 @@
 # Oyster Rank
 
-Oyster Rank is Google's documented system for estimating the importance of geographic entities within Geostore, the infrastructure that represents places in Google Maps.
+Oyster Rank is Google's documented system for estimating the importance of businesses, buildings, roads, cities, landmarks, and other geographic entities within Geostore, the infrastructure that represents places in Google Maps.[^rank-details][^feature][^signals]
 
-Local search involves three different problems: understanding the business, estimating its importance, and determining how well it satisfies a particular search. Oyster Rank addresses the importance problem. Its documented scope includes businesses, buildings, roads, cities, landmarks, and other geographic features.[^rank-details][^feature][^signals]
-
-For local SEO, this means a business can build underlying prominence independently of the search terms and locations for which it competes. Relevant services, geographic context, and other ranking systems determine how that prominence translates into visibility.
+A business can build prominence independently of individual queries and search locations. Its relevance to the query, geographic context, and other ranking systems determine how that prominence translates into local visibility.
 
 ## How Oyster Rank works
 
-Geostore represents a geographic entity as a Feature. Each feature can carry its identity, names, coordinates, relationships, business information, and rank.
+Geostore represents each geographic entity as a Feature, which can contain its identity, names, coordinates, relationships, business information, and rank.
 
-The documented Oyster Rank calculation combines several individually extracted and normalized signals. Different mixing regimes account for the kind of entity being scored.[^rank-details][^rank-signal][^feature]
+Oyster Rank's documented calculation extracts individual signals, normalizes their values, and combines them using a mixer suited to the entity type.[^rank-details][^rank-signal][^feature]
 
 ```mermaid
 flowchart TD
@@ -22,7 +20,7 @@ flowchart TD
 
 ### Signal extraction and normalization
 
-Raw observations can use different units. Review counts, geographic area, population, and other measurements require interpretation before they can contribute to a common score.
+Review counts, geographic area, and population use different units. Normalization converts such measurements into comparable importance estimates.
 
 The documented `RankSignalProto` structure separates the original measurement from the normalized estimate of importance. Common signals use shared interpretation code. Provider-specific signals require a normalized value supplied by the provider.[^rank-signal]
 
@@ -34,15 +32,15 @@ The documented `RankSignalProto` structure separates the original measurement fr
 | `rank` | Signal-specific importance estimate from 0 to 1. |
 | `metadata` | Information associated with the signal. |
 
-The normalization stage matters because raw counts alone cannot tell us how much a signal changes the score. Doubling a measurement does not necessarily double its normalized contribution.
+Doubling a raw measurement can change its normalized value by a different proportion.
 
 ### Signal mixing
 
-The `RankDetailsProto` structure associates a collection of signals with a `signal_mixer_type`. The historical documentation describes the combined feature rank as a weighted sum of signals.[^rank-details][^feature]
+The `RankDetailsProto` structure associates a collection of signals with a `signal_mixer_type`. Historically, the documented calculation combined signal values into a weighted sum.[^rank-details][^feature]
 
-The August 2026 recovered protocol catalog contains 35 mixer identifiers, including sentinel and test values. Different entity types have different measurements available. The population of a city, the infrastructure of an airport, and the reputation of a restaurant describe different forms of importance.[^signals]
+Different entity types require different measures of importance, such as city population, airport infrastructure, or restaurant reputation. The protocol catalog recovered in August 2026 contains 35 mixer identifiers, including sentinel and test values.[^signals]
 
-Google has previously documented this approach to geographic ranking. Its location-prominence patent describes transforming and combining measurements from web documents and business references before applying geographic scoring.[^prominence-patent] A separate geographic-ranking patent family describes scoring features using physical properties and applying those scores to search and map rendering.[^geographic-patent]
+Web documents, business references, and physical properties can contribute to geographic scoring. Historical Google patents describe transforming and combining measurements from web documents and business references[^prominence-patent] and using physical properties to score features for search and map rendering.[^geographic-patent]
 
 ### Oyster Rank and PlaceRank
 
@@ -53,17 +51,17 @@ The recovered schema contains two distinct PlaceRank identifiers:
 | `MIXER_PLACERANK` | 18 | A signal-combination regime. |
 | `SIGNAL_GOOGLE_LOCALSEARCH_PLACERANK` | 3200 | A signal type within the Oyster Rank vocabulary. |
 
-Both belong to the recovered Geostore schema. Their precise computational relationship remains undisclosed.[^signals]
+The mixer and signal both appear in the recovered Geostore schema. Their precise computational relationship remains undisclosed.[^signals]
 
-Oyster Rank concerns the importance of geographic features. [PageRank](../../how-google-search-works/ranking/quality/pagerank/) concerns authority within a web link graph. A business's website can accumulate web authority while the associated place accumulates its own evidence of importance.
+Oyster Rank estimates geographic importance. [PageRank](../../how-google-search-works/ranking/quality/pagerank/) measures importance within the web link graph. A business's website can accumulate web authority while the associated place accumulates its own evidence of importance.
 
 ## Oyster Rank signals
 
-The recovered `RankSignalProto.Signal` enumeration contains 72 values. Twenty-five are explicitly marked deprecated, and one of the remaining values is `SIGNAL_UNKNOWN`. The 46 substantive nondeprecated identifiers describe available signal types. Their presence in the schema does not establish current activation or weight.[^signals]
+The recovered `RankSignalProto.Signal` enumeration contains 72 values: 25 marked deprecated, 46 substantive nondeprecated signal identifiers, and `SIGNAL_UNKNOWN`. Current activation and weights for these signals remain undisclosed.[^signals]
 
 ### Business-related signals
 
-The following selected identifiers are relevant to understanding business prominence. Their names and numeric IDs come from the recovered protocol enumeration. The meanings below describe the concepts represented by those names.
+These selected signal names and numeric IDs come from the recovered protocol enumeration. The concepts are interpretations of the identifiers.
 
 | Signal | ID | Concept |
 | --- | ---: | --- |
@@ -84,11 +82,11 @@ The following selected identifiers are relevant to understanding business promin
 
 See the [complete Geostore archive](https://think.resoneo.com/google-map-dissected/archive/) for the full signal and mixer enumerations.[^signals]
 
-The vocabulary reveals a system designed to combine information about a business's web presence, customer demand, reputation, and physical environment. In practical terms, a complete Business Profile addresses only part of the available evidence about a place.
+The signal vocabulary covers web presence, customer demand, reputation, and the physical environment. A complete Business Profile addresses only part of that evidence.
 
 ### Deprecated signals
 
-Several particularly interesting local-search signal names are deprecated in the recovered catalog:
+The recovered catalog marks these local-search signals as deprecated:
 
 | Identifier | ID |
 | --- | ---: |
@@ -97,15 +95,15 @@ Several particularly interesting local-search signal names are deprecated in the
 | `SIGNAL_GOOGLE_AUTHORITYPAGE_PAGERANK` | 3111 |
 | `SIGNAL_GOOGLE_WEBPAGE_REFERENCE_DOMAINS` | 3115 |
 
-These entries document historical signal definitions. Deprecation means a particular identifier has been retired or discouraged; equivalent information can still be represented elsewhere. It would be incorrect to conclude that links or behavioral evidence have disappeared from local ranking on this basis.[^signals]
+Deprecation marks a specific signal identifier as retired or discouraged. Equivalent link and behavioral evidence can still be represented elsewhere in local ranking.[^signals]
 
 ## How importance contributes to local rankings
 
-Oyster Rank provides a model for geographic importance that can exist before a user submits a query. Local retrieval then has to account for the searcher's intent, location, and available candidates.
+Geographic importance can be calculated before a user submits a query. Local retrieval also accounts for the searcher's intent, location, and available candidates.
 
-Google-affiliated research published in 2011 describes an architecture that calculates place scores in advance, then adjusts candidate scores according to the query location during retrieval.[^directions-paper] The public Places API also exposes distinct popularity, distance, and relevance ranking preferences.[^places-api]
+A 2011 Google-affiliated study describes an architecture that precomputes place scores and adjusts candidate scores for the query location during retrieval.[^directions-paper] The public Places API exposes separate popularity, distance, and relevance ranking preferences.[^places-api]
 
-These mechanisms support a useful model for diagnosing local performance:
+Evaluate four dimensions when diagnosing local rankings:
 
 | Dimension | Question |
 | --- | --- |
@@ -114,31 +112,31 @@ These mechanisms support a useful model for diagnosing local performance:
 | Geographic fit | Is the business a useful result in the searcher's context? |
 | Importance | What evidence establishes the significance of the place? |
 
-A highly prominent roofing company may appear across a broader market than a lesser-known competitor. It still needs to match the requested service and geographic intent.
+A prominent roofing company may appear across a broader market than a lesser-known competitor when it matches the requested service and geographic intent.
 
 Geographic candidate selection also depends on the supply of relevant businesses. Experiments on an undocumented Maps search surface in 2026 found a median farthest-result distance of 0.98 km for pharmacy searches in Paris, compared with 32.96 km for the same query in rural Lozère. Removing geographic weighting produced a highly stable ordering among shared candidates.[^maps-study]
 
-This demonstrates a nongeographic ordering component alongside geography. The experiment did not identify that ordering as the Oyster Rank score.
+The experiment demonstrates a nongeographic ordering component. Its connection to Oyster Rank remains unknown.
 
 Map rendering adds another decision. A business can appear in a search result list while its map label remains hidden because of zoom, label priority, or available space.[^maps-study] Measure the search surface and geographic coordinates that actually matter to your customers.
 
 ## What Oyster Rank means for local SEO
 
-Build the business's importance and its ability to satisfy specific searches as separate optimization goals.
+Build business prominence and improve relevance to specific searches.
 
 ### Grow genuine demand
 
-Search volume, review evidence, directions requests, and website interactions are represented in the importance signal catalog.[^signals] A business that becomes more recognizable and attracts real customers creates more opportunities for these measurements to accumulate.
+Search volume, reviews, direction requests, and website interactions appear in the importance signal catalog.[^signals] A recognizable business that attracts real customers creates opportunities for these measurements to accumulate.
 
-There is research support for using such data. A 2011 study examined approximately 49.5 million direction requests associated with 128,159 businesses. It found that directions data could help estimate place popularity and supplied information for businesses without reviews.[^directions-paper]
+Direction requests can help estimate place popularity, including for businesses without reviews. A 2011 study examined approximately 49.5 million direction requests associated with 128,159 businesses and demonstrated this use.[^directions-paper]
 
-There is also reason to avoid overemphasizing engagement. Google's May 2025 proposed court findings, citing Elizabeth Reid's testimony, characterize user interaction data as a relatively small part of local ranking and identify reviews and distance as predominant considerations.[^court]
+User interactions play a relatively small role in local ranking, according to Google's May 2025 proposed court findings citing Elizabeth Reid's testimony. The submission identifies reviews and distance as predominant considerations.[^court]
 
 Invest in useful services, repeat customers, referrals, recognizable branding, and meaningful discovery. Artificial clicks, searches, and direction requests have no established causal benefit from the Oyster Rank evidence.
 
 ### Strengthen the entity's web presence
 
-Google's geographic schemas associate businesses with web resources. Webref structures also represent document relationships to entities and their topicality.[^webref] Historical prominence patents describe the importance of authoritative documents and external business references.[^prominence-patent]
+Google associates businesses with web resources through geographic schemas. Its Webref structures represent document relationships to entities and their topicality.[^webref] Authoritative documents and external business references can contribute to geographic prominence, as described in historical patents.[^prominence-patent]
 
 Publish useful pages about the actual business and its services. Earn credible references from relevant publishers, associations, and local organizations. Keep information about the business aligned across the sources customers use.
 
@@ -146,13 +144,13 @@ See [Local Citations & Business Data](../local-citations-and-business-data/) and
 
 ### Develop reputation
 
-Genuine reviews contribute evidence about the business's customer experiences. Review acquisition experiments have observed local ranking gains as businesses gained reviews, especially at low review counts.[^review-count]
+Genuine reviews provide evidence of customer experiences and can improve local rankings. Review acquisition experiments have observed gains, especially at low review counts.[^review-count]
 
 Build an ongoing, policy-compliant review process and improve the experience customers describe. See [Reviews & Reputation](../reviews-and-reputation/) for the evidence and implementation.
 
 ### Improve query relevance
 
-A strong reputation cannot establish that a business offers a particular service. Categories, services, and relevant content help connect the business with customer intent. Repeated field tests of predefined Business Profile services have demonstrated improvements for related searches.[^services-test]
+Establish relevance through accurate categories, services, and content about the work you perform. Repeated field tests of predefined Business Profile services have demonstrated improvements for related searches.[^services-test]
 
 Use [Google Business Profile & Maps](../google-business-profile-and-maps/) to represent the business accurately. Evaluate specific services and markets before attributing weak visibility to a lack of prominence.
 
@@ -162,7 +160,7 @@ Google exposes no public Oyster Rank score for individual businesses.
 
 The 2024 documentation instructs developers to treat the original `FeatureProto.rank` field as deprecated. Although the field remains in the recovered 2026 schema, its current consumers and any replacement are unknown. The recovered `RankDetailsProto` also contains 15 reserved field numbers; the archive does not expose the original weighting configuration.[^feature][^signals]
 
-The useful conclusion is that Google has documented geographic importance as a distinct scoring problem. Current coefficients, signal transformations, and production integration remain undisclosed. No public local SEO metric can be treated as a direct measurement of Oyster Rank.
+Current coefficients, signal transformations, and production integration remain undisclosed. No public local SEO metric directly measures Oyster Rank.
 
 Monitor local search visibility across a fixed set of queries, geographic points, and observation times. Track review trends, business references, search demand, and customer outcomes. These measurements help identify where to improve the business's representation and competitive position.
 
