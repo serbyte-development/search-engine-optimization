@@ -138,7 +138,7 @@ Invest in useful services, repeat customers, referrals, recognizable branding, a
 
 Google associates businesses with web resources through geographic schemas. Its Webref structures represent document relationships to entities and their topicality.[^webref] Authoritative documents and external business references can contribute to geographic prominence, as described in historical patents.[^prominence-patent]
 
-Publish useful pages about the actual business and its services. Earn credible references from relevant publishers, associations, and local organizations. Keep information about the business aligned across the sources customers use.
+Publish useful pages about the actual business and its services with [Local Website SEO](../local-website-seo/). Earn credible references from relevant publishers, associations, and local organizations. Keep information about the business aligned across the sources customers use.
 
 See [Local Citations & Business Data](../local-citations-and-business-data/) and [Link Building](../../link-building/) for those workflows.
 

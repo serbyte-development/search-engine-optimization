@@ -73,7 +73,7 @@ Provide a phone number that reaches the business. Link the profile to the websit
 
 Sterling Sky observed improved local rankings after changing a law firm's profile link from its home page to the relevant location page.[^landing-page] The linked page should explain the location's services, provide accurate contact details, and give customers a clear next step.
 
-Test website, call, booking, and other available action links as a customer. Use the appropriate destination for each action. See [Local Website SEO](../#local-website-seo) for guidance on building the linked pages.
+Test website, call, booking, and other available action links as a customer. Use the appropriate destination for each action. See [Local Website SEO](../local-website-seo/) for guidance on building the linked pages.
 
 ## Optimize categories and services
 

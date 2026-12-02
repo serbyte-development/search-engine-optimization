@@ -84,7 +84,7 @@ Establish accurate, consistent information about each location:
 | **[Google Business Profile & Maps](./google-business-profile-and-maps/)** | Establish eligibility, verify and maintain listings, and improve their relevance to customer searches. |
 | **[Local Citations & Business Data](./local-citations-and-business-data/)** | Establish accurate business information across relevant directories and platforms, and resolve conflicting or duplicate records. |
 | **[Reviews & Reputation](./reviews-and-reputation/)** | Earn genuine customer feedback, respond to reviews, and develop a credible public reputation. |
-| **Local Website SEO** | Research local demand, build useful service and location pages, and earn relevant local references and links. |
+| **[Local Website SEO](./local-website-seo/)** | Research local demand, build useful service and location pages, and earn relevant local references and links. |
 | **Local Rank Tracking & Measurement** | Measure geographic visibility, profile interactions, website traffic, and customer acquisition. |
 
 ### [Google Business Profile & Maps](./google-business-profile-and-maps/)
@@ -124,7 +124,7 @@ Ask customers for honest reviews after actual experiences, make it easy to leave
 
 Google Maps product manager Ian Leader describes systems that examine review content, reviewer history, and unusual activity at individual places to detect fraudulent contributions.[^review-integrity] Use genuine feedback and avoid purchased reviews, fake accounts, and attempts to manipulate ratings.
 
-### Local Website SEO
+### [Local Website SEO](./local-website-seo/)
 
 Your website serves local searches and provides information about the business, its services, and its locations. Google's internal `RepositoryAnnotationsGeoTopicality` structure represents geographic topics associated with documents. Sterling Sky observed Maps ranking improvements after changing a law firm's profile link to its location-specific page.[^geo-topics][^landing-page-test]
 
