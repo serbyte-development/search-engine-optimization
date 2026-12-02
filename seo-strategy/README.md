@@ -186,6 +186,14 @@ Use [SEO Analytics & Measurement](../seo-analytics/) to evaluate results and inf
 
 For businesses competing geographically, apply this process alongside [Local SEO](../local-seo/). Track the separate search surfaces and prioritize the opportunities that can bring actual customers.
 
+## Myths
+
+### New websites must wait several months before they can rank
+
+Google's internal `PerDocData.hostAge` field records the earliest first-seen date of pages on a host or domain. Its documentation describes an age-based control for newly discovered spam at serving time.[^host-age] A universal waiting period for legitimate new websites remains unestablished.
+
+Build competitive pages and earn relevant references from launch. Assess ranking progress using the actual search opportunities, indexing status, and competition.
+
 [^ranking]: [DOJ trial exhibit PXR0356: Interview with Google engineer Hyung-Jin Kim](https://www.justice.gov/atr/media/1398871/dl), February 18, 2025, pp. 1-3, topicality, quality, specialization, and PageRank.
 [^site-authority]: [Google Content Warehouse: CompressedQualitySignals](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.CompressedQualitySignals.html), v0.4.0, `siteAuthority` field.
 [^long-tail]: Tim Soulo, [Long-tail Keywords: What They Are and How to Get Search Traffic From Them](https://ahrefs.com/blog/long-tail-keywords/), updated May 2026, supporting long-tail queries and search competition.
@@ -196,3 +204,4 @@ For businesses competing geographically, apply this process alongside [Local SEO
 [^inspection]: [Search Console API: UrlInspectionResult](https://developers.google.com/webmaster-tools/v1/urlInspection.index/UrlInspectionResult), inspection result and indexing status fields.
 [^ranking-time]: Patrick Stox, [How Long Does It Take to Rank in Google? And How Old Are Top Ranking Pages?](https://ahrefs.com/blog/how-long-does-it-take-to-rank-in-google-and-how-old-are-top-ranking-pages/), May 15, 2025, new-page samples.
 [^content-test]: Rida Abidi, [The SEO Impact of Enriching Page Content](https://www.searchpilot.com/resources/case-studies/the-seo-impact-of-enriching-page-content), April 11, 2025, controlled experiment.
+[^host-age]: [Google Content Warehouse: PerDocData](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.PerDocData.html), v0.4.0, `hostAge` field and serving-time spam control.

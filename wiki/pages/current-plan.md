@@ -17,7 +17,7 @@ Repository checked 2026-12-02.
 
 ## Resume point
 
-SEO Content, [Link Building](../../link-building/), and [Local SEO](../../local-seo/) are complete at Level 2. Local SEO explains geographic intent, business entities, local rankings, and five distinct workflows, with Oyster Rank as a dedicated technical reference.
+SEO Content, [Link Building](../../link-building/), and [Local SEO](../../local-seo/) are complete at Level 2. Local SEO explains geographic intent, business entities, local rankings, and five distinct workflows, with Oyster Rank as a dedicated technical reference. [SEO Strategy](../../seo-strategy/) is complete as a single comprehensive ranking guide with contextual links to the existing disciplines.
 
 Completed Local SEO children:
 
@@ -28,11 +28,10 @@ Completed Local SEO children:
 5. **[Local Rank Tracking & Measurement](../../local-seo/local-rank-tracking-and-measurement/)** (complete)
 6. **[Oyster Rank](../../local-seo/oyster-rank/)** (complete, dedicated technical reference)
 
-Continue with **SEO Strategy**. Research its root and child boundaries independently. Root `MEMORY.md` holds the temporary Local SEO cluster context; clear it when beginning the next cluster. Use the established plain, confident writing standard and SERP writing references.
+Continue with **SEO Analytics & Measurement**. Research its root and child boundaries independently. Clear the temporary SEO Strategy context in root `MEMORY.md` when beginning the next cluster. Use the established plain, confident writing standard and SERP writing references.
 
-After Local SEO, the unfinished roots are:
+The unfinished roots are:
 
-- [SEO Strategy](../../seo-strategy/)
 - [SEO Analytics & Measurement](../../seo-analytics/)
 - [Ecommerce SEO](../../ecommerce-seo/)
 - [International SEO](../../international-seo/)

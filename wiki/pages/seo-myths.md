@@ -6,6 +6,7 @@ paths:
   - seo-content/
   - link-building/
   - local-seo/
+  - seo-strategy/
 ---
 
 # Myth Backlog
@@ -13,6 +14,8 @@ paths:
 Published corrections live in [Technical SEO Myths](../../technical-seo/README.md#myths), [On-Page SEO Myths](../../on-page-seo/README.md#myths), [SEO Content Myths](../../seo-content/README.md#myths), [Content Planning Myths](../../seo-content/content-planning/README.md#myths), [Content Creation & Quality Myths](../../seo-content/content-creation-and-quality/README.md#myths), [Content Maintenance & Lifecycle Myths](../../seo-content/content-maintenance-and-lifecycle/README.md#myths), [Link Building Myths](../../link-building/README.md#myths), [Link Prospecting & Outreach Myths](../../link-building/link-prospecting-and-outreach/README.md#myths), [Digital PR Myths](../../link-building/digital-pr/README.md#myths), [Backlink Analysis & Monitoring Myths](../../link-building/backlink-analysis-and-monitoring/README.md#myths), [Local SEO Myths](../../local-seo/README.md#myths), [Google Business Profile & Maps Myths](../../local-seo/google-business-profile-and-maps/README.md#myths), [Local Citations & Business Data Myths](../../local-seo/local-citations-and-business-data/README.md#myths), [Reviews & Reputation Myths](../../local-seo/reviews-and-reputation/README.md#myths), and [Local Website SEO Myths](../../local-seo/local-website-seo/README.md#myths).
 
 [Myth Scout](./myth-scout.md) owns discovery instructions.
+
+See also [SEO Strategy Myths](../../seo-strategy/README.md#myths) for the new-site waiting-period correction.
 
 ## Candidates awaiting publication judgment
 
@@ -58,6 +61,7 @@ Reopen these only when new evidence or a distinct reader need changes the public
 | Oyster Rank signal counts imply active factors; deprecated identifiers establish the absence of equivalent signals; public score calculation or artificial engagement guarantees | The [Oyster Rank guide](../../local-seo/oyster-rank/) addresses these distinctions in its main explanation. No separate myths published because independent recurrence and incremental value were insufficient. |
 | Local landing pages require a fixed uniqueness percentage; every service and city combination requires its own page | Published in [Local Website SEO Myths](../../local-seo/local-website-seo/README.md#myths). Community examples: [uniqueness advice](https://www.reddit.com/r/localseo/comments/1sqovoc/), [duplicate-content percentage](https://localsearchforum.com/threads/percentage-of-duplicate-content-for-service-area-pages-and-location-landing-pages.59495/), [service and city combinations](https://www.reddit.com/r/localseo/comments/1pfx2iu/), [location-specific service pages](https://www.reddit.com/r/localseo/comments/1plmwnb/). |
 | A single city-wide ranking represents local visibility; Business Profile call clicks represent completed calls or leads | Published in [Local Rank Tracking & Measurement](../../local-seo/local-rank-tracking-and-measurement/README.md#myths). Community discussions: [single-number reporting](https://www.reddit.com/r/localseo/comments/1lwaon8/local_rank_tracker_reporting_questions/), [geographic variation example](https://www.reddit.com/r/SideProject/comments/1t1rheb/a_local_business_ranked_great_near_one_address/), [GBP inquiry-count clarification](https://www.reddit.com/r/localseo/comments/1wdgo8z/4_months_of_seo_work_for_a_new_local_business/), [reported calls versus outcomes](https://www.reddit.com/r/localseo/comments/1w7ahce/how_can_a_50dayold_business_get_17_calls_per_month/). |
+| New websites must wait several months before they can rank | Published in [SEO Strategy](../../seo-strategy/README.md#myths). The documented hostAge spam control establishes a specific age-related mechanism, with no established universal waiting period. Community examples: [sandbox duration](https://www.reddit.com/r/SEO/comments/1dxdaso), [new-domain handicap](https://www.reddit.com/r/SEO/comments/1gz0jyn). |
 
 The first-100-words rule is covered by the public exact-match placement myth. Entity-quota and semantic-keyword formulas overlap the pending content-score candidate.
 
