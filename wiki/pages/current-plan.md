@@ -13,7 +13,7 @@ paths:
 
 # Current Plan
 
-Repository checked 2026-12-01.
+Repository checked 2026-12-02.
 
 ## Resume point
 
@@ -24,11 +24,11 @@ Planned Local SEO children, in research order:
 1. **[Google Business Profile & Maps](../../local-seo/google-business-profile-and-maps/)** (complete)
 2. **[Local Citations & Business Data](../../local-seo/local-citations-and-business-data/)** (complete)
 3. **[Reviews & Reputation](../../local-seo/reviews-and-reputation/)** (complete)
-4. **Local Website SEO** (`local-website-seo/`)
+4. **[Local Website SEO](../../local-seo/local-website-seo/)** (complete)
 5. **Local Rank Tracking & Measurement** (`local-rank-tracking-and-measurement/`)
 6. **[Oyster Rank](../../local-seo/oyster-rank/)** (complete, dedicated technical reference)
 
-Continue with **Local Website SEO**. Research it independently before creating its directory. Root `MEMORY.md` holds the temporary Local SEO cluster context. Keep service-area and multi-location workflows within the relevant children until research establishes an independent scope. Use the established plain, confident writing standard and SERP writing references.
+Continue with **Local Rank Tracking & Measurement**. Research it independently before creating its directory. Root `MEMORY.md` holds the temporary Local SEO cluster context. Keep service-area and multi-location workflows within the relevant children until research establishes an independent scope. Use the established plain, confident writing standard and SERP writing references.
 
 After Local SEO, the unfinished roots are:
 

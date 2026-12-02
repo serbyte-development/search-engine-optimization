@@ -67,7 +67,7 @@ Connect branch pages to the services available there. Use shared service pages f
 
 ### Service-area businesses
 
-A business can rank organically in cities it serves without having a storefront in each city. Service-area pages describe actual coverage, local experience, and available services. Identify operating locations and service areas accurately throughout the site.
+A business can rank organically in cities it serves without having a storefront in each city.[^similarity-study] Service-area pages describe actual coverage, local experience, and available services. Identify operating locations and service areas accurately throughout the site.
 
 ### When to create a service and city page
 
@@ -173,6 +173,16 @@ Compare performance before and after meaningful changes. Check weak pages for ga
 Expand coverage where demand supports it, improve pages in valuable markets, and consolidate pages with overlapping purposes.
 
 See [Local Rank Tracking & Measurement](../#local-rank-tracking--measurement) for geographic monitoring.
+
+## Myths
+
+### Local landing pages require a minimum percentage of unique content
+
+Substantial content overlap can coexist with successful local pages. Evaluate each page's usefulness, geographic relevance, and distinct purpose. A universal uniqueness threshold remains unsupported.[^similarity-study][^doorway-interview]
+
+### Every service and city combination requires its own page
+
+Create dedicated pages where demand and customer needs justify them. Consolidate combinations into a useful regional or service resource when it can satisfy the same searches.[^keyword-planning][^doorway-interview]
 
 [^geo-topic]: [Google Content Warehouse: RepositoryAnnotationsGeoTopic](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.RepositoryAnnotationsGeoTopic.html), geographic topics and normalized scores.
 [^service-extraction]: Cheng Li et al., [Job Type Extraction for Service Businesses](https://marc.najork.org/papers/www2023-jobtype.pdf), WWW 2023 Companion, sections 1 and 3.1.
