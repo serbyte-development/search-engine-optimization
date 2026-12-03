@@ -2,27 +2,30 @@
 
 AI SEO is the practice of increasing the visibility and accurate representation of websites, businesses, products, and information in AI-generated answers.
 
-Generative search changes the competitive objective. A website can appear as a cited source, a business can be recommended by name, and information about a product can influence an answer even when its official website receives no link.
+A website can earn a citation, a business can earn a recommendation, and product information can influence an answer even when the official website receives no link.
 
-Generative engine optimization (GEO), answer engine optimization (AEO), and large language model optimization (LLMO) describe overlapping approaches to this work. The underlying objective is to make useful information discoverable, retrievable, and suitable for inclusion in generated answers.
+Generative engine optimization (GEO), answer engine optimization (AEO), and large language model optimization (LLMO) describe overlapping approaches to making information discoverable and suitable for generated answers.
 
 ## How AI search works
 
-Language models can answer from knowledge acquired during training. Search-enabled systems can also retrieve external information to answer a question using more recent or specific evidence.
+Language models can answer from knowledge acquired during training. Search-enabled systems can also retrieve more recent or specific evidence.
 
 Retrieval-augmented generation (RAG) combines a language model with information retrieved from an external source. Web search, specialized indexes, business data, product feeds, and other tools can all supply information.
 
-The following model describes common operations across generative search systems. Their execution order, providers, and implementation details vary.
+This diagram shows common information flows in generative search. The execution order, providers, and implementation vary by system.
 
 ```mermaid
 flowchart TD
     Q[User question and context] --> R[Query interpretation and expansion]
     R --> S[Search and source retrieval]
+    S -.-> R
     S --> G[Answer generation and grounding]
     K[Model knowledge] --> R
     K --> G
-    G --> C[Corroboration and citation selection]
-    C --> A[Generated answer and supporting links]
+    S --> C[Corroboration and citation selection]
+    G --> C
+    G --> A[Generated answer and supporting links]
+    C --> A
     Q --> G
 ```
 
@@ -37,23 +40,23 @@ flowchart TD
 
 Google describes AI Search as integrating Gemini with its web retrieval and ranking systems. ChatGPT Search can reformulate a request into several targeted searches and issue additional searches after examining initial results.[^google-attribution][^chatgpt-search]
 
-These mechanisms create multiple opportunities for visibility. A page can enter the retrieved source set, contribute information to an answer, and appear as a supporting link. Each outcome requires a separate evaluation.
+Evaluate retrieval, contribution to the answer, and displayed attribution separately. A retrieved page may inform the answer, appear as a supporting link, or both.
 
 ### Query fan-out
 
-A single question can lead to several searches. For example, a customer might ask which acoustic panels are best for a restaurant with high ceilings and a limited budget.
+Suppose a customer asks which acoustic panels are best for a restaurant with high ceilings and a limited budget.
 
-The system could investigate restaurant acoustics, ceiling height and reverberation, suitable panel materials, installation costs, and relevant suppliers. Each search can return a different set of sources.
+The system could search for restaurant acoustics, ceiling height and reverberation, suitable panel materials, installation costs, and relevant suppliers. Each search can retrieve different sources.
 
-This example illustrates possible query decomposition. The actual searches depend on the provider, model, prompt, and available context.
+The actual searches depend on the provider, model, prompt, and available context.
 
-Build resources for the distinct information needs involved in a customer decision. Use [Keyword Research](../keyword-research/) to investigate demand and [Information Architecture](../seo-fundamentals/information-architecture/) to organize useful resources around the related tasks.
+Build resources for the distinct information needs behind a customer decision. Use [Keyword Research](../keyword-research/) to investigate demand and [Information Architecture](../seo-fundamentals/information-architecture/) to organize resources around related tasks.
 
 ## Search rankings and AI citations
 
-Traditional search visibility helps AI systems discover relevant information. The rankings for the original question capture only part of the retrieval process because the system can search for related topics and use additional sources.
+Traditional search visibility helps AI systems discover relevant information. Expanded searches can retrieve sources beyond the rankings for the original question.
 
-In a March 2026 analysis of 863,000 Google search results and approximately four million AI Overview URLs, Ahrefs found the following distribution for cited URLs relative to traditional organic rankings for the original query:[^aio-overlap]
+In March 2026, Ahrefs analyzed 863,000 Google search results and approximately four million AI Overview URLs. The cited URLs occupied these organic ranking positions for the original query:[^aio-overlap]
 
 | Organic position | Share of cited URLs |
 | --- | ---: |
@@ -61,17 +64,17 @@ In a March 2026 analysis of 863,000 Google search results and approximately four
 | 11 through 100 | 26.2% |
 | Outside the top 100 | 36.7% |
 
-The study compares citations with rankings for the initial search. It leaves rankings for any expanded searches and the specific selection mechanisms unknown.
+Rankings for expanded searches and the specific citation selection mechanisms remain unknown in this study.
 
-A separate October 2026 preprint examined 158,099 AI answers containing 468,037 citations across two commercial markets. In its ChatGPT API replay analysis, retrieval accounted for substantially more within-site variation in citation outcomes than measured page characteristics (32% compared with 2.8%). Semantic alignment between the search and the page was associated with retrieval and citation.[^citation-research]
+An October 2026 preprint examined 158,099 AI answers containing 468,037 citations across two commercial markets. In its ChatGPT API replay analysis, retrieval accounted for 32% of within-site variation in citation outcomes, compared with 2.8% for measured page characteristics. Semantic alignment between the search and the page was associated with retrieval and citation.[^citation-research]
 
-Prioritize being discoverable for the searches an AI system might actually perform. Build relevant pages and strengthen their ability to compete in the underlying search systems. A higher ranking for one keyword alone gives an incomplete picture of citation opportunities.
+Build pages that can compete in the underlying search systems for the searches AI systems might perform. Evaluate visibility across related searches to identify citation opportunities.
 
 See [Google Retrieval](../how-google-search-works/retrieval/), [SEO Relevance](../seo-fundamentals/relevance/), and [SEO Strategy](../seo-strategy/) for the foundations of competitive search visibility.
 
 ## AI search surfaces
 
-Different AI experiences have their own search integrations, data access, answer-generation systems, and display formats.
+AI search surfaces differ in retrieval, data access, answer generation, and presentation.
 
 | Surface | Documented characteristics |
 | --- | --- |
@@ -84,15 +87,15 @@ Different AI experiences have their own search integrations, data access, answer
 
 ### AI Overviews and AI Mode
 
-Google integrates generative answers with its core Search systems. For an AI Overview, ranked web results provide an initial source of information. Related searches can retrieve additional material. Google uses retrieved evidence to generate and corroborate the response and selects displayed links using relevance, quality, source diversity, and presentation considerations.[^google-attribution]
+For an AI Overview, ranked web results supply initial information and related searches can retrieve additional material. Google uses retrieved evidence to generate and corroborate the response. It selects displayed links using relevance, quality, source diversity, and presentation considerations.[^google-attribution]
 
-Feature selection is a separate problem. Court evidence connects Glue-derived interaction signals and Tangram to the decision to display an AI Overview. The evidence establishes a role in triggering the feature. Its role in choosing individual citations remains undisclosed. See [Google Glue](../how-google-search-works/whole-page-ranking/glue/).
+Court evidence connects Glue-derived interaction signals and Tangram to AI Overview triggering. Their role in choosing individual citations remains undisclosed. See [Google Glue](../how-google-search-works/whole-page-ranking/glue/).
 
-AI Overviews and AI Mode share Search infrastructure but can produce different source sets for the same question. A December 2025 study of 540,000 paired responses reported only 13.7% cited-URL overlap. Single observations cannot establish the full pool of potential sources for either surface.[^surface-overlap] Measure each surface separately.
+AI Overviews and AI Mode share Search infrastructure and can cite different sources for the same question. A December 2025 study of 540,000 paired responses found 13.7% cited-URL overlap. Single observations leave the full pool of potential sources unknown.[^surface-overlap] Measure each surface separately.
 
 ## Establish technical eligibility
 
-Make important resources accessible to the search systems that matter to your audience. Different crawler identities serve different purposes, including indexing, training data collection, and fetching pages at the user's request.
+Make important resources accessible to the search systems your audience uses. Identify the relevant crawlers and controls:
 
 | Provider | Search crawler or control | Model development | User-directed retrieval |
 | --- | --- | --- | --- |
@@ -101,9 +104,9 @@ Make important resources accessible to the search systems that matter to your au
 | Perplexity | `PerplexityBot` | Separate training crawler unspecified here | `Perplexity-User` |
 | Google Search | Googlebot and Search generative AI control | Google-Extended controls applicable uses of web content | Depends on the Google product |
 
-The provider specifications explain these identities and control boundaries.[^openai-bots][^anthropic-bots][^perplexity-bots][^google-control] Training preferences and search participation can be configured independently in several systems. User-directed fetches can follow different rules from automated crawling.
+Several providers offer independent controls for training and search participation. User-directed fetches can follow different rules from automated crawling.[^openai-bots][^anthropic-bots][^perplexity-bots][^google-control]
 
-For Google AI Overviews and AI Mode, supporting links require an indexed, snippet-eligible page and participation in Search generative AI features. Since August 31, 2026, the Search Console generative AI control has been available globally. It can exclude content from AI Search grounding and supporting links while preserving ordinary Search eligibility.[^google-attribution][^google-control]
+Supporting links in Google AI Overviews and AI Mode require an indexed, snippet-eligible page that participates in Search generative AI features. The Search Console generative AI control, available globally since August 31, 2026, can exclude content from AI Search grounding and supporting links while preserving ordinary Search eligibility.[^google-attribution][^google-control]
 
 Check the actual response received by the relevant crawler or fetcher:
 
@@ -112,27 +115,25 @@ Check the actual response received by the relevant crawler or fetcher:
 - Maintain consistent canonical URLs and meaningful internal links.
 - Inspect verified crawler requests and available indexing tools when diagnosing missing visibility.
 
-A successful fetch establishes access. Indexing, retrieval for relevant queries, and selection as a source require further evidence.
+A successful fetch confirms access. Verify indexing, retrieval for relevant queries, and source selection independently.
 
 Use [Technical SEO](../technical-seo/) for the underlying crawling, indexing, rendering, and canonicalization workflows.
 
 ## Optimize content for AI retrieval and citation
 
-The strongest content strategy is to publish relevant, distinctive, verifiable information that can help answer real questions.
-
-Identify the subjects and decisions your audience brings to AI search. Examine the answers, the supporting sources, and the information those sources contribute. Determine where your website can provide stronger or more complete evidence.
+Identify the questions and decisions your audience brings to AI search. Inspect the answers and the information their sources contribute. Publish relevant, distinctive, verifiable information where your website can provide stronger or more complete evidence.
 
 Useful resources include original research, accurate specifications, firsthand demonstrations, comparisons with clear criteria, expert explanations, case studies with measurable results, and tools that solve specific tasks.
 
-For example, an acoustic panel supplier could publish tested absorption values, installation instructions, documented restaurant projects, a coverage calculator, and a comparison of materials for different room conditions. Those resources can support multiple searches involved in selecting and purchasing acoustic treatment.
+An acoustic panel supplier could publish tested absorption values, installation instructions, documented restaurant projects, a coverage calculator, and a comparison of materials for different room conditions. These resources can support multiple searches involved in selecting and purchasing acoustic treatment.
 
-Clear headings, descriptive terminology, well-labeled tables, and contextual explanations help readers understand the information and make relevant passages easier to identify. Organize each resource according to its purpose. Use [SEO Content](../seo-content/) and [On-Page SEO](../on-page-seo/) to develop these resources.
+Use clear headings, descriptive terminology, labeled tables, and contextual explanations to make information understandable and relevant passages easy to identify. See [SEO Content](../seo-content/) and [On-Page SEO](../on-page-seo/) for developing and structuring resources.
 
 ### What GEO experiments establish
 
 The original 2024 GEO study built a benchmark of approximately 10,000 queries with five retrieved source documents per query. Adding citations, quotations, or statistics improved some answer-visibility measures by approximately 30 to 40 percent. Its separate Perplexity experiment evaluated 200 test samples using uploaded documents as the exclusive source set.[^geo-benchmark]
 
-These findings establish that content changes can affect how a generative system uses information when the candidate sources are available. The benchmark's visibility metrics measure attribution within generated text. Improvements in live indexing, open-web retrieval, referral traffic, or commercial outcomes require separate evidence.
+Content changes can affect how a generative system uses and attributes information when candidate sources are available. The benchmark measures attribution within generated text. Effects on live indexing, open-web retrieval, referral traffic, and commercial outcomes require separate evidence.
 
 Use accurate statistics and references where they substantiate a claim. Avoid artificial quotations, invented data, and templated additions that serve no informational purpose.
 
@@ -140,9 +141,9 @@ Use accurate statistics and references where they substantiate a claim. Avoid ar
 
 A citation to your website, a mention of your business, and a recommendation of your product are three different outcomes.
 
-AI systems can learn about an organization through its website, independent publications, reviews, business listings, and other accessible sources. They may also draw on knowledge learned during training. The October 2026 citation study found that model knowledge influenced the brands included in searches and recommendations, including instances without a supporting page naming the brand.[^citation-research]
+AI systems can learn about an organization through its website, independent publications, reviews, business listings, and knowledge acquired during training. The October 2026 preprint found that model knowledge influenced which brands appeared in searches and recommendations, including instances without a supporting page naming the brand.[^citation-research]
 
-Maintain accurate descriptions of the business, its offerings, its geographic coverage, and its distinctive capabilities. Establish a consistent identity across relevant public sources.
+Maintain a consistent business identity and accurate descriptions of its offerings, geographic coverage, and distinctive capabilities across public sources.
 
 Develop independent evidence of credibility:
 
@@ -151,13 +152,13 @@ Develop independent evidence of credibility:
 - Build authentic reviews and maintain accurate profiles where customers evaluate alternatives.
 - Make product information and business facts easy to verify.
 
-A July 2026 Ahrefs experiment with self-promotional content found that 43% of answers citing its promotional conference pages omitted the conference itself.[^promotional-experiment] Publishing a page that recommends your own brand can attract citations while still failing to generate the intended recommendation.
+Self-promotional content can attract citations without earning the intended recommendation. A July 2026 Ahrefs experiment found that 43% of answers citing its promotional conference pages omitted the conference itself.[^promotional-experiment]
 
-Build visibility across the sources AI systems can use to evaluate the business. See [Digital PR](../link-building/digital-pr/), [Link Building](../link-building/), and [Local SEO](../local-seo/) for related acquisition, reputation, and business-data workflows.
+See [Digital PR](../link-building/digital-pr/), [Link Building](../link-building/), and [Local SEO](../local-seo/) for building independent references, reputation, and accurate business data.
 
 ## Measure AI visibility
 
-Track the outcome that matters to your website or business. A cited educational resource can generate valuable exposure, while a service business may care more about being recommended accurately to prospective customers.
+Choose metrics that match your objective. An educational resource may seek citations. A service business may prioritize accurate recommendations to prospective customers.
 
 | Metric | What it measures |
 | --- | --- |
@@ -168,13 +169,13 @@ Track the outcome that matters to your website or business. A cited educational 
 | Referral traffic | Visits attributed to the relevant AI surface where observable. |
 | Conversions | Qualified leads, purchases, or other business outcomes. |
 
-Create a representative set of prompts covering discovery, comparison, purchase decisions, and factual questions. Repeat observations across sessions and dates. Record the provider, model when available, geography, prompt, search availability, and other relevant context. Keep the prompt set and measurement rules stable enough to compare results.
+Create a representative prompt set covering discovery, comparison, purchase decisions, and factual questions. Repeat observations across sessions and dates. Record the provider, model when available, geography, prompt, search availability, and other relevant context. Keep the prompt set and measurement rules consistent.
 
-Prompt-based visibility measures describe the sampled answers. They cannot directly estimate total audience exposure without representative demand and usage data.
+Prompt-based metrics describe sampled answers. Estimating total audience exposure requires representative demand and usage data.
 
-Use provider reporting where available. Bing Webmaster Tools introduced its AI Performance report in February 2026 with citations, cited pages, and sampled grounding queries.[^bing-reporting] Google's December 1, 2026 Search Console update added clicks and CTR to generative AI performance reports and announced a gradual rollout of grouped-query impressions and impression-share ranges.[^google-reporting]
+Bing Webmaster Tools introduced its AI Performance report in February 2026 with citations, cited pages, and sampled grounding queries.[^bing-reporting] Google's December 1, 2026 Search Console update added clicks and CTR to generative AI performance reports and announced a gradual rollout of grouped-query impressions and impression-share ranges.[^google-reporting]
 
-Inspect the actual answers as well. A March 2025 Tow Center study tested 1,600 news-source identification queries across eight AI search tools and found incorrect responses in more than 60% of the tested cases.[^citation-errors] That particular task illustrates why a citation count alone cannot establish accurate representation.
+Inspect answers for accuracy. A March 2025 Tow Center study tested 1,600 news-source identification queries across eight AI search tools and found incorrect responses in more than 60% of tested cases.[^citation-errors] Citation counts alone leave accuracy unverified.
 
 Connect visibility measurements with [SEO Analytics & Measurement](../seo-analytics/) and actual business outcomes.
 
@@ -182,17 +183,17 @@ Connect visibility measurements with [SEO Analytics & Measurement](../seo-analyt
 
 ### AI search requires an llms.txt file
 
-The `llms.txt` proposal provides a curated, text-based overview of website resources. It can serve useful documentation and agent-navigation workflows.
+The `llms.txt` proposal provides a curated text overview of website resources for documentation and agent navigation.
 
-A June 2026 Ahrefs analysis of 137,000 domains found that 97% of published `llms.txt` files received zero requests during May.[^llms-study] No universal AI search eligibility requirement or demonstrated ranking advantage follows from publishing the file.
+A June 2026 Ahrefs analysis of 137,000 domains found that 97% of published `llms.txt` files received zero requests during May.[^llms-study] A universal AI search eligibility requirement or ranking advantage remains unsupported.
 
 Prioritize accessible content, relevant indexing, and evidence that your target search systems actually retrieve the website.
 
 ### Schema markup increases AI citations
 
-Structured data communicates machine-readable information and supports specific search features. Its general impact on AI citation selection remains unestablished.
+Structured data communicates machine-readable information and supports specific search features. A general AI citation benefit remains unestablished.
 
-In May 2026, Ahrefs compared 1,885 pages that added JSON-LD with 4,000 matched controls. Changes in ChatGPT and AI Mode citations were statistically inconclusive. AI Overview citations declined by an estimated 4.6% relative to controls.[^schema-study] This observational comparison provides little justification for schema-only citation optimization campaigns.
+In May 2026, Ahrefs compared 1,885 pages that added JSON-LD with 4,000 matched controls. Changes in ChatGPT and AI Mode citations were statistically inconclusive. AI Overview citations declined by an estimated 4.6% relative to controls.[^schema-study] This observational comparison provides little support for schema-only citation campaigns.
 
 Use [Structured Data](../technical-seo/structured-data/) to express accurate facts and meet supported feature requirements.
 
@@ -204,8 +205,6 @@ Use [Structured Data](../technical-seo/structured-data/) to express accurate fac
 | Google AI Overviews & AI Mode | Google's feature selection, retrieval, grounding, attribution, publisher controls, and surface-specific behavior. |
 | AI Search Optimization | Content relevance, source utilization, citation opportunities, brand recognition, and independent corroboration. |
 | AI Visibility Measurement | Repeatable prompt testing, citations, brand mentions, recommendations, accuracy, platform reports, and business outcomes. |
-
-The shared ranking and content foundations belong throughout the broader SEO disciplines. These four topics focus on the additional mechanisms and practical decisions introduced by generated answers.
 
 [^google-attribution]: [Google: Attribution and factuality in Search generative AI features](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality), product description and supporting-link requirements, accessed December 3, 2026.
 [^chatgpt-search]: [OpenAI: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt), search rewriting, search partners, follow-up queries, and source links, accessed December 3, 2026.
