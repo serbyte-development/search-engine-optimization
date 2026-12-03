@@ -15,7 +15,7 @@ Published corrections live in [Technical SEO Myths](../../technical-seo/README.m
 
 [Myth Scout](./myth-scout.md) owns discovery instructions.
 
-See also [SEO Strategy Myths](../../seo-strategy/README.md#myths) for E-E-A-T, schema ranking effects, and the new-site waiting-period correction.
+See also [SEO Strategy Myths](../../seo-strategy/README.md#myths) for E-E-A-T, schema ranking effects, performance scores, and the new-site waiting-period correction.
 
 ## Candidates awaiting publication judgment
 
@@ -29,7 +29,7 @@ Each candidate needs primary-agent review against its linked public research bef
 | Request Indexing forces indexing. | [Indexability](../../technical-seo/indexability/) | [Resubmission advice](https://www.reddit.com/r/SEO/comments/1fiadd0/), [force-indexing discussion](https://www.reddit.com/r/SEO/comments/1r9w27j/google_discourages_force_indexing_your_pages_to/). |
 | React pages require SSR because Google cannot index client-rendered content. | [JavaScript SEO](../../technical-seo/javascript-seo/) | [React visibility discussion](https://www.reddit.com/r/SEO/comments/1txdhtz/my_react_site_had_almost_zero_google_impressions/). |
 | Valid structured data guarantees a rich result. | [Structured Data](../../technical-seo/structured-data/) | [Feature requirements](https://www.reddit.com/r/TechSEO/comments/1t4zfli/schema_is_a_requirement_for_most_serp_features/), [missing rich results](https://www.reddit.com/r/TechSEO/comments/pfoo4v/schemas_is_not_showing_in_serp/). |
-| SEO requires a high or perfect PageSpeed Insights score. | [Web Performance](../../technical-seo/web-performance/) | [Score expectations](https://www.reddit.com/r/SEO/comments/1qby5ki/), [field/lab confusion](https://www.reddit.com/r/TechSEO/comments/1hnmaro/). |
+| SEO requires a high or perfect PageSpeed Insights score. | [Web Performance](../../technical-seo/web-performance/) | Published in [SEO Strategy](../../seo-strategy/README.md#myths). [Score expectations](https://www.reddit.com/r/SEO/comments/1qby5ki/), [field/lab confusion](https://www.reddit.com/r/TechSEO/comments/1hnmaro/). The correction distinguishes laboratory scores from real-user Core Web Vitals used in ranking. |
 | A high Surfer, Clearscope, TF-IDF, or NLP score predicts better rankings. | [Page Content & Structure](../../on-page-seo/page-content-and-structure/) | Retained candidate; capture exact community links before publication. |
 | Match or exceed competitors' word counts to rank better. | [Page Content & Structure](../../on-page-seo/page-content-and-structure/) | Retained candidate; capture exact community links before publication. |
 | Repeated boilerplate causes a duplicate-content penalty. | [Page Content & Structure](../../on-page-seo/page-content-and-structure/) | Retained candidate requiring narrow wording; capture exact community links before publication. |

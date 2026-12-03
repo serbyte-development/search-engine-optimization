@@ -200,6 +200,14 @@ Adding structured data provides no generic organic ranking boost. It helps searc
 
 Implement accurate markup where it serves those purposes. Focus ranking improvements on relevance, quality, and authority. See [Structured Data](../technical-seo/structured-data/).
 
+### PageSpeed Insights and Lighthouse scores improve rankings
+
+Google does not use Lighthouse performance scores as ranking inputs. The 0–100 performance score displayed by PageSpeed Insights is a diagnostic measurement generated through lab testing.[^lighthouse-ranking][^lighthouse-scoring]
+
+Real-user Core Web Vitals, including loading performance measured through LCP, have a documented role in ranking. Google's internal Volt documentation identifies field measurements used for ranking changes. Their ranking contribution is limited, and the exact weights remain undisclosed.[^volt-ranking][^cwv-impact]
+
+Optimize performance for actual users and business outcomes. Chasing a perfect Lighthouse score solely to improve rankings wastes resources. See [Web Performance](../technical-seo/web-performance/).
+
 ### New websites must wait several months before they can rank
 
 Google's internal `PerDocData.hostAge` field records the earliest first-seen date of pages on a host or domain. Its documentation describes an age-based control for newly discovered spam at serving time.[^host-age] A universal waiting period for legitimate new websites remains unestablished.
@@ -220,3 +228,7 @@ Build competitive pages and earn relevant references from launch. Assess ranking
 [^eeat-evaluation]: Elizabeth Tucker, [Our latest update to the quality rater guidelines: E-A-T gets an extra E for Experience](https://developers.google.com/search/blog/2022/12/google-raters-guidelines-e-e-a-t), December 15, 2022, purpose of E-E-A-T and rater evaluations.
 [^eeat-ranking]: [Google to clarify E-E-A-T and quality rater guidelines documentation](https://www.seroundtable.com/google-clarify-e-e-a-t-quality-rater-guidelines-documentation-36835.html), February 6, 2024, reporting Danny Sullivan's statements about E-E-A-T and ranking scores.
 [^schema-ranking]: Daniel Waisberg, [Rich Results and Search Console Webmaster Conference Lightning Talk](https://developers.google.com/search/blog/2020/08/rich-results-search-console), August 11, 2020, Q&A about structured data and rankings.
+[^lighthouse-ranking]: Matt G. Southern, [Google: We Don't Use Third-Party SEO Tool Scores For Rankings](https://www.searchenginejournal.com/google-we-dont-use-third-party-seo-tool-scores-for-rankings/493956/), August 15, 2023, reporting John Mueller's Ask Googlebot explanation of Lighthouse scores.
+[^lighthouse-scoring]: Chrome for Developers, [Lighthouse performance scoring](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring), calculation of the lab performance score.
+[^volt-ranking]: [Google Content Warehouse: IndexingMobileVoltCoreWebVitals](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.IndexingMobileVoltCoreWebVitals.html) and [API reference: IndexingMobileVoltVoltPerDocData](https://google-api-content-warehouse.hexdocs.pm/0.4.0/api-reference.html), field measurements and documented ranking use.
+[^cwv-impact]: Matt G. Southern, [Google's Mueller Dismisses Core Web Vitals Impact On Rankings](https://www.searchenginejournal.com/googles-mueller-dismisses-core-web-vitals-impact-on-rankings/530715/), October 23, 2024, reporting Mueller's statement on the limited ranking contribution.
