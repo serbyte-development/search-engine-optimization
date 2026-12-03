@@ -197,6 +197,12 @@ In May 2026, Ahrefs compared 1,885 pages that added JSON-LD with 4,000 matched c
 
 Use [Structured Data](../technical-seo/structured-data/) to express accurate facts and meet supported feature requirements.
 
+### ChatGPT Search requires training-crawler access
+
+OpenAI provides separate controls for search and model training. Publishers can allow `OAI-SearchBot` for search participation while disallowing `GPTBot` for training.[^openai-bots]
+
+Choose crawler permissions according to the intended use of your content. Search eligibility remains subject to retrieval and source-selection decisions.
+
 ## AI SEO topics
 
 | Topic | Focus |

@@ -7,6 +7,7 @@ paths:
   - link-building/
   - local-seo/
   - seo-strategy/
+  - ai-seo/
 ---
 
 # Myth Backlog
@@ -16,6 +17,8 @@ Published corrections live in [Technical SEO Myths](../../technical-seo/README.m
 [Myth Scout](./myth-scout.md) owns discovery instructions.
 
 See also [SEO Strategy Myths](../../seo-strategy/README.md#myths) for E-E-A-T, schema ranking effects, performance scores, and the new-site waiting-period correction.
+
+See [AI SEO Myths](../../ai-seo/README.md#myths) for llms.txt requirements, structured-data citation effects, and separate training and search crawler permissions.
 
 ## Candidates awaiting publication judgment
 
@@ -63,6 +66,7 @@ Reopen these only when new evidence or a distinct reader need changes the public
 | A single city-wide ranking represents local visibility; Business Profile call clicks represent completed calls or leads | Published in [Local Rank Tracking & Measurement](../../local-seo/local-rank-tracking-and-measurement/README.md#myths). Community discussions: [single-number reporting](https://www.reddit.com/r/localseo/comments/1lwaon8/local_rank_tracker_reporting_questions/), [geographic variation example](https://www.reddit.com/r/SideProject/comments/1t1rheb/a_local_business_ranked_great_near_one_address/), [GBP inquiry-count clarification](https://www.reddit.com/r/localseo/comments/1wdgo8z/4_months_of_seo_work_for_a_new_local_business/), [reported calls versus outcomes](https://www.reddit.com/r/localseo/comments/1w7ahce/how_can_a_50dayold_business_get_17_calls_per_month/). |
 | New websites must wait several months before they can rank | Published in [SEO Strategy](../../seo-strategy/README.md#myths). The documented hostAge spam control establishes a specific age-related mechanism, with no established universal waiting period. Community examples: [sandbox duration](https://www.reddit.com/r/SEO/comments/1dxdaso), [new-domain handicap](https://www.reddit.com/r/SEO/comments/1gz0jyn). |
 | E-E-A-T is a ranking factor; adding schema improves organic rankings | Owner requested prominent summaries in [SEO Strategy](../../seo-strategy/README.md#myths). Detailed explanations remain in [On-Page SEO](../../on-page-seo/README.md#e-e-a-t-is-a-ranking-factor) and [Structured Data](../../technical-seo/structured-data/). Community examples: [expert-review bylines](https://www.reddit.com/r/SEO/comments/1gc3bjz), [expert hiring and ranking](https://www.reddit.com/r/SEO_Digital_Marketing/comments/1lwmp5t), [schema ranking advice](https://www.reddit.com/r/SEO/comments/10kqiux), [schema ranking discussion](https://www.reddit.com/r/TechSEO/comments/1pi4o6v/does_schema_markup_help_seo_rankings_or_only_rich/). |
+| AI search requires llms.txt; schema increases AI citations; ChatGPT Search requires GPTBot training access | Published in [AI SEO](../../ai-seo/README.md#myths), December 3, 2026. Evidence: observed llms.txt requests, matched JSON-LD study, and OpenAI's documented independent crawler controls. Myth scout community examples: [llms.txt adoption](https://www.reddit.com/r/SEO/comments/1juu4wb/), [llms.txt citation advice](https://www.reddit.com/r/AISEOforBeginners/comments/1uk6xke/), [schema uplift claims](https://www.reddit.com/r/SEO/comments/1seohex/), [schema citation claims](https://www.reddit.com/r/AISEOTricks/comments/1uyb0ow/), [training crawler confusion](https://www.reddit.com/r/GEO_optimization/comments/1v303a9/), [training and citation experiment](https://www.reddit.com/r/GEO_optimization/comments/1v8hxk7/). |
 
 The first-100-words rule is covered by the public exact-match placement myth. Entity-quota and semantic-keyword formulas overlap the pending content-score candidate.
 

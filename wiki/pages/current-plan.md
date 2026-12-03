@@ -13,7 +13,7 @@ paths:
 
 # Current Plan
 
-Repository checked 2026-12-02.
+Repository checked 2026-12-03.
 
 ## Resume point
 
@@ -28,14 +28,20 @@ Completed Local SEO children:
 5. **[Local Rank Tracking & Measurement](../../local-seo/local-rank-tracking-and-measurement/)** (complete)
 6. **[Oyster Rank](../../local-seo/oyster-rank/)** (complete, dedicated technical reference)
 
-Continue with **SEO Analytics & Measurement**. Research its root and child boundaries independently. Clear the temporary SEO Strategy context in root `MEMORY.md` when beginning the next cluster. Use the established plain, confident writing standard and SERP writing references.
+The [AI SEO](../../ai-seo/) root is complete. Continue its four children in this order, researching each independently before writing:
 
-The unfinished roots are:
+1. **AI Search Retrieval & Indexing**: search indexes, query expansion, candidate selection, extraction, crawlers, and access controls.
+2. **Google AI Overviews & AI Mode**: Google-specific retrieval, triggering, grounding, attribution, eligibility, and surface differences.
+3. **AI Search Optimization**: content relevance, source utilization, citations, brand visibility, and independent corroboration.
+4. **AI Visibility Measurement**: repeatable prompt testing, citations, recommendations, accuracy, platform reports, and business outcomes.
+
+Create each child only when its substantive article is ready. Add contextual links from the root and related articles. Use the established plain, confident writing standard and SERP writing references. For cross-provider mechanisms, use primary provider specifications and original research alongside the existing evidence families.
+
+The remaining unfinished roots after AI SEO are:
 
 - [SEO Analytics & Measurement](../../seo-analytics/)
 - [Ecommerce SEO](../../ecommerce-seo/)
 - [International SEO](../../international-seo/)
-- [AI SEO](../../ai-seo/)
 
 These roots currently contain brief introductions and await substantive research and child-structure decisions.
 
