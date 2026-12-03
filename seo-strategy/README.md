@@ -204,9 +204,9 @@ Implement accurate markup where it serves those purposes. Focus ranking improvem
 
 Google does not use Lighthouse performance scores as ranking inputs. The 0–100 performance score displayed by PageSpeed Insights is a diagnostic measurement generated through lab testing.[^lighthouse-ranking][^lighthouse-scoring]
 
-Real-user Core Web Vitals, including loading performance measured through LCP, have a documented role in ranking. Google's internal Volt documentation identifies field measurements used for ranking changes. Their ranking contribution is limited, and the exact weights remain undisclosed.[^volt-ranking][^cwv-impact]
+Core Web Vitals help improve the user experience. Fix severe performance problems, then focus ranking efforts on relevance, content quality, and authority. Core Web Vitals have documented ranking use, but their practical impact is small. Backlinko's analysis found no correlation between domain-level loading speed and first-page rankings.[^volt-ranking][^cwv-impact][^speed-study]
 
-Optimize performance for actual users and business outcomes. Chasing a perfect Lighthouse score solely to improve rankings wastes resources. See [Web Performance](../technical-seo/web-performance/).
+Once a website delivers a reasonably fast experience, further speed optimization is unlikely to produce meaningful ranking gains. Reducing an ordinary page's load time from four seconds to two seconds is a user-experience improvement with no reliable expectation of higher rankings. Optimize performance for users and conversions. See [Web Performance](../technical-seo/web-performance/).
 
 ### New websites must wait several months before they can rank
 
@@ -231,4 +231,5 @@ Build competitive pages and earn relevant references from launch. Assess ranking
 [^lighthouse-ranking]: Matt G. Southern, [Google: We Don't Use Third-Party SEO Tool Scores For Rankings](https://www.searchenginejournal.com/google-we-dont-use-third-party-seo-tool-scores-for-rankings/493956/), August 15, 2023, reporting John Mueller's Ask Googlebot explanation of Lighthouse scores.
 [^lighthouse-scoring]: Chrome for Developers, [Lighthouse performance scoring](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring), calculation of the lab performance score.
 [^volt-ranking]: [Google Content Warehouse: IndexingMobileVoltCoreWebVitals](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.IndexingMobileVoltCoreWebVitals.html) and [API reference: IndexingMobileVoltVoltPerDocData](https://google-api-content-warehouse.hexdocs.pm/0.4.0/api-reference.html), field measurements and documented ranking use.
-[^cwv-impact]: Matt G. Southern, [Google's Mueller Dismisses Core Web Vitals Impact On Rankings](https://www.searchenginejournal.com/googles-mueller-dismisses-core-web-vitals-impact-on-rankings/530715/), October 23, 2024, reporting Mueller's statement on the limited ranking contribution.
+[^cwv-impact]: [Google: Why Lazy Loading Can Delay Largest Contentful Paint (LCP)](https://www.searchenginejournal.com/google-why-lazy-loading-can-delay-largest-contentful-paint-lcp/554418/), August 2025, reporting Martin Splitt's explanation of the small ranking contribution of Core Web Vitals.
+[^speed-study]: [Backlinko: We Analyzed 11.8 Million Google Search Results](https://backlinko.com/search-engine-ranking), domain-level median loading time measured using Alexa data, with no correlation to first-page rankings. This observational analysis cannot rule out individual-page effects.
