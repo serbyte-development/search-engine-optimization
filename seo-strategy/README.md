@@ -188,6 +188,18 @@ For businesses competing geographically, apply this process alongside [Local SEO
 
 ## Myths
 
+### E-E-A-T is a ranking factor
+
+E-E-A-T is a framework for evaluating experience, expertise, authoritativeness, and trustworthiness. Google uses it in search quality evaluation. There is no standalone E-E-A-T ranking factor or score. Google's ranking systems use separate signals that can reflect these qualities.[^eeat-evaluation][^eeat-ranking]
+
+Author biographies, credentials, and expert-review labels provide context for readers. Improve the actual quality of the information and earn credible external references. See [On-Page SEO](../on-page-seo/README.md#e-e-a-t-is-a-ranking-factor) for the detailed explanation.
+
+### Schema markup improves organic rankings
+
+Adding structured data provides no generic organic ranking boost. It helps search engines interpret page information and can make pages eligible for supported rich results, which can change how a page appears in search.[^schema-ranking]
+
+Implement accurate markup where it serves those purposes. Focus ranking improvements on relevance, quality, and authority. See [Structured Data](../technical-seo/structured-data/).
+
 ### New websites must wait several months before they can rank
 
 Google's internal `PerDocData.hostAge` field records the earliest first-seen date of pages on a host or domain. Its documentation describes an age-based control for newly discovered spam at serving time.[^host-age] A universal waiting period for legitimate new websites remains unestablished.
@@ -205,3 +217,6 @@ Build competitive pages and earn relevant references from launch. Assess ranking
 [^ranking-time]: Patrick Stox, [How Long Does It Take to Rank in Google? And How Old Are Top Ranking Pages?](https://ahrefs.com/blog/how-long-does-it-take-to-rank-in-google-and-how-old-are-top-ranking-pages/), May 15, 2025, new-page samples.
 [^content-test]: Rida Abidi, [The SEO Impact of Enriching Page Content](https://www.searchpilot.com/resources/case-studies/the-seo-impact-of-enriching-page-content), April 11, 2025, controlled experiment.
 [^host-age]: [Google Content Warehouse: PerDocData](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.PerDocData.html), v0.4.0, `hostAge` field and serving-time spam control.
+[^eeat-evaluation]: Elizabeth Tucker, [Our latest update to the quality rater guidelines: E-A-T gets an extra E for Experience](https://developers.google.com/search/blog/2022/12/google-raters-guidelines-e-e-a-t), December 15, 2022, purpose of E-E-A-T and rater evaluations.
+[^eeat-ranking]: [Google to clarify E-E-A-T and quality rater guidelines documentation](https://www.seroundtable.com/google-clarify-e-e-a-t-quality-rater-guidelines-documentation-36835.html), February 6, 2024, reporting Danny Sullivan's statements about E-E-A-T and ranking scores.
+[^schema-ranking]: Daniel Waisberg, [Rich Results and Search Console Webmaster Conference Lightning Talk](https://developers.google.com/search/blog/2020/08/rich-results-search-console), August 11, 2020, Q&A about structured data and rankings.
