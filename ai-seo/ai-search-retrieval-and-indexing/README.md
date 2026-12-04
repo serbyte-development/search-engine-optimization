@@ -48,7 +48,7 @@ See [AI SEO](../) for the broader relationship between model knowledge, retrieva
 | System | Documented retrieval infrastructure |
 | --- | --- |
 | ChatGPT Search | OpenAI's indexed and cached web content, search partners, and additional retrieval during a search.[^openai-index][^chatgpt-search][^offline-search] |
-| Google AI Overviews and AI Mode | Google's Search index and its information retrieval and ranking systems.[^google-attribution] |
+| [Google AI Overviews and AI Mode](../google-ai-overviews-and-ai-mode/) | Google's Search index and its information retrieval and ranking systems.[^google-attribution] |
 | Microsoft Copilot | Bing provides web-grounding infrastructure for Microsoft AI products. Copilot Studio explicitly supports searches over Bing-indexed content.[^copilot] |
 | Perplexity | Perplexity's own Search API retrieves ranked pages from its web index and returns relevant excerpts.[^perplexity-search] |
 | Claude | Anthropic provides iterative web search, a separate web-fetch tool, and a search crawler. Its complete provider mix remains undisclosed.[^claude-search][^anthropic-bots] |

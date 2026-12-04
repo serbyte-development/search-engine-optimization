@@ -89,7 +89,7 @@ AI search surfaces differ in retrieval, data access, answer generation, and pres
 
 For an AI Overview, ranked web results supply initial information and related searches can retrieve additional material. Google uses retrieved evidence to generate and corroborate the response. It selects displayed links using relevance, quality, source diversity, and presentation considerations.[^google-attribution]
 
-Court evidence connects Glue-derived interaction signals and Tangram to AI Overview triggering. Their role in choosing individual citations remains undisclosed. See [Google Glue](../how-google-search-works/whole-page-ranking/glue/).
+Court evidence connects Glue-derived interaction signals and Tangram to AI Overview triggering. Their role in choosing individual citations remains undisclosed. See [Google Glue](../how-google-search-works/whole-page-ranking/glue/) and [Google AI Overviews & AI Mode](./google-ai-overviews-and-ai-mode/) for feature selection and attribution.
 
 AI Overviews and AI Mode share Search infrastructure and can cite different sources for the same question. A December 2025 study of 540,000 paired responses found 13.7% cited-URL overlap. Single observations leave the full pool of potential sources unknown.[^surface-overlap] Measure each surface separately.
 
@@ -208,7 +208,7 @@ Choose crawler permissions according to the intended use of your content. Search
 | Topic | Focus |
 | --- | --- |
 | **[AI Search Retrieval & Indexing](./ai-search-retrieval-and-indexing/)** | Search indexes, query expansion, candidate selection, crawlers, content extraction, and access controls. |
-| Google AI Overviews & AI Mode | Google's feature selection, retrieval, grounding, attribution, publisher controls, and surface-specific behavior. |
+| **[Google AI Overviews & AI Mode](./google-ai-overviews-and-ai-mode/)** | Google's feature selection, retrieval, grounding, attribution, publisher controls, and surface-specific behavior. |
 | AI Search Optimization | Content relevance, source utilization, citation opportunities, brand recognition, and independent corroboration. |
 | AI Visibility Measurement | Repeatable prompt testing, citations, brand mentions, recommendations, accuracy, platform reports, and business outcomes. |
 
