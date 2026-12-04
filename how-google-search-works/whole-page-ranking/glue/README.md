@@ -52,7 +52,7 @@ The remedies record gives one concrete modern example of Glue participating in f
 
 That evidence supports a narrow conclusion: Glue-derived signals can participate in deciding **whether an AI Overview appears** for a query.
 
-Public disclosure leaves Glue's role in AI Overview retrieval, grounding, generation, source selection, citations, and language-model training unestablished. The September 2025 remedies opinion treats Glue data used to build search signals and user-side data used to train Search GenAI models as separate data categories. AI Overview generation and optimization therefore remain outside this page's boundary.
+Public disclosure leaves Glue's role in AI Overview retrieval, grounding, generation, source selection, citations, and language-model training unestablished. The September 2025 remedies opinion treats Glue data used to build search signals and user-side data used to train Search GenAI models as separate data categories. See [Google AI Overviews & AI Mode](../../../ai-seo/google-ai-overviews-and-ai-mode/) for generation, corroboration, and citation selection.
 
 ## What Glue Means for SEO
 

@@ -132,7 +132,7 @@ Ahrefs' March 2, 2026 study of 863,000 keyword result pages and approximately fo
 
 Pages can receive citations without ranking on the first organic results page for the original query. Rankings for related searches and retrieval routes remain unknown. The earlier July 2025 study used a narrower citation extraction method, leaving the size of any subsequent change in Google's source selection uncertain.
 
-Rich Sanger and Authoritas investigated 11,163 searches in September 2024, including 2,358 with AI Overviews. Comparing citations against additional search result sets increased the observed overlap:[^related-query-study]
+In a study published September 2024, Rich Sanger and Authoritas examined 11,163 searches, including 2,358 with AI Overviews. Comparing citations against additional search result sets increased the observed overlap:[^related-query-study]
 
 | Search result sets compared | Share of AI Overview links found |
 | --- | ---: |

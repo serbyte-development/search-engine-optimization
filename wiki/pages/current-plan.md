@@ -31,11 +31,11 @@ Completed Local SEO children:
 The [AI SEO](../../ai-seo/) root is complete. Continue its four children in this order, researching each independently before writing:
 
 1. **[AI Search Retrieval & Indexing](../../ai-seo/ai-search-retrieval-and-indexing/)** (complete): search indexes, query expansion, candidate selection, extraction, crawlers, and access controls.
-2. **Google AI Overviews & AI Mode**: Google-specific retrieval, triggering, grounding, attribution, eligibility, and surface differences.
+2. **[Google AI Overviews & AI Mode](../../ai-seo/google-ai-overviews-and-ai-mode/)** (complete): Google-specific retrieval, triggering, grounding, attribution, eligibility, and surface differences.
 3. **AI Search Optimization**: content relevance, source utilization, citations, brand visibility, and independent corroboration.
 4. **AI Visibility Measurement**: repeatable prompt testing, citations, recommendations, accuracy, platform reports, and business outcomes.
 
-Continue with **Google AI Overviews & AI Mode**. Create each child only when its substantive article is ready. Add contextual links from the root and related articles. Use the established plain, confident writing standard and SERP writing references. For cross-provider mechanisms, use primary provider specifications and original research alongside the existing evidence families.
+Continue with **AI Search Optimization**. Create each child only when its substantive article is ready. Add contextual links from the root and related articles. Use the established plain, confident writing standard and SERP writing references. For cross-provider mechanisms, use primary provider specifications and original research alongside the existing evidence families.
 
 The remaining unfinished roots after AI SEO are:
 
