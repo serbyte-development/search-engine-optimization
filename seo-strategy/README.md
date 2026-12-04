@@ -182,7 +182,7 @@ For example, suppose the restaurant acoustic panel page regularly appears near t
 
 Record changes and compare performance against the baseline. Use controlled comparisons where practical to account for changes in search results and demand. Traffic gains alone leave the responsible ranking mechanism uncertain.
 
-Use [SEO Analytics & Measurement](../seo-analytics/) to evaluate results and inform the next round of work.
+Evaluate the results against the recorded baseline to inform the next round of work.
 
 For businesses competing geographically, apply this process alongside [Local SEO](../local-seo/). Track the separate search surfaces and prioritize the opportunities that can bring actual customers.
 

@@ -211,7 +211,7 @@ The researchers reconstructed result pages after collecting browsing data and tr
 
 An August 2026 preregistered field experiment involving 1,100 participants estimated that assignment to an AI Mode-only experience reduced outbound click-through by 18.8 percentage points. Its estimated increase from removing AI Overviews and AI Mode was 8.8 percentage points among compliers, with only 51.1% of AI Overviews successfully hidden during the intervention. The preprint's short duration, desktop population, and intervention limits matter when interpreting these estimates.[^referral-experiment]
 
-Track actual visits and qualified business outcomes alongside impressions. See [SEO Analytics & Measurement](../../seo-analytics/).
+Track actual visits and qualified business outcomes alongside impressions.
 
 ## Improve visibility in Google AI Search
 

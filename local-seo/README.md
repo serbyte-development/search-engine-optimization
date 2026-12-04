@@ -162,7 +162,7 @@ Track customer outcomes alongside rankings:
 
 The Business Profile Performance API separates Maps and Search impressions by device and exposes customer interaction metrics.[^performance-api] A call-button click measures an interaction; use call tracking or business records to measure actual leads.
 
-Tag Business Profile website links where appropriate so analytics can distinguish listing traffic. Use [SEO Analytics & Measurement](../seo-analytics/) for broader attribution and performance analysis.
+Tag Business Profile website links where appropriate so analytics can distinguish listing traffic. Use [Local Rank Tracking & Measurement](./local-rank-tracking-and-measurement/) to connect local visibility with traffic and customer outcomes.
 
 ## Local SEO for different business models
 

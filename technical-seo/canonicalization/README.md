@@ -106,7 +106,7 @@ The 2025 HTTP Archive SEO study found measurable differences between raw and ren
 
 Regional pages in the same language can be similar enough for Google to treat them as duplicates. Google recommends using canonicalization together with `hreflang` and choosing a canonical in the same language where possible.[^canonicalization][^signals]
 
-[International SEO](../../international-seo/) owns the language and regional targeting strategy. Canonicalization implements the representative relationship after that strategy is defined.
+Define the language and regional targeting strategy before implementing representative relationships through canonicalization.
 
 Syndicated copies require a separate decision. Current Google troubleshooting guidance recommends partner-side indexing controls when the goal is keeping partner copies out of Search. A canonical link often fits poorly because syndicated pages can differ materially from the original.[^troubleshooting]
 

@@ -94,7 +94,7 @@ A single sitewide authority metric cannot explain search performance. Search vis
 
 The searchable object, eligibility conditions, ranking system, and presentation environment can change across search surfaces. Traditional web documents, local entities, products, images, videos, and AI-mediated results do not all compete through one identical system.
 
-Specialized applications are covered in **[Local SEO](../local-seo/)**, **[Ecommerce SEO](../ecommerce-seo/)**, **[International SEO](../international-seo/)**, and **[AI SEO](../ai-seo/)**.
+Specialized applications are covered in **[Local SEO](../local-seo/)** and **[AI SEO](../ai-seo/)**.
 
 ## Measurement and Causality
 
@@ -102,7 +102,7 @@ As an analytical principle, rankings, impressions, clicks, traffic, and conversi
 
 Google's own interaction systems illustrate the problem: user behavior contains useful information, but click data is affected by position bias. A ranking change followed by a traffic change is evidence of an outcome, not proof that the last SEO change caused it.
 
-Observation and evaluation are covered in **[SEO Analytics & Measurement](../seo-analytics/)**. Prioritization, testing, sequencing, and decision-making are covered in **[SEO Strategy](../seo-strategy/)**.
+Observation and evaluation inform prioritization, testing, sequencing, and decision-making in **[SEO Strategy](../seo-strategy/)**.
 
 ## Three Cross-Disciplinary Concepts
 

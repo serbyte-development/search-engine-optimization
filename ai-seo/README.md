@@ -222,7 +222,7 @@ Bing Webmaster Tools introduced its AI Performance report in February 2026 with 
 
 Inspect answers for accuracy. A March 2025 Tow Center study tested 1,600 news-source identification queries across eight AI search tools and found incorrect responses in more than 60% of tested cases.[^citation-errors] Citation counts alone leave accuracy unverified.
 
-Connect visibility measurements with [SEO Analytics & Measurement](../seo-analytics/) and actual business outcomes.
+Connect visibility measurements with referral traffic, qualified conversions, and actual business outcomes.
 
 ## Myths
 
@@ -255,7 +255,6 @@ Choose crawler permissions according to the intended use of your content. Search
 | **[AI Search Retrieval & Indexing](./ai-search-retrieval-and-indexing/)** | Search indexes, query expansion, candidate selection, crawlers, content extraction, and access controls. |
 | **[Google AI Overviews & AI Mode](./google-ai-overviews-and-ai-mode/)** | Google's feature selection, retrieval, grounding, attribution, publisher controls, and surface-specific behavior. |
 | **[AI Search Optimization](./ai-search-optimization/)** | Content relevance, source utilization, citation opportunities, brand recognition, and independent corroboration. |
-| AI Visibility Measurement | Repeatable prompt testing, citations, brand mentions, recommendations, accuracy, platform reports, and business outcomes. |
 
 [^google-attribution]: [Google: Attribution and factuality in Search generative AI features](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality), product description and supporting-link requirements, accessed December 3, 2026.
 [^chatgpt-search]: [OpenAI: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt), search rewriting, search partners, follow-up queries, and source links, accessed December 3, 2026.

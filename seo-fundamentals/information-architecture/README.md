@@ -112,8 +112,8 @@ Information architecture supplies the conceptual model. Specialized disciplines 
 | **[Technical SEO](../../technical-seo/)** | Crawlability, canonical tags, redirects, sitemaps, rendering, faceted controls, structured-data implementation, and other technical mechanisms. |
 | **[On-Page SEO](../../on-page-seo/)** | Page-level expression and implementation, including link placement and anchor presentation. |
 | **[SEO Content](../../seo-content/)** | Content planning, creation, maintenance, pruning, and execution of content consolidation decisions. |
-| **[Ecommerce SEO](../../ecommerce-seo/)** | Product, category, collection, faceted-navigation, and commerce-specific architecture. |
-| **[International SEO](../../international-seo/)** | Language, region, locale, and international site architecture. |
+| **Ecommerce architecture** | Product, category, collection, faceted-navigation, and commerce-specific architecture. |
+| **International architecture** | Language, region, locale, and international site architecture. |
 | **[Keyword Research](../../keyword-research/)** | Search demand, intent research, opportunity discovery, and target selection. |
 
 The architectural question comes first: **what should exist, and how should it relate?** Discipline-specific implementation follows from that model.

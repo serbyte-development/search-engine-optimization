@@ -55,7 +55,7 @@ Named Google systems map to the stage that primarily performs their documented m
 | **Query understanding** | **[Keyword Research](../keyword-research/)** covers search demand, intent, and target selection. |
 | **Retrieval** | **[On-Page SEO](../on-page-seo/)** and **[SEO Content](../seo-content/)** shape query-document relevance. |
 | **Ranking** | On-Page SEO, SEO Content, and **[Link Building](../link-building/)** affect relevance, quality, link relationships, and authority. |
-| **Whole-page ranking** | Specialized search topics cover feature-specific systems; **[AI SEO](../ai-seo/)** covers AI-mediated search experiences; **[SEO Analytics & Measurement](../seo-analytics/)** covers SERP and feature measurement. |
+| **Whole-page ranking** | Specialized search topics cover feature-specific systems; **[AI SEO](../ai-seo/)** covers AI-mediated search experiences. |
 | **Knowledge Graph** | **[Technical SEO](../technical-seo/)**, On-Page SEO, and SEO Content cover structured data and entity expression. |
 
 ## Evidence

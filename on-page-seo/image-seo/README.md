@@ -92,7 +92,7 @@ Google's internal image data stores embedded EXIF and IPTC metadata.[^image-data
 
 Use embedded metadata when attribution, licensing, rights, or provenance needs to travel with the image. Current evidence supplies no general Image Search ranking formula for camera settings, GPS fields, or embedded keywords.
 
-Local image strategy belongs to [Local SEO](../../local-seo/). Product-image strategy belongs to [Ecommerce SEO](../../ecommerce-seo/). Structured-data implementation stays with Technical SEO.
+Local image strategy belongs to [Local SEO](../../local-seo/). Product images require accurate product representation. Structured-data implementation stays with [Technical SEO](../../technical-seo/).
 
 ## Keep Technical Eligibility with Technical SEO
 

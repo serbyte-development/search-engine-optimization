@@ -106,7 +106,7 @@ Use the applicable feature documentation to choose types and properties. Keep th
 
 Validate with the Rich Results Test, then check the relevant Search Console reports after deployment. Google chooses which eligible results to display. Correct markup does not guarantee a particular rich result.[^structured-policies]
 
-General markup implementation falls within Technical SEO. Product-specific applications connect to [Ecommerce SEO](../ecommerce-seo/), and location-specific business applications connect to [Local SEO](../local-seo/).
+General markup implementation falls within Technical SEO. Product-specific applications depend on product data and commerce requirements, and location-specific business applications connect to [Local SEO](../local-seo/).
 
 ## Web Performance: Improve the Page Experience
 
@@ -173,7 +173,7 @@ Treat ranking lift as a possible secondary outcome. Use [Web Performance](./web-
 
 [How Google Search Works](../how-google-search-works/) explains Google's internal search mechanisms. Technical SEO is responsible for the website behavior those systems encounter. [On-Page SEO](../on-page-seo/) and [SEO Content](../seo-content/) determine how a resource expresses and satisfies its subject. Technical implementation makes that content accessible and delivers it correctly.
 
-Specialized disciplines use the same controls in their own contexts. [International SEO](../international-seo/) handles language and regional targeting, including hreflang. [Ecommerce SEO](../ecommerce-seo/) applies the controls to catalogs, categories, and facets. [SEO Analytics & Measurement](../seo-analytics/) evaluates the resulting search performance.
+Specialized disciplines use the same controls in their own contexts, including language and regional targeting with hreflang, product catalogs, categories, and facets. Evaluate the resulting search performance against the original baseline.
 
 ## Evidence
 

@@ -39,7 +39,7 @@ Choose markup from the current Search Gallery when the page genuinely matches th
 
 Schema.org includes many types beyond Google's current Search-feature support. Use Google's current feature documentation to decide whether a Search-specific implementation is worthwhile.[^gallery][^intro]
 
-General implementation belongs here. Product-specific decisions connect to [Ecommerce SEO](../../ecommerce-seo/), and location-specific implementation connects to [Local SEO](../../local-seo/).
+General implementation belongs here. Product-specific decisions depend on product data and commerce requirements, and location-specific implementation connects to [Local SEO](../../local-seo/).
 
 ## Use a Supported Markup Format
 

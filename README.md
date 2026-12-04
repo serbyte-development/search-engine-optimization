@@ -43,10 +43,7 @@ SEO spans foundational concepts, core optimization disciplines, measurement and 
 | **[SEO Content](./seo-content/)** | Content strategy, creation, optimization, topical coverage, maintenance, and lifecycle decisions |
 | **[Link Building](./link-building/)** | Backlinks, anchor context, link quality, authority transfer, acquisition, outreach, and digital PR |
 | **[SEO Strategy](./seo-strategy/)** | Attainable ranking opportunities, topical coverage, competitive resources, authority development, and ranking improvement |
-| **[SEO Analytics & Measurement](./seo-analytics/)** | Search performance, attribution, KPIs, reporting, rank tracking, visibility, and measurement systems |
 | **[Local SEO](./local-seo/)** | Local intent, business profiles, Maps, reviews, citations, local links, and location-specific visibility |
-| **[Ecommerce SEO](./ecommerce-seo/)** | Categories, products, feeds, merchant systems, marketplaces, ecommerce architecture, and product discovery |
-| **[International SEO](./international-seo/)** | Multilingual and multiregional search, localization, geographic targeting, and international architecture |
 | **[AI SEO](./ai-seo/)** | AI Overviews, AI Mode, GEO, AEO, LLM visibility, citations, entities, AI crawlers, and generative discovery |
 
 ## How the Disciplines Work Together
@@ -62,7 +59,7 @@ A useful SEO workflow is constraint-driven rather than checklist-driven:
 7. **Measure search response.** Observe queries, visibility, traffic, rankings, conversions, citations, and other evidence of traction.
 8. **Improve the limiting factor.** Change the part of the system that is actually constraining performance.
 
-Specializations such as **[Local SEO](./local-seo/)**, **[Ecommerce SEO](./ecommerce-seo/)**, **[International SEO](./international-seo/)**, and **[AI SEO](./ai-seo/)** apply these fundamentals in search environments with additional entities, interfaces, technical requirements, or discovery systems.
+Specializations such as **[Local SEO](./local-seo/)** and **[AI SEO](./ai-seo/)** apply these fundamentals in search environments with additional entities, interfaces, technical requirements, or discovery systems.
 
 ## Evidence Standard
 

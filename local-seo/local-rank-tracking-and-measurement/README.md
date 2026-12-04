@@ -201,7 +201,7 @@ Use a control group when enough comparable locations exist. A 2024 randomized di
 
 Attribution assigns observed acquisition outcomes to a source under a defined measurement model. Estimating the incremental effect of an SEO change requires stronger comparative evidence.
 
-Use geographic rankings to identify opportunities, profile and website reports to understand discovery, and qualified customer outcomes to prioritize investment. See [SEO Analytics & Measurement](../../seo-analytics/) for broader performance analysis.
+Use geographic rankings to identify opportunities, profile and website reports to understand discovery, and qualified customer outcomes to prioritize investment.
 
 ## Myths
 

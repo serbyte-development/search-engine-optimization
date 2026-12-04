@@ -87,7 +87,7 @@ Use consistent URL construction for filters intended to be crawled. Avoid duplic
 
 A canonical annotation can help consolidate duplicate variants and may reduce crawling of those variants over time. It does not prevent Google from fetching those URLs. A `noindex` rule requires a fetch before it can be processed, so it does not prevent the initial crawling cost.[^facets][^noindex]
 
-For catalog-specific choices, see [Ecommerce SEO](../../ecommerce-seo/). For decisions about duplicate resources, see [Canonicalization](../canonicalization/).
+Apply these controls according to the catalog's resource structure. For decisions about duplicate resources, see [Canonicalization](../canonicalization/).
 
 ## Understand When Crawl Budget Matters
 

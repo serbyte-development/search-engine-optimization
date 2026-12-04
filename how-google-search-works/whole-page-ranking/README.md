@@ -60,7 +60,7 @@ A web-result rank does not fully describe final SERP prominence because Google c
 - query classes with materially different result-page compositions;
 - changes in document rank from changes in the SERP around the document.
 
-Measure SERP composition and feature visibility under **[SEO Analytics & Measurement](../../seo-analytics/)**. The evidence does not establish a universal optimization method for Tangram or Glue.
+Measure SERP composition and feature visibility alongside web-result positions. The evidence does not establish a universal optimization method for Tangram or Glue.
 
 ## Evidence
 
