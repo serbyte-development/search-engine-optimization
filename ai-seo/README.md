@@ -156,7 +156,7 @@ Useful resources include original research, accurate specifications, firsthand d
 
 An acoustic panel supplier could publish tested absorption values, installation instructions, documented restaurant projects, a coverage calculator, and a comparison of materials for different room conditions. These resources can support multiple searches involved in selecting and purchasing acoustic treatment.
 
-Use clear headings, descriptive terminology, labeled tables, and contextual explanations to make information understandable and relevant passages easy to identify. See [SEO Content](../seo-content/) and [On-Page SEO](../on-page-seo/) for developing and structuring resources.
+Use clear headings, descriptive terminology, labeled tables, and contextual explanations to make information understandable and relevant passages easy to identify. See [AI Search Optimization](./ai-search-optimization/) for a practical retrieval and citation strategy, and [SEO Content](../seo-content/) and [On-Page SEO](../on-page-seo/) for developing and structuring resources.
 
 ### What GEO experiments establish
 
@@ -214,6 +214,8 @@ Record each source URL, the queries that retrieve it, and whether it contains an
 
 Our November 29 and December 1, 2026 Kirkland search tests illustrated the distinction: several directories containing Serbyte appeared for web design queries that returned no Serbyte-owned URL. Track this indirect visibility alongside direct website retrieval, then repeat the original prompt set to assess whether improvements reach generated answers.[^third-party-test]
 
+Use [AI Search Optimization](./ai-search-optimization/#target-recurring-third-party-sources) to turn source observations into an optimization plan.
+
 Prompt-based metrics describe sampled answers. Estimating total audience exposure requires representative demand and usage data.
 
 Bing Webmaster Tools introduced its AI Performance report in February 2026 with citations, cited pages, and sampled grounding queries.[^bing-reporting] Google's December 1, 2026 Search Console update added clicks and CTR to generative AI performance reports and announced a gradual rollout of grouped-query impressions and impression-share ranges.[^google-reporting]
@@ -252,7 +254,7 @@ Choose crawler permissions according to the intended use of your content. Search
 | --- | --- |
 | **[AI Search Retrieval & Indexing](./ai-search-retrieval-and-indexing/)** | Search indexes, query expansion, candidate selection, crawlers, content extraction, and access controls. |
 | **[Google AI Overviews & AI Mode](./google-ai-overviews-and-ai-mode/)** | Google's feature selection, retrieval, grounding, attribution, publisher controls, and surface-specific behavior. |
-| AI Search Optimization | Content relevance, source utilization, citation opportunities, brand recognition, and independent corroboration. |
+| **[AI Search Optimization](./ai-search-optimization/)** | Content relevance, source utilization, citation opportunities, brand recognition, and independent corroboration. |
 | AI Visibility Measurement | Repeatable prompt testing, citations, brand mentions, recommendations, accuracy, platform reports, and business outcomes. |
 
 [^google-attribution]: [Google: Attribution and factuality in Search generative AI features](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality), product description and supporting-link requirements, accessed December 3, 2026.
