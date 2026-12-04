@@ -1,17 +1,36 @@
 # SEO: Search Engine Optimization
 
-SEO (search engine optimization) is the practice of improving how documents are **discovered, understood, selected, and surfaced** in search systems, including traditional organic results and AI-mediated search experiences.
+Search engine optimization (SEO) is the practice of improving a website's visibility in organic search results and AI-generated search answers. It helps search engines discover, understand, and select relevant pages for the searches people perform.
 
-A useful way to reason about SEO is as a system connecting **search demand, document relevance, technical accessibility, authority, and search response**. Strong SEO is rarely one isolated optimization. It is the result of building useful documents, making their purpose clear, connecting them into a meaningful information architecture, earning external validation, and measuring how search systems respond.
+SEO helps people find your products, services, and information when they need them. Greater visibility can attract qualified traffic, generate leads and sales, and establish your business as a trusted source within its market.
+
+This guide covers the systems and practices behind search visibility, from understanding how search engines work to improving website rankings and earning citations in AI answers. It draws on court-released evidence, technical research, independent studies, and firsthand practitioner observations.
 
 > [!IMPORTANT]
-> SEO is not a checklist of universal ranking factors. Search engines interpret queries, retrieve candidate documents, combine many signals, and re-rank results. The practical job of SEO is to improve the document and its surrounding context where evidence suggests it matters.
+Effective SEO connects **search demand, relevance, technical accessibility, authority, and measurement**. Identify the factors limiting your website's visibility and improve them using the available evidence.
 
 ## Start Here
 
-- **[How Google Search Works](./how-google-search-works/)** — understand crawling, indexing, retrieval, relevance, quality, interactions, scoring, and re-ranking.
-- **[SEO Fundamentals](./seo-fundamentals/)** — build the core mental model for relevance, authority, links, technical enablement, and search response.
+- **[How Google Search Works](./how-google-search-works/)**: understand crawling, indexing, retrieval, relevance, quality, interactions, scoring, and re-ranking.
+- **[SEO Fundamentals](./seo-fundamentals/)**: learn the principles of relevance, authority, links, technical accessibility, and search visibility.
 - **[SEO Strategy](./seo-strategy/)**: build a practical plan for ranking on Google, strengthen your website, and expand into increasingly competitive searches.
+
+## SEO Knowledge Map
+
+Explore the core SEO disciplines, their underlying mechanisms, and practical optimization strategies.
+
+| Area | What it covers |
+| --- | --- |
+| **[How Google Search Works](./how-google-search-works/)** | Crawling, indexing, retrieval, query understanding, relevance, ranking, quality, interactions, and re-ranking |
+| **[SEO Fundamentals](./seo-fundamentals/)** | The core concepts and mental models needed to reason about SEO |
+| **[Keyword Research](./keyword-research/)** | Search demand, intent, keyword discovery, clustering, and search-opportunity selection |
+| **[Technical SEO](./technical-seo/)** | Crawlability, indexability, rendering, canonicalization, architecture, structured data, and performance |
+| **[On-Page SEO](./on-page-seo/)** | Page-level relevance, titles, headings, URLs, internal links, images, semantics, and presentation |
+| **[SEO Content](./seo-content/)** | Content strategy, creation, optimization, topical coverage, maintenance, and lifecycle decisions |
+| **[Link Building](./link-building/)** | Backlinks, anchor context, link quality, authority transfer, acquisition, outreach, and digital PR |
+| **[SEO Strategy](./seo-strategy/)** | Attainable ranking opportunities, topical coverage, competitive resources, authority development, and ranking improvement |
+| **[Local SEO](./local-seo/)** | Local intent, business profiles, Maps, reviews, citations, local links, and location-specific visibility |
+| **[AI SEO](./ai-seo/)** | AI Overviews, AI Mode, GEO, AEO, LLM visibility, citations, entities, AI crawlers, and generative discovery |
 
 ## The SEO System
 
@@ -29,35 +48,18 @@ Google has described **Body, Anchors, and User Interactions** as three major ran
 
 The exact formulas, weights, thresholds, and production status of individual signals are not public. See **[How Google Search Works](./how-google-search-works/)** for the underlying evidence and a deeper explanation of the ranking pipeline.
 
-## SEO Knowledge Map
-
-SEO spans foundational concepts, core optimization disciplines, measurement and strategy, and specialized search environments.
-
-| Area | What it covers |
-| --- | --- |
-| **[How Google Search Works](./how-google-search-works/)** | Crawling, indexing, retrieval, query understanding, relevance, ranking, quality, interactions, and re-ranking |
-| **[SEO Fundamentals](./seo-fundamentals/)** | The core concepts and mental models needed to reason about SEO |
-| **[Keyword Research](./keyword-research/)** | Search demand, intent, keyword discovery, clustering, and search-opportunity selection |
-| **[Technical SEO](./technical-seo/)** | Crawlability, indexability, rendering, canonicalization, architecture, structured data, and performance |
-| **[On-Page SEO](./on-page-seo/)** | Page-level relevance, titles, headings, URLs, internal links, images, semantics, and presentation |
-| **[SEO Content](./seo-content/)** | Content strategy, creation, optimization, topical coverage, maintenance, and lifecycle decisions |
-| **[Link Building](./link-building/)** | Backlinks, anchor context, link quality, authority transfer, acquisition, outreach, and digital PR |
-| **[SEO Strategy](./seo-strategy/)** | Attainable ranking opportunities, topical coverage, competitive resources, authority development, and ranking improvement |
-| **[Local SEO](./local-seo/)** | Local intent, business profiles, Maps, reviews, citations, local links, and location-specific visibility |
-| **[AI SEO](./ai-seo/)** | AI Overviews, AI Mode, GEO, AEO, LLM visibility, citations, entities, AI crawlers, and generative discovery |
-
 ## How the Disciplines Work Together
 
-A useful SEO workflow is constraint-driven rather than checklist-driven:
+Use this workflow to identify search opportunities, develop competitive pages, and improve their performance over time:
 
-1. **Understand the search system.** Know what must happen for a document to be crawled, indexed, retrieved, evaluated, and surfaced.
-2. **Find the opportunity.** Use keyword and market research to identify demand, intent, competitors, and useful document opportunities.
-3. **Choose the right document.** Decide whether an existing page, a new page, or no page at all should target the opportunity.
-4. **Establish relevance.** Create useful content and make the document's subject, purpose, and relationships clear.
-5. **Remove technical constraints.** Ensure search systems can reliably access, interpret, canonicalize, and serve the document.
-6. **Build authority and context.** Use internal architecture, external links, mentions, and other relationships deliberately.
-7. **Measure search response.** Observe queries, visibility, traffic, rankings, conversions, citations, and other evidence of traction.
-8. **Improve the limiting factor.** Change the part of the system that is actually constraining performance.
+1. **Understand the search system.** Learn [how Google Search works](./how-google-search-works/) from crawling and indexing through retrieval and ranking.
+2. **Find search opportunities.** Use [keyword research](./keyword-research/) to understand search demand, customer intent, and competition.
+3. **Choose the right pages.** Use [information architecture](./seo-fundamentals/information-architecture/) to decide which existing pages to improve and which new resources to create.
+4. **Establish relevance.** Develop useful [SEO content](./seo-content/) and apply [on-page SEO](./on-page-seo/) to communicate each page's subject and purpose clearly.
+5. **Remove technical constraints.** Use [technical SEO](./technical-seo/) to ensure search engines can access, interpret, and index important pages.
+6. **Build authority.** Strengthen [internal links](./on-page-seo/internal-linking/), earn credible [backlinks](./link-building/), and develop independent references through [digital PR](./link-building/digital-pr/).
+7. **Measure search performance.** Track impressions, rankings, clicks, conversions, and AI citations to assess visibility and business outcomes.
+8. **Improve the limiting factor.** Use the findings to refine your [SEO strategy](./seo-strategy/) and prioritize the changes most likely to improve performance.
 
 Specializations such as **[Local SEO](./local-seo/)** and **[AI SEO](./ai-seo/)** apply these fundamentals in search environments with additional entities, interfaces, technical requirements, or discovery systems.
 
