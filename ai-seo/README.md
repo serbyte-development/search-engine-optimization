@@ -70,7 +70,7 @@ An October 2026 preprint examined 158,099 AI answers containing 468,037 citation
 
 Build pages that can compete in the underlying search systems for the searches AI systems might perform. Evaluate visibility across related searches to identify citation opportunities.
 
-See [Google Retrieval](../how-google-search-works/retrieval/), [SEO Relevance](../seo-fundamentals/relevance/), and [SEO Strategy](../seo-strategy/) for the foundations of competitive search visibility.
+See [AI Search Retrieval & Indexing](./ai-search-retrieval-and-indexing/) for discovery, indexing, query expansion, and candidate selection. [Google Retrieval](../how-google-search-works/retrieval/), [SEO Relevance](../seo-fundamentals/relevance/), and [SEO Strategy](../seo-strategy/) cover the foundations of competitive search visibility.
 
 ## AI search surfaces
 
@@ -117,7 +117,7 @@ Check the actual response received by the relevant crawler or fetcher:
 
 A successful fetch confirms access. Verify indexing, retrieval for relevant queries, and source selection independently.
 
-Use [Technical SEO](../technical-seo/) for the underlying crawling, indexing, rendering, and canonicalization workflows.
+Use [AI Search Retrieval & Indexing](./ai-search-retrieval-and-indexing/#configure-crawler-and-content-permissions) to configure provider-specific access and diagnose missing content. [Technical SEO](../technical-seo/) covers the underlying crawling, indexing, rendering, and canonicalization workflows.
 
 ## Optimize content for AI retrieval and citation
 
@@ -207,7 +207,7 @@ Choose crawler permissions according to the intended use of your content. Search
 
 | Topic | Focus |
 | --- | --- |
-| AI Search Retrieval & Indexing | Search indexes, query expansion, candidate selection, crawlers, content extraction, and access controls. |
+| **[AI Search Retrieval & Indexing](./ai-search-retrieval-and-indexing/)** | Search indexes, query expansion, candidate selection, crawlers, content extraction, and access controls. |
 | Google AI Overviews & AI Mode | Google's feature selection, retrieval, grounding, attribution, publisher controls, and surface-specific behavior. |
 | AI Search Optimization | Content relevance, source utilization, citation opportunities, brand recognition, and independent corroboration. |
 | AI Visibility Measurement | Repeatable prompt testing, citations, brand mentions, recommendations, accuracy, platform reports, and business outcomes. |
