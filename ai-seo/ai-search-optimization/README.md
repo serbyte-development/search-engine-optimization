@@ -93,6 +93,12 @@ SearchPilot's November 2026 study reported 115 qualifying tests across 38 domain
 
 Preserve relevance when improving content. Test changes against actual visibility and business outcomes. Avoid mechanical rewrites and fabricated evidence.
 
+### Fixed content formulas improve AI visibility
+
+The GEO benchmark measured attributed word counts within supplied source sets. It establishes no required number of statistics, quotations, or citations and no optimal answer length.[^geo]
+
+Add evidence when it supports a useful claim. Use the length and structure required to explain the subject accurately. The LIVE-GEO numerical-faithfulness warnings illustrate the risk of adding statistics mechanically.[^live-geo]
+
 ## Build brand recognition and recommendation suitability
 
 Measure citations, brand mentions, and recommendations as distinct outcomes.
