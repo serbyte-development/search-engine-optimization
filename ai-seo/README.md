@@ -17,8 +17,10 @@ This diagram shows common information flows in generative search. The execution 
 ```mermaid
 flowchart TD
     Q[User question and context] --> R[Query interpretation and expansion]
-    R --> S[Search and source retrieval]
+    R --> S[Web and specialized source retrieval]
     S -.-> R
+    S --> E[Optional page fetch and extraction]
+    E --> G
     S --> G[Answer generation and grounding]
     K[Model knowledge] --> R
     K --> G
@@ -34,6 +36,7 @@ flowchart TD
 | Query interpretation | Identify the question, constraints, entities, and information needed. |
 | Query expansion | Form searches covering related questions or individual parts of the task. |
 | Retrieval | Obtain candidate documents, passages, or structured information. |
+| Page retrieval and extraction | Open selected resources and prepare usable text or other content for the model. |
 | Grounding | Use external evidence to inform and support the answer. |
 | Generation | Combine information into a response to the user's question. |
 | Attribution and presentation | Identify supporting sources and decide which links or other references to display. |
@@ -50,7 +53,17 @@ The system could search for restaurant acoustics, ceiling height and reverberati
 
 The actual searches depend on the provider, model, prompt, and available context.
 
+Query expansion can occur at multiple layers. The model chooses searches and follow-up requests, and retrieval services may perform additional query rewriting. Visible search queries establish the observed requests; any further backend expansion remains unknown without direct evidence.
+
+Use a [query fan-out tool](https://www.serbyte.net/tools/seo/query-fan-out) to explore the related searches an AI system may generate from a customer’s question.
+
 Build resources for the distinct information needs behind a customer decision. Use [Keyword Research](../keyword-research/) to investigate demand and [Information Architecture](../seo-fundamentals/information-architecture/) to organize resources around related tasks.
+
+### Source-specific retrieval
+
+AI search can combine general web results with specialized sources. Our ChatGPT observations identified distinct result types for Reddit discussions, news, YouTube videos, academic papers, and structured local businesses. OpenAI also has access to Reddit's structured Data API through its 2024 partnership.[^retrieval-observations][^reddit-partnership]
+
+These observations establish source-specific handling. The underlying index architecture and blending methods remain undisclosed. Identify which source types contribute to answers for your market and build a credible presence within those channels.
 
 ## Search rankings and AI citations
 
@@ -117,6 +130,22 @@ Check the actual response received by the relevant crawler or fetcher:
 
 A successful fetch confirms access. Verify indexing, retrieval for relevant queries, and source selection independently.
 
+### Content extraction and pruning
+
+AI browsing systems can transform a webpage into a compact, model-readable representation. Our [View as AI](https://www.serbyte.net/tools/seo/view-as-ai) research found that ChatGPT's page-opening output preserved much of the original HTML's readable content while omitting certain navigation, sidebar, menu, and other interface regions. Static origin HTML generally provided a closer reconstruction than the fully rendered DOM on the tested pages.[^view-as-ai]
+
+View as AI achieved 99.94% content-selection F1 across 22 development pages and 98.34% on a separate six-page validation set. These results measure agreement with observed extraction output within those samples.[^view-as-ai]
+
+Deliver important information in the initial HTML, use semantic page structure, and inspect the extracted representation for missing content. Preserve descriptive image alternative text, meaningful links, and table context. Extraction rules vary by provider and can change over time.
+
+### Indexing and freshness
+
+Search results can contain older document versions while a live-enabled page fetch returns more recent information. OpenAI's Responses API exposes live and cache-only retrieval controls.[^openai-api]
+
+In a December 1, 2026 test using Codex web search, live retrieval returned Serbyte's updated homepage title and reported a crawl date of "today." Indexed search retained the old title and a reported crawl age of three weeks, including at a follow-up approximately 12 hours later.[^freshness-test]
+
+Compare the indexed representation and live page when investigating outdated information. A live fetch provides no established shortcut to an index refresh. Monitor observed crawl dates and subsequent search retrieval independently.
+
 Use [AI Search Retrieval & Indexing](./ai-search-retrieval-and-indexing/#configure-crawler-and-content-permissions) to configure provider-specific access and diagnose missing content. [Technical SEO](../technical-seo/) covers the underlying crawling, indexing, rendering, and canonicalization workflows.
 
 ## Optimize content for AI retrieval and citation
@@ -154,6 +183,12 @@ Develop independent evidence of credibility:
 
 Self-promotional content can attract citations without earning the intended recommendation. A July 2026 Ahrefs experiment found that 43% of answers citing its promotional conference pages omitted the conference itself.[^promotional-experiment]
 
+### Local business recommendations
+
+Local recommendations involve both candidate retrieval and selection. In our September 2026 ChatGPT tests, structured business searches returned candidate lists that the assistant evaluated alongside ordinary web evidence. Repeated Boise plumber searches selected businesses from deeper positions in the retrieved list, and some local-search turns included follow-up checks of named businesses.[^retrieval-observations]
+
+Treat structured business visibility and final recommendation visibility as separate objectives. Maintain accurate business data, service categories, locations, and reviews across relevant platforms. Earn independent references and publish evidence that establishes suitability for specific customer needs. The weight of individual selection signals remains unknown.
+
 See [Digital PR](../link-building/digital-pr/), [Link Building](../link-building/), and [Local SEO](../local-seo/) for building independent references, reputation, and accurate business data.
 
 ## Measure AI visibility
@@ -170,6 +205,14 @@ Choose metrics that match your objective. An educational resource may seek citat
 | Conversions | Qualified leads, purchases, or other business outcomes. |
 
 Create a representative prompt set covering discovery, comparison, purchase decisions, and factual questions. Repeat observations across sessions and dates. Record the provider, model when available, geography, prompt, search availability, and other relevant context. Keep the prompt set and measurement rules consistent.
+
+### Identify recurring third-party sources
+
+Track which external pages repeatedly appear across relevant unbranded searches and generated answers. A directory category page, editorial roundup, or community discussion can introduce multiple businesses into the same customer decision.
+
+Record each source URL, the queries that retrieve it, and whether it contains an accurate mention of your business. Prioritize recurring, relevant sources for legitimate listing updates, editorial outreach, and useful, transparently affiliated community participation. Check both the individual business profile and its category or recommendation page.
+
+Our November 29 and December 1, 2026 Kirkland search tests illustrated the distinction: several directories containing Serbyte appeared for web design queries that returned no Serbyte-owned URL. Track this indirect visibility alongside direct website retrieval, then repeat the original prompt set to assess whether improvements reach generated answers.[^third-party-test]
 
 Prompt-based metrics describe sampled answers. Estimating total audience exposure requires representative demand and usage data.
 
@@ -230,3 +273,9 @@ Choose crawler permissions according to the intended use of your content. Search
 [^citation-errors]: Klaudia Jaźwińska and Aisvarya Chandrasekar, [AI Search Has a Citation Problem](https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php), March 6, 2025, news-source identification experiment.
 [^llms-study]: Louise Linehan, [We Analyzed 137K Sites: 97% of llms.txt Files Never Get Read](https://ahrefs.com/blog/llmstxt-study/), June 15, 2026, observed traffic to published files in May 2026.
 [^schema-study]: Louise Linehan, [We Tracked 1,885 Pages Adding Schema. AI Citations Barely Moved.](https://ahrefs.com/blog/schema-ai-citations/), May 11, 2026, matched observational intervention.
+[^retrieval-observations]: Austin Serb, unpublished ChatGPT retrieval observations, August to November 2026. September 3 and 4 local-search tests included four repeated Boise plumber prompts and additional emergency, affordability, and electrician searches. Result categories and observed selection behavior describe these sessions; underlying storage and ranking mechanisms remain unknown.
+[^reddit-partnership]: [OpenAI and Reddit Partnership](https://openai.com/index/openai-and-reddit-partnership/?orgid=145), May 16, 2024, access to Reddit's structured Data API.
+[^view-as-ai]: Serbyte, [How ChatGPT web browsing represents a webpage](https://github.com/Serbyte-Development/view-as-ai/blob/main/docs/how-chatgpt-sees-web-pages.md), public methodology, 109 diagnostic captures across 16 page families, development and validation benchmarks, accessed December 3, 2026. Content-selection scores measure agreement with observed browsing output, with ranking and indexing outside the benchmark's scope.
+[^openai-api]: [OpenAI: Web search API guide](https://developers.openai.com/api/docs/guides/tools-web-search), live internet access controls, accessed December 3, 2026.
+[^freshness-test]: Austin Serb, unpublished Codex web-search field test, December 1, 2026. The Serbyte homepage and Kirkland SEO page were opened in live mode and then checked through indexed searches in fresh sessions. Reported crawl ages remained unchanged in the indexed results at the immediate and approximately 12-hour follow-up checks. This small uncontrolled test establishes a difference in observed freshness; any later effect on indexing remains unknown.
+[^third-party-test]: Austin Serb, unpublished Codex indexed web-search observations, November 29 and December 1, 2026. Independent unbranded Kirkland web design and SEO searches retrieved pages from Birdeye, Cylex, and FindOpen containing Serbyte. These observations establish discoverability of third-party mentions within the tested search surface; final recommendation effects require separate testing.
